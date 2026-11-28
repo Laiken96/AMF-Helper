@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-28T22:47:25Z",
+  "updatedAt": "2026-11-28T22:50:35Z",
   "items": [
     {
       "id": "ba03bb12266aff62",
@@ -1498,6 +1498,18 @@
       ]
     },
     {
+      "id": "a1ce818b48396cd5",
+      "source": "cbs",
+      "url": "https://cbssports.com/betting/news/broncos-vs-steelers-nfl-friday-picks-is-pittsburgh-better-with-mason-rudolph-replacing-aaron-rodgers",
+      "title": "Broncos vs. Steelers NFL Friday picks: Is Pittsburgh better with Mason Rudolph replacing Aaron Rodgers?",
+      "summary": "The Black Friday Broncos vs. Steelers game just got a lost more interesting",
+      "publishedAt": "2026-11-27T16:08:29Z",
+      "teamIds": [
+        "7",
+        "23"
+      ]
+    },
+    {
       "id": "72c2f51fb902f04e",
       "source": "pft",
       "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/the-carnival-came-back-to-town-on-thursday-and-joe-milton-iii-won-his-teddy-bear",
@@ -1639,17 +1651,6 @@
       "teamIds": [
         "34",
         "16"
-      ]
-    },
-    {
-      "id": "1ae8e1bc903c462e",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50611852/does-mike-mccarthy-players-backing-steelers-locker-room",
-      "title": "Does Mike McCarthy still have players' backing in Steelers locker room?",
-      "summary": null,
-      "publishedAt": "2026-11-27T15:14:56Z",
-      "teamIds": [
-        "23"
       ]
     }
   ]
