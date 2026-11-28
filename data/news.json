@@ -1,7 +1,16 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-28T21:47:20Z",
+  "updatedAt": "2026-11-28T22:47:25Z",
   "items": [
+    {
+      "id": "ba03bb12266aff62",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/dk-metcalf-fined-26-867-for-two-infractions-before-being-ejected-last-sunday",
+      "title": "DK Metcalf fined $26,867 for two infractions before being ejected last Sunday",
+      "summary": "Metcalf was fined for unnecessary roughness and unsportsmanlike conduct.",
+      "publishedAt": "2026-11-28T21:49:51Z",
+      "teamIds": []
+    },
     {
       "id": "73c86b928d360cf8",
       "source": "espn",
@@ -281,6 +290,69 @@
       "teamIds": []
     },
     {
+      "id": "2ab0e89861ddf0d2",
+      "source": "espn",
+      "url": "https://espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26main-49797082/fantasy-football-rankings-2026-qb-rb-wr-te-dst",
+      "title": "Fantasy football rankings Week 12: PPR and superflex",
+      "summary": "Weekly composite ranks for each position in PPR and IDP formats, as well as Eric Karabell's superflex ranks.",
+      "publishedAt": "2026-11-28T16:30:29Z",
+      "teamIds": []
+    },
+    {
+      "id": "a7c686ac4cf2f0a6",
+      "source": "espn",
+      "url": "https://espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50573676/nfl-fantasy-football-rankings-2026-rb-running-back",
+      "title": "Fantasy football rankings for Week 12: Running back",
+      "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+      "publishedAt": "2026-11-28T16:30:04Z",
+      "teamIds": []
+    },
+    {
+      "id": "ecb5841ea2bcb486",
+      "source": "espn",
+      "url": "https://espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50573508/nfl-fantasy-football-rankings-2026-wr-wide-receiver",
+      "title": "Fantasy football rankings for Week 12: Wide receiver",
+      "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+      "publishedAt": "2026-11-28T16:29:34Z",
+      "teamIds": []
+    },
+    {
+      "id": "3a48bb6d965163ed",
+      "source": "espn",
+      "url": "https://espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50573297/nfl-fantasy-football-rankings-2026-dst-defense",
+      "title": "Fantasy football rankings for Week 12: D/ST",
+      "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+      "publishedAt": "2026-11-28T16:28:58Z",
+      "teamIds": []
+    },
+    {
+      "id": "ae083a9ead741260",
+      "source": "espn",
+      "url": "https://espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50573725/nfl-fantasy-football-rankings-2026-qb-quarterback",
+      "title": "Fantasy football rankings for Week 12: Quarterback",
+      "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+      "publishedAt": "2026-11-28T16:28:30Z",
+      "teamIds": []
+    },
+    {
+      "id": "9550e8d4ff5a796f",
+      "source": "espn",
+      "url": "https://espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50573414/nfl-fantasy-football-rankings-2026-te-tight-end",
+      "title": "Fantasy football rankings for Week 12: Tight end",
+      "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+      "publishedAt": "2026-11-28T16:28:02Z",
+      "teamIds": []
+    },
+    {
+      "id": "6e2de5f4a0abb10a",
+      "source": "espn",
+      "url": "https://espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50573224/nfl-fantasy-football-rankings-2026-k-kicker",
+      "title": "Fantasy football rankings for Week 12: Kicker",
+      "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+      "publishedAt": "2026-11-28T16:27:35Z",
+      "teamIds": []
+    },
+    {
       "id": "90c0e95269f4c292",
       "source": "espn",
       "url": "https://espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50573181/nfl-fantasy-football-rankings-2026-idp",
@@ -373,6 +445,15 @@
       "title": "It's time for the clock to have tenths of a second",
       "summary": "Football is a game of clear margins, but the time element remains a little too fuzzy.",
       "publishedAt": "2026-11-28T13:56:30Z",
+      "teamIds": []
+    },
+    {
+      "id": "2ae2720c481c9e03",
+      "source": "espn",
+      "url": "https://espn.com/fantasy/football/story/_/id/50573832/fantasy-football-superflex-rankings-2026-qb-rb-wr-te",
+      "title": "Fantasy football flex and superflex rankings for Week 12",
+      "summary": "Trying to decide between a couple of closely ranked players this week? Eric Karabell's ranks are here to help.",
+      "publishedAt": "2026-11-28T13:09:43Z",
       "teamIds": []
     },
     {
@@ -1570,106 +1651,6 @@
       "teamIds": [
         "23"
       ]
-    },
-    {
-      "id": "a02f8a9b4a644e92",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/zach-ertz-people-dont-understand-how-good-devonta-smith-is",
-      "title": "Zach Ertz: People don't understand how good DeVonta Smith is",
-      "summary": "Eagles wide receiver DeVonta Smith missed five games with a hamstring injury earlier this year and the Eagles lost all five of them, which doesn't feel like much of a coincidence after watching him in Dallas on Thursday.",
-      "publishedAt": "2026-11-27T15:03:15Z",
-      "teamIds": [
-        "21"
-      ]
-    },
-    {
-      "id": "1193bf2eb9dfcb25",
-      "source": "espn",
-      "url": "https://espn.com/fantasy/football/story/_/id/50607115/fantasy-football-hall-fame-patrick-jeffers",
-      "title": "Playoff hero Patrick Jeffers is now in the ESPN fantasy football Hall of Fame",
-      "summary": "For five weeks at the end of 1999, Patrick Jeffers was was a fantasy football league winner, highlighted by a 33-point effort in Week 16.",
-      "publishedAt": "2026-11-27T15:00:08Z",
-      "teamIds": [
-        "29"
-      ]
-    },
-    {
-      "id": "0099bd9da1cc38d6",
-      "source": "cbs",
-      "url": "https://cbssports.com/betting/news/broncos-vs-steelers-odds-picks-prediction-black-friday-start-time-nfl-week-12-betting-preview-best-bets",
-      "title": "Broncos vs. Steelers odds, picks, prediction, Black Friday start time: NFL Week 12 betting preview, best bets",
-      "summary": "Here's everything bettors need to know for Steelers vs. Broncos on Black Friday in NFL Week 12",
-      "publishedAt": "2026-11-27T14:55:36Z",
-      "teamIds": [
-        "7",
-        "23"
-      ]
-    },
-    {
-      "id": "a1ce818b48396cd5",
-      "source": "cbs",
-      "url": "https://cbssports.com/betting/news/broncos-vs-steelers-nfl-friday-picks-is-pittsburgh-better-with-mason-rudolph-replacing-aaron-rodgers",
-      "title": "Broncos vs. Steelers NFL Friday picks: Is Pittsburgh better with Mason Rudolph replacing Aaron Rodgers?",
-      "summary": "The Black Friday Broncos vs. Steelers game just got a lost more interesting",
-      "publishedAt": "2026-11-27T14:54:19Z",
-      "teamIds": [
-        "7",
-        "23"
-      ]
-    },
-    {
-      "id": "6dd91d45baf031e7",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/cowboys-lose-fourth-game-while-scoring-30-points",
-      "title": "Cowboys lose fourth game while scoring 30 points",
-      "summary": "The Greatest Offense There Is needs to be a little greater.",
-      "publishedAt": "2026-11-27T14:29:12Z",
-      "teamIds": [
-        "6"
-      ]
-    },
-    {
-      "id": "19cc532ca302a7af",
-      "source": "cbs",
-      "url": "https://cbssports.com/betting/news/nfl-odds-betting-lines-spreads-picks-predictions-week-12-2026",
-      "title": "Week 12 NFL odds, picks, predictions: Computer model backs Vikings and Dolphins",
-      "summary": "SportsLine's advanced model has simulated every game on the Week 12 NFL schedule 10,000 times and locked in its NFL best bets today",
-      "publishedAt": "2026-11-27T14:22:20Z",
-      "teamIds": [
-        "15",
-        "16"
-      ]
-    },
-    {
-      "id": "3c86538f4a433f45",
-      "source": "espn",
-      "url": "https://espn.com/nfl/draft2027/story/_/id/50182998/2027-nfl-draft-rankings-kiper-big-board-top-prospects",
-      "title": "2027 NFL draft Big Board rankings: Mel Kiper's top 25 prospects, best by position",
-      "summary": "Three quarterbacks who could go early? Big changes in the rankings? Mel Kiper Jr. stacks the best players on the 2027 draft board as of late November.",
-      "publishedAt": "2026-11-27T14:20:28Z",
-      "teamIds": []
-    },
-    {
-      "id": "f7d26cfc59be9e18",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/nfl-week-12-expert-picks-hub-odds-best-bets-49ers-seahawks",
-      "title": "NFL Week 12 expert picks hub: Who wins 49ers-Seahawks showdown? Will Vikings rebound?",
-      "summary": "CBSSports.com and SportsLine break down every single NFL game in Week 12",
-      "publishedAt": "2026-11-27T14:13:32Z",
-      "teamIds": [
-        "16",
-        "26",
-        "25"
-      ]
-    },
-    {
-      "id": "9e9084f78093f22e",
-      "source": "espn",
-      "url": "https://espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
-      "title": "Fantasy buzz: Joe Milton, Jahmyr Gibbs served up a fantasy feast on Thanksgiving",
-      "summary": "What a fantasy football feast we saw on Thursday! Adam Rank breaks it all down.",
-      "publishedAt": "2026-11-27T14:10:07Z",
-      "teamIds": []
     }
   ]
 }
