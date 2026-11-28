@@ -1,7 +1,40 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-28T22:50:35Z",
+  "updatedAt": "2026-11-28T23:47:22Z",
   "items": [
+    {
+      "id": "22f2be58c8d892b5",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50626626/bengals-activate-wr-andrei-iosivas-ir-missing-8-games",
+      "title": "Bengals activate WR Andrei Iosivas from IR after missing 8 games",
+      "summary": "Andrei Iosivas was officially activated from injured reserve on Saturday, the team announced.",
+      "publishedAt": "2026-11-28T23:44:00Z",
+      "teamIds": [
+        "4"
+      ]
+    },
+    {
+      "id": "992764e2bb316ab3",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-gathering-information-after-woman-says-blake-fisher-pushed-and-slapped-her",
+      "title": "Texans gathering information after woman says Blake Fisher pushed and slapped her",
+      "summary": "A woman has accused Texans offensive tackle Blake Fisher of pushing and slapping her, and posted a video that appears to support her claim.",
+      "publishedAt": "2026-11-28T23:32:52Z",
+      "teamIds": [
+        "34"
+      ]
+    },
+    {
+      "id": "52debff295d1780f",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/texans-blake-fisher-accused-of-assaulting-a-woman-in-viral-video",
+      "title": "Texans' Blake Fisher accused of assaulting a woman in viral video",
+      "summary": "The team says it is gathering more information on the situation",
+      "publishedAt": "2026-11-28T22:42:40Z",
+      "teamIds": [
+        "34"
+      ]
+    },
     {
       "id": "ba03bb12266aff62",
       "source": "pft",
@@ -1618,39 +1651,6 @@
       "teamIds": [
         "3",
         "8"
-      ]
-    },
-    {
-      "id": "da83af072b0f0390",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-benefited-from-extra-seconds-during-chiefs-final-drive",
-      "title": "Bills benefited from extra seconds during Chiefs' final drive",
-      "summary": "For the second time this week, the clock operator took center stage.",
-      "publishedAt": "2026-11-27T15:27:59Z",
-      "teamIds": [
-        "2",
-        "12"
-      ]
-    },
-    {
-      "id": "a8d0cb0908387124",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50609153/thanksgiving-games-bears-lions-eagles-cowboys-bills-chiefs",
-      "title": "Thanksgiving NFL football had it all: Comebacks, walk-offs and plenty of points",
-      "summary": "Three go-ahead scores in the final minute? Two comebacks from double-digit deficits? And 174 combined points across the three games? Yeah, Thursday was awesome.",
-      "publishedAt": "2026-11-27T15:23:37Z",
-      "teamIds": []
-    },
-    {
-      "id": "2cd54655c8b2044e",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/nfl-week-12-bold-predictions-vikings-sack-record-j-j-mccarthy-giants",
-      "title": "Week 12 bold predictions: Vikings set season sack record, J.J. McCarthy has best game of career",
-      "summary": "Plus, Derrick Henry gets back to his old ways against the Houston Texans",
-      "publishedAt": "2026-11-27T15:19:49Z",
-      "teamIds": [
-        "34",
-        "16"
       ]
     }
   ]
