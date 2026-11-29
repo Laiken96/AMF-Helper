@@ -1,7 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T00:47:22Z",
+  "updatedAt": "2026-11-29T01:47:24Z",
   "items": [
+    {
+      "id": "ebff8c8f6a258628",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/recent-nfl-officiating-video-focused-on-jeffery-simmonss-pre-snap-tactics",
+      "title": "Recent NFL officiating video focused on Jeffery Simmons's pre-snap tactics",
+      "summary": "Bears defensive tackle Jeffery Simmons has made quite an impact with his new team.",
+      "publishedAt": "2026-11-29T01:31:53Z",
+      "teamIds": [
+        "3"
+      ]
+    },
     {
       "id": "7a9b7a342b94330d",
       "source": "pft",
@@ -1326,6 +1337,18 @@
       ]
     },
     {
+      "id": "31ed786854a2a141",
+      "source": "cbs",
+      "url": "https://cbssports.com/prediction/news/broncos-vs-steelers-odds-first-touchdown-scorer-picks-nfl-predictions-black-friday-game-kalshi",
+      "title": "Broncos vs. Steelers odds, first touchdown scorer picks: NFL predictions for Black Friday game at Kalshi",
+      "summary": "Here's a look at first touchdown scorer prediction markets available at Kalshi for Broncos NFL Week 12 on Black Friday",
+      "publishedAt": "2026-11-27T18:27:37Z",
+      "teamIds": [
+        "7",
+        "23"
+      ]
+    },
+    {
       "id": "c2e8e08daf6e75ac",
       "source": "cbs",
       "url": "https://cbssports.com/betting/news/steelers-vs-broncos-odds-picks-prediction-black-friday-start-time-nfl-week-12-betting-preview-best-bets",
@@ -1628,28 +1651,6 @@
       "teamIds": [
         "6"
       ]
-    },
-    {
-      "id": "7d41217c1c7a6b0a",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/parker-washington-out-on-sunday-with-a-shoulder-injury",
-      "title": "Parker Washington out on Sunday with a shoulder injury",
-      "summary": "Jaguars wide receiver Parker Washington was involved in one of the biggest plays of last Sunday's loss to the Giants, but that won't be the case against the Titans this Sunday.",
-      "publishedAt": "2026-11-27T15:39:35Z",
-      "teamIds": [
-        "30",
-        "19",
-        "10"
-      ]
-    },
-    {
-      "id": "e2182cbb8020a2eb",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/2027-nfl-draft-remaining-games-determine-draft-order-including-no-1-overall",
-      "title": "2027 NFL Draft: Remaining games that will determine the draft order, including No. 1 overall",
-      "summary": "A late-season clash between one-win teams Miami and Los Angeles leads a slate of critical showdowns with major quarterback dominoes and trade leverage at stake",
-      "publishedAt": "2026-11-27T15:39:12Z",
-      "teamIds": []
     }
   ]
 }
