@@ -1,7 +1,30 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T11:47:31Z",
+  "updatedAt": "2026-11-29T12:47:24Z",
   "items": [
+    {
+      "id": "5923ba0389a2796b",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50624736/sources-aaron-rodgers-no-suitors-steelers-split",
+      "title": "Aaron Rodgers has no suitors as sources detail QB's messy split with Steelers",
+      "summary": "Aaron Rodgers has no clear and obvious landing spots with new teams, as sources break down the QB's messy split with the Steelers.",
+      "publishedAt": "2026-11-29T12:30:14Z",
+      "teamIds": [
+        "23"
+      ]
+    },
+    {
+      "id": "36d0c3b05616f999",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50631132/nfl-expected-review-catch-rules-controversial-plays",
+      "title": "NFL expected to review catch rules again after recent controversial calls",
+      "summary": "The NFL is expected to hold more discussions this offseason about what constitutes a catch after recent plays involving Rashee Rice and Parker Washington.",
+      "publishedAt": "2026-11-29T12:02:16Z",
+      "teamIds": [
+        "30",
+        "12"
+      ]
+    },
     {
       "id": "4b5975dfd56af559",
       "source": "espn",
@@ -1552,6 +1575,18 @@
       ]
     },
     {
+      "id": "e3ec9018597c8377",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/steelers-vs-broncos-prediction-why-mason-rudolph-lead-upset-aaron-rodgers",
+      "title": "Steelers vs. Broncos prediction: Why Mason Rudolph can lead upset after Aaron Rodgers drama",
+      "summary": "Rudolph is replacing Rodgers, who was surprisingly benched on Tuesday night and then went on a scorched-earth tirade against his now-former head coach",
+      "publishedAt": "2026-11-27T17:25:24Z",
+      "teamIds": [
+        "7",
+        "23"
+      ]
+    },
+    {
       "id": "535f49ad9c9e86a8",
       "source": "pft",
       "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-colston-loveland-is-expected-to-land-on-ir-with-knee-injury",
@@ -1618,35 +1653,6 @@
       "teamIds": [
         "30"
       ]
-    },
-    {
-      "id": "cffae99700ff6b16",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/on-our-way-home-is-free-on-thursday-and-friday",
-      "title": "On Our Way Home is free on Thursday and Friday",
-      "summary": "The holiday season is here.",
-      "publishedAt": "2026-11-27T16:35:00Z",
-      "teamIds": []
-    },
-    {
-      "id": "92ac099bc91262e3",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/fridays-game-gives-steelers-fans-a-chance-to-chime-in-on-recent-events",
-      "title": "Friday's game gives Steelers fans a chance to chime in on recent events",
-      "summary": "Much has been said from the folks at the middle of the current clusterfudge at the confluence of three rivers.",
-      "publishedAt": "2026-11-27T16:33:23Z",
-      "teamIds": [
-        "23"
-      ]
-    },
-    {
-      "id": "27714c3f06f21d9f",
-      "source": "cbs",
-      "url": "https://cbssports.com/betting/news/week-12-nfl-betting-promos-get-nearly-4000-in-bonuses-from-betting-apps-sportsbooks-for-nfl-black-friday",
-      "title": "Week 12 NFL betting promos: Get nearly $4,000 in bonuses from betting apps, sportsbooks for NFL Black Friday",
-      "summary": "Top Week 12 NFL betting apps include DraftKings, FanDuel, BetMGM, bet365, Caesars, Fanatics Sportsbook and Hard Rock Bet",
-      "publishedAt": "2026-11-27T16:22:15Z",
-      "teamIds": []
     }
   ]
 }
