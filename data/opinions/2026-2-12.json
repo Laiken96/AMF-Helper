@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 12,
-  "updatedAt": "2026-11-29T15:10:50Z",
+  "updatedAt": "2026-11-29T15:31:21Z",
   "model": "claude-haiku-5-5",
   "opinions": [
     {
@@ -323,6 +323,56 @@
         {
           "title": "Patriots vs. Chargers weather forecast - Pat's Pulpit",
           "url": "https://www.patspulpit.com/new-england-patriots-game-information/145343/patriots-vs-chargers-weather-forecast-nfl-week-12"
+        }
+      ]
+    },
+    {
+      "gameId": "401873091",
+      "createdAt": "2026-11-29T15:31:09Z",
+      "winnerTeamId": "25",
+      "pWinner": 0.6,
+      "marketPickTeamId": "26",
+      "marketProb": 0.5442,
+      "reasoning": "Die 49ers sind mit 9-1 deutlich besser platziert, spielen zuhause im Levi's Stadium und haben Mac Jones als Ersatz für den ausgefallenen Brock Purdy, der bis zuletzt keine Trainingseinheit absolvierte. Die Seahawks (6-4) bekommen mit Sam Darnold ihren Stammquarterback zurück, verlieren aber Abraham Lucas, Quenton Nelson und Jarran Reed, und Jaxon Smith-Njigba war zuletzt nur eingeschränkt im Training. Ich sehe die 49ers knapp vorn, weil die Lücke auf der QB-Position durch die starke Bilanz und das Heimrecht teilweise aufgefangen wird.",
+      "sources": [
+        {
+          "title": "49ers QB Brock Purdy OUT for Week 12 vs Seahawks, Mac Jones to start - Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/49ers-qb-brock-purdy-week-225051533.html"
+        },
+        {
+          "title": "Brock Purdy (ankle) ruled out for 49ers' game vs. Seahawks; Mac Jones to start at QB",
+          "url": "https://www.nfl.com/news/brock-purdy-ankle-out-49ers-seahawks-mac-jones-start"
+        },
+        {
+          "title": "Seahawks Final Injury Report, Lawrence, Cross, Reed, Purdy, More - Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/seahawks-final-injury-report-lawrence-224605334.html"
+        },
+        {
+          "title": "49ers get encouraging Mike Evans injury update ahead of Seahawks game",
+          "url": "https://49erswebzone.com/articles/205599-49ers-encouraging-injury-update-seahawks"
+        }
+      ]
+    },
+    {
+      "gameId": "401873092",
+      "createdAt": "2026-11-29T15:31:21Z",
+      "winnerTeamId": "28",
+      "pWinner": 0.72,
+      "marketPickTeamId": "28",
+      "marketProb": 0.6849,
+      "reasoning": "Die Commanders haben mit Jayden Daniels den Quarterback, der ihre jüngsten Siege geprägt hat, und sie haben drei der letzten vier Spiele gewonnen. Die Cardinals (3-8) müssen mit Josh Johnson, dem vierten Startquarterback der Saison, auskommen, nachdem Carson Beck wegen Rückenproblemen ausfällt und auch Gaines fehlt. Der Vorsprung ist aber nicht überwältigend, da Washington selbst nur 4-5-1 steht und in der Defensive mit dem Ausfall von Amik Robertson zurechtkommen muss.",
+      "sources": [
+        {
+          "title": "How to Watch Commanders vs. Cardinals: Final Injury Report (SI)",
+          "url": "https://www.si.com/nfl/commanders/onsi/commanders-cardinals-how-to-watch-tv-stream-radio"
+        },
+        {
+          "title": "Carson Beck ruled out to miss second straight game (AZFamily/AP)",
+          "url": "https://www.azfamily.com/2026/11/27/cardinals-qb-carson-beck-miss-second-straight-game-veteran-johnson-will-start/"
+        },
+        {
+          "title": "Commanders have major opportunity (urgent.news)",
+          "url": "https://urgent.news/2026/11/29/commanders-have-major-opportunity"
         }
       ]
     }
