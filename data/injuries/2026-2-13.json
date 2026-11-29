@@ -6,7 +6,7 @@
   "baselineFrom": "2026-12-03T05:00:00Z",
   "baseline": null,
   "current": {
-    "takenAt": "2026-11-29T19:47:24Z",
+    "takenAt": "2026-11-29T20:47:20Z",
     "games": [
       {
         "gameId": "401873096",
@@ -44,7 +44,7 @@
             "roles": [
               "rushing"
             ],
-            "status": null
+            "status": "Out"
           },
           {
             "athleteId": "4567747",
@@ -471,7 +471,7 @@
             "roles": [
               "receiving"
             ],
-            "status": "Out"
+            "status": null
           },
           {
             "athleteId": "4882093",
@@ -482,7 +482,7 @@
             "roles": [
               "rushing"
             ],
-            "status": "Out"
+            "status": null
           }
         ]
       },
@@ -612,6 +612,17 @@
             "status": null
           },
           {
+            "athleteId": "4432722",
+            "name": "Athan Kaliakmanis",
+            "pos": "QB",
+            "teamId": "28",
+            "teamAbbr": "WSH",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
+          },
+          {
             "athleteId": "5081432",
             "name": "Antonio Williams",
             "pos": "WR",
@@ -694,7 +705,7 @@
             "roles": [
               "receiving"
             ],
-            "status": "Questionable"
+            "status": "Out"
           },
           {
             "athleteId": "4711533",
@@ -750,6 +761,17 @@
           {
             "athleteId": "4430841",
             "name": "Carson Beck",
+            "pos": "QB",
+            "teamId": "22",
+            "teamAbbr": "ARI",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
+          },
+          {
+            "athleteId": "5151948",
+            "name": "Joey Aguilar",
             "pos": "QB",
             "teamId": "22",
             "teamAbbr": "ARI",
@@ -1111,6 +1133,17 @@
             "status": null
           },
           {
+            "athleteId": "4432734",
+            "name": "Jalen Milroe",
+            "pos": "QB",
+            "teamId": "26",
+            "teamAbbr": "SEA",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
+          },
+          {
             "athleteId": "4887558",
             "name": "Emanuel Wilson",
             "pos": "RB",
@@ -1119,7 +1152,7 @@
             "roles": [
               "rushing"
             ],
-            "status": null
+            "status": "Out"
           }
         ]
       }
