@@ -1,7 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T14:47:24Z",
+  "updatedAt": "2026-11-29T15:47:26Z",
   "items": [
+    {
+      "id": "941e7c9b0e4a2392",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50618726/sb-xli",
+      "title": "Reggie Wayne's 'I scored a touchdown' story: SB XLI",
+      "summary": null,
+      "publishedAt": "2026-11-29T15:08:50Z",
+      "teamIds": [
+        "11"
+      ]
+    },
     {
       "id": "a8b295fb26dc932c",
       "source": "pft",
@@ -599,6 +610,17 @@
       "publishedAt": "2026-11-28T18:33:28Z",
       "teamIds": [
         "29"
+      ]
+    },
+    {
+      "id": "2f54a1a66268e7ae",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/bears-te-colston-loveland-second-opinion-knee-injury-thanksgiving-win",
+      "title": "Colston Loveland expected to avoid IR with sprained MCL, Bears reportedly consider TE week-to-week",
+      "summary": "The second-year tight end injured his knee early in Chicago's Thanksgiving win against Detroit",
+      "publishedAt": "2026-11-28T18:24:41Z",
+      "teamIds": [
+        "3"
       ]
     },
     {
@@ -1621,30 +1643,6 @@
       "publishedAt": "2026-11-27T18:32:58Z",
       "teamIds": [
         "7"
-      ]
-    },
-    {
-      "id": "8e300a73c07f0887",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/christian-barmore-questionable-for-patriots-alijah-vera-tucker-will-travel-to-l-a",
-      "title": "Christian Barmore questionable for Patriots, Alijah Vera-Tucker will travel to L.A.",
-      "summary": "Patriots defensive tackle Christian Barmore was added to the team's injury report on Friday and his status for Sunday's game against the Chargers is uncertain as a result.",
-      "publishedAt": "2026-11-27T18:29:54Z",
-      "teamIds": [
-        "24",
-        "17"
-      ]
-    },
-    {
-      "id": "31ed786854a2a141",
-      "source": "cbs",
-      "url": "https://cbssports.com/prediction/news/broncos-vs-steelers-odds-first-touchdown-scorer-picks-nfl-predictions-black-friday-game-kalshi",
-      "title": "Broncos vs. Steelers odds, first touchdown scorer picks: NFL predictions for Black Friday game at Kalshi",
-      "summary": "Here's a look at first touchdown scorer prediction markets available at Kalshi for Broncos NFL Week 12 on Black Friday",
-      "publishedAt": "2026-11-27T18:27:37Z",
-      "teamIds": [
-        "7",
-        "23"
       ]
     }
   ]
