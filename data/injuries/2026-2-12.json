@@ -1174,7 +1174,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-11-29T16:40:36Z",
+    "takenAt": "2026-11-29T16:50:37Z",
     "games": [
       {
         "gameId": "401873079",
@@ -1691,7 +1691,7 @@
               "qb",
               "passing"
             ],
-            "status": "Injured Reserve"
+            "status": null
           },
           {
             "athleteId": "4429615",
@@ -1903,7 +1903,7 @@
               "qb",
               "passing"
             ],
-            "status": "Injured Reserve"
+            "status": null
           },
           {
             "athleteId": "4569603",
@@ -2523,6 +2523,16 @@
     },
     {
       "gameId": "401873085",
+      "athleteId": "3916387",
+      "name": "Lamar Jackson",
+      "pos": "QB",
+      "teamAbbr": "BAL",
+      "kind": "weg",
+      "from": "Injured Reserve",
+      "to": null
+    },
+    {
+      "gameId": "401873085",
       "athleteId": "4429059",
       "name": "Woody Marks",
       "pos": "RB",
@@ -2540,16 +2550,6 @@
       "kind": "neu",
       "from": null,
       "to": "Out"
-    },
-    {
-      "gameId": "401873089",
-      "athleteId": "4242512",
-      "name": "Malik Willis",
-      "pos": "QB",
-      "teamAbbr": "MIA",
-      "kind": "neu",
-      "from": null,
-      "to": "Injured Reserve"
     },
     {
       "gameId": "401873089",
