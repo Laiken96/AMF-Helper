@@ -6,7 +6,7 @@
   "baselineFrom": "2026-12-03T05:00:00Z",
   "baseline": null,
   "current": {
-    "takenAt": "2026-11-29T01:47:21Z",
+    "takenAt": "2026-11-29T16:47:26Z",
     "games": [
       {
         "gameId": "401873096",
@@ -280,6 +280,17 @@
             "status": null
           },
           {
+            "athleteId": "5344782",
+            "name": "Jack Strand",
+            "pos": "QB",
+            "teamId": "1",
+            "teamAbbr": "ATL",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
+          },
+          {
             "athleteId": "3046779",
             "name": "Jared Goff",
             "pos": "QB",
@@ -365,6 +376,17 @@
               "rushing"
             ],
             "status": null
+          },
+          {
+            "athleteId": "4361259",
+            "name": "Zach Wilson",
+            "pos": "QB",
+            "teamId": "18",
+            "teamAbbr": "NO",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
           },
           {
             "athleteId": "4361370",
@@ -885,6 +907,17 @@
             "status": null
           },
           {
+            "athleteId": "2573079",
+            "name": "Carson Wentz",
+            "pos": "QB",
+            "teamId": "16",
+            "teamAbbr": "MIN",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
+          },
+          {
             "athleteId": "3042519",
             "name": "Aaron Jones Sr.",
             "pos": "RB",
@@ -917,6 +950,17 @@
               "receiving"
             ],
             "status": null
+          },
+          {
+            "athleteId": "4573398",
+            "name": "Max Brosmer",
+            "pos": "QB",
+            "teamId": "16",
+            "teamAbbr": "MIN",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
           }
         ]
       },
