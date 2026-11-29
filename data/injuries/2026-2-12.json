@@ -1174,7 +1174,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-11-29T18:10:37Z",
+    "takenAt": "2026-11-29T18:20:38Z",
     "games": [
       {
         "gameId": "401873079",
@@ -1609,6 +1609,18 @@
             "status": "Out"
           },
           {
+            "athleteId": "14880",
+            "name": "Kirk Cousins",
+            "pos": "QB",
+            "teamId": "16",
+            "teamAbbr": "MIN",
+            "roles": [
+              "qb",
+              "passing"
+            ],
+            "status": null
+          },
+          {
             "athleteId": "2573079",
             "name": "Carson Wentz",
             "pos": "QB",
@@ -1618,6 +1630,28 @@
               "qb"
             ],
             "status": "Out"
+          },
+          {
+            "athleteId": "3042519",
+            "name": "Aaron Jones Sr.",
+            "pos": "RB",
+            "teamId": "16",
+            "teamAbbr": "MIN",
+            "roles": [
+              "rushing"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4262921",
+            "name": "Justin Jefferson",
+            "pos": "WR",
+            "teamId": "16",
+            "teamAbbr": "MIN",
+            "roles": [
+              "receiving"
+            ],
+            "status": null
           },
           {
             "athleteId": "4573398",
@@ -1637,13 +1671,14 @@
         "kickoffUtc": "2026-11-29T18:00:00Z",
         "players": [
           {
-            "athleteId": "4035538",
-            "name": "David Montgomery",
-            "pos": "RB",
-            "teamId": "34",
-            "teamAbbr": "HOU",
+            "athleteId": "2578570",
+            "name": "Jacoby Brissett",
+            "pos": "QB",
+            "teamId": "33",
+            "teamAbbr": "BAL",
             "roles": [
-              "rushing"
+              "qb",
+              "passing"
             ],
             "status": null
           },
@@ -1655,6 +1690,17 @@
             "teamAbbr": "HOU",
             "roles": [
               "receiving"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4429059",
+            "name": "Woody Marks",
+            "pos": "RB",
+            "teamId": "34",
+            "teamAbbr": "HOU",
+            "roles": [
+              "rushing"
             ],
             "status": null
           },
@@ -1750,17 +1796,6 @@
             "status": null
           },
           {
-            "athleteId": "4040655",
-            "name": "Darnell Mooney",
-            "pos": "WR",
-            "teamId": "19",
-            "teamAbbr": "NYG",
-            "roles": [
-              "receiving"
-            ],
-            "status": null
-          },
-          {
             "athleteId": "4433970",
             "name": "J.J. McCarthy",
             "pos": "QB",
@@ -1769,6 +1804,17 @@
             "roles": [
               "qb",
               "passing"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4682648",
+            "name": "Malachi Fields",
+            "pos": "WR",
+            "teamId": "19",
+            "teamAbbr": "NYG",
+            "roles": [
+              "receiving"
             ],
             "status": null
           },
@@ -1789,6 +1835,29 @@
         "gameId": "401873089",
         "kickoffUtc": "2026-11-29T18:00:00Z",
         "players": [
+          {
+            "athleteId": "4433971",
+            "name": "Kyle McCord",
+            "pos": "QB",
+            "teamId": "15",
+            "teamAbbr": "MIA",
+            "roles": [
+              "qb",
+              "passing"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4711533",
+            "name": "Ollie Gordon II",
+            "pos": "RB",
+            "teamId": "15",
+            "teamAbbr": "MIA",
+            "roles": [
+              "receiving"
+            ],
+            "status": null
+          },
           {
             "athleteId": "15864",
             "name": "Geno Smith",
@@ -1813,9 +1882,9 @@
             "status": null
           },
           {
-            "athleteId": "4569618",
-            "name": "Garrett Wilson",
-            "pos": "WR",
+            "athleteId": "4808766",
+            "name": "Mason Taylor",
+            "pos": "TE",
             "teamId": "20",
             "teamAbbr": "NYJ",
             "roles": [
@@ -1829,6 +1898,17 @@
         "gameId": "401873090",
         "kickoffUtc": "2026-11-29T18:00:00Z",
         "players": [
+          {
+            "athleteId": "4362619",
+            "name": "Chris Rodriguez Jr.",
+            "pos": "RB",
+            "teamId": "30",
+            "teamAbbr": "JAX",
+            "roles": [
+              "rushing"
+            ],
+            "status": null
+          },
           {
             "athleteId": "3916148",
             "name": "Tony Pollard",
