@@ -1174,7 +1174,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-11-29T18:30:54Z",
+    "takenAt": "2026-11-29T18:40:33Z",
     "games": [
       {
         "gameId": "401873079",
@@ -1769,18 +1769,6 @@
             "status": null
           },
           {
-            "athleteId": "4239996",
-            "name": "Travis Etienne Jr.",
-            "pos": "RB",
-            "teamId": "18",
-            "teamAbbr": "NO",
-            "roles": [
-              "rushing",
-              "receiving"
-            ],
-            "status": null
-          },
-          {
             "athleteId": "4360689",
             "name": "Tyler Shough",
             "pos": "QB",
@@ -1802,6 +1790,28 @@
               "qb"
             ],
             "status": "Out"
+          },
+          {
+            "athleteId": "4569682",
+            "name": "Audric Estime",
+            "pos": "RB",
+            "teamId": "18",
+            "teamAbbr": "NO",
+            "roles": [
+              "rushing"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4880281",
+            "name": "Jordyn Tyson",
+            "pos": "WR",
+            "teamId": "18",
+            "teamAbbr": "NO",
+            "roles": [
+              "receiving"
+            ],
+            "status": null
           }
         ]
       },
@@ -1857,8 +1867,8 @@
             "status": null
           },
           {
-            "athleteId": "4682648",
-            "name": "Malachi Fields",
+            "athleteId": "4595348",
+            "name": "Malik Nabers",
             "pos": "WR",
             "teamId": "19",
             "teamAbbr": "NYG",
@@ -1932,9 +1942,9 @@
             "status": null
           },
           {
-            "athleteId": "4808766",
-            "name": "Mason Taylor",
-            "pos": "TE",
+            "athleteId": "4569618",
+            "name": "Garrett Wilson",
+            "pos": "WR",
             "teamId": "20",
             "teamAbbr": "NYJ",
             "roles": [
@@ -1949,6 +1959,17 @@
         "kickoffUtc": "2026-11-29T18:00:00Z",
         "players": [
           {
+            "athleteId": "2576336",
+            "name": "Ameer Abdullah",
+            "pos": "RB",
+            "teamId": "30",
+            "teamAbbr": "JAX",
+            "roles": [
+              "rushing"
+            ],
+            "status": null
+          },
+          {
             "athleteId": "4360310",
             "name": "Trevor Lawrence",
             "pos": "QB",
@@ -1957,17 +1978,6 @@
             "roles": [
               "qb",
               "passing"
-            ],
-            "status": null
-          },
-          {
-            "athleteId": "4362619",
-            "name": "Chris Rodriguez Jr.",
-            "pos": "RB",
-            "teamId": "30",
-            "teamAbbr": "JAX",
-            "roles": [
-              "rushing"
             ],
             "status": null
           },
