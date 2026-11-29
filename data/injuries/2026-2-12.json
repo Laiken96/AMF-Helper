@@ -1174,7 +1174,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-11-28T01:40:36Z",
+    "takenAt": "2026-11-29T16:20:38Z",
     "games": [
       {
         "gameId": "401873079",
@@ -2263,7 +2263,7 @@
             "roles": [
               "receiving"
             ],
-            "status": null
+            "status": "Questionable"
           },
           {
             "athleteId": "4837248",
@@ -2546,16 +2546,6 @@
       "kind": "neu",
       "from": null,
       "to": "Out"
-    },
-    {
-      "gameId": "401873086",
-      "athleteId": "4432665",
-      "name": "Brock Bowers",
-      "pos": "TE",
-      "teamAbbr": "LV",
-      "kind": "weg",
-      "from": "Questionable",
-      "to": null
     },
     {
       "gameId": "401873094",
