@@ -1,7 +1,30 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T13:31:05Z",
+  "updatedAt": "2026-11-29T13:47:31Z",
   "items": [
+    {
+      "id": "5915ec9cd1f93250",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-evans-is-expected-to-play-against-the-seahawks",
+      "title": "Mike Evans is expected to play against the Seahawks",
+      "summary": "The 49ers will not have quarterback Brock Purdy for Sunday afternoon's game against the Seahawks, but it looks like there's better injury news at wide receiver.",
+      "publishedAt": "2026-11-29T13:43:00Z",
+      "teamIds": [
+        "26",
+        "25"
+      ]
+    },
+    {
+      "id": "21c6187dc01c778c",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/aaron-rodgers-currently-has-no-suitors",
+      "title": "Aaron Rodgers currently has no suitors",
+      "summary": "One week ago today, Aaron Rodgers removed his Steelers game jersey for the last time.",
+      "publishedAt": "2026-11-29T13:38:30Z",
+      "teamIds": [
+        "23"
+      ]
+    },
     {
       "id": "5015adf546f2074b",
       "source": "espn",
@@ -1125,6 +1148,17 @@
       ]
     },
     {
+      "id": "dfaec6eb4a43fb7f",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/jaguars-wr-parker-washington-out-week-12-considered-week-to-week-shoulder-injury-playoffs",
+      "title": "Jaguars lose WR Parker Washington, RB Bhayshul Tuten to injury as playoffs draw near",
+      "summary": "Jacksonville's top target is evaluated week-to-week with a shoulder issue, while leading rusher Bhayshul Tuten is also out",
+      "publishedAt": "2026-11-27T22:21:36Z",
+      "teamIds": [
+        "30"
+      ]
+    },
+    {
       "id": "73a7122e39170d0b",
       "source": "cbs",
       "url": "https://cbssports.com/nfl/news/rick-pitino-takes-jab-at-aaron-rodgers-steelers-mike-mccarthy-comments",
@@ -1612,40 +1646,6 @@
       "publishedAt": "2026-11-27T17:26:35Z",
       "teamIds": [
         "8"
-      ]
-    },
-    {
-      "id": "e3ec9018597c8377",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/steelers-vs-broncos-prediction-why-mason-rudolph-lead-upset-aaron-rodgers",
-      "title": "Steelers vs. Broncos prediction: Why Mason Rudolph can lead upset after Aaron Rodgers drama",
-      "summary": "Rudolph is replacing Rodgers, who was surprisingly benched on Tuesday night and then went on a scorched-earth tirade against his now-former head coach",
-      "publishedAt": "2026-11-27T17:25:24Z",
-      "teamIds": [
-        "7",
-        "23"
-      ]
-    },
-    {
-      "id": "535f49ad9c9e86a8",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-colston-loveland-is-expected-to-land-on-ir-with-knee-injury",
-      "title": "Report: Colston Loveland is expected to land on IR with knee injury",
-      "summary": "Bears tight end Colston Loveland has a knee injury that will keep him out for a while, but he could still return later this season.",
-      "publishedAt": "2026-11-27T17:22:53Z",
-      "teamIds": [
-        "3"
-      ]
-    },
-    {
-      "id": "042c90b47a7edd99",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/dallas-cowboys-coach-candidates-if-jerry-jones-fires-brian-schottenheimer",
-      "title": "A premature, unauthorized, tiered ranking of every possible Dallas Cowboys coach -- should Jerry Jones need it",
-      "summary": "With Brian Schottenheimer on the hot seat after a disastrous 5-7 start, here is a look at who Jerry Jones could target, from big names like Bill Belichick to proven winners like Mike Tomlin",
-      "publishedAt": "2026-11-27T17:08:36Z",
-      "teamIds": [
-        "6"
       ]
     }
   ]
