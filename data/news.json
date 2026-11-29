@@ -1,7 +1,16 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T03:47:22Z",
+  "updatedAt": "2026-11-29T04:47:28Z",
   "items": [
+    {
+      "id": "4cf734b35b3ad87e",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/with-a-win-over-ucf-to-finish-5-7-deion-sanders-awaits-his-fate-at-colorado",
+      "title": "With a win over UCF to finish 5-7, Deion Sanders awaits his fate at Colorado",
+      "summary": "Colorado coach Deion Sanders got a win in the final game of his fourth season with the Buffaloes.",
+      "publishedAt": "2026-11-29T04:03:47Z",
+      "teamIds": []
+    },
     {
       "id": "ebff8c8f6a258628",
       "source": "pft",
@@ -1639,17 +1648,6 @@
       "publishedAt": "2026-11-27T15:55:33Z",
       "teamIds": [
         "30"
-      ]
-    },
-    {
-      "id": "d3d01f5e6b6b8874",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50611994/blame-cowboys-d",
-      "title": "Players or coaches: Who's to blame for Cowboys' D?",
-      "summary": null,
-      "publishedAt": "2026-11-27T15:41:33Z",
-      "teamIds": [
-        "6"
       ]
     }
   ]
