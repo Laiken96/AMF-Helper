@@ -1174,7 +1174,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-11-29T20:01:01Z",
+    "takenAt": "2026-11-29T20:10:39Z",
     "games": [
       {
         "gameId": "401873079",
@@ -2226,6 +2226,17 @@
             "status": "Out"
           },
           {
+            "athleteId": "5151948",
+            "name": "Joey Aguilar",
+            "pos": "QB",
+            "teamId": "22",
+            "teamAbbr": "ARI",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
+          },
+          {
             "athleteId": "4426348",
             "name": "Jayden Daniels",
             "pos": "QB",
@@ -2237,6 +2248,17 @@
               "rushing"
             ],
             "status": null
+          },
+          {
+            "athleteId": "4432722",
+            "name": "Athan Kaliakmanis",
+            "pos": "QB",
+            "teamId": "28",
+            "teamAbbr": "WSH",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
           },
           {
             "athleteId": "5081432",
@@ -2608,6 +2630,26 @@
       "name": "Carson Beck",
       "pos": "QB",
       "teamAbbr": "ARI",
+      "kind": "neu",
+      "from": null,
+      "to": "Out"
+    },
+    {
+      "gameId": "401873092",
+      "athleteId": "5151948",
+      "name": "Joey Aguilar",
+      "pos": "QB",
+      "teamAbbr": "ARI",
+      "kind": "neu",
+      "from": null,
+      "to": "Out"
+    },
+    {
+      "gameId": "401873092",
+      "athleteId": "4432722",
+      "name": "Athan Kaliakmanis",
+      "pos": "QB",
+      "teamAbbr": "WSH",
       "kind": "neu",
       "from": null,
       "to": "Out"
