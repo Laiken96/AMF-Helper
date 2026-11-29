@@ -1174,7 +1174,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-11-29T20:20:33Z",
+    "takenAt": "2026-11-29T21:10:35Z",
     "games": [
       {
         "gameId": "401873079",
@@ -2033,14 +2033,25 @@
         "kickoffUtc": "2026-11-29T21:05:00Z",
         "players": [
           {
-            "athleteId": "4038941",
-            "name": "Justin Herbert",
+            "athleteId": "4429020",
+            "name": "DJ Uiagalelei",
             "pos": "QB",
             "teamId": "24",
             "teamAbbr": "LAC",
             "roles": [
               "qb",
               "passing"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4430968",
+            "name": "Kimani Vidal",
+            "pos": "RB",
+            "teamId": "24",
+            "teamAbbr": "LAC",
+            "roles": [
+              "receiving"
             ],
             "status": null
           },
@@ -2056,36 +2067,13 @@
             "status": null
           },
           {
-            "athleteId": "4686612",
-            "name": "Tre' Harris",
-            "pos": "WR",
-            "teamId": "24",
-            "teamAbbr": "LAC",
-            "roles": [
-              "receiving"
-            ],
-            "status": null
-          },
-          {
-            "athleteId": "4427095",
-            "name": "DeMario Douglas",
-            "pos": "WR",
-            "teamId": "17",
-            "teamAbbr": "NE",
-            "roles": [
-              "receiving"
-            ],
-            "status": null
-          },
-          {
             "athleteId": "4431452",
             "name": "Drake Maye",
             "pos": "QB",
             "teamId": "17",
             "teamAbbr": "NE",
             "roles": [
-              "qb",
-              "passing"
+              "qb"
             ],
             "status": "Out"
           },
