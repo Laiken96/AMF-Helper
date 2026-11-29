@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 12,
-  "updatedAt": "2026-11-29T12:10:57Z",
+  "updatedAt": "2026-11-29T15:10:50Z",
   "model": "claude-haiku-5-5",
   "opinions": [
     {
@@ -296,6 +296,33 @@
         {
           "title": "Can Tennessee Keep Up With Trevor Lawrence and the Jaguars?",
           "url": "https://www.therx.com/nfl/titans-vs-jaguars-prediction-week-12-2026/56348/"
+        }
+      ]
+    },
+    {
+      "gameId": "401873093",
+      "createdAt": "2026-11-29T15:10:50Z",
+      "winnerTeamId": "17",
+      "pWinner": 0.7,
+      "marketPickTeamId": "17",
+      "marketProb": 0.5879,
+      "reasoning": "Die Patriots (5-5) treffen auf die 1-9 Chargers, die ohne Justin Herbert und mit dem Erststarter DJ Uiagalelei sowie ohne Daiyan Henley und Keaton Mitchell antreten. New England muss zwar auf Drake Maye, A.J. Brown, Carlton Davis III und Romeo Doubs verzichten und startet mit Tommy DeVito, hat aber die deutlich stabilere Bilanz. Das Wetter spielt im Dach-Stadion SoFi keine Rolle, daher entscheiden vor allem die Quarterback-Situation und die Ausfälle in der Defensive der Chargers zugunsten der Patriots.",
+      "sources": [
+        {
+          "title": "Patriots vs. Chargers (Nov 29, 2026) Live Score - ESPN",
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873093/patriots-chargers"
+        },
+        {
+          "title": "Patriots vs. Chargers Friday injury report - Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/patriots-vs-chargers-friday-injury-191511480.html"
+        },
+        {
+          "title": "How to Watch Patriots vs. Chargers - Fox Sports",
+          "url": "https://www.foxsports.com/stories/nfl/how-to-watch-patriots-vs-chargers-tv-channel-live-stream-time-nov-29-2026"
+        },
+        {
+          "title": "Patriots vs. Chargers weather forecast - Pat's Pulpit",
+          "url": "https://www.patspulpit.com/new-england-patriots-game-information/145343/patriots-vs-chargers-weather-forecast-nfl-week-12"
         }
       ]
     }
