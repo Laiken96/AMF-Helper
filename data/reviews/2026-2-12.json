@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 12,
-  "updatedAt": "2026-11-29T19:47:25Z",
+  "updatedAt": "2026-11-29T21:47:23Z",
   "complete": false,
   "games": [
     {
@@ -60,9 +60,9 @@
       "gameId": "401873084",
       "pickTeamId": "16",
       "favoriteTeamId": "16",
-      "winnerTeamId": null,
-      "final": false,
-      "correct": null,
+      "winnerTeamId": "16",
+      "final": true,
+      "correct": true,
       "deviation": false,
       "deviationEffect": null
     },
@@ -70,9 +70,9 @@
       "gameId": "401873085",
       "pickTeamId": "34",
       "favoriteTeamId": "34",
-      "winnerTeamId": null,
-      "final": false,
-      "correct": null,
+      "winnerTeamId": "34",
+      "final": true,
+      "correct": true,
       "deviation": false,
       "deviationEffect": null
     },
@@ -80,9 +80,9 @@
       "gameId": "401873087",
       "pickTeamId": "4",
       "favoriteTeamId": "4",
-      "winnerTeamId": null,
-      "final": false,
-      "correct": null,
+      "winnerTeamId": "4",
+      "final": true,
+      "correct": true,
       "deviation": false,
       "deviationEffect": null
     },
@@ -90,9 +90,9 @@
       "gameId": "401873088",
       "pickTeamId": "19",
       "favoriteTeamId": "19",
-      "winnerTeamId": null,
-      "final": false,
-      "correct": null,
+      "winnerTeamId": "19",
+      "final": true,
+      "correct": true,
       "deviation": false,
       "deviationEffect": null
     },
@@ -100,9 +100,9 @@
       "gameId": "401873089",
       "pickTeamId": "20",
       "favoriteTeamId": "20",
-      "winnerTeamId": null,
-      "final": false,
-      "correct": null,
+      "winnerTeamId": "20",
+      "final": true,
+      "correct": true,
       "deviation": false,
       "deviationEffect": null
     },
@@ -110,9 +110,9 @@
       "gameId": "401873090",
       "pickTeamId": "30",
       "favoriteTeamId": "30",
-      "winnerTeamId": null,
-      "final": false,
-      "correct": null,
+      "winnerTeamId": "30",
+      "final": true,
+      "correct": true,
       "deviation": false,
       "deviationEffect": null
     },
@@ -167,7 +167,7 @@
       "deviationEffect": null
     }
   ],
-  "points": 3,
+  "points": 9,
   "tipped": 16,
   "deviationNet": 0,
   "tiebreakers": [
@@ -192,13 +192,13 @@
   ],
   "opinionCompare": {
     "opinions": 15,
-    "scored": 5,
-    "marketHits": 3,
-    "aiHits": 2,
-    "marketHitRate": 0.6,
-    "aiHitRate": 0.4,
-    "marketBrier": 0.2996,
-    "aiBrier": 0.3117,
+    "scored": 11,
+    "marketHits": 9,
+    "aiHits": 8,
+    "marketHitRate": 0.8182,
+    "aiHitRate": 0.7273,
+    "marketBrier": 0.184,
+    "aiBrier": 0.196,
     "disagreements": [
       {
         "gameId": "401873081",

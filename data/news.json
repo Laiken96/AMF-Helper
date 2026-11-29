@@ -1,7 +1,261 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T20:47:22Z",
+  "updatedAt": "2026-11-29T21:47:23Z",
   "items": [
+    {
+      "id": "441603d590ff5e02",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50637268/full-highlights",
+      "title": "New Orleans Saints vs. Cincinnati Bengals: Full Highlights",
+      "summary": null,
+      "publishedAt": "2026-11-29T21:46:26Z",
+      "teamIds": [
+        "4",
+        "18"
+      ]
+    },
+    {
+      "id": "953edcab54ff333a",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50634590/week-12-sunday-games-takeaways-questions-2026",
+      "title": "NFL Week 12: Big takeaways, questions and fantasy spin from Sunday's games",
+      "summary": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each Sunday game. Here's what we learned from Week 12.",
+      "publishedAt": "2026-11-29T21:46:04Z",
+      "teamIds": []
+    },
+    {
+      "id": "b242803c0c4ab63a",
+      "source": "espn",
+      "url": "https://espn.com/nfl/recap?gameId=401873085",
+      "title": "Ka'imi Fairbairn drills 57-yard OT winner as the Texans rally from 10 down to beat the Ravens 26-23",
+      "summary": "C.J. Stroud threw for 346 yards and two touchdowns, and Ka’imi Fairbairn’s 57-yard field goal in overtime lifted the Houston Texans to a 26-23 win over the Baltimore Ravens on Sunday.",
+      "publishedAt": "2026-11-29T21:43:33Z",
+      "teamIds": [
+        "33",
+        "34"
+      ]
+    },
+    {
+      "id": "21d8db7c24a1dc97",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50637586/game-highlights",
+      "title": "New York Jets vs. Miami Dolphins: Game Highlights",
+      "summary": null,
+      "publishedAt": "2026-11-29T21:43:24Z",
+      "teamIds": [
+        "15",
+        "20"
+      ]
+    },
+    {
+      "id": "cc0003b3c4e2ee81",
+      "source": "espn",
+      "url": "https://espn.com/nfl/recap?gameId=401873089",
+      "title": "Jets get first win at Miami since 2014, top reeling Dolphins 23-12",
+      "summary": "Geno Smith passed for 243 yards and a touchdown, Isaiah Davis had a 93-yard kickoff return to set up another score and the New York Jets ended a 10-game road losing streak against the Miami Dolphins with a 23-12 win on Sunday.",
+      "publishedAt": "2026-11-29T21:34:33Z",
+      "teamIds": [
+        "15",
+        "20"
+      ]
+    },
+    {
+      "id": "a60563de05fb1503",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50637468/game-highlights",
+      "title": "New York Giants vs. Indianapolis Colts: Game Highlights",
+      "summary": null,
+      "publishedAt": "2026-11-29T21:33:52Z",
+      "teamIds": [
+        "11",
+        "19"
+      ]
+    },
+    {
+      "id": "dd9c3f50294bd86a",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50637430/game-highlights",
+      "title": "Baltimore Ravens vs. Houston Texans: Game Highlights",
+      "summary": null,
+      "publishedAt": "2026-11-29T21:32:01Z",
+      "teamIds": [
+        "33",
+        "34"
+      ]
+    },
+    {
+      "id": "5a1981cc8c6773a4",
+      "source": "espn",
+      "url": "https://espn.com/fantasy/football/story/_/page/FFSundayInactives-50595780/fantasy-football-injuries-nfl-week-12-inactive-active",
+      "title": "Fantasy football Week 12 inactives: Who's in and who's out?",
+      "summary": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
+      "publishedAt": "2026-11-29T21:31:13Z",
+      "teamIds": []
+    },
+    {
+      "id": "9621dc74d6d961b1",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-win-on-57-yard-fg-in-overtime",
+      "title": "Texans win on 57-yard FG in overtime",
+      "summary": "The Texans came back from 14 down to win for the fifth time in seven games.",
+      "publishedAt": "2026-11-29T21:30:04Z",
+      "teamIds": [
+        "34"
+      ]
+    },
+    {
+      "id": "5b3e5e77763114d0",
+      "source": "espn",
+      "url": "https://espn.com/nfl/recap?gameId=401873084",
+      "title": "Vikings rattle Penix with 3 late turnovers in 28-14 victory vs. Falcons as Cousins beats former team",
+      "summary": "Minnesota's defense returned to form by flustering Michael Penix Jr. into three fourth-quarter turnovers, and the Vikings outlasted the Atlanta...",
+      "publishedAt": "2026-11-29T21:27:39Z",
+      "teamIds": [
+        "1",
+        "16"
+      ]
+    },
+    {
+      "id": "0fe6e6ce09c440a3",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50637241/game-highlights",
+      "title": "Tennessee Titans vs. Jacksonville Jaguars: Game Highlights",
+      "summary": null,
+      "publishedAt": "2026-11-29T21:23:28Z",
+      "teamIds": [
+        "30",
+        "10"
+      ]
+    },
+    {
+      "id": "a4dfc3f0491a2675",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jets-handle-dolphins-23-12-for-second-straight-win",
+      "title": "Jets handle Dolphins 23-12 for second straight win",
+      "summary": "It's the first Jets winning streak since early in the 2024 season.",
+      "publishedAt": "2026-11-29T21:22:36Z",
+      "teamIds": [
+        "15",
+        "20"
+      ]
+    },
+    {
+      "id": "aeffe0308d9377bd",
+      "source": "espn",
+      "url": "https://espn.com/nfl/recap?gameId=401873087",
+      "title": "Joe Burrow and Boye Mafe help the Bengals knock off the Saints 19-9 in the rain",
+      "summary": "Joe Burrow passed for a touchdown and rushed for another score, and the Cincinnati Bengals beat the New Orleans Saints 19-9 on Sunday behind a strong performance by Boye Mafe and their defense.",
+      "publishedAt": "2026-11-29T21:17:39Z",
+      "teamIds": [
+        "4",
+        "18"
+      ]
+    },
+    {
+      "id": "ac4ecfe46b55ab25",
+      "source": "espn",
+      "url": "https://espn.com/nfl/recap?gameId=401873090",
+      "title": "Chris Rodriguez scores 3 TDs, and Jaguars beat Titans 37-20 for 6th straight win in series",
+      "summary": "Chris Rodriguez scored three touchdowns for the first time in his NFL career, Trevor Lawrence added another score and the Jacksonville Jaguars beat the Tennessee Titans 37-20 on Sunday to create the longest winning streak in the series.",
+      "publishedAt": "2026-11-29T21:13:33Z",
+      "teamIds": [
+        "30",
+        "10"
+      ]
+    },
+    {
+      "id": "51fe0f085b6d1f5f",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/big-plays-from-xavier-gipson-malachi-fields-lead-giants-to-tough-win-over-colts",
+      "title": "Big plays from Xavier Gipson, Malachi Fields lead Giants to tough win over Colts",
+      "summary": "It wasn't easy for the Giants today in Indianapolis, but they pulled off a hard-fought win and remain atop the NFC East.",
+      "publishedAt": "2026-11-29T21:09:45Z",
+      "teamIds": [
+        "11",
+        "19"
+      ]
+    },
+    {
+      "id": "5f0cd635e4e86a8b",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/bengals-move-to-8-3-with-19-9-victory-over-saints",
+      "title": "Bengals move to 8-3 with 19-9 victory over Saints",
+      "summary": "The Bengals didn’t put together their best performance against the Saints on a rainy day in Cincinnati.",
+      "publishedAt": "2026-11-29T21:07:18Z",
+      "teamIds": [
+        "4",
+        "18"
+      ]
+    },
+    {
+      "id": "81b314a36ee7ecc1",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaguars-improve-to-8-3-with-easy-win-over-titans",
+      "title": "Jaguars improve to 8-3 with easy win over Titans",
+      "summary": "The Jaguars jumped out to a big first-half lead and cruised through the second half.",
+      "publishedAt": "2026-11-29T21:05:52Z",
+      "teamIds": [
+        "30",
+        "10"
+      ]
+    },
+    {
+      "id": "8f764d751cc369a7",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-block-ravens-field-goal-to-send-game-to-ot",
+      "title": "Texans block Ravens field goal to send game to OT",
+      "summary": "The Ravens had a chance to end Sunday's game in Houston in regulation, but they'll need to go to overtime to pull it out.",
+      "publishedAt": "2026-11-29T21:04:54Z",
+      "teamIds": [
+        "33",
+        "34"
+      ]
+    },
+    {
+      "id": "94acb3127d332366",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50637064/game-highlights",
+      "title": "Atlanta Falcons vs. Minnesota Vikings: Game Highlights",
+      "summary": null,
+      "publishedAt": "2026-11-29T21:04:33Z",
+      "teamIds": [
+        "1",
+        "16"
+      ]
+    },
+    {
+      "id": "09a7e0a398e319c1",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-get-four-takeaways-off-michael-penix-beat-falcons-28-14",
+      "title": "Vikings get four takeaways off Michael Penix, beat Falcons 28-14",
+      "summary": "Minnesota scored a pair of fourth-quarter touchdowns off Penix giveaways to pull away and win.",
+      "publishedAt": "2026-11-29T21:03:19Z",
+      "teamIds": [
+        "1",
+        "16"
+      ]
+    },
+    {
+      "id": "643d78dafc5d2280",
+      "source": "cbs",
+      "url": "https://cbssports.com/betting/news/week-12-nfl-betting-promos-get-nearly-4000-in-bonuses-from-betting-apps-sportsbooks-for-todays-games",
+      "title": "Week 12 NFL betting promos: Get nearly $4,000 in bonuses from betting apps, sportsbooks for today's games",
+      "summary": "Top Week 12 NFL betting apps include DraftKings, FanDuel, BetMGM, bet365, Caesars, Fanatics Sportsbook and Hard Rock Bet",
+      "publishedAt": "2026-11-29T20:58:31Z",
+      "teamIds": []
+    },
+    {
+      "id": "5bce3f7cb4eb2319",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/c-j-stroud-marvin-harrison-td-makes-it-23-23-in-houston",
+      "title": "C.J. Stroud, Marvin Harrison TD makes it 23-23 in Houston",
+      "summary": "The Texans trailed the Ravens for most of Sunday's game, but things are all tied up with three minutes to play.",
+      "publishedAt": "2026-11-29T20:50:58Z",
+      "teamIds": [
+        "33",
+        "34"
+      ]
+    },
     {
       "id": "f763cf8c47cc8a78",
       "source": "pft",
@@ -238,7 +492,7 @@
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50634255/sources-texans-fisher-inactive-assault-accusation",
       "title": "Sources: Texans OT Blake Fisher inactive due to assault accusation in video",
-      "summary": "Texans offensive tackle Blake Fisher is inactive against the Ravens after being accused of assaulting multiple women, sources told ESPN.",
+      "summary": "Texans offensive tackle Blake Fisher was inactive against the Ravens after being accused of assaulting multiple women, sources told ESPN.",
       "publishedAt": "2026-11-29T18:35:41Z",
       "teamIds": [
         "34"
@@ -484,13 +738,10 @@
       "id": "e3903d01e80842ed",
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50588078/nfl-week-12-fashionable-arrivals",
-      "title": "NFL Week 12 arrivals: Will Anderson Jr. leads arrivals ahead of Ravens-Texans",
+      "title": "NFL Week 12 arrivals: Stefon Diggs leads arrivals on his birthday",
       "summary": "NFL stars continue to turn game-day arrivals into their own weekly fashion showcase.",
       "publishedAt": "2026-11-29T16:38:00Z",
-      "teamIds": [
-        "33",
-        "34"
-      ]
+      "teamIds": []
     },
     {
       "id": "ac2ecc11c23a4ea8",
@@ -857,11 +1108,12 @@
       "source": "pft",
       "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-12",
       "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 12",
-      "summary": "The Steelers' dominant win over the Broncos showed they remain in the thick of the playoff race after the Aaron Rodgers fiasco.",
+      "summary": "The division-leading Jaguars, Bengals and Giants all won in the Sunday early window, strengthening their holds on their playoff positions.",
       "publishedAt": "2026-11-29T10:30:00Z",
       "teamIds": [
-        "7",
-        "23"
+        "4",
+        "30",
+        "19"
       ]
     },
     {
@@ -1411,239 +1663,6 @@
       "publishedAt": "2026-11-28T15:11:48Z",
       "teamIds": [
         "4"
-      ]
-    },
-    {
-      "id": "ed8aa7358802d3b5",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/the-caleb-williams-second-contract-looms-possibly-sooner-than-anyone-realizes",
-      "title": "The Caleb Williams second contract looms, possibly sooner than anyone realizes",
-      "summary": "Williams becomes eligible for a new deal after Week 18, not after the postseason.",
-      "publishedAt": "2026-11-28T14:55:14Z",
-      "teamIds": []
-    },
-    {
-      "id": "7430793d2011f10b",
-      "source": "cbs",
-      "url": "https://cbssports.com/betting/news/nfl-odds-betting-lines-spreads-picks-predictions-today-for-week-12-2026",
-      "title": "Week 12 NFL odds, picks, predictions: Computer model backs Vikings and Dolphins",
-      "summary": "SportsLine's advanced model has simulated every game on the Week 12 NFL schedule 10,000 times and locked in its NFL best bets today",
-      "publishedAt": "2026-11-28T14:05:09Z",
-      "teamIds": [
-        "15",
-        "16"
-      ]
-    },
-    {
-      "id": "006e4d26653c7755",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/its-time-for-the-clock-to-have-tenths-of-a-second",
-      "title": "It's time for the clock to have tenths of a second",
-      "summary": "Football is a game of clear margins, but the time element remains a little too fuzzy.",
-      "publishedAt": "2026-11-28T13:56:30Z",
-      "teamIds": []
-    },
-    {
-      "id": "2ae2720c481c9e03",
-      "source": "espn",
-      "url": "https://espn.com/fantasy/football/story/_/id/50573832/fantasy-football-superflex-rankings-2026-qb-rb-wr-te",
-      "title": "Fantasy football flex and superflex rankings for Week 12",
-      "summary": "Trying to decide between a couple of closely ranked players this week? Eric Karabell's ranks are here to help.",
-      "publishedAt": "2026-11-28T13:09:43Z",
-      "teamIds": []
-    },
-    {
-      "id": "e70b09b5fefb11e4",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/bo-nix-i-saw-jalen-ramsey-just-didnt-throw-it-high-enough-over-his-head-on-interception",
-      "title": "Bo Nix: I saw Jalen Ramsey, just didn't throw it high enough over his head on interception",
-      "summary": "Broncos quarterback Bo Nix threw a truly baffling pick-six to Steelers cornerback Jalen Ramsey in Friday's loss, and afterward he said it was just a bad throw, not a bad read.",
-      "publishedAt": "2026-11-28T12:45:13Z",
-      "teamIds": [
-        "7",
-        "23"
-      ]
-    },
-    {
-      "id": "d26f79275be3f644",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50595037/week-12-predictions-upsets-fantasy-sleepers-stats-2026",
-      "title": "NFL Week 12 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more",
-      "summary": "Touchdown for Justin Jefferson? Upset over the Giants for the Colts? Big day for Bucky Irving? Let's predict 15 things for the Sunday and Monday matchups.",
-      "publishedAt": "2026-11-28T11:37:45Z",
-      "teamIds": [
-        "11",
-        "19"
-      ]
-    },
-    {
-      "id": "2fc58e297707cf2c",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/mason-rudolph-aftermath-of-aaron-rodgers-on-pat-mcafee-was-challenging-for-steelers",
-      "title": "Mason Rudolph: Aftermath of Aaron Rodgers on Pat McAfee was challenging for Steelers",
-      "summary": "\"We obviously had a lot of stuff we had to filter through, and a lot of aftermath with his visit on national television,\" Rudolph said.",
-      "publishedAt": "2026-11-28T11:13:57Z",
-      "teamIds": [
-        "23"
-      ]
-    },
-    {
-      "id": "a3b915949d9955ee",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50616158/bears-win-streak-tj-edwards-dillon-thieneman",
-      "title": "Five unsung heroes of the Bears' 6-game win streak",
-      "summary": "The Bears' stars get the headlines, but these five players have been just as important for the NFC North leaders.",
-      "publishedAt": "2026-11-28T11:00:11Z",
-      "teamIds": [
-        "3"
-      ]
-    },
-    {
-      "id": "ada91fd72399e11c",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50596874/las-vegas-raiders-quarterback-fernando-mendoza-first-two-starts",
-      "title": "How has Fernando Mendoza played in his first two starts?",
-      "summary": "We took a look at what Raiders' Fernando Mendoza did well -- and not so well -- in his first two starts.",
-      "publishedAt": "2026-11-28T11:00:10Z",
-      "teamIds": [
-        "13"
-      ]
-    },
-    {
-      "id": "8c222f459ba0262a",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50608001/cleveland-browns-kc-concepcion-message-stuttering",
-      "title": "A must-listen: KC Concepcion's powerful message on stuttering",
-      "summary": "There's more to the story for this Browns rookie receiver: \"Me being able to inspire people all over the world, it just means everything.\"",
-      "publishedAt": "2026-11-28T11:00:04Z",
-      "teamIds": [
-        "5"
-      ]
-    },
-    {
-      "id": "4b93679876d822f3",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50614599/falcons-focus-bijan-robinson",
-      "title": "'Give him the ball': Falcons focus on feeding Bijan Robinson",
-      "summary": "The Falcons know how getting away from feeding Bijan reflects in the win-loss column, and they vow changes.",
-      "publishedAt": "2026-11-28T11:00:01Z",
-      "teamIds": [
-        "1"
-      ]
-    },
-    {
-      "id": "4a805ffc404162ae",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/rams-guard-bill-murray-out-for-season-after-torn-achilles-in-first-career-start",
-      "title": "Rams guard Bill Murray out for season after torn Achilles in first career start",
-      "summary": "A former undrafted rookie defensive lineman, Murray worked for years to reach the point where he could start on the offensive line.",
-      "publishedAt": "2026-11-28T08:41:33Z",
-      "teamIds": [
-        "14"
-      ]
-    },
-    {
-      "id": "9ccc67f733c0ffa9",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-mccarthy-admits-he-hasnt-spent-enough-time-with-the-defense",
-      "title": "Mike McCarthy admits he hasn't spent enough time with the defense",
-      "summary": "McCarthy vows to take a closer look at the situation in the offseason.",
-      "publishedAt": "2026-11-28T04:46:15Z",
-      "teamIds": []
-    },
-    {
-      "id": "94699d2d7a1ab6cd",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50618212/singled-nfl-officiating-video-bears-simmons-draws-false-start-ire-lions",
-      "title": "Singled out in NFL officiating video, Bears' Simmons draws false-start ire from Lions",
-      "summary": "Bears DT Jeffery Simmons was the subject of controversy during Chicago's win at Detroit on Thanksgiving Day.",
-      "publishedAt": "2026-11-28T04:38:06Z",
-      "teamIds": [
-        "3",
-        "8"
-      ]
-    },
-    {
-      "id": "358e125f05a0bfce",
-      "source": "espn",
-      "url": "https://espn.com/espn/betting/story/_/id/50570870/2026-nfl-week-12-schedule-odds-point-spreads-totals",
-      "title": "NFL Week 12 betting odds: Lines and totals for every game",
-      "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 12.",
-      "publishedAt": "2026-11-28T03:45:15Z",
-      "teamIds": []
-    },
-    {
-      "id": "068a9721d1b9dcd9",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50618077/steelers-fueled-jabs-aaron-rodgers-drama-rout-broncos",
-      "title": "Steelers, fueled by jabs over Aaron Rodgers drama, 'come together' to rout Broncos",
-      "summary": "Turned into a national punchline following Aaron Rodgers' release, the Steelers played with a sense of \"urgency\" and \"anger\" in a 27-5 win over the Broncos.",
-      "publishedAt": "2026-11-28T03:36:31Z",
-      "teamIds": [
-        "23"
-      ]
-    },
-    {
-      "id": "03f9bfba27ff4b9f",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/nfl-week-12-injury-report-brock-purdy-justin-herbert-out",
-      "title": "NFL Week 12 injury report: Brock Purdy, Justin Herbert out as QB health dwindles across league",
-      "summary": "Final injury reports for every team playing on Sunday in Week 12",
-      "publishedAt": "2026-11-28T02:36:32Z",
-      "teamIds": []
-    },
-    {
-      "id": "cc14f0197286cae9",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50617060/qb-bo-nix-says-let-team-broncos-routed-steelers",
-      "title": "Bo Nix, after one of his worst games for Broncos, says 'I let the team down'",
-      "summary": "After one of the most difficult starts of his NFL career, Broncos quarterback Bo Nix said \"I let the team down'' in a 27-5 loss to the Steelers on Friday.",
-      "publishedAt": "2026-11-28T02:28:59Z",
-      "teamIds": [
-        "7"
-      ]
-    },
-    {
-      "id": "163da5c77ae14e43",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50616624/seahawks-sam-darnold-return-vs-49ers-2-game-absence",
-      "title": "Sam Darnold 'ready to roll' vs. 49ers as Seahawks fight to stay in NFC West race",
-      "summary": "Seahawks QB Sam Darnold, who missed the past two games with a quad injury, will return to start against the Niners in a pivotal NFC West showdown.",
-      "publishedAt": "2026-11-28T01:37:28Z",
-      "teamIds": [
-        "26"
-      ]
-    },
-    {
-      "id": "482b60ceffb5aa67",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/kyle-shanahan-brock-purdys-ankle-sprain-is-more-mid-than-low",
-      "title": "Kyle Shanahan: Brock Purdy's ankle sprain is \"more mid than low\"",
-      "summary": "49ers quarterback Brock Purdy emerged from Sunday's win over the Vikings with an ankle injury.",
-      "publishedAt": "2026-11-28T01:00:29Z",
-      "teamIds": [
-        "16",
-        "25"
-      ]
-    },
-    {
-      "id": "4d8988e8f0c08da3",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-macdonald-on-sam-darnold-when-healthy-i-think-hes-done-a-good-job",
-      "title": "Mike Macdonald on Sam Darnold, when healthy: \"I think he's done a good job\"",
-      "summary": "Quarterback Sam Darnold is back as Seattle's starter this week, after missing two games due to quad and rib injuries.",
-      "publishedAt": "2026-11-28T00:44:40Z",
-      "teamIds": []
-    },
-    {
-      "id": "7e5ff886ad08fc49",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/aaron-rodgers-barred-from-steelers-facility-qb-went-scorched-earth-on-mike-mccarthy",
-      "title": "Aaron Rodgers claims he was 'barred' from Steelers' facility: Why QB went scorched earth on Mike McCarthy",
-      "summary": "Here's why the QB went scorched earth on Mike McCarthy",
-      "publishedAt": "2026-11-28T00:15:17Z",
-      "teamIds": [
-        "23"
       ]
     }
   ]

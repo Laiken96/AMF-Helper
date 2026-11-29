@@ -6,7 +6,7 @@
   "baselineFrom": "2026-12-03T05:00:00Z",
   "baseline": null,
   "current": {
-    "takenAt": "2026-11-29T20:47:20Z",
+    "takenAt": "2026-11-29T21:47:21Z",
     "games": [
       {
         "gameId": "401873096",
@@ -181,7 +181,7 @@
               "qb",
               "passing"
             ],
-            "status": null
+            "status": "Questionable"
           },
           {
             "athleteId": "4362238",
@@ -705,7 +705,7 @@
             "roles": [
               "receiving"
             ],
-            "status": "Out"
+            "status": "Questionable"
           },
           {
             "athleteId": "4711533",
