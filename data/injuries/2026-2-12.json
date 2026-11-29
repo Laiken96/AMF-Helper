@@ -1174,7 +1174,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-11-29T21:10:35Z",
+    "takenAt": "2026-11-29T21:20:33Z",
     "games": [
       {
         "gameId": "401873079",
@@ -2063,6 +2063,29 @@
             "teamAbbr": "LAC",
             "roles": [
               "rushing"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "3046439",
+            "name": "Hunter Henry",
+            "pos": "TE",
+            "teamId": "17",
+            "teamAbbr": "NE",
+            "roles": [
+              "receiving"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4240391",
+            "name": "Tommy DeVito",
+            "pos": "QB",
+            "teamId": "17",
+            "teamAbbr": "NE",
+            "roles": [
+              "qb",
+              "passing"
             ],
             "status": null
           },
