@@ -1174,7 +1174,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-11-29T20:10:39Z",
+    "takenAt": "2026-11-29T20:20:33Z",
     "games": [
       {
         "gameId": "401873079",
@@ -2130,6 +2130,17 @@
             "status": null
           },
           {
+            "athleteId": "4432734",
+            "name": "Jalen Milroe",
+            "pos": "QB",
+            "teamId": "26",
+            "teamAbbr": "SEA",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
+          },
+          {
             "athleteId": "4887558",
             "name": "Emanuel Wilson",
             "pos": "RB",
@@ -2138,7 +2149,7 @@
             "roles": [
               "rushing"
             ],
-            "status": null
+            "status": "Out"
           },
           {
             "athleteId": "3040151",
@@ -2623,6 +2634,26 @@
       "kind": "weg",
       "from": "Out",
       "to": null
+    },
+    {
+      "gameId": "401873091",
+      "athleteId": "4432734",
+      "name": "Jalen Milroe",
+      "pos": "QB",
+      "teamAbbr": "SEA",
+      "kind": "neu",
+      "from": null,
+      "to": "Out"
+    },
+    {
+      "gameId": "401873091",
+      "athleteId": "4887558",
+      "name": "Emanuel Wilson",
+      "pos": "RB",
+      "teamAbbr": "SEA",
+      "kind": "neu",
+      "from": null,
+      "to": "Out"
     },
     {
       "gameId": "401873092",
