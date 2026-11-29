@@ -1174,7 +1174,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-11-29T18:20:38Z",
+    "takenAt": "2026-11-29T18:30:54Z",
     "games": [
       {
         "gameId": "401873079",
@@ -1576,24 +1576,14 @@
             "status": null
           },
           {
-            "athleteId": "4426502",
-            "name": "Drake London",
-            "pos": "WR",
-            "teamId": "1",
-            "teamAbbr": "ATL",
-            "roles": [
-              "receiving"
-            ],
-            "status": null
-          },
-          {
             "athleteId": "4430807",
             "name": "Bijan Robinson",
             "pos": "RB",
             "teamId": "1",
             "teamAbbr": "ATL",
             "roles": [
-              "rushing"
+              "rushing",
+              "receiving"
             ],
             "status": null
           },
@@ -1632,24 +1622,24 @@
             "status": "Out"
           },
           {
-            "athleteId": "3042519",
-            "name": "Aaron Jones Sr.",
+            "athleteId": "4036133",
+            "name": "T.J. Hockenson",
+            "pos": "TE",
+            "teamId": "16",
+            "teamAbbr": "MIN",
+            "roles": [
+              "receiving"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4360569",
+            "name": "Jordan Mason",
             "pos": "RB",
             "teamId": "16",
             "teamAbbr": "MIN",
             "roles": [
               "rushing"
-            ],
-            "status": null
-          },
-          {
-            "athleteId": "4262921",
-            "name": "Justin Jefferson",
-            "pos": "WR",
-            "teamId": "16",
-            "teamAbbr": "MIN",
-            "roles": [
-              "receiving"
             ],
             "status": null
           },
@@ -1683,6 +1673,39 @@
             "status": null
           },
           {
+            "athleteId": "4038441",
+            "name": "Justice Hill",
+            "pos": "RB",
+            "teamId": "33",
+            "teamAbbr": "BAL",
+            "roles": [
+              "rushing"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4696882",
+            "name": "Devontez Walker",
+            "pos": "WR",
+            "teamId": "33",
+            "teamAbbr": "BAL",
+            "roles": [
+              "receiving"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4035538",
+            "name": "David Montgomery",
+            "pos": "RB",
+            "teamId": "34",
+            "teamAbbr": "HOU",
+            "roles": [
+              "rushing"
+            ],
+            "status": null
+          },
+          {
             "athleteId": "4366031",
             "name": "Tank Dell",
             "pos": "WR",
@@ -1690,17 +1713,6 @@
             "teamAbbr": "HOU",
             "roles": [
               "receiving"
-            ],
-            "status": null
-          },
-          {
-            "athleteId": "4429059",
-            "name": "Woody Marks",
-            "pos": "RB",
-            "teamId": "34",
-            "teamAbbr": "HOU",
-            "roles": [
-              "rushing"
             ],
             "status": null
           },
@@ -1757,6 +1769,30 @@
             "status": null
           },
           {
+            "athleteId": "4239996",
+            "name": "Travis Etienne Jr.",
+            "pos": "RB",
+            "teamId": "18",
+            "teamAbbr": "NO",
+            "roles": [
+              "rushing",
+              "receiving"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4360689",
+            "name": "Tyler Shough",
+            "pos": "QB",
+            "teamId": "18",
+            "teamAbbr": "NO",
+            "roles": [
+              "qb",
+              "passing"
+            ],
+            "status": null
+          },
+          {
             "athleteId": "4361259",
             "name": "Zach Wilson",
             "pos": "QB",
@@ -1791,7 +1827,20 @@
             "teamId": "11",
             "teamAbbr": "IND",
             "roles": [
-              "rushing"
+              "rushing",
+              "receiving"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4429084",
+            "name": "Anthony Richardson Sr.",
+            "pos": "QB",
+            "teamId": "11",
+            "teamAbbr": "IND",
+            "roles": [
+              "qb",
+              "passing"
             ],
             "status": null
           },
@@ -1854,6 +1903,7 @@
             "teamId": "15",
             "teamAbbr": "MIA",
             "roles": [
+              "rushing",
               "receiving"
             ],
             "status": null
@@ -1899,6 +1949,18 @@
         "kickoffUtc": "2026-11-29T18:00:00Z",
         "players": [
           {
+            "athleteId": "4360310",
+            "name": "Trevor Lawrence",
+            "pos": "QB",
+            "teamId": "30",
+            "teamAbbr": "JAX",
+            "roles": [
+              "qb",
+              "passing"
+            ],
+            "status": null
+          },
+          {
             "athleteId": "4362619",
             "name": "Chris Rodriguez Jr.",
             "pos": "RB",
@@ -1906,6 +1968,17 @@
             "teamAbbr": "JAX",
             "roles": [
               "rushing"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4879194",
+            "name": "Josh Cameron",
+            "pos": "WR",
+            "teamId": "30",
+            "teamAbbr": "JAX",
+            "roles": [
+              "receiving"
             ],
             "status": null
           },
