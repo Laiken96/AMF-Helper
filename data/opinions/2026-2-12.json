@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 12,
-  "updatedAt": "2026-11-29T15:31:21Z",
+  "updatedAt": "2026-11-29T19:20:52Z",
   "model": "claude-haiku-5-5",
   "opinions": [
     {
@@ -373,6 +373,33 @@
         {
           "title": "Commanders have major opportunity (urgent.news)",
           "url": "https://urgent.news/2026/11/29/commanders-have-major-opportunity"
+        }
+      ]
+    },
+    {
+      "gameId": "401873086",
+      "createdAt": "2026-11-29T19:20:52Z",
+      "winnerTeamId": "5",
+      "pWinner": 0.7,
+      "marketPickTeamId": "5",
+      "marketProb": 0.6716,
+      "reasoning": "Die Browns sind mit 6-4 und 4-0 zu Hause in starker Form, während die Raiders mit 4-7 auswärts 3-3 stehen und ohne Jackson Powers-Johnson sowie drei Defensive Tackles antreten müssen. Brock Bowers ist laut Insider-Meldungen wohl eher nicht spielfähig, und Denzel Boston sowie Derek Barnett fehlen oder sind fraglich, was die Browns ebenfalls schwächt, aber die Raiders-Ausfälle in der Line wiegen schwerer. Ich sehe Cleveland deshalb klar vorne, mit einer Unsicherheit wegen der Wetterbedingungen und der offenen Status-Fragen.",
+      "sources": [
+        {
+          "title": "Las Vegas Raiders at Cleveland Browns Game Page - ESPN",
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873086/raiders-browns"
+        },
+        {
+          "title": "Brock Bowers Questionable, Four Raiders Ruled Out Against Browns - Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/brock-bowers-questionable-four-raiders-044516306.html"
+        },
+        {
+          "title": "Is Brock Bowers Playing Tonight vs Browns - Yahoo Sports",
+          "url": "https://sports.yahoo.com/fantasy/articles/brock-bowers-playing-tonight-vs-142205789.html"
+        },
+        {
+          "title": "Browns final injury report: Denzel Boston's status in doubt - Dawg Pound Daily",
+          "url": "https://dawgpounddaily.com/browns-final-injury-report-denzel-boston-s-status-in-doubt-isaiah-mcguire-cleared-01m8feytd8fx"
         }
       ]
     }
