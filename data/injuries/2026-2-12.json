@@ -1174,7 +1174,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-11-29T18:40:33Z",
+    "takenAt": "2026-11-29T20:01:01Z",
     "games": [
       {
         "gameId": "401873079",
@@ -2087,7 +2087,7 @@
               "qb",
               "passing"
             ],
-            "status": null
+            "status": "Out"
           },
           {
             "athleteId": "4569173",
@@ -2578,9 +2578,9 @@
       "name": "Drake Maye",
       "pos": "QB",
       "teamAbbr": "NE",
-      "kind": "weg",
+      "kind": "wechsel",
       "from": "Doubtful",
-      "to": null
+      "to": "Out"
     },
     {
       "gameId": "401873091",
