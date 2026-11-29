@@ -1,7 +1,16 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T21:47:23Z",
+  "updatedAt": "2026-11-29T21:50:06Z",
   "items": [
+    {
+      "id": "9e9084f78093f22e",
+      "source": "espn",
+      "url": "https://espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
+      "title": "Fantasy buzz: Leading scorers for Week 12 through Sunday's early games",
+      "summary": "Here's a look at the top 10 fantasy scorers from Week 12.",
+      "publishedAt": "2026-11-29T21:47:11Z",
+      "teamIds": []
+    },
     {
       "id": "441603d590ff5e02",
       "source": "espn",
@@ -22,6 +31,18 @@
       "summary": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each Sunday game. Here's what we learned from Week 12.",
       "publishedAt": "2026-11-29T21:46:04Z",
       "teamIds": []
+    },
+    {
+      "id": "39cd683ba126f3c8",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/david-bailey-to-get-mri-on-knee",
+      "title": "David Bailey to get MRI on knee",
+      "summary": "Jets first-round pick David Bailey had another big day in Sunday's 23-12 win over the Dolphins, but it ended with an injury scare.",
+      "publishedAt": "2026-11-29T21:44:35Z",
+      "teamIds": [
+        "15",
+        "20"
+      ]
     },
     {
       "id": "b242803c0c4ab63a",
@@ -667,6 +688,15 @@
       "teamIds": [
         "5"
       ]
+    },
+    {
+      "id": "2ae2720c481c9e03",
+      "source": "espn",
+      "url": "https://espn.com/fantasy/football/story/_/id/50573832/fantasy-football-superflex-rankings-2026-qb-rb-wr-te",
+      "title": "Fantasy football flex and superflex rankings for Week 12",
+      "summary": "Trying to decide between a couple of closely ranked players this week? Eric Karabell's ranks are here to help.",
+      "publishedAt": "2026-11-29T17:21:06Z",
+      "teamIds": []
     },
     {
       "id": "cdba2ee0981b45bc",
@@ -1629,40 +1659,6 @@
       "publishedAt": "2026-11-28T16:11:47Z",
       "teamIds": [
         "16"
-      ]
-    },
-    {
-      "id": "ae5d64ca41e9388b",
-      "source": "cbs",
-      "url": "https://cbssports.com/betting/news/week-12-nfl-betting-promos-get-nearly-4000-in-bonuses-from-betting-apps-sportsbooks-for-sundays-games",
-      "title": "Week 12 NFL betting promos: Get nearly $4,000 in bonuses from betting apps, sportsbooks for Sunday's games",
-      "summary": "Top Week 12 NFL betting apps include DraftKings, FanDuel, BetMGM, bet365, Caesars, Fanatics Sportsbook and Hard Rock Bet",
-      "publishedAt": "2026-11-28T15:54:52Z",
-      "teamIds": []
-    },
-    {
-      "id": "71c39d22235fcdce",
-      "source": "cbs",
-      "url": "https://cbssports.com/betting/news/week-12-nfl-betting-lines-spreads-totals-odds",
-      "title": "Week 12 NFL odds, lines, totals, spreads for every game, including 49ers-Seahawks, Browns-Raiders",
-      "summary": "A look at the latest Week 12 NFL odds, spreads, and totals for all 16 games, including Seahawks-49ers and Browns-Raiders on Sunday",
-      "publishedAt": "2026-11-28T15:48:58Z",
-      "teamIds": [
-        "5",
-        "13",
-        "26",
-        "25"
-      ]
-    },
-    {
-      "id": "5a3383a2a5acc8bb",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50621182/bengals-shemar-stewart-playing",
-      "title": "Why Bengals' 2025 first-rounder Stewart can't crack lineup",
-      "summary": "Stewart hasn't seen action in three games this season despite being healthy enough to play.",
-      "publishedAt": "2026-11-28T15:11:48Z",
-      "teamIds": [
-        "4"
       ]
     }
   ]

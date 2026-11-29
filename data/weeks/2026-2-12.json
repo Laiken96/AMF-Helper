@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 12,
-  "fetchedAt": "2026-11-29T21:47:18Z",
+  "fetchedAt": "2026-11-29T21:50:02Z",
   "source": "espn",
   "games": [
     {
@@ -257,9 +257,9 @@
       "homeId": "24",
       "awayId": "17",
       "status": "in_progress",
-      "statusDetail": "15:00 - 2nd",
+      "statusDetail": "14:56 - 2nd",
       "homeScore": 7,
-      "awayScore": 0,
+      "awayScore": 7,
       "venue": "SoFi Stadium",
       "neutralSite": false,
       "venueInfo": {
@@ -279,7 +279,7 @@
       "homeId": "25",
       "awayId": "26",
       "status": "in_progress",
-      "statusDetail": "6:08 - 1st",
+      "statusDetail": "4:16 - 1st",
       "homeScore": 3,
       "awayScore": 0,
       "venue": "Levi's Stadium",
@@ -301,7 +301,7 @@
       "homeId": "22",
       "awayId": "28",
       "status": "in_progress",
-      "statusDetail": "4:04 - 1st",
+      "statusDetail": "1:41 - 1st",
       "homeScore": 0,
       "awayScore": 0,
       "venue": "State Farm Stadium",
