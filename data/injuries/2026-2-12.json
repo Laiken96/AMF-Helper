@@ -1174,7 +1174,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-11-29T21:20:33Z",
+    "takenAt": "2026-11-29T21:30:55Z",
     "games": [
       {
         "gameId": "401873079",
@@ -2045,17 +2045,6 @@
             "status": null
           },
           {
-            "athleteId": "4430968",
-            "name": "Kimani Vidal",
-            "pos": "RB",
-            "teamId": "24",
-            "teamAbbr": "LAC",
-            "roles": [
-              "receiving"
-            ],
-            "status": null
-          },
-          {
             "athleteId": "4685382",
             "name": "Omarion Hampton",
             "pos": "RB",
@@ -2063,6 +2052,17 @@
             "teamAbbr": "LAC",
             "roles": [
               "rushing"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4686612",
+            "name": "Tre' Harris",
+            "pos": "WR",
+            "teamId": "24",
+            "teamAbbr": "LAC",
+            "roles": [
+              "receiving"
             ],
             "status": null
           },
@@ -2118,29 +2118,6 @@
         "kickoffUtc": "2026-11-29T21:25:00Z",
         "players": [
           {
-            "athleteId": "3912547",
-            "name": "Sam Darnold",
-            "pos": "QB",
-            "teamId": "26",
-            "teamAbbr": "SEA",
-            "roles": [
-              "qb",
-              "passing"
-            ],
-            "status": null
-          },
-          {
-            "athleteId": "4430878",
-            "name": "Jaxon Smith-Njigba",
-            "pos": "WR",
-            "teamId": "26",
-            "teamAbbr": "SEA",
-            "roles": [
-              "receiving"
-            ],
-            "status": null
-          },
-          {
             "athleteId": "4432734",
             "name": "Jalen Milroe",
             "pos": "QB",
@@ -2152,35 +2129,26 @@
             "status": "Out"
           },
           {
-            "athleteId": "4887558",
-            "name": "Emanuel Wilson",
-            "pos": "RB",
-            "teamId": "26",
-            "teamAbbr": "SEA",
-            "roles": [
-              "rushing"
-            ],
-            "status": "Out"
-          },
-          {
-            "athleteId": "3040151",
-            "name": "George Kittle",
-            "pos": "TE",
-            "teamId": "25",
-            "teamAbbr": "SF",
-            "roles": [
-              "receiving"
-            ],
-            "status": null
-          },
-          {
             "athleteId": "3117251",
             "name": "Christian McCaffrey",
             "pos": "RB",
             "teamId": "25",
             "teamAbbr": "SF",
             "roles": [
-              "rushing"
+              "rushing",
+              "receiving"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4241464",
+            "name": "Mac Jones",
+            "pos": "QB",
+            "teamId": "25",
+            "teamAbbr": "SF",
+            "roles": [
+              "qb",
+              "passing"
             ],
             "status": null
           },
@@ -2191,8 +2159,7 @@
             "teamId": "25",
             "teamAbbr": "SF",
             "roles": [
-              "qb",
-              "passing"
+              "qb"
             ],
             "status": "Out"
           }
@@ -2203,25 +2170,14 @@
         "kickoffUtc": "2026-11-29T21:25:00Z",
         "players": [
           {
-            "athleteId": "4038524",
-            "name": "Gardner Minshew II",
+            "athleteId": "11394",
+            "name": "Josh Johnson",
             "pos": "QB",
             "teamId": "22",
             "teamAbbr": "ARI",
             "roles": [
               "qb",
               "passing"
-            ],
-            "status": null
-          },
-          {
-            "athleteId": "4361307",
-            "name": "Trey McBride",
-            "pos": "TE",
-            "teamId": "22",
-            "teamAbbr": "ARI",
-            "roles": [
-              "receiving"
             ],
             "status": null
           },
@@ -2259,6 +2215,17 @@
             "status": "Out"
           },
           {
+            "athleteId": "2976212",
+            "name": "Stefon Diggs",
+            "pos": "WR",
+            "teamId": "28",
+            "teamAbbr": "WSH",
+            "roles": [
+              "receiving"
+            ],
+            "status": null
+          },
+          {
             "athleteId": "4426348",
             "name": "Jayden Daniels",
             "pos": "QB",
@@ -2266,8 +2233,7 @@
             "teamAbbr": "WSH",
             "roles": [
               "qb",
-              "passing",
-              "rushing"
+              "passing"
             ],
             "status": null
           },
@@ -2283,13 +2249,13 @@
             "status": "Out"
           },
           {
-            "athleteId": "5081432",
-            "name": "Antonio Williams",
-            "pos": "WR",
+            "athleteId": "4575131",
+            "name": "Jacory Croskey-Merritt",
+            "pos": "RB",
             "teamId": "28",
             "teamAbbr": "WSH",
             "roles": [
-              "receiving"
+              "rushing"
             ],
             "status": null
           }
@@ -2651,16 +2617,6 @@
       "athleteId": "4432734",
       "name": "Jalen Milroe",
       "pos": "QB",
-      "teamAbbr": "SEA",
-      "kind": "neu",
-      "from": null,
-      "to": "Out"
-    },
-    {
-      "gameId": "401873091",
-      "athleteId": "4887558",
-      "name": "Emanuel Wilson",
-      "pos": "RB",
       "teamAbbr": "SEA",
       "kind": "neu",
       "from": null,
