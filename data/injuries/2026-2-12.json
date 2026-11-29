@@ -1174,7 +1174,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-11-29T16:20:38Z",
+    "takenAt": "2026-11-29T16:40:36Z",
     "games": [
       {
         "gameId": "401873079",
@@ -1598,6 +1598,28 @@
             "status": null
           },
           {
+            "athleteId": "5344782",
+            "name": "Jack Strand",
+            "pos": "QB",
+            "teamId": "1",
+            "teamAbbr": "ATL",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
+          },
+          {
+            "athleteId": "2573079",
+            "name": "Carson Wentz",
+            "pos": "QB",
+            "teamId": "16",
+            "teamAbbr": "MIN",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
+          },
+          {
             "athleteId": "3042519",
             "name": "Aaron Jones Sr.",
             "pos": "RB",
@@ -1630,6 +1652,17 @@
               "receiving"
             ],
             "status": null
+          },
+          {
+            "athleteId": "4573398",
+            "name": "Max Brosmer",
+            "pos": "QB",
+            "teamId": "16",
+            "teamAbbr": "MIN",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
           }
         ]
       },
@@ -1757,6 +1790,17 @@
               "rushing"
             ],
             "status": null
+          },
+          {
+            "athleteId": "4361259",
+            "name": "Zach Wilson",
+            "pos": "QB",
+            "teamId": "18",
+            "teamAbbr": "NO",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
           },
           {
             "athleteId": "4361370",
@@ -2448,6 +2492,36 @@
       "to": null
     },
     {
+      "gameId": "401873084",
+      "athleteId": "2573079",
+      "name": "Carson Wentz",
+      "pos": "QB",
+      "teamAbbr": "MIN",
+      "kind": "neu",
+      "from": null,
+      "to": "Out"
+    },
+    {
+      "gameId": "401873084",
+      "athleteId": "4573398",
+      "name": "Max Brosmer",
+      "pos": "QB",
+      "teamAbbr": "MIN",
+      "kind": "neu",
+      "from": null,
+      "to": "Out"
+    },
+    {
+      "gameId": "401873084",
+      "athleteId": "5344782",
+      "name": "Jack Strand",
+      "pos": "QB",
+      "teamAbbr": "ATL",
+      "kind": "neu",
+      "from": null,
+      "to": "Out"
+    },
+    {
       "gameId": "401873085",
       "athleteId": "4429059",
       "name": "Woody Marks",
@@ -2456,6 +2530,16 @@
       "kind": "weg",
       "from": "Doubtful",
       "to": null
+    },
+    {
+      "gameId": "401873087",
+      "athleteId": "4361259",
+      "name": "Zach Wilson",
+      "pos": "QB",
+      "teamAbbr": "NO",
+      "kind": "neu",
+      "from": null,
+      "to": "Out"
     },
     {
       "gameId": "401873089",
