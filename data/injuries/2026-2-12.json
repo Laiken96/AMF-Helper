@@ -1174,7 +1174,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-11-29T16:50:37Z",
+    "takenAt": "2026-11-29T17:10:34Z",
     "games": [
       {
         "gameId": "401873079",
@@ -1830,6 +1830,17 @@
               "passing"
             ],
             "status": null
+          },
+          {
+            "athleteId": "4039034",
+            "name": "Shane Buechele",
+            "pos": "QB",
+            "teamId": "11",
+            "teamAbbr": "IND",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
           },
           {
             "athleteId": "4242335",
@@ -2547,6 +2558,16 @@
       "name": "Zach Wilson",
       "pos": "QB",
       "teamAbbr": "NO",
+      "kind": "neu",
+      "from": null,
+      "to": "Out"
+    },
+    {
+      "gameId": "401873088",
+      "athleteId": "4039034",
+      "name": "Shane Buechele",
+      "pos": "QB",
+      "teamAbbr": "IND",
       "kind": "neu",
       "from": null,
       "to": "Out"
