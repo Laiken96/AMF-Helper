@@ -1,7 +1,112 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T18:47:24Z",
+  "updatedAt": "2026-11-29T19:47:26Z",
   "items": [
+    {
+      "id": "702047de98a22bcb",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-miss-fg-before-halftime-trail-ravens-13-6",
+      "title": "Texans miss FG before halftime, trail Ravens 13-6",
+      "summary": "Texans kicker Ka'imi Fairbairn had a streak of 57 straight field goals inside of 50 yards after hitting a pair of them in the first half on Sunday, but the run came to an end just before halftime.",
+      "publishedAt": "2026-11-29T19:38:10Z",
+      "teamIds": [
+        "33",
+        "34"
+      ]
+    },
+    {
+      "id": "7e6d11a1f62222ed",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/after-hot-start-vikings-lead-falcons-14-7-at-halftime",
+      "title": "After hot start, Vikings lead Falcons 14-7 at halftime",
+      "summary": "The Vikings got off to a hot start in Sunday’s matchup with the Falcons, scoring a touchdown on the opening kickoff and another on their first full offensive possession.",
+      "publishedAt": "2026-11-29T19:31:28Z",
+      "teamIds": [
+        "1",
+        "16"
+      ]
+    },
+    {
+      "id": "3e2382c73c28dfac",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/cardinals-are-three-games-away-from-tying-longest-home-losing-streak-in-nfl-history",
+      "title": "Cardinals are three games away from tying longest home losing streak in NFL history",
+      "summary": "The Cardinals last won a home game on September 14, 2025.",
+      "publishedAt": "2026-11-29T19:29:24Z",
+      "teamIds": [
+        "22"
+      ]
+    },
+    {
+      "id": "bba6e1deca58379e",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jonathan-taylor-has-his-first-100-yard-game-of-the-season-and-its-still-the-first-half",
+      "title": "Jonathan Taylor has his first 100-yard game of the season, and it's still the first half",
+      "summary": "For the first time in more than a year, Colts running back Jonathan Taylor has 100 rushing yards.",
+      "publishedAt": "2026-11-29T19:21:54Z",
+      "teamIds": [
+        "11"
+      ]
+    },
+    {
+      "id": "f31b529799786fd8",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/bengals-lead-saints-9-0-at-halftime",
+      "title": "Bengals lead Saints 9-0 at halftime",
+      "summary": "Both the Bengals and the Saints have had more opportunities to score, but Cincinnati is ahead just 9-0 at halftime.",
+      "publishedAt": "2026-11-29T19:21:52Z",
+      "teamIds": [
+        "4",
+        "18"
+      ]
+    },
+    {
+      "id": "9c78a5e51a352c41",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/david-bailey-sets-jets-rookie-sack-record",
+      "title": "David Bailey sets Jets rookie sack record",
+      "summary": "Jets rookie David Bailey continues to rack up sacks.",
+      "publishedAt": "2026-11-29T19:18:20Z",
+      "teamIds": [
+        "20"
+      ]
+    },
+    {
+      "id": "1fedec3dbd3a9a2e",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaguars-chris-rodriguez-scores-three-first-half-touchdowns-vs-titans",
+      "title": "Jaguars' Chris Rodriguez scores three first-half touchdowns vs. Titans",
+      "summary": "Jaguars running back Chris Rodriguez is having quite a day against the Titans.",
+      "publishedAt": "2026-11-29T19:05:07Z",
+      "teamIds": [
+        "30",
+        "10"
+      ]
+    },
+    {
+      "id": "a0135ca4b4a4672e",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/j-j-mccarthy-fourth-down-touchdown-pass-to-malachi-fields-gives-giants-lead-over-colts",
+      "title": "J.J. McCarthy fourth-down touchdown pass to Malachi Fields gives Giants lead over Colts",
+      "summary": "Giants coach John Harbaugh went for it on fourth-and-2 at the Colts' 25-yard line in the second quarter today, and it paid off.",
+      "publishedAt": "2026-11-29T18:49:27Z",
+      "teamIds": [
+        "11",
+        "19"
+      ]
+    },
+    {
+      "id": "0cf79135581d5848",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/dolphins-wr-malik-washington-carted-off-with-knee-injury",
+      "title": "Dolphins WR Malik Washington carted off with knee injury",
+      "summary": "The Dolphins lost their top wide receiver to a knee injury early in Sunday's game against the Jets.",
+      "publishedAt": "2026-11-29T18:46:42Z",
+      "teamIds": [
+        "15",
+        "20"
+      ]
+    },
     {
       "id": "0a691f1fb86782f3",
       "source": "pft",
@@ -1534,109 +1639,6 @@
       "teamIds": [
         "7",
         "23"
-      ]
-    },
-    {
-      "id": "6940fdee70faa632",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50599095/steelers-beat-broncos-black-friday-two-defensive-touchdowns",
-      "title": "Steelers rally after tumultuous week to grab key Black Friday win over Broncos",
-      "summary": "The Steelers scored two defensive touchdowns and flustered Broncos QB Bo Nix throughout to rally to a key Black Friday victory.",
-      "publishedAt": "2026-11-27T23:03:39Z",
-      "teamIds": [
-        "7",
-        "23"
-      ]
-    },
-    {
-      "id": "bd4050b5c2025255",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/nfl-week-12-grades-thanksgiving-bears-earn-b-packers-get-d",
-      "title": "NFL Week 12 grades for Black Friday and Thanksgiving: Steelers ace post Aaron Rodgers test",
-      "summary": "Caleb Williams delivers late magic to Rome Odunze in a wild shootout, while Detroit's defense collapses and Jordan Love struggles without Christian Watson",
-      "publishedAt": "2026-11-27T22:58:05Z",
-      "teamIds": [
-        "23"
-      ]
-    },
-    {
-      "id": "f726274a77039619",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/no-aaron-rodgers-no-problem-steelers-crush-broncos-with-dominant-defense",
-      "title": "No Aaron Rodgers? No problem. Steelers crush Broncos with dominant defense",
-      "summary": "Mason Rudolph did enough on a day when the Steelers' defense made life miserable for Bo Nix.",
-      "publishedAt": "2026-11-27T22:53:33Z",
-      "teamIds": [
-        "7",
-        "23"
-      ]
-    },
-    {
-      "id": "8a188097c2418a4f",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/justin-herbert-ruled-out-dj-uiagalelei-to-make-first-start-vs-patriots",
-      "title": "Justin Herbert ruled out, DJ Uiagalelei to make first start vs. Patriots",
-      "summary": "It is officially going to be DJ Uiagalelei vs.",
-      "publishedAt": "2026-11-27T22:52:37Z",
-      "teamIds": [
-        "17"
-      ]
-    },
-    {
-      "id": "d40aae755a2a48a9",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-announce-mac-jones-will-start-vs-seahawks-brock-purdy-is-out",
-      "title": "49ers announce Mac Jones will start vs. Seahawks, Brock Purdy is out",
-      "summary": "Purdy's ankle injury will force him to miss his first game of the season.",
-      "publishedAt": "2026-11-27T22:45:12Z",
-      "teamIds": [
-        "26",
-        "25"
-      ]
-    },
-    {
-      "id": "fb4647ff3d02be64",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/aaron-rodgers-sanctity-of-the-locker-room-doesnt-protect-the-coach-from-accountability",
-      "title": "Aaron Rodgers: Sanctity of the locker room doesn't protect the coach from accountability",
-      "summary": "With Al Michaels calling today's game in Pittsburgh, ex-Steelers quarterback Aaron Rodgers texted Michaels to give his side of the nasty breakup he just had with the team and head coach Mike McCarthy.",
-      "publishedAt": "2026-11-27T22:36:27Z",
-      "teamIds": [
-        "23"
-      ]
-    },
-    {
-      "id": "6fc36300e7da20aa",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50614804/bengals-wr-higgins-dealing-sore-hamstring-says-taylor",
-      "title": "Bengals WR Tee Higgins dealing with 'sore' hamstring, says coach Zac Taylor",
-      "summary": "Bengals receiver Tee Higgins is dealing with a \"sore\" hamstring, according to coach Zac Taylor, and is listed as questionable for Sunday's game vs. the Saints.",
-      "publishedAt": "2026-11-27T22:33:18Z",
-      "teamIds": [
-        "4"
-      ]
-    },
-    {
-      "id": "224eb176d36e08c5",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-12",
-      "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 12",
-      "summary": "The Steelers' dominant win over the Broncos showed they remain in the thick of the playoff race after the Aaron Rodgers fiasco.",
-      "publishedAt": "2026-11-27T22:30:00Z",
-      "teamIds": [
-        "7",
-        "23"
-      ]
-    },
-    {
-      "id": "701cd8c9c47c651a",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50614763/schottenheimer-says-jones-shares-our-disappointment",
-      "title": "Brian Schottenheimer says Jerry Jones shares 'in our disappointment'",
-      "summary": "Brian Schottenheimer said Jerry Jones and Stephen Jones \"share in our disappointment\" after the trio met following the Cowboys' collapse vs. the Eagles on Thursday.",
-      "publishedAt": "2026-11-27T22:26:13Z",
-      "teamIds": [
-        "6"
       ]
     }
   ]
