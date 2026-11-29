@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 12,
-  "updatedAt": "2026-11-27T14:01:25Z",
+  "updatedAt": "2026-11-29T12:02:02Z",
   "model": "claude-haiku-5-5",
   "opinions": [
     {
@@ -138,6 +138,114 @@
         {
           "title": "Broncos' Sean Payton: J.K. Dobbins suspended one game for detrimental conduct",
           "url": "https://www.espn.com/nfl/story/_/id/50586087/broncos-payton-says-rb-dobbins-suspended-one-game"
+        }
+      ]
+    },
+    {
+      "gameId": "401873084",
+      "createdAt": "2026-11-29T12:01:28Z",
+      "winnerTeamId": "16",
+      "pWinner": 0.66,
+      "marketPickTeamId": "16",
+      "marketProb": 0.6849,
+      "reasoning": "Die Vikings (7-3) spielen zuhause und haben die bessere Bilanz, auch wenn sie zuletzt eine Niederlagenserie hatten und Darrisaw, Addison sowie Rodgers fehlen. Die Falcons (3-7) müssen auf fünf Spieler verzichten, darunter Bergeron, Dotson und Hellams, und haben laut Vorschau die drittschwächste Passverteidigung der Liga. Die ESPN-Angabe ohne bekannte Ausfälle passt nicht zu den aktuellen Verletzungsberichten, deshalb habe ich diese höher gewichtet.",
+      "sources": [
+        {
+          "title": "Falcons injury report: 5 players ruled out against Minnesota Vikings",
+          "url": "https://www.atlantafalcons.com/news/falcons-injury-report-minnesota-vikings-bergeron-dotson-bowman-branch-hellams"
+        },
+        {
+          "title": "Vikings Final Injury Report: Kevin O'Connell delivers big news about the availability of multiple starters vs. Falcons",
+          "url": "https://sports.yahoo.com/nfl/articles/vikings-final-injury-report-kevin-200033510.html"
+        },
+        {
+          "title": "Falcons vs Vikings Preview: Atlanta at Minnesota",
+          "url": "https://www.beatlinesports.com/2026/11/16/beatline-nfl-atl-at-min-2026-11-29/"
+        },
+        {
+          "title": "Vikes Views: Who Ya Got? Atlanta Falcons at Minnesota Vikings",
+          "url": "https://www.dailynorseman.com/minnesota-vikings-discussion-chat-message-board/102078/vikes-views-who-ya-got-atlanta-falcons-at-minnesota-vikings"
+        }
+      ]
+    },
+    {
+      "gameId": "401873085",
+      "createdAt": "2026-11-29T12:01:41Z",
+      "winnerTeamId": "34",
+      "pWinner": 0.7,
+      "marketPickTeamId": "34",
+      "marketProb": 0.6849,
+      "reasoning": "Die Texans sind Heimteam und haben den klareren Vorteil, weil die Ravens nach sechs Niederlagen in Folge ohne Lamar Jackson antreten und mit Jacoby Brissett einen Ersatzmann spielen lassen. Baltimore muss zudem auf Nnamdi Madubuike, Vega Ioane und Jaylinn Hawkins verzichten, während Houston trotz der Ausfälle von Danielle Hunter und Kayshon Boutte mit C.J. Stroud und einer starken Pass Rush gut aufgestellt ist.",
+      "sources": [
+        {
+          "title": "Vega Ioane Has Hand Injury, Among Three Ravens Ruled Out vs. Texans",
+          "url": "https://www.baltimoreravens.com/news/injury-report-ravens-texans-vega-ioane-nnamdi-madubuike-2026"
+        },
+        {
+          "title": "Baltimore Ravens: Injury Report - Ravens @ Texans (Game Status)",
+          "url": "https://russellstreetreport.com/2026/11/27/injury-report/injury-report-ravens-texans-game-status-friday/"
+        },
+        {
+          "title": "NFL IR Tracker 2026: Every Player on Injured Reserve",
+          "url": "https://www.sharpfootballanalysis.com/analysis/nfl-injury-report-ir-tracker/"
+        },
+        {
+          "title": "Everything You Need to Know: Ravens vs. Texans",
+          "url": "https://www.baltimoreravens.com/news/ravens-texans-game-preview-week-12-2026-jacoby-brissett-derrick-henry-will-anderson-jr-six-game-losing-streak"
+        }
+      ]
+    },
+    {
+      "gameId": "401873087",
+      "createdAt": "2026-11-29T12:01:52Z",
+      "winnerTeamId": "4",
+      "pWinner": 0.68,
+      "marketPickTeamId": "4",
+      "marketProb": 0.7592,
+      "reasoning": "Die Bengals sind mit 7-3 klar besser platziert als die Saints mit 3-7 und spielen zuhause, während New Orleans ohne TE Juwan Johnson auskommen muss und bei Fant, Fuaga und Richards Fragezeichen hat. Bei Cincinnati fehlen Dalton Risner und Jalen Davis, Tee Higgins ist fraglich, wird aber laut Berichten kaum als ernstes Problem gesehen. Wetter mit leichtem Regen und Wind um 10 mph dürfte den Angriff beider Seiten etwas bremsen, ändert das Kräfteverhältnis aber kaum.",
+      "sources": [
+        {
+          "title": "Saints vs. Bengals (Nov 29, 2026) Live Score - ESPN",
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873087/saints-bengals"
+        },
+        {
+          "title": "Bengals vs. Saints Injury Report: Tee Higgins questionable; Juwan Johnson out",
+          "url": "https://www.cincyjungle.com/cincinnati-bengals-injuries/206797/saints-injury-report-tee-higgins-juwan-johnson"
+        },
+        {
+          "title": "Saints-Bengals injury report: McCoy cleared, Higgins questionable",
+          "url": "https://www.louisianasports.net/2026/11/27/saints-bengals-injury-report-mccoy-cleared-higgins-questionable/latest-stories/"
+        },
+        {
+          "title": "Saints At Bengals Weather Forecast",
+          "url": "https://www.nflweather.com/games/2026/week-12/saints-at-bengals"
+        }
+      ]
+    },
+    {
+      "gameId": "401873088",
+      "createdAt": "2026-11-29T12:02:02Z",
+      "winnerTeamId": "19",
+      "pWinner": 0.7,
+      "marketPickTeamId": "19",
+      "marketProb": 0.6306,
+      "reasoning": "Die Giants (6-3-1) sind das deutlich bessere Team gegenüber den Colts (3-8), die mit Anthony Richardson als Starter in ein neues Offensivkonzept gehen und bereits fünf verletzte Spieler melden. Trotz des Ausfalls von DT Shelby Harris und S Elijah Campbell bei den Giants spricht die Gesamtform klar für New York, auch wenn ein Richardson-Comeback und die Lücken in der Colts-Offensive Unsicherheit bringen. Wetterdaten konnte ich nicht finden.",
+      "sources": [
+        {
+          "title": "Giants vs. Colts (Nov 29, 2026) Live Score - ESPN",
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873088/giants-colts"
+        },
+        {
+          "title": "Injury Report: Statuses for Giants vs. Colts - giants.com",
+          "url": "https://www.giants.com/news/injury-report-statuses-for-giants-vs-colts"
+        },
+        {
+          "title": "5 Colts players out vs. Giants, 2 questionable - Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/5-colts-players-vs-giants-010521989.html"
+        },
+        {
+          "title": "Giants at Colts: What to watch for - FOX59",
+          "url": "https://fox59.com/sports/giants-at-colts-what-to-watch-for/"
         }
       ]
     }
