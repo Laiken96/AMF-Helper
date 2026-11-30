@@ -1,7 +1,101 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T10:47:26Z",
+  "updatedAt": "2026-11-30T11:47:29Z",
   "items": [
+    {
+      "id": "50329d073a21abe7",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-burrow-strengthens-mvp-position-despite-subpar-day-and-jahmyr-gibbs-is-lurking",
+      "title": "Joe Burrow strengthens MVP position despite subpar day (and Jahmyr Gibbs is lurking)",
+      "summary": "The fumes of Joe Burrow's five-game heater continue to fuel his case for MVP.",
+      "publishedAt": "2026-11-30T11:39:06Z",
+      "teamIds": []
+    },
+    {
+      "id": "20dba6f0093c300d",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-wr-xavier-gipson-first-player-with-punt-return-rushing-tds-in-same-game-since-2015",
+      "title": "Giants WR Xavier Gipson first player with punt return, rushing TDs in same game since 2015",
+      "summary": "The Giants were trailing by three when they forced a punt with around seven minutes left to play in Indianapolis on Sunday and they didn't need their offense to take the field to finish off their comeback win.",
+      "publishedAt": "2026-11-30T11:35:52Z",
+      "teamIds": [
+        "19"
+      ]
+    },
+    {
+      "id": "25b0ccf44e4b9ddd",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/kyle-shanahan-i-think-deebo-samuels-the-greatest-gadget-player-of-all-time",
+      "title": "Kyle Shanahan: I think Deebo Samuel's the greatest gadget player of all time",
+      "summary": "The 49ers needed their best players to lead them back from a 14-point deficit in the second half against the Seahawks and they came through on both sides of the ball.",
+      "publishedAt": "2026-11-30T11:24:42Z",
+      "teamIds": [
+        "26",
+        "25"
+      ]
+    },
+    {
+      "id": "17aa93c879a1c555",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/colts-enter-bye-at-3-9-and-theres-no-reason-to-think-shane-steichen-will-be-fired",
+      "title": "Colts enter bye at 3-9, and there's no reason to think Shane Steichen will be fired",
+      "summary": "On one hand, the Colts blew a 10-point lead at home against the Giants on Sunday — the same as they had six weeks earlier against the Titans.",
+      "publishedAt": "2026-11-30T11:13:19Z",
+      "teamIds": [
+        "11",
+        "19",
+        "10"
+      ]
+    },
+    {
+      "id": "7f08f8517fb6461d",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50621728/coaches-hot-seat-firing-stress",
+      "title": "Anxiety, anger and the human side of a coach on the hot seat",
+      "summary": "Jay Gruden was glad when it was over. Rex Ryan was defiant. Here's how coaches cope with an awkward reality.",
+      "publishedAt": "2026-11-30T11:00:10Z",
+      "teamIds": []
+    },
+    {
+      "id": "b0ae53c0449db437",
+      "source": "espn",
+      "url": "https://espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks",
+      "title": "2027 NFL draft order projections for Round 1, chances for top pick, more",
+      "summary": "ESPN's Football Power Index projects the 2027 NFL draft order for Round 1, complete with each team's chances to pick in the top five, in the top 10 and at No. 1.",
+      "publishedAt": "2026-11-30T11:00:08Z",
+      "teamIds": []
+    },
+    {
+      "id": "26adf0b4f9bd9adf",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50639460/pittsburgh-steelers-confidence-qb-mason-rudolph-history",
+      "title": "Steelers' confidence in QB Mason Rudolph born from experience, history",
+      "summary": "The Pittsburgh backup-turned-starter has had to step up in the past, and after the Aaron Rodgers chaos, he's doing it again.",
+      "publishedAt": "2026-11-30T11:00:03Z",
+      "teamIds": [
+        "23"
+      ]
+    },
+    {
+      "id": "8cb4cc8c375bafa9",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50634829/dallas-cowboys-dak-prescott-thanksgiving-eagles",
+      "title": "Dak Prescott's red-hot November goes to waste for Cowboys",
+      "summary": "Dallas exits November at 2-3 despite Prescott leading the offense to some lofty scoring.",
+      "publishedAt": "2026-11-30T11:00:01Z",
+      "teamIds": [
+        "6"
+      ]
+    },
+    {
+      "id": "be80023b52272fef",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/49745176/2026-nfl-playoff-predictions-afc-nfc-odds-super-bowl",
+      "title": "2026 NFL playoff picture: AFC, NFC seed projections, chances to make postseason",
+      "summary": "We're looking ahead to how the 14-team playoff picture could line up -- and who will win divisions -- en route to the Super Bowl.",
+      "publishedAt": "2026-11-30T11:00:01Z",
+      "teamIds": []
+    },
     {
       "id": "5472cf921b1dd83c",
       "source": "pft",
@@ -1594,109 +1688,6 @@
       "summary": "Mel Kiper Jr. and Jordan Reid give draft spin off CFB Week 13, including which prospects moved up the board this season -- and which ones have lingering questions.",
       "publishedAt": "2026-11-29T18:29:35Z",
       "teamIds": []
-    },
-    {
-      "id": "0e01b821a90e8738",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/kirk-cousins-td-to-t-j-hockenson-gives-vikings-14-0-lead",
-      "title": "Kirk Cousins TD to T.J. Hockenson gives Vikings 14-0 lead",
-      "summary": "Welcome back to Minneapolis, Kirk Cousins.",
-      "publishedAt": "2026-11-29T18:27:59Z",
-      "teamIds": [
-        "16"
-      ]
-    },
-    {
-      "id": "666aa788e96fb1c0",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/chiefs-bench-harrison-butker-disastrous-start-justin-tucker-week-13",
-      "title": "Chiefs bench Harrison Butker after disastrous start: Justin Tucker will handle kicking duties in Week 13",
-      "summary": "The Kansas City kicker is having by far the worst season of his 10-year career.",
-      "publishedAt": "2026-11-29T18:25:50Z",
-      "teamIds": [
-        "12"
-      ]
-    },
-    {
-      "id": "7cd2f0cbb29ae293",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-burrow-rushing-td-gives-bengals-early-lead-vs-saints",
-      "title": "Joe Burrow rushing TD gives Bengals early lead vs. Saints",
-      "summary": "Quarterback Joe Burrow is an MVP candidate largely due to his excellent passing in 2026.",
-      "publishedAt": "2026-11-29T18:21:56Z",
-      "teamIds": [
-        "4",
-        "18"
-      ]
-    },
-    {
-      "id": "7e56df3d558cbfc5",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/eagles-joe-milton-resisted-leaving-cowboys-thanksgiving-comeback",
-      "title": "Joe Milton resisted leaving Cowboys after being signed by Eagles but may have found a home in Philly",
-      "summary": "The former Dallas practice squad quarterback initially resisted joining Philadelphia, only to engineer a historic 21-point Thanksgiving comeback against his old team",
-      "publishedAt": "2026-11-29T18:18:41Z",
-      "teamIds": [
-        "6",
-        "21"
-      ]
-    },
-    {
-      "id": "2815f76df3dc3b49",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jonathan-taylors-30-yard-touchdown-run-gives-colts-early-lead-over-giants",
-      "title": "Jonathan Taylor's 30-yard touchdown run gives Colts early lead over Giants",
-      "summary": "Anthony Richardson is making his first start of the season for the Colts.",
-      "publishedAt": "2026-11-29T18:17:08Z",
-      "teamIds": [
-        "11",
-        "19"
-      ]
-    },
-    {
-      "id": "7e12058642ebbed9",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/a-j-brown-injured-reserve-patriots-pro-bowl-wr-latest-whiff-aging-receiver-bad-trade",
-      "title": "A.J. Brown to injured reserve again: Patriots join list of bad trades for aging receivers",
-      "summary": "The three-time Pro Bowl receiver is set to post career lows in receiving, joining a long list of regrettable WR trades.",
-      "publishedAt": "2026-11-29T18:16:28Z",
-      "teamIds": [
-        "17"
-      ]
-    },
-    {
-      "id": "8dbc1c8a74118dfc",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/bill-cowher-on-steelers-decision-move-on-aaron-rodgers-no-man-bigger-team",
-      "title": "Bill Cowher on Steelers' decision to move on from Aaron Rodgers: 'No man is bigger than the team'",
-      "summary": "Cowher praised Pittsburgh's leadership for their handling of what was a difficult situation",
-      "publishedAt": "2026-11-29T18:14:58Z",
-      "teamIds": [
-        "23"
-      ]
-    },
-    {
-      "id": "82c12723004bf68a",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/myles-price-returns-opening-kickoff-for-99-yard-touchdown-vikings-lead-falcons-7-0",
-      "title": "Myles Price returns opening kickoff for 99-yard touchdown, Vikings lead Falcons 7-0",
-      "summary": "For the second time this season, Myles Price has made a house call.",
-      "publishedAt": "2026-11-29T18:08:08Z",
-      "teamIds": [
-        "1",
-        "16"
-      ]
-    },
-    {
-      "id": "e3065f82f035319f",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/chiefs-bench-harrison-butker-justin-tucker-will-kick-this-week",
-      "title": "Chiefs bench Harrison Butker; Justin Tucker will kick this week",
-      "summary": "Butker's latest miss will give Tucker his first chance to kick for Kansas City.",
-      "publishedAt": "2026-11-29T17:57:18Z",
-      "teamIds": [
-        "12"
-      ]
     }
   ]
 }
