@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 12,
-  "updatedAt": "2026-11-29T19:20:52Z",
+  "updatedAt": "2026-11-30T19:20:57Z",
   "model": "claude-haiku-5-5",
   "opinions": [
     {
@@ -400,6 +400,33 @@
         {
           "title": "Browns final injury report: Denzel Boston's status in doubt - Dawg Pound Daily",
           "url": "https://dawgpounddaily.com/browns-final-injury-report-denzel-boston-s-status-in-doubt-isaiah-mcguire-cleared-01m8feytd8fx"
+        }
+      ]
+    },
+    {
+      "gameId": "401873094",
+      "createdAt": "2026-11-30T19:20:57Z",
+      "winnerTeamId": "29",
+      "pWinner": 0.6,
+      "marketPickTeamId": "27",
+      "marketProb": 0.6023,
+      "reasoning": "Die Panthers (5-5) kommen mit zwei Siegen in Folge und führen die NFC South, während die Bucs (3-7) zwei Niederlagen in Serie haben. Bei Carolina fehlen die Linebacker Bobby Okereke und Pat Jones, aber Tetairoa McMillan und Bryce Young sind einsatzbereit, und die Bucs müssen auf Josh Hayes verzichten sowie Teile ihrer Secondary angeschlagen aufbieten. Da Tampa Bay die Hinspiel-Partie zwar mit 43-13 gewann, spricht die aktuelle Form eher für die Panthers, zumal die Bucs unter Verletzungsdruck stehen.",
+      "sources": [
+        {
+          "title": "How to watch Tampa Bay Buccaneers vs Carolina Panthers NFL game LIVE",
+          "url": "https://goal.com/en/news/live-stream-online-tv-where-to-watch-tampa-bay-buccaneers-v-carolina-panthers/blt1d713c5c094710ee"
+        },
+        {
+          "title": "NFL predictions: Scores and picks for Week 12 between the Buccaneers and Panthers",
+          "url": "https://bucsnation.com/tampa-bay-buccaneers-odds/69962/buccaneers-vs-panthers-predictions-week-12-picks"
+        },
+        {
+          "title": "Four takeaways from Saturday, including run defense, McMillan status, and more",
+          "url": "https://panthers.com/news/four-takeaways-from-saturday-including-run-defense-mcmillan-status-and-more"
+        },
+        {
+          "title": "Panthers key injury absence vs. Buccaneers could set the stage for a monster Bucky Irving performance",
+          "url": "https://thepewterplank.com/panthers-key-injury-absence-vs-buccaneers-could-set-the-stage-for-a-monster-bucky-irving-performance"
         }
       ]
     }
