@@ -1,7 +1,44 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T12:47:24Z",
+  "updatedAt": "2026-11-30T13:47:27Z",
   "items": [
+    {
+      "id": "a22bc72b7fe96496",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50634773/week-12-quarterback-changes-2027-seahawks-steelers-broncos",
+      "title": "11 NFL teams that might need a new QB in 2027: Seahawks? Steelers? Falcons?",
+      "summary": "Should Seattle move on from Sam Darnold? Is it time for Atlanta to give up on Michael Penix Jr.? Where do the Steelers, Broncos and Saints go from here?",
+      "publishedAt": "2026-11-30T13:41:50Z",
+      "teamIds": [
+        "1",
+        "7",
+        "18",
+        "23",
+        "26"
+      ]
+    },
+    {
+      "id": "df386d70e8dbdea9",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50644391/could-seahawks-really-bench-sam-darnold",
+      "title": "Could the Seahawks really bench Sam Darnold?",
+      "summary": null,
+      "publishedAt": "2026-11-30T13:32:19Z",
+      "teamIds": [
+        "26"
+      ]
+    },
+    {
+      "id": "6d9032f5b5f9af3f",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaguars-fear-left-tackle-walker-little-will-miss-the-rest-of-the-season-with-knee-injury",
+      "title": "Jaguars fear left tackle Walker Little will miss the rest of the season with knee injury",
+      "summary": "The Jaguars have lost the player responsible for protecting Trevor Lawrence's blind side.",
+      "publishedAt": "2026-11-30T13:02:49Z",
+      "teamIds": [
+        "30"
+      ]
+    },
     {
       "id": "86f0ccfa5b67496e",
       "source": "espn",
@@ -192,7 +229,7 @@
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50641755/browns-qb-deshaun-watson-suffers-significant-leg-injury",
       "title": "Deshaun Watson suffers 'significant' knee injury in closing minutes of Browns' loss",
-      "summary": "Coach Todd Monken said Cleveland quarterback Deshaun Watson will undergo testing, but added that the Browns believe the knee injury the veteran suffered is \"significant.\"",
+      "summary": "Browns quarterback Deshaun Watson suffered a left knee injury that is expected to end his season, sources told NFL Network and ESPN.",
       "publishedAt": "2026-11-30T05:46:37Z",
       "teamIds": [
         "5"
@@ -1653,41 +1690,6 @@
       "teamIds": [
         "11",
         "19"
-      ]
-    },
-    {
-      "id": "0cf79135581d5848",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/dolphins-wr-malik-washington-carted-off-with-knee-injury",
-      "title": "Dolphins WR Malik Washington carted off with knee injury",
-      "summary": "The Dolphins lost their top wide receiver to a knee injury early in Sunday's game against the Jets.",
-      "publishedAt": "2026-11-29T18:46:42Z",
-      "teamIds": [
-        "15",
-        "20"
-      ]
-    },
-    {
-      "id": "0a691f1fb86782f3",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/will-anderson-is-questionable-to-return-with-an-eye-injury",
-      "title": "Will Anderson is questionable to return with an eye injury",
-      "summary": "The Texans trail the Ravens in the first quarter at home and their defense may be missing a key player as they try to come back.",
-      "publishedAt": "2026-11-29T18:40:22Z",
-      "teamIds": [
-        "33",
-        "34"
-      ]
-    },
-    {
-      "id": "4b9cc908401cb4ac",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50634255/sources-texans-fisher-inactive-assault-accusation",
-      "title": "Texans OT Blake Fisher inactive due to assault accusation in video",
-      "summary": "Texans offensive tackle Blake Fisher was inactive against the Ravens after being accused of assaulting multiple women.",
-      "publishedAt": "2026-11-29T18:35:41Z",
-      "teamIds": [
-        "34"
       ]
     }
   ]
