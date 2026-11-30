@@ -6,7 +6,7 @@
   "baselineFrom": "2026-12-03T05:00:00Z",
   "baseline": null,
   "current": {
-    "takenAt": "2026-11-30T04:47:24Z",
+    "takenAt": "2026-11-30T06:47:40Z",
     "games": [
       {
         "gameId": "401873096",
@@ -376,6 +376,17 @@
             "status": null
           },
           {
+            "athleteId": "4239996",
+            "name": "Travis Etienne Jr.",
+            "pos": "RB",
+            "teamId": "18",
+            "teamAbbr": "NO",
+            "roles": [
+              "rushing"
+            ],
+            "status": null
+          },
+          {
             "athleteId": "4360689",
             "name": "Tyler Shough",
             "pos": "QB",
@@ -383,8 +394,7 @@
             "teamAbbr": "NO",
             "roles": [
               "qb",
-              "passing",
-              "rushing"
+              "passing"
             ],
             "status": null
           },
@@ -610,6 +620,17 @@
             "status": null
           },
           {
+            "athleteId": "2976212",
+            "name": "Stefon Diggs",
+            "pos": "WR",
+            "teamId": "28",
+            "teamAbbr": "WSH",
+            "roles": [
+              "receiving"
+            ],
+            "status": null
+          },
+          {
             "athleteId": "4426348",
             "name": "Jayden Daniels",
             "pos": "QB",
@@ -632,17 +653,6 @@
               "qb"
             ],
             "status": "Out"
-          },
-          {
-            "athleteId": "5081432",
-            "name": "Antonio Williams",
-            "pos": "WR",
-            "teamId": "28",
-            "teamAbbr": "WSH",
-            "roles": [
-              "receiving"
-            ],
-            "status": "Questionable"
           }
         ]
       },
@@ -708,17 +718,6 @@
             "status": null
           },
           {
-            "athleteId": "4569603",
-            "name": "Malik Washington",
-            "pos": "WR",
-            "teamId": "15",
-            "teamAbbr": "MIA",
-            "roles": [
-              "receiving"
-            ],
-            "status": "Questionable"
-          },
-          {
             "athleteId": "4711533",
             "name": "Ollie Gordon II",
             "pos": "RB",
@@ -726,6 +725,17 @@
             "teamAbbr": "MIA",
             "roles": [
               "rushing"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4869645",
+            "name": "Caleb Douglas",
+            "pos": "WR",
+            "teamId": "15",
+            "teamAbbr": "MIA",
+            "roles": [
+              "receiving"
             ],
             "status": null
           }
