@@ -1,7 +1,93 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T00:47:22Z",
+  "updatedAt": "2026-11-30T01:47:27Z",
   "items": [
+    {
+      "id": "7a51ed36d8751243",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50634702/week-12-overreactions-2026-graziano-texans-john-harbaugh",
+      "title": "Judging overreactions to NFL Week 12: Could the Texans, Pats be playoff-bound?",
+      "summary": "Are the Texans suddenly on course to make the playoffs? Should the Ravens regret firing John Harbaugh? Are the Pats still alive? We're judging overreactions.",
+      "publishedAt": "2026-11-30T01:43:25Z",
+      "teamIds": [
+        "33",
+        "34",
+        "17"
+      ]
+    },
+    {
+      "id": "72f7b36a09303642",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/deebo-samuels-shoulder-really-hurting-after-late-injury-sunday",
+      "title": "Deebo Samuel's shoulder \"really hurting\" after late injury Sunday",
+      "summary": "49ers wide receiver Deebo Samuel had a big hand in the team's comeback win over the Seahawks on Sunday, but he wasn't on the field for the team's final offensive drive.",
+      "publishedAt": "2026-11-30T01:25:46Z",
+      "teamIds": [
+        "26",
+        "25"
+      ]
+    },
+    {
+      "id": "d7a5aad07a1eeacb",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50043976/jacksonville-jaguars-travis-hunter-stats-snaps-tracker",
+      "title": "Tracking Jaguars CB/WR Travis Hunter's 2026 season: Snaps on offense, defense",
+      "summary": "Every week, we will look at how many snaps the two-way corner/receiver plays on offense and defense. Is there a trend in his usage?",
+      "publishedAt": "2026-11-30T00:57:10Z",
+      "teamIds": [
+        "30"
+      ]
+    },
+    {
+      "id": "1d86d7fcff06f92a",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/nfl-week-12-winners-and-losers-giants-survive-nfc-east-lead-ravens-wild-card-crumble",
+      "title": "NFL Week 12 winners and losers: Sam Darnold costs Seahawks in rivalry loss, Giants survive scare atop NFC East",
+      "summary": "The Giants' path to the postseason is straightforward, but the Seahawks have work to do after blowing a two-score lead in a divisional rivalry game",
+      "publishedAt": "2026-11-30T00:53:29Z",
+      "teamIds": [
+        "19",
+        "26"
+      ]
+    },
+    {
+      "id": "f134ccf389fcb35b",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50639938/49ers-erase-14-point-deficit-thrilling-win-seahawks",
+      "title": "49ers erase 14-point deficit for thrilling win over the Seahawks",
+      "summary": null,
+      "publishedAt": "2026-11-30T00:51:05Z",
+      "teamIds": [
+        "26",
+        "25"
+      ]
+    },
+    {
+      "id": "5ebfbd1c0602e6eb",
+      "source": "espn",
+      "url": "https://espn.com/nfl/recap?gameId=401873091",
+      "title": "Mac Jones rallies the 49ers from 14 points down to beat the Seahawks 20-17",
+      "summary": "Mac Jones threw two touchdown passes in the second half in his first start of the season, and the San Francisco 49ers rallied from 14 points down at halftime to beat the Seattle Seahawks 20-17 on Sunday.",
+      "publishedAt": "2026-11-30T00:47:33Z",
+      "teamIds": [
+        "26",
+        "25"
+      ]
+    },
+    {
+      "id": "224eb176d36e08c5",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-12",
+      "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 12",
+      "summary": "The division-leading 49ers, Jaguars, Bengals and Giants all won on Sunday, strengthening their holds on their playoff positions.",
+      "publishedAt": "2026-11-30T00:45:00Z",
+      "teamIds": [
+        "4",
+        "30",
+        "19",
+        "25"
+      ]
+    },
     {
       "id": "35d9e3b44cfd5732",
       "source": "pft",
@@ -46,7 +132,7 @@
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50639481/david-bailey-hurts-knee-setting-jets-rookie-sack-record",
       "title": "Bailey hurts knee after setting Jets rookie sack record but optimistic on injury",
-      "summary": "The Jets' David Bailey set the franchise record for most sacks in a season by a rookie but later left the game with a knee injury.",
+      "summary": "The Jets' David Bailey set the franchise record for most sacks in a season by a rookie but later left the game because of a knee injury.",
       "publishedAt": "2026-11-30T00:35:51Z",
       "teamIds": [
         "20"
@@ -126,7 +212,7 @@
       "source": "espn",
       "url": "https://espn.com/nfl/recap?gameId=401873093",
       "title": "Rhamondre Stevenson scores 4 TDs, Tommy DeVito shines as Patriots pound Chargers 35-10",
-      "summary": "Rhamondre Stevenson scored a career-high four touchdowns,",
+      "summary": "Rhamondre Stevenson sure helped take the pressure off New England backup quarterback",
       "publishedAt": "2026-11-30T00:22:33Z",
       "teamIds": [
         "24",
@@ -137,8 +223,8 @@
       "id": "0398bdaa181b186d",
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50639599/despite-loss-anthony-richardson-sr-ignites-colts-offense",
-      "title": "Anthony Richardson makes most of starting nod, ignites Colts' offense in loss",
-      "summary": "In his first start of the season, quarterback Anthony Richardson Sr., a former first-round pick, gave the Colts their largest offensive spark in weeks, leading Indianapolis to a tie for its season high in points during a 34-30 loss to the New York Giants.",
+      "title": "Anthony Richardson Sr. makes most of starting nod, ignites Colts' offense in loss",
+      "summary": "In his first start of the season, quarterback Anthony Richardson Sr., a former first-round pick, gave the Colts their largest offensive spark in weeks as they tied their season high in points during a 34-30 loss to the New York Giants.",
       "publishedAt": "2026-11-30T00:18:07Z",
       "teamIds": [
         "11",
@@ -1278,6 +1364,17 @@
       ]
     },
     {
+      "id": "52debff295d1780f",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/texans-blake-fisher-accused-of-assaulting-a-woman-in-viral-video",
+      "title": "Texans' Blake Fisher accused of assaulting a woman in viral video, inactive for Week 12 game",
+      "summary": "The team says it is gathering more information on the situation",
+      "publishedAt": "2026-11-29T16:49:07Z",
+      "teamIds": [
+        "34"
+      ]
+    },
+    {
       "id": "61f279c630e1559c",
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50633582/bengals-wr-tee-higgins-inactive-due-hamstring-injury",
@@ -1393,7 +1490,7 @@
       "id": "8d9ec52f5648fc2e",
       "source": "cbs",
       "url": "https://cbssports.com/betting/news/week-12-nfl-betting-odds-totals-spreads-lines",
-      "title": "Week 12 NFL odds, lines, totals, spreads for every game, including 49ers-Seahawks, Raiders-Browns",
+      "title": "Week 12 NFL odds, lines, totals, spreads for every game, including Raiders vs. Browns on Sunday Night Football",
       "summary": "A look at the latest Week 12 NFL odds, spreads, and totals for all 16 games, including Seahawks-49ers and Browns-Raiders on Sunday",
       "publishedAt": "2026-11-29T15:52:06Z",
       "teamIds": [
@@ -1581,87 +1678,6 @@
       "title": "Fantasy football rankings for Week 12: Kicker",
       "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
       "publishedAt": "2026-11-29T13:35:42Z",
-      "teamIds": []
-    },
-    {
-      "id": "1b8ac099e7385baa",
-      "source": "cbs",
-      "url": "https://cbssports.com/prediction/news/raiders-vs-browns-odds-best-sunday-night-football-first-touchdown-scorer-picks-nfl-predictions",
-      "title": "Raiders vs. Browns odds: Best Sunday Night Football first touchdown scorer picks, NFL predictions",
-      "summary": "Here are our top picks for first touchdown prediction markets on Week 12's Cleveland Browns vs. Las Vegas Raiders matchup",
-      "publishedAt": "2026-11-29T13:30:32Z",
-      "teamIds": [
-        "5",
-        "13"
-      ]
-    },
-    {
-      "id": "90c0e95269f4c292",
-      "source": "espn",
-      "url": "https://espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50573181/nfl-fantasy-football-rankings-2026-idp",
-      "title": "Fantasy football rankings for Week 12: IDP",
-      "summary": "Weekly fantasy football draft rankings for IDP leagues from Mike Clay, Tristan H. Cockcroft and Eric Moody.",
-      "publishedAt": "2026-11-29T13:30:05Z",
-      "teamIds": []
-    },
-    {
-      "id": "5015adf546f2074b",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50624170/sources-commanders-eye-week-14-brandon-aiyuk-debut",
-      "title": "Sources: Commanders eye Week 14 game vs. Texans for Brandon Aiyuk debut",
-      "summary": "The Commanders are targeting their Dec. 13 game against the Texans for Brandon Aiyuk's return, sources told ESPN.",
-      "publishedAt": "2026-11-29T13:13:10Z",
-      "teamIds": [
-        "28"
-      ]
-    },
-    {
-      "id": "a4c022e54c57acbc",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/aaron-rodgers-reportedly-threatened-to-expose-everything-before-being-benched",
-      "title": "Aaron Rodgers reportedly threatened to \"expose everything\" before being benched",
-      "summary": "Yes, there's a line between ultimatum and blackmail.",
-      "publishedAt": "2026-11-29T13:13:04Z",
-      "teamIds": []
-    },
-    {
-      "id": "104bda814bb2a61f",
-      "source": "cbs",
-      "url": "https://cbssports.com/betting/news/2026-week-12-nfl-player-props-picks-odds-best-bets-for-sunday-games-include-trevor-lawrence-derrick-henry",
-      "title": "2026 Week 12 NFL player props, picks, odds, best bets for Sunday games include Trevor Lawrence, Derrick Henry",
-      "summary": "Bet on Week 12 NFL player props at NFL sportsbooks like DraftKings, FanDuel and BetMGM",
-      "publishedAt": "2026-11-29T13:05:15Z",
-      "teamIds": []
-    },
-    {
-      "id": "1a830e3b3eb83863",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-clinch-first-back-to-back-winning-seasons-since-2005-06",
-      "title": "Bears clinch first back-to-back winning seasons since 2005-06",
-      "summary": "With six games remaining in his second season, Ben Johnson has already changed things in Chicago.",
-      "publishedAt": "2026-11-29T12:43:10Z",
-      "teamIds": [
-        "3"
-      ]
-    },
-    {
-      "id": "5923ba0389a2796b",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50624736/sources-aaron-rodgers-no-suitors-steelers-split",
-      "title": "Aaron Rodgers has no suitors; sources detail QB's messy split with Steelers",
-      "summary": "Aaron Rodgers has no clear and obvious landing spots with new teams, as sources break down the quarterback's messy split with the Steelers.",
-      "publishedAt": "2026-11-29T12:30:14Z",
-      "teamIds": [
-        "23"
-      ]
-    },
-    {
-      "id": "ca06d2cb7e42953e",
-      "source": "cbs",
-      "url": "https://cbssports.com/betting/news/nfl-picks-against-the-spread-week-12-2026-expert-ats-picks-best-bets-predictions-player-props-for-nov-29",
-      "title": "NFL picks against the spread, Week 12 2026: Expert ATS picks, best bets, predictions, player props for Nov. 29",
-      "summary": "The SportsLine experts have locked in their top Week 12 picks from this week's NFL schedule, see who they are backing and fading here",
-      "publishedAt": "2026-11-29T12:15:29Z",
       "teamIds": []
     }
   ]
