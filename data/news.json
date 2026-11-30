@@ -1,7 +1,41 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T11:47:29Z",
+  "updatedAt": "2026-11-30T12:47:24Z",
   "items": [
+    {
+      "id": "86f0ccfa5b67496e",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50644007/sources-walker-little-feared-season-ending-injury",
+      "title": "Sources: Jaguars fear starting LT Walker Little will miss rest of season",
+      "summary": "Jaguars left tackle Walker Little is feared to have suffered a season-ending knee injury, sources told NFL Network.",
+      "publishedAt": "2026-11-30T12:34:35Z",
+      "teamIds": [
+        "30"
+      ]
+    },
+    {
+      "id": "06a14646cd488866",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/c-j-stroud-on-playoff-push-weve-been-here-before-we-know-we-can-do-it",
+      "title": "C.J. Stroud on playoff push: We've been here before, we know we can do it",
+      "summary": "The Texans' playoff hopes looked like they might be on life support a couple of times during Sunday's game against the Ravens, but they were resuscitated by the time the final whistle blew in Houston.",
+      "publishedAt": "2026-11-30T12:03:20Z",
+      "teamIds": [
+        "33",
+        "34"
+      ]
+    },
+    {
+      "id": "5f2620c1b9d91991",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/anthony-richardson-i-didnt-surprise-myself-i-know-what-im-capable-of",
+      "title": "Anthony Richardson: I didn't surprise myself, I know what I'm capable of",
+      "summary": "Anthony Richardson's first start since the 2024 season ended with a loss, but nothing about his or the overall offensive performance suggested the Colts were wrong to elevate him to the No. 1 quarterback spot on their depth chart.",
+      "publishedAt": "2026-11-30T11:47:09Z",
+      "teamIds": [
+        "11"
+      ]
+    },
     {
       "id": "50329d073a21abe7",
       "source": "pft",
@@ -212,7 +246,7 @@
       "id": "3bdbac5be1ca5469",
       "source": "cbs",
       "url": "https://cbssports.com/nfl/news/deshaun-watson-injury-browns-quarterback-carted-off-leg-raiders",
-      "title": "Deshaun Watson injury: Browns quarterback carted off with apparent leg injury late in loss to Raiders",
+      "title": "Deshaun Watson injury: Browns quarterback suffered 'significant' knee injury",
       "summary": "A replay angle appears to show Deshaun Watson's left knee hyperextending before the Cleveland Browns quarterback was carted off during Sunday's loss to the Las Vegas Raiders",
       "publishedAt": "2026-11-30T04:41:30Z",
       "teamIds": [
@@ -1383,6 +1417,17 @@
       ]
     },
     {
+      "id": "8dbc1c8a74118dfc",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/bill-cowher-on-steelers-decision-move-on-aaron-rodgers-no-man-bigger-team",
+      "title": "Bill Cowher on Steelers' decision to move on from Aaron Rodgers: 'No man is bigger than the team'",
+      "summary": "Cowher praised Pittsburgh's leadership for their handling of what was a difficult situation",
+      "publishedAt": "2026-11-29T21:02:01Z",
+      "teamIds": [
+        "23"
+      ]
+    },
+    {
       "id": "643d78dafc5d2280",
       "source": "cbs",
       "url": "https://cbssports.com/betting/news/week-12-nfl-betting-promos-get-nearly-4000-in-bonuses-from-betting-apps-sportsbooks-for-todays-games",
@@ -1644,50 +1689,6 @@
       "teamIds": [
         "34"
       ]
-    },
-    {
-      "id": "ffdbd619cf6344a5",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/panthers-buccaneers-monday-night-game-isnt-sold-out",
-      "title": "Panthers-Buccaneers Monday night game isn't sold out",
-      "summary": "The NFL's Thanksgiving weekend concludes with the 5-5 Panthers visiting the 3-7 Buccaneers.",
-      "publishedAt": "2026-11-29T18:33:44Z",
-      "teamIds": [
-        "29",
-        "27"
-      ]
-    },
-    {
-      "id": "2565aba4be853c90",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50634772/chiefs-benching-struggling-kicker-butker-favor-tucker",
-      "title": "Andy Reid: Chiefs benching struggling Harrison Butker in favor of Justin Tucker",
-      "summary": "Chiefs coach Andy Reid told reporters that the team is changing kickers: Justin Tucker will kick Thursday night against the Rams instead of Harrison Butker.",
-      "publishedAt": "2026-11-29T18:33:37Z",
-      "teamIds": [
-        "12"
-      ]
-    },
-    {
-      "id": "72843516139864c5",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/ravens-take-7-3-lead-over-texans-on-justice-hill-td",
-      "title": "Ravens take 7-3 lead over Texans on Justice Hill TD",
-      "summary": "Ravens quarterback Jacoby Brissett did not complete any of his first four pass attempts, but the fifth one proved to be a charm.",
-      "publishedAt": "2026-11-29T18:30:00Z",
-      "teamIds": [
-        "33",
-        "34"
-      ]
-    },
-    {
-      "id": "b942a95da1cf3ff2",
-      "source": "espn",
-      "url": "https://espn.com/nfl/draft2027/story/_/id/49881131/2027-nfl-draft-risers-questions-college-football-prospects",
-      "title": "2027 NFL draft questions, latest intel, risers, CFB standouts",
-      "summary": "Mel Kiper Jr. and Jordan Reid give draft spin off CFB Week 13, including which prospects moved up the board this season -- and which ones have lingering questions.",
-      "publishedAt": "2026-11-29T18:29:35Z",
-      "teamIds": []
     }
   ]
 }
