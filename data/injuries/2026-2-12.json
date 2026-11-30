@@ -1174,7 +1174,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-11-30T00:01:11Z",
+    "takenAt": "2026-11-30T01:30:53Z",
     "games": [
       {
         "gameId": "401873079",
@@ -2290,18 +2290,6 @@
         "kickoffUtc": "2026-11-30T01:20:00Z",
         "players": [
           {
-            "athleteId": "3122840",
-            "name": "Deshaun Watson",
-            "pos": "QB",
-            "teamId": "5",
-            "teamAbbr": "CLE",
-            "roles": [
-              "qb",
-              "passing"
-            ],
-            "status": null
-          },
-          {
             "athleteId": "4427238",
             "name": "Dillon Gabriel",
             "pos": "QB",
@@ -2324,31 +2312,9 @@
             "status": "Out"
           },
           {
-            "athleteId": "4685702",
-            "name": "Quinshon Judkins",
-            "pos": "RB",
-            "teamId": "5",
-            "teamAbbr": "CLE",
-            "roles": [
-              "rushing"
-            ],
-            "status": null
-          },
-          {
-            "athleteId": "5083076",
-            "name": "Harold Fannin Jr.",
-            "pos": "TE",
-            "teamId": "5",
-            "teamAbbr": "CLE",
-            "roles": [
-              "receiving"
-            ],
-            "status": null
-          },
-          {
-            "athleteId": "4432665",
-            "name": "Brock Bowers",
-            "pos": "TE",
+            "athleteId": "4241961",
+            "name": "Connor Heyward",
+            "pos": "FB",
             "teamId": "13",
             "teamAbbr": "LV",
             "roles": [
