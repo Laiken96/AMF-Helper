@@ -1,7 +1,96 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T16:47:37Z",
+  "updatedAt": "2026-11-30T17:47:38Z",
   "items": [
+    {
+      "id": "83700af58e8b3bc3",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/texans-will-anderson-jr-ruled-out-eye-vs-ravens",
+      "title": "Texans announce Will Anderson Jr.'s Week 13 outlook after eye injury against Ravens",
+      "summary": "Anderson is among the Defensive Player of the Year favorites",
+      "publishedAt": "2026-11-30T17:44:16Z",
+      "teamIds": [
+        "33",
+        "34"
+      ]
+    },
+    {
+      "id": "8aa8863efe01b0ed",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50645695/dolphins-third-year-wr-malik-washington-suffered-torn-acl",
+      "title": "Dolphins 3rd-year WR Malik Washington suffered torn ACL in loss to Jets",
+      "summary": "Dolphins wide receiver Malik Washington tore an ACL in Sunday's 23-12 loss to the Jets, coach Jeff Hafley announced Monday.",
+      "publishedAt": "2026-11-30T17:34:13Z",
+      "teamIds": [
+        "15"
+      ]
+    },
+    {
+      "id": "0621a017c66e3b74",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50645457/why-field-yates-thinks-rhamondre-stevenson-just-does-well-fantasy",
+      "title": "Why Field Yates thinks Rhamondre Stevenson just does 'well' for fantasy",
+      "summary": null,
+      "publishedAt": "2026-11-30T17:19:37Z",
+      "teamIds": []
+    },
+    {
+      "id": "607614d701169fc3",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-dolphins-wr-malik-washington-tore-his-acl-on-sunday",
+      "title": "Report: Dolphins WR Malik Washington tore his ACL on Sunday",
+      "summary": "Dolphins wide receiver Malik Washington was carted off after injuring his knee in Sunday's 23-12 loss to the Jets and Monday brought a report that he will not return to action this season.",
+      "publishedAt": "2026-11-30T17:15:07Z",
+      "teamIds": [
+        "15",
+        "20"
+      ]
+    },
+    {
+      "id": "716983d10ef530d0",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50645395/season-too-rollercoastery-jamarr-chase",
+      "title": "Field Yates: This season has been too rollercoastery for Ja'Marr Chase",
+      "summary": null,
+      "publishedAt": "2026-11-30T17:05:08Z",
+      "teamIds": []
+    },
+    {
+      "id": "7e6759b2b247fe61",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50645373/has-josh-allen-worth-high-fantasy-draft-pick-season",
+      "title": "Has Josh Allen been worth a high fantasy draft pick this season?",
+      "summary": null,
+      "publishedAt": "2026-11-30T17:00:00Z",
+      "teamIds": []
+    },
+    {
+      "id": "138cdb1b65bedfbf",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50645311/why-jahmyr-gibbs-best-player-fantasy-season",
+      "title": "Why Jahmyr Gibbs has been the best player in fantasy this season",
+      "summary": null,
+      "publishedAt": "2026-11-30T16:52:25Z",
+      "teamIds": []
+    },
+    {
+      "id": "7e4512e4590963f6",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/49545945/all-sack-list-tracker-myles-garrett-von-miller-aaron-donald",
+      "title": "How active NFL players continue to redefine all-time sack list",
+      "summary": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
+      "publishedAt": "2026-11-30T16:49:34Z",
+      "teamIds": []
+    },
+    {
+      "id": "ae2236c4c8cdfbc7",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/colorado-announces-deion-sanders-will-return-for-2027",
+      "title": "Colorado announces Deion Sanders will return for 2027",
+      "summary": "The fourth season of Deion Sanders in Colorado won't be the last one.",
+      "publishedAt": "2026-11-30T16:44:56Z",
+      "teamIds": []
+    },
     {
       "id": "f147d85b42c76a17",
       "source": "espn",
@@ -872,7 +961,7 @@
       "source": "cbs",
       "url": "https://cbssports.com/nfl/news/2027-nfl-draft-order-full-list-of-first-round-picks-team-needs-after-week-12",
       "title": "2027 NFL Draft order: Full list of first-round picks, team needs after Week 12",
-      "summary": "Tennessee leads a three-way race with the Chargers and Dolphins for the No. 1 overall pick, while the Jets control three selections in the top 13",
+      "summary": "Tennessee leads a three-way race with the Chargers and Dolphins for the No. 1 overall pick, while the Jets control three selections in the top 12",
       "publishedAt": "2026-11-30T01:54:27Z",
       "teamIds": [
         "24",
@@ -1569,109 +1658,6 @@
       "summary": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each Sunday game. Here's what we learned from Week 12.",
       "publishedAt": "2026-11-29T21:46:04Z",
       "teamIds": []
-    },
-    {
-      "id": "39cd683ba126f3c8",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/david-bailey-to-get-mri-on-knee",
-      "title": "David Bailey to get MRI on knee",
-      "summary": "The Jets rookie is tied for the league lead in sacks.",
-      "publishedAt": "2026-11-29T21:44:35Z",
-      "teamIds": [
-        "20"
-      ]
-    },
-    {
-      "id": "b242803c0c4ab63a",
-      "source": "espn",
-      "url": "https://espn.com/nfl/recap?gameId=401873085",
-      "title": "Ka'imi Fairbairn drills 57-yard OT winner as the Texans rally from 10 down to beat the Ravens 26-23",
-      "summary": "It looked like the Houston Texans were headed for yet another heartbreaking loss on Sunday when Baltimore's Riley Patterson lined up for a 41-yard field goal with the game tied in the final seconds of regulation.",
-      "publishedAt": "2026-11-29T21:43:33Z",
-      "teamIds": [
-        "33",
-        "34"
-      ]
-    },
-    {
-      "id": "21d8db7c24a1dc97",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50637586/game-highlights",
-      "title": "New York Jets vs. Miami Dolphins: Game Highlights",
-      "summary": null,
-      "publishedAt": "2026-11-29T21:43:24Z",
-      "teamIds": [
-        "15",
-        "20"
-      ]
-    },
-    {
-      "id": "cc0003b3c4e2ee81",
-      "source": "espn",
-      "url": "https://espn.com/nfl/recap?gameId=401873089",
-      "title": "Jets get first win at Miami since 2014, top reeling Dolphins 23-12",
-      "summary": "For the first time as coach of the New York Jets, Aaron Glenn walked off the field a winner against an AFC East opponent.",
-      "publishedAt": "2026-11-29T21:34:33Z",
-      "teamIds": [
-        "15",
-        "20"
-      ]
-    },
-    {
-      "id": "a60563de05fb1503",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50637468/game-highlights",
-      "title": "New York Giants vs. Indianapolis Colts: Game Highlights",
-      "summary": null,
-      "publishedAt": "2026-11-29T21:33:52Z",
-      "teamIds": [
-        "11",
-        "19"
-      ]
-    },
-    {
-      "id": "dd9c3f50294bd86a",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50637430/game-highlights",
-      "title": "Baltimore Ravens vs. Houston Texans: Game Highlights",
-      "summary": null,
-      "publishedAt": "2026-11-29T21:32:01Z",
-      "teamIds": [
-        "33",
-        "34"
-      ]
-    },
-    {
-      "id": "5a1981cc8c6773a4",
-      "source": "espn",
-      "url": "https://espn.com/fantasy/football/story/_/page/FFSundayInactives-50595780/fantasy-football-injuries-nfl-week-12-inactive-active",
-      "title": "Fantasy football Week 12 inactives: Who's in and who's out?",
-      "summary": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
-      "publishedAt": "2026-11-29T21:31:13Z",
-      "teamIds": []
-    },
-    {
-      "id": "9621dc74d6d961b1",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-win-on-57-yard-fg-in-overtime",
-      "title": "Texans win on 57-yard FG in overtime",
-      "summary": "The Texans came back from 14 down to win for the fifth time in seven games.",
-      "publishedAt": "2026-11-29T21:30:04Z",
-      "teamIds": [
-        "34"
-      ]
-    },
-    {
-      "id": "5b3e5e77763114d0",
-      "source": "espn",
-      "url": "https://espn.com/nfl/recap?gameId=401873084",
-      "title": "Vikings rattle Penix with 3 late turnovers in 28-14 victory vs. Falcons as Cousins beats former team",
-      "summary": "Kirk Cousins had another bundle of emotions to process in his first home game with the Minnesota Vikings since",
-      "publishedAt": "2026-11-29T21:27:39Z",
-      "teamIds": [
-        "1",
-        "16"
-      ]
     }
   ]
 }
