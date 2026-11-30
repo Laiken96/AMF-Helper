@@ -1,7 +1,64 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T13:47:27Z",
+  "updatedAt": "2026-11-30T14:47:26Z",
   "items": [
+    {
+      "id": "b12f49600cc4eea8",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/falcons-have-given-no-thought-to-a-quarterback-change",
+      "title": "Falcons have given no thought to a quarterback change",
+      "summary": "The Falcons were tied with the Vikings at the start of the fourth quarter on Sunday, but the final 15 minutes were not their finest hour.",
+      "publishedAt": "2026-11-30T14:04:14Z",
+      "teamIds": [
+        "1",
+        "16"
+      ]
+    },
+    {
+      "id": "e77b51c552e37f74",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/demeco-ryans-blake-fisher-put-himself-in-a-bad-position-shouldnt-do-what-he-was-doing",
+      "title": "DeMeco Ryans: Blake Fisher put himself in a bad position, shouldn't do what he was doing",
+      "summary": "Texans head coach DeMeco Ryans addressed a video posted to social media last week that showed offensive tackle Blake Fisher involved in a physical altercation with a woman during his postgame press conference on Sunday.",
+      "publishedAt": "2026-11-30T13:55:23Z",
+      "teamIds": [
+        "34"
+      ]
+    },
+    {
+      "id": "ff01c5ff3e731f48",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/after-loss-to-49ers-seahawks-might-have-a-sam-darnold-problem-upsets-alter-cfp-picture",
+      "title": "After loss to 49ers, Seahawks might have a Sam Darnold problem; upsets alter CFP picture",
+      "summary": "Plus, the MLB hot stove is scorching for Yankees and Padres",
+      "publishedAt": "2026-11-30T13:54:21Z",
+      "teamIds": [
+        "26",
+        "25"
+      ]
+    },
+    {
+      "id": "f98b97f51967a4d4",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50644465/why-rex-ryan-ruling-browns-deshaun-watson-injury",
+      "title": "Why Rex Ryan isn't ruling out the Browns after Deshaun Watson's injury",
+      "summary": null,
+      "publishedAt": "2026-11-30T13:54:13Z",
+      "teamIds": [
+        "5"
+      ]
+    },
+    {
+      "id": "9866f9e965bec8d8",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/deshaun-watson-injury-browns-quarterback-options-aaron-rodgers",
+      "title": "Browns' QB options after Deshaun Watson injury: Aaron Rodgers headlines list of available candidates",
+      "summary": "Cleveland may be in the market for a QB if Shadeur Sanders seems in over his head",
+      "publishedAt": "2026-11-30T13:43:05Z",
+      "teamIds": [
+        "5"
+      ]
+    },
     {
       "id": "a22bc72b7fe96496",
       "source": "espn",
@@ -18,6 +75,17 @@
       ]
     },
     {
+      "id": "88b18f041db3848d",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/nfl-cover-32-falcons-michael-penix-plus-game-balls-biggest-gaffes-week-12",
+      "title": "Cover 32: Add Falcons to 7 teams in QB market, plus game balls, biggest gaffes from Week 12",
+      "summary": "Tyler Sullivan dives into all of the biggest items from Week 12 in the NFL, including Rhamondre Stevenson's four-touchdown explosion and David Bailey's DROY pursuit",
+      "publishedAt": "2026-11-30T13:37:35Z",
+      "teamIds": [
+        "1"
+      ]
+    },
+    {
       "id": "df386d70e8dbdea9",
       "source": "espn",
       "url": "https://espn.com/video/clip/_/id/50644391/could-seahawks-really-bench-sam-darnold",
@@ -26,6 +94,18 @@
       "publishedAt": "2026-11-30T13:32:19Z",
       "teamIds": [
         "26"
+      ]
+    },
+    {
+      "id": "3fbfe68e4369fa49",
+      "source": "cbs",
+      "url": "https://cbssports.com/prediction/news/panthers-vs-buccaneers-odds-first-touchdown-scorer-picks-nfl-week-12-predictions-for-monday-night-football",
+      "title": "Panthers vs. Buccaneers odds: First touchdown scorer picks, NFL Week 12 predictions for Monday Night Football",
+      "summary": "Here are our top picks for first touchdown prediction markets on Panthers vs. Buccaneers in NFL Week 11 on Monday Night Football",
+      "publishedAt": "2026-11-30T13:30:30Z",
+      "teamIds": [
+        "29",
+        "27"
       ]
     },
     {
@@ -228,7 +308,7 @@
       "id": "e0fa7b6c6ab9ea44",
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50641755/browns-qb-deshaun-watson-suffers-significant-leg-injury",
-      "title": "Deshaun Watson suffers 'significant' knee injury in closing minutes of Browns' loss",
+      "title": "Sources: Deshaun Watson expected to miss rest of season, faces 'long road' back",
       "summary": "Browns quarterback Deshaun Watson suffered a left knee injury that is expected to end his season, sources told NFL Network and ESPN.",
       "publishedAt": "2026-11-30T05:46:37Z",
       "teamIds": [
@@ -815,7 +895,7 @@
       "summary": "Cousins' reunion with his former team came with a sweet surprise from the Falcons' equipment staff.",
       "publishedAt": "2026-11-30T00:11:35Z",
       "teamIds": [
-        "8"
+        "1"
       ]
     },
     {
@@ -1609,87 +1689,6 @@
       "teamIds": [
         "33",
         "34"
-      ]
-    },
-    {
-      "id": "7e6d11a1f62222ed",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/after-hot-start-vikings-lead-falcons-14-7-at-halftime",
-      "title": "After hot start, Vikings lead Falcons 14-7 at halftime",
-      "summary": "The Vikings got off to a hot start in Sunday’s matchup with the Falcons, scoring a touchdown on the opening kickoff and another on their first full offensive possession.",
-      "publishedAt": "2026-11-29T19:31:28Z",
-      "teamIds": [
-        "1",
-        "16"
-      ]
-    },
-    {
-      "id": "3e2382c73c28dfac",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/cardinals-are-three-games-away-from-tying-longest-home-losing-streak-in-nfl-history",
-      "title": "Cardinals are three games away from tying longest home losing streak in NFL history",
-      "summary": "The Cardinals last won a home game on September 14, 2025.",
-      "publishedAt": "2026-11-29T19:29:24Z",
-      "teamIds": [
-        "22"
-      ]
-    },
-    {
-      "id": "bba6e1deca58379e",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jonathan-taylor-has-his-first-100-yard-game-of-the-season-and-its-still-the-first-half",
-      "title": "Jonathan Taylor has his first 100-yard game of the season, and it's still the first half",
-      "summary": "For the first time in more than a year, Colts running back Jonathan Taylor has 100 rushing yards.",
-      "publishedAt": "2026-11-29T19:21:54Z",
-      "teamIds": [
-        "11"
-      ]
-    },
-    {
-      "id": "f31b529799786fd8",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/bengals-lead-saints-9-0-at-halftime",
-      "title": "Bengals lead Saints 9-0 at halftime",
-      "summary": "Both the Bengals and the Saints have had more opportunities to score, but Cincinnati is ahead just 9-0 at halftime.",
-      "publishedAt": "2026-11-29T19:21:52Z",
-      "teamIds": [
-        "4",
-        "18"
-      ]
-    },
-    {
-      "id": "9c78a5e51a352c41",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/david-bailey-sets-jets-rookie-sack-record",
-      "title": "David Bailey sets Jets rookie sack record",
-      "summary": "Jets rookie David Bailey continues to rack up sacks.",
-      "publishedAt": "2026-11-29T19:18:20Z",
-      "teamIds": [
-        "20"
-      ]
-    },
-    {
-      "id": "1fedec3dbd3a9a2e",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaguars-chris-rodriguez-scores-three-first-half-touchdowns-vs-titans",
-      "title": "Jaguars' Chris Rodriguez scores three first-half touchdowns vs. Titans",
-      "summary": "Jaguars running back Chris Rodriguez is having quite a day against the Titans.",
-      "publishedAt": "2026-11-29T19:05:07Z",
-      "teamIds": [
-        "30",
-        "10"
-      ]
-    },
-    {
-      "id": "a0135ca4b4a4672e",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/j-j-mccarthy-fourth-down-touchdown-pass-to-malachi-fields-gives-giants-lead-over-colts",
-      "title": "J.J. McCarthy fourth-down touchdown pass to Malachi Fields gives Giants lead over Colts",
-      "summary": "Giants coach John Harbaugh went for it on fourth-and-2 at the Colts' 25-yard line in the second quarter today, and it paid off.",
-      "publishedAt": "2026-11-29T18:49:27Z",
-      "teamIds": [
-        "11",
-        "19"
       ]
     }
   ]
