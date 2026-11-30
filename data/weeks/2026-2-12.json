@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 12,
-  "fetchedAt": "2026-11-30T02:47:22Z",
+  "fetchedAt": "2026-11-30T03:31:31Z",
   "source": "espn",
   "games": [
     {
@@ -323,9 +323,9 @@
       "homeId": "5",
       "awayId": "13",
       "status": "in_progress",
-      "statusDetail": "0:09 - 2nd",
-      "homeScore": 3,
-      "awayScore": 3,
+      "statusDetail": "3:10 - 3rd",
+      "homeScore": 13,
+      "awayScore": 10,
       "venue": "Huntington Bank Field",
       "neutralSite": false,
       "venueInfo": {
