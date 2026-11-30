@@ -1,7 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T07:47:21Z",
+  "updatedAt": "2026-11-30T09:47:22Z",
   "items": [
+    {
+      "id": "b78ccfa0479cc628",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-deshaun-watson-hospitalized-browns-fear-torn-acl-and-more-damage-in-his-knee",
+      "title": "Report: Deshaun Watson hospitalized, Browns fear torn ACL and more damage in his knee",
+      "summary": "Watson is expected to miss the rest of the season after injuring his knee in Sunday night's loss to the Raiders.",
+      "publishedAt": "2026-11-30T09:34:07Z",
+      "teamIds": [
+        "5",
+        "13"
+      ]
+    },
     {
       "id": "62770d7ecd30e723",
       "source": "espn",
@@ -450,13 +462,10 @@
       "source": "pft",
       "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-12",
       "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 12",
-      "summary": "The division-leading 49ers, Jaguars, Bengals and Giants all won on Sunday, strengthening their holds on their playoff positions.",
+      "summary": "The Browns looked poised to make the playoffs — until Sunday night, when they lost a game, and lost Deshaun Watson.",
       "publishedAt": "2026-11-30T00:45:00Z",
       "teamIds": [
-        "4",
-        "30",
-        "19",
-        "25"
+        "5"
       ]
     },
     {
@@ -1683,15 +1692,6 @@
       "title": "2026 Week 12 NFL player props, picks, odds, best bets for Sunday games include Derrick Henry, Trevor Lawrence",
       "summary": "Bet on Week 12 NFL player props at NFL sportsbooks like DraftKings, FanDuel and BetMGM",
       "publishedAt": "2026-11-29T17:43:43Z",
-      "teamIds": []
-    },
-    {
-      "id": "b11ec49f260eda2b",
-      "source": "cbs",
-      "url": "https://cbssports.com/betting/news/nfl-odds-picks-brinsons-best-bets-player-props-anytime-td-scorers-for-sunday-nfl-week-12-matchups",
-      "title": "NFL odds, picks: Brinson's best bets, player props, anytime TD scorers for Sunday NFL Week 12 matchups",
-      "summary": "Target a Kirk Cousins revenge spot against Atlanta, catch points with Indianapolis and Miami, and bet on a Quinshon Judkins breakout",
-      "publishedAt": "2026-11-29T17:37:30Z",
       "teamIds": []
     }
   ]
