@@ -1,7 +1,62 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T04:47:26Z",
+  "updatedAt": "2026-11-30T05:47:36Z",
   "items": [
+    {
+      "id": "e0fa7b6c6ab9ea44",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50641755/browns-qb-deshaun-watson-suffers-significant-leg-injury",
+      "title": "Deshaun Watson suffers 'significant' leg injury in closing minutes of Browns' loss",
+      "summary": "Coach Todd Monken said quarterback Deshaun Watson will undergo testing but said the team believes the injury is \"significant.\"",
+      "publishedAt": "2026-11-30T05:46:37Z",
+      "teamIds": [
+        "5"
+      ]
+    },
+    {
+      "id": "5a491056efbc93a9",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/christian-mccaffrey-on-seattle-insults-thats-every-week-for-me",
+      "title": "Christian McCaffrey on Seattle insults: \"That's every week for me\"",
+      "summary": "After Sunday's game against the Seahawks, 49ers fullback Kyle Juszczyk explained that Seattle safety Nick Emmanwori hurled some insults regarding Juszczyk's wife.",
+      "publishedAt": "2026-11-30T05:25:58Z",
+      "teamIds": [
+        "26",
+        "25"
+      ]
+    },
+    {
+      "id": "9ce78d4390c9950c",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/todd-monken-on-deshaun-watson-injury-it-does-not-look-good",
+      "title": "Todd Monken on Deshaun Watson injury: It does not look good",
+      "summary": "Monken told reporters postgame that Watson suffered a \"significant\" injury.",
+      "publishedAt": "2026-11-30T04:57:21Z",
+      "teamIds": []
+    },
+    {
+      "id": "39f1594a1a8636cc",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50641740/game-highlights",
+      "title": "New York Jets vs. Miami Dolphins: Game Highlights",
+      "summary": null,
+      "publishedAt": "2026-11-30T04:54:50Z",
+      "teamIds": [
+        "15",
+        "20"
+      ]
+    },
+    {
+      "id": "bded733b408ad415",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/at-4-24-cam-ward-has-most-qb-losses-in-first-two-seasons-since-1950",
+      "title": "At 4-24, Cam Ward has most QB losses in first two seasons since 1950",
+      "summary": "The Titans lost again on Sunday, falling to 1-10 for the second straight season.",
+      "publishedAt": "2026-11-30T04:45:06Z",
+      "teamIds": [
+        "10"
+      ]
+    },
     {
       "id": "3bdbac5be1ca5469",
       "source": "cbs",
@@ -42,8 +97,8 @@
       "id": "30e03992e63721c1",
       "source": "espn",
       "url": "https://espn.com/nfl/recap?gameId=401873086",
-      "title": "Mendoza gets 1st win as NFL quarterback as Raiders edge Browns 16-3, Watson injured late",
-      "summary": "Fernando Mendoza passed for 174 yards in his first win as an NFL starting quarterback, Matt Gay kicked three field goals and the Las Vegas Raiders held off the Cleveland Browns 16-13 on Sunday night.",
+      "title": "Mendoza gets 1st win as NFL quarterback as Raiders edge Browns 16-13, Watson injured late",
+      "summary": "Fernando Mendoza passed for 174 yards and a touchdown in his first win as an NFL starting quarterback, Matt Gay kicked three field goals and the Las Vegas Raiders held off the Cleveland Browns 16-13 on Sunday night.",
       "publishedAt": "2026-11-30T04:35:33Z",
       "teamIds": [
         "5",
@@ -60,6 +115,15 @@
       "teamIds": [
         "17"
       ]
+    },
+    {
+      "id": "8a0b82f6078ea66c",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50633042/week-12-highlights-sunday-best-plays-touchdowns-2026",
+      "title": "Week 12 NFL highlights: Best plays, moments, touchdowns, more",
+      "summary": "Check here for all of the top moments, TDs and analysis from Sunday's games.",
+      "publishedAt": "2026-11-30T04:24:46Z",
+      "teamIds": []
     },
     {
       "id": "9641f17518765054",
@@ -293,6 +357,20 @@
       "summary": "49ers wide receiver Deebo Samuel had a big hand in the team's comeback win over the Seahawks on Sunday, but he wasn't on the field for the team's final offensive drive.",
       "publishedAt": "2026-11-30T01:25:46Z",
       "teamIds": [
+        "26",
+        "25"
+      ]
+    },
+    {
+      "id": "8d9ec52f5648fc2e",
+      "source": "cbs",
+      "url": "https://cbssports.com/betting/news/week-12-nfl-betting-odds-totals-spreads-lines",
+      "title": "Week 12 NFL odds, lines, totals, spreads for every game, including Raiders vs. Browns on Sunday Night Football",
+      "summary": "A look at the latest Week 12 NFL odds, spreads, and totals for all 16 games, including Seahawks-49ers and Browns-Raiders on Sunday",
+      "publishedAt": "2026-11-30T01:02:38Z",
+      "teamIds": [
+        "5",
+        "13",
         "26",
         "25"
       ]
@@ -898,7 +976,7 @@
       "id": "9e9084f78093f22e",
       "source": "espn",
       "url": "https://espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
-      "title": "Fantasy buzz: Leading scorers for Week 12 through Sunday's 4 p.m. ET games",
+      "title": "Fantasy buzz: Leading scorers for Week 12 through \"Sunday Night Football\"",
       "summary": "Here's a look at the top 10 fantasy scorers from Week 12, with Rhamondre Stevenson one of three to reach 40 points.",
       "publishedAt": "2026-11-29T21:47:11Z",
       "teamIds": []
@@ -1558,6 +1636,24 @@
       ]
     },
     {
+      "id": "0b64b4755a35692d",
+      "source": "cbs",
+      "url": "https://cbssports.com/betting/news/nfl-picks-against-the-spread-week-12-2026-expert-ats-picks-predictions-best-bets-player-props-for-nov-29",
+      "title": "NFL picks against the spread, Week 12 2026: Expert ATS picks, predictions, best bets, player props for Nov. 29",
+      "summary": "The SportsLine experts have locked in their top Week 12 picks from this week's NFL schedule, see who they are backing and fading here",
+      "publishedAt": "2026-11-29T17:44:33Z",
+      "teamIds": []
+    },
+    {
+      "id": "4bb9ab07ce59b991",
+      "source": "cbs",
+      "url": "https://cbssports.com/betting/news/2026-week-12-nfl-player-props-picks-odds-best-bets-for-sunday-games-include-derrick-henry-trevor-lawrence",
+      "title": "2026 Week 12 NFL player props, picks, odds, best bets for Sunday games include Derrick Henry, Trevor Lawrence",
+      "summary": "Bet on Week 12 NFL player props at NFL sportsbooks like DraftKings, FanDuel and BetMGM",
+      "publishedAt": "2026-11-29T17:43:43Z",
+      "teamIds": []
+    },
+    {
       "id": "ceca71115f0eb865",
       "source": "pft",
       "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/falcons-kirk-cousins-reunite-in-minnesota",
@@ -1597,104 +1693,6 @@
       "summary": "Trying to decide between a couple of closely ranked players this week? Eric Karabell's ranks are here to help.",
       "publishedAt": "2026-11-29T17:21:06Z",
       "teamIds": []
-    },
-    {
-      "id": "cdba2ee0981b45bc",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-seahawks-have-no-intention-to-bench-sam-darnold-for-drew-lock",
-      "title": "Report: Seahawks have \"no intention\" to bench Sam Darnold for Drew Lock",
-      "summary": "Seahawks quarterback Sam Darnold returns to the starting lineup today in San Francisco, after missing two games due to quad and rib injuries.",
-      "publishedAt": "2026-11-29T17:17:29Z",
-      "teamIds": [
-        "26"
-      ]
-    },
-    {
-      "id": "9854015620b6035e",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/commanders-announce-c-lucas-patrick-is-questionable-to-play-in-arizona",
-      "title": "Commanders announce C Lucas Patrick is questionable to play in Arizona",
-      "summary": "Center Lucas Patrick may not be in the Commanders lineup against the Cardinals on Sunday afternoon.",
-      "publishedAt": "2026-11-29T17:15:09Z",
-      "teamIds": [
-        "22",
-        "28"
-      ]
-    },
-    {
-      "id": "83de013cd7a99d57",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50629839/how-joe-burrow-mechanics-evolved",
-      "title": "How Joe Burrow's mechanics have evolved",
-      "summary": null,
-      "publishedAt": "2026-11-29T17:14:49Z",
-      "teamIds": [
-        "4"
-      ]
-    },
-    {
-      "id": "52debff295d1780f",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/texans-blake-fisher-accused-of-assaulting-a-woman-in-viral-video",
-      "title": "Texans' Blake Fisher accused of assaulting a woman in viral video, inactive for Week 12 game",
-      "summary": "The team says it is gathering more information on the situation",
-      "publishedAt": "2026-11-29T16:49:07Z",
-      "teamIds": [
-        "34"
-      ]
-    },
-    {
-      "id": "61f279c630e1559c",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50633582/bengals-wr-tee-higgins-inactive-due-hamstring-injury",
-      "title": "Bengals WR Tee Higgins inactive against Saints due to hamstring injury",
-      "summary": "Bengals wide receiver Tee Higgins is inactive for Sunday's game against the Saints because of a hamstring injury.",
-      "publishedAt": "2026-11-29T16:43:36Z",
-      "teamIds": [
-        "4"
-      ]
-    },
-    {
-      "id": "86e0abd5770316bf",
-      "source": "cbs",
-      "url": "https://cbssports.com/betting/news/bengals-vs-saints-odds-picks-prediction-spread-betting-preview-best-bets-nfl-week-12-sunday",
-      "title": "Bengals vs. Saints odds, picks, prediction, spread: Betting preview, best bets for NFL Week 12 on Sunday",
-      "summary": "Here's everything bettors need to know for Bengals vs. Saints in NFL Week 12",
-      "publishedAt": "2026-11-29T16:42:50Z",
-      "teamIds": [
-        "4",
-        "18"
-      ]
-    },
-    {
-      "id": "b11ec49f260eda2b",
-      "source": "cbs",
-      "url": "https://cbssports.com/betting/news/nfl-odds-picks-brinsons-best-bets-player-props-anytime-td-scorers-for-sunday-nfl-week-12-matchups",
-      "title": "NFL odds, picks: Brinson's best bets, player props, anytime TD scorers for Sunday NFL Week 12 matchups",
-      "summary": "Target a Kirk Cousins revenge spot against Atlanta, catch points with Indianapolis and Miami, and bet on a Quinshon Judkins breakout",
-      "publishedAt": "2026-11-29T16:40:33Z",
-      "teamIds": []
-    },
-    {
-      "id": "e3903d01e80842ed",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50588078/nfl-week-12-fashionable-arrivals",
-      "title": "NFL Week 12 arrivals: Fernando Mendoza leads arrivals on his primetime debut",
-      "summary": "NFL stars continue to turn game-day arrivals into their own weekly fashion showcase.",
-      "publishedAt": "2026-11-29T16:38:00Z",
-      "teamIds": []
-    },
-    {
-      "id": "f0347632e814043d",
-      "source": "cbs",
-      "url": "https://cbssports.com/betting/news/nfl-odds-lines-spreads-game-picks-predictions-bets-today-for-week-12-2026",
-      "title": "Week 12 NFL odds, picks, predictions: Computer model backs Vikings and Dolphins",
-      "summary": "SportsLine's advanced model has simulated every game on the Week 12 NFL schedule 10,000 times and locked in its NFL best bets today",
-      "publishedAt": "2026-11-29T16:36:17Z",
-      "teamIds": [
-        "15",
-        "16"
-      ]
     }
   ]
 }
