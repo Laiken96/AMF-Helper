@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T03:31:35Z",
+  "updatedAt": "2026-11-30T03:47:34Z",
   "items": [
     {
       "id": "3dd32c821d7d600b",
@@ -66,6 +66,17 @@
       "publishedAt": "2026-11-30T02:56:07Z",
       "teamIds": [
         "5"
+      ]
+    },
+    {
+      "id": "2b5b079a1f9d5381",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/49ers-seahawks-kyle-juszczyk-nick-emmanwori-comments-wife",
+      "title": "49ers' Kyle Juszczyk says Nick Emmanwori 'crossed the line' with comments about his wife",
+      "summary": "Juszczyk alleged that Emmanwori made vulgar remarks about his wife during a postgame confrontation",
+      "publishedAt": "2026-11-30T02:43:25Z",
+      "teamIds": [
+        "25"
       ]
     },
     {
@@ -1572,6 +1583,18 @@
       "teamIds": []
     },
     {
+      "id": "f0347632e814043d",
+      "source": "cbs",
+      "url": "https://cbssports.com/betting/news/nfl-odds-lines-spreads-game-picks-predictions-bets-today-for-week-12-2026",
+      "title": "Week 12 NFL odds, picks, predictions: Computer model backs Vikings and Dolphins",
+      "summary": "SportsLine's advanced model has simulated every game on the Week 12 NFL schedule 10,000 times and locked in its NFL best bets today",
+      "publishedAt": "2026-11-29T16:36:17Z",
+      "teamIds": [
+        "15",
+        "16"
+      ]
+    },
+    {
       "id": "ac2ecc11c23a4ea8",
       "source": "cbs",
       "url": "https://cbssports.com/betting/news/week-12-nfl-betting-promos-get-nearly-4000-in-bonuses-from-betting-apps-sportsbooks-todays-games",
@@ -1667,26 +1690,6 @@
         "6",
         "21"
       ]
-    },
-    {
-      "id": "941e7c9b0e4a2392",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50618726/sb-xli",
-      "title": "Reggie Wayne's 'I scored a touchdown' story: SB XLI",
-      "summary": null,
-      "publishedAt": "2026-11-29T15:08:50Z",
-      "teamIds": [
-        "11"
-      ]
-    },
-    {
-      "id": "a8b295fb26dc932c",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/the-best-way-to-revise-the-catch-rule-would-be-to-revisit-what-it-means-to-catch-the-ball",
-      "title": "The best way to revise the catch rule would be to revisit what it means to catch the ball",
-      "summary": "Every time the football-following world collectively concludes that it understands what a catch is, something happens to shake the faith in both the language of the rule and its application.",
-      "publishedAt": "2026-11-29T14:35:48Z",
-      "teamIds": []
     }
   ]
 }
