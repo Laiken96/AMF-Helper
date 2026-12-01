@@ -1174,7 +1174,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-11-30T01:40:33Z",
+    "takenAt": "2026-12-01T00:01:13Z",
     "games": [
       {
         "gameId": "401873079",
@@ -2397,6 +2397,17 @@
             "status": null
           },
           {
+            "athleteId": "4428993",
+            "name": "Haynes King",
+            "pos": "QB",
+            "teamId": "29",
+            "teamAbbr": "CAR",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
+          },
+          {
             "athleteId": "4685472",
             "name": "Tetairoa McMillan",
             "pos": "WR",
@@ -2430,6 +2441,17 @@
               "passing"
             ],
             "status": null
+          },
+          {
+            "athleteId": "3120590",
+            "name": "Easton Stick",
+            "pos": "QB",
+            "teamId": "27",
+            "teamAbbr": "TB",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
           },
           {
             "athleteId": "4567750",
@@ -2737,6 +2759,26 @@
       "kind": "weg",
       "from": "Questionable",
       "to": null
+    },
+    {
+      "gameId": "401873094",
+      "athleteId": "3120590",
+      "name": "Easton Stick",
+      "pos": "QB",
+      "teamAbbr": "TB",
+      "kind": "neu",
+      "from": null,
+      "to": "Out"
+    },
+    {
+      "gameId": "401873094",
+      "athleteId": "4428993",
+      "name": "Haynes King",
+      "pos": "QB",
+      "teamAbbr": "CAR",
+      "kind": "neu",
+      "from": null,
+      "to": "Out"
     }
   ]
 }
