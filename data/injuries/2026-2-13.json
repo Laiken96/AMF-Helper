@@ -6,7 +6,7 @@
   "baselineFrom": "2026-12-03T05:00:00Z",
   "baseline": null,
   "current": {
-    "takenAt": "2026-12-01T12:40:36Z",
+    "takenAt": "2026-12-01T12:50:51Z",
     "games": [
       {
         "gameId": "401873096",
@@ -437,7 +437,7 @@
             "roles": [
               "receiving"
             ],
-            "status": "Out"
+            "status": "Questionable"
           },
           {
             "athleteId": "4882093",
@@ -448,7 +448,7 @@
             "roles": [
               "rushing"
             ],
-            "status": "Out"
+            "status": "Questionable"
           }
         ]
       },
@@ -466,7 +466,7 @@
               "qb",
               "passing"
             ],
-            "status": "Out"
+            "status": null
           },
           {
             "athleteId": "4685382",
@@ -701,17 +701,6 @@
               "rushing"
             ],
             "status": null
-          },
-          {
-            "athleteId": "4430841",
-            "name": "Carson Beck",
-            "pos": "QB",
-            "teamId": "22",
-            "teamAbbr": "ARI",
-            "roles": [
-              "qb"
-            ],
-            "status": "Questionable"
           },
           {
             "athleteId": "3929630",
