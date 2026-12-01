@@ -1,7 +1,112 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T15:47:30Z",
+  "updatedAt": "2026-12-01T16:47:27Z",
   "items": [
+    {
+      "id": "603612eb35f0273b",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50654457/super-bowl-xli-pregame-alicia-keys",
+      "title": "ESPN, NFL announce Alicia Keys as pregame performer for Super Bowl LXI",
+      "summary": "The 17-time Grammy Award-winning artist will be the Super Bowl's opening act on Feb. 14, 2027.",
+      "publishedAt": "2026-12-01T16:45:25Z",
+      "teamIds": []
+    },
+    {
+      "id": "d07a0ff8e78bc900",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50654606/is-sam-roush-worth-picking-waiver-wire-week",
+      "title": "Is Sam Roush worth picking up off the waiver wire this week?",
+      "summary": null,
+      "publishedAt": "2026-12-01T16:45:12Z",
+      "teamIds": []
+    },
+    {
+      "id": "7c5d03b1a3e9e903",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50654702/why-stephen-no-faith-brian-schottenheimer-cowboys-coach",
+      "title": "Why Stephen A. has no faith in Brian Schottenheimer as Cowboys coach",
+      "summary": null,
+      "publishedAt": "2026-12-01T16:44:57Z",
+      "teamIds": [
+        "6"
+      ]
+    },
+    {
+      "id": "e668ab327ac946a3",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50654574/sources-giants-waiving-safety-jason-pinnock",
+      "title": "Sources: Giants waiving safety Jason Pinnock after he was healthy scratch Sunday",
+      "summary": "The Giants are waiving safety Jason Pinnock after he was a healthy scratch for Sunday's win over the Colts, sources told ESPN.",
+      "publishedAt": "2026-12-01T16:36:34Z",
+      "teamIds": [
+        "19"
+      ]
+    },
+    {
+      "id": "0068e2ad5f18e1de",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-macdonald-at-his-best-sam-darnold-is-a-pretty-dang-good-qb-who-led-us-to-a-championship",
+      "title": "Mike Macdonald: At his best, Sam Darnold is a pretty dang good QB who led us to a championship",
+      "summary": "Seahawks head coach Mike Macdonald is sticking with the QB who helped the club win Super Bowl LX last season, telling reporters on Monday that Sam Darnold will again start in Week 13 when Seattle plays Dallas.",
+      "publishedAt": "2026-12-01T16:35:43Z",
+      "teamIds": [
+        "26"
+      ]
+    },
+    {
+      "id": "8d850ea96100ba3a",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50654579/should-fantasy-managers-hold-drop-matthew-stafford",
+      "title": "Should fantasy managers hold or drop Matthew Stafford?",
+      "summary": null,
+      "publishedAt": "2026-12-01T16:34:27Z",
+      "teamIds": []
+    },
+    {
+      "id": "6e5b54b3ed72f541",
+      "source": "espn",
+      "url": "https://espn.com/fantasy/football/story/_/id/50646730/fantasy-football-defense-special-teams-streaming-week-13",
+      "title": "Fantasy football D/ST outlook: Lock in the Bucs defense, but avoid the Titans offense",
+      "summary": "Need a streaming defense to power you through the playoffs? Look no further.",
+      "publishedAt": "2026-12-01T16:29:14Z",
+      "teamIds": [
+        "27",
+        "10"
+      ]
+    },
+    {
+      "id": "5415b1d87e1fda6e",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/brendan-sorbsy-has-accepted-an-invitation-to-the-senior-bowl",
+      "title": "Brendan Sorsby has accepted an invitation to the Senior Bowl",
+      "summary": "Brendan Sorsby, who was left without a football destination in 2026, will be available for the 2027 NFL draft.",
+      "publishedAt": "2026-12-01T16:23:30Z",
+      "teamIds": []
+    },
+    {
+      "id": "45a115f9e0547e63",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/troy-aikman-on-aaron-rodgers-drama-i-think-things-stay-in-house",
+      "title": "Troy Aikman on Aaron Rodgers drama: \"I think things stay in-house\"",
+      "summary": "Plenty of former NFL quarterbacks (and other players and coaches) have chimed in regarding the stunning public split between the Steelers and quarterback Aaron Rodgers.",
+      "publishedAt": "2026-12-01T16:07:27Z",
+      "teamIds": [
+        "23"
+      ]
+    },
+    {
+      "id": "550e6b8c2bd22df8",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/breech-nfl-week-13-picks-score-predictions-rams-chiefs-steelers",
+      "title": "NFL Week 13 picks, score predictions: Rams shock Chiefs on 'TNF,' Steelers finally lose at home",
+      "summary": "Here's your weekly dose of John Breech's NFL picks",
+      "publishedAt": "2026-12-01T16:05:25Z",
+      "teamIds": [
+        "12",
+        "14",
+        "23"
+      ]
+    },
     {
       "id": "36bc5f594a5e7052",
       "source": "pft",
@@ -294,6 +399,18 @@
       "summary": "ESPN fantasy football expert Eric Moody is here to answer your pressing questions live from noon to 1 p.m. ET.",
       "publishedAt": "2026-12-01T13:03:15Z",
       "teamIds": []
+    },
+    {
+      "id": "9e9084f78093f22e",
+      "source": "espn",
+      "url": "https://espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
+      "title": "Fantasy football buzz: Hubbard, Coker shine as Carolina's offense comes alive",
+      "summary": "Carolina closes out Week 12 with an offensive explosion against Tampa Bay.",
+      "publishedAt": "2026-12-01T12:53:00Z",
+      "teamIds": [
+        "29",
+        "27"
+      ]
     },
     {
       "id": "c20e6b6e838bf8aa",
@@ -1531,129 +1648,6 @@
       "teamIds": [
         "1",
         "11"
-      ]
-    },
-    {
-      "id": "aec0a8652e3d51d9",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50646626/ryans-optimistic-de-anderson-plays-vs-steelers",
-      "title": "Ryans 'optimistic' DE Anderson plays vs. Steelers",
-      "summary": "Texans coach DeMeco Ryans is 'optimistic' that All-Pro defensive end Will Anderson Jr. will be available to play against the Steelers.",
-      "publishedAt": "2026-11-30T18:46:01Z",
-      "teamIds": [
-        "34"
-      ]
-    },
-    {
-      "id": "f2675b0b3d9f3bf9",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50646527/former-colts-qb-daniel-jones-signing-falcons-sources-say",
-      "title": "Former Colts QB Daniel Jones signing with Falcons, sources say",
-      "summary": "The Falcons are signing free agent quarterback Daniel Jones, sources told ESPN's Adam Schefter and NFL Network's Ian Rapoport.",
-      "publishedAt": "2026-11-30T18:43:13Z",
-      "teamIds": [
-        "1"
-      ]
-    },
-    {
-      "id": "083c5ec9b684f830",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/kevin-stefanski-sticking-with-michael-penix-jr-i-believe-in-his-ability-to-bounce-back",
-      "title": "Kevin Stefanski sticking with Michael Penix Jr.: \"I believe in his ability to bounce back\"",
-      "summary": "Falcons quarterback Michael Penix Jr. had a poor performance in Sunday's loss to the Vikings, but head coach Kevin Stefanski is not going to make a change.",
-      "publishedAt": "2026-11-30T18:42:16Z",
-      "teamIds": [
-        "1",
-        "16"
-      ]
-    },
-    {
-      "id": "502aeef5142b4ad3",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50646261/sources-commanders-wr-williams-surgery-meniscus",
-      "title": "Commanders rookie WR Antonio Williams to have surgery on meniscus",
-      "summary": "Commanders rookie wide receiver Antonio Williams is expected to have surgery on his meniscus in his right knee in the coming days.",
-      "publishedAt": "2026-11-30T18:32:49Z",
-      "teamIds": [
-        "28"
-      ]
-    },
-    {
-      "id": "d05d900f44735a00",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/pick-six-nfl-week-12-losers-deshaun-watson-injury-details-panthers-buccaneers-picks-mnf",
-      "title": "Pick Six: NFL Week 12 losers, plus Deshaun Watson injury details and Panthers-Buccaneers picks for MNF",
-      "summary": "Here's everything you need to know about the NFL for Nov. 30",
-      "publishedAt": "2026-11-30T18:11:37Z",
-      "teamIds": [
-        "29",
-        "27"
-      ]
-    },
-    {
-      "id": "53157ea1957e2f19",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-macdonald-were-not-making-a-qb-decision-right-now",
-      "title": "Mike Macdonald: We're not making a QB decision right now",
-      "summary": "After another subpar performance from quarterback Sam Darnold, Seahawks head coach Mike Macdonald is again getting questions about benching Darnold for backup Drew Lock.",
-      "publishedAt": "2026-11-30T18:10:08Z",
-      "teamIds": [
-        "26"
-      ]
-    },
-    {
-      "id": "8c8ae5c1979aef56",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-commanders-rookie-wr-antonio-williams-to-have-meniscus-surgery",
-      "title": "Report: Commanders rookie WR Antonio Williams to have meniscus surgery",
-      "summary": "Commanders rookie wide receiver Antonio Williams is reportedly headed for the operating room after injuring his knee in Sunday's win over the Cardinals.",
-      "publishedAt": "2026-11-30T18:08:34Z",
-      "teamIds": [
-        "22",
-        "28"
-      ]
-    },
-    {
-      "id": "e68a046638cfefcd",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/protect-college-sports-act-may-hinge-on-two-monday-meetings",
-      "title": "Protect College Sports Act may hinge on two Monday meetings",
-      "summary": "The clock keeps ticking on the Protect College Sports Act.",
-      "publishedAt": "2026-11-30T17:53:17Z",
-      "teamIds": []
-    },
-    {
-      "id": "c22566d24188d673",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/evaluating-fernano-mendozas-first-nfl-win-raiders-browns",
-      "title": "Highs and lows of Fernando Mendoza's first NFL win: Efficient passing effort outweighs struggles",
-      "summary": "Mendoza is off to a terrific start to his career but has ample room for development",
-      "publishedAt": "2026-11-30T17:52:54Z",
-      "teamIds": []
-    },
-    {
-      "id": "64168b5c883c03a2",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/2027-nfl-draft-order-full-list-of-first-round-picks-team-needs-after-week-12",
-      "title": "2027 NFL Draft order: Full list of first-round picks, team needs after Week 12",
-      "summary": "Tennessee leads a three-way race with the Chargers and Dolphins for the No. 1 overall pick, while the Jets control three selections in the top 12",
-      "publishedAt": "2026-11-30T17:50:10Z",
-      "teamIds": [
-        "24",
-        "15",
-        "20"
-      ]
-    },
-    {
-      "id": "83700af58e8b3bc3",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/texans-will-anderson-jr-ruled-out-eye-vs-ravens",
-      "title": "Texans announce Will Anderson Jr.'s Week 13 outlook after eye injury against Ravens",
-      "summary": "Anderson is among the Defensive Player of the Year favorites",
-      "publishedAt": "2026-11-30T17:44:16Z",
-      "teamIds": [
-        "33",
-        "34"
       ]
     }
   ]
