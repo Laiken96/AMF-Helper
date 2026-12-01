@@ -1,7 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T08:47:28Z",
+  "updatedAt": "2026-12-01T10:47:27Z",
   "items": [
+    {
+      "id": "859a1b95711f58ef",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-reach-double-digit-wins-for-the-eighth-consecutive-season",
+      "title": "Bills reach double-digit wins for the eighth consecutive season",
+      "summary": "The Bills' win over the Chiefs on Thanksgiving improved Buffalo's record to 10-1 and clinched an eighth consecutive season with double-digit wins.",
+      "publishedAt": "2026-12-01T10:05:26Z",
+      "teamIds": [
+        "2",
+        "12"
+      ]
+    },
     {
       "id": "988f9814f04c54d7",
       "source": "pft",
@@ -1648,17 +1660,6 @@
       "summary": "The fumes of Joe Burrow's five-game heater continue to fuel his case for MVP.",
       "publishedAt": "2026-11-30T11:39:06Z",
       "teamIds": []
-    },
-    {
-      "id": "20dba6f0093c300d",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-wr-xavier-gipson-first-player-with-punt-return-rushing-tds-in-same-game-since-2015",
-      "title": "Giants WR Xavier Gipson first player with punt return, rushing TDs in same game since 2015",
-      "summary": "The Giants were trailing by three when they forced a punt with around seven minutes left to play in Indianapolis on Sunday and they didn't need their offense to take the field to finish off their comeback win.",
-      "publishedAt": "2026-11-30T11:35:52Z",
-      "teamIds": [
-        "19"
-      ]
     }
   ]
 }
