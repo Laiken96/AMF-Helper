@@ -1,7 +1,75 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T13:47:25Z",
+  "updatedAt": "2026-12-01T14:47:27Z",
   "items": [
+    {
+      "id": "72aeabf16a64ea90",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50653966/which-team-biggest-threat-bills-afc",
+      "title": "Which team is the biggest threat to the Bills in the AFC?",
+      "summary": null,
+      "publishedAt": "2026-12-01T14:44:04Z",
+      "teamIds": [
+        "12"
+      ]
+    },
+    {
+      "id": "784e77f2386b88f1",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-13-2026-nfl-power-rankings",
+      "title": "PFT's Week 13 2026 NFL power rankings",
+      "summary": "The Niners remain at No. 1.",
+      "publishedAt": "2026-12-01T14:12:43Z",
+      "teamIds": [
+        "25"
+      ]
+    },
+    {
+      "id": "e1f49a2b946629d7",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50653708/domonique-foxworth-pays-tribute-former-teammate-haloti-ngata",
+      "title": "Domonique Foxworth pays tribute to former teammate Haloti Ngata",
+      "summary": null,
+      "publishedAt": "2026-12-01T14:10:45Z",
+      "teamIds": [
+        "33"
+      ]
+    },
+    {
+      "id": "699a3a26159fb014",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/panthers-deliver-knockout-blow-to-nfc-south-rival-buccaneers-grading-first-year-college-football-coaches",
+      "title": "Panthers deliver knockout blow to NFC South rival Buccaneers; grading first-year college football coaches",
+      "summary": "Plus, the Falcons signed Daniel Jones as their QB conundrum intensifies",
+      "publishedAt": "2026-12-01T13:56:19Z",
+      "teamIds": [
+        "1",
+        "29",
+        "27"
+      ]
+    },
+    {
+      "id": "3a7b27dfc123f6cc",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/todd-bowles-baker-mayfield-gives-us-the-best-chance-to-win",
+      "title": "Todd Bowles: Baker Mayfield gives us the best chance to win",
+      "summary": "The Buccaneers are 3-8 after Monday's loss, but they aren't considering a QB change.",
+      "publishedAt": "2026-12-01T13:47:05Z",
+      "teamIds": [
+        "27"
+      ]
+    },
+    {
+      "id": "a710b7f1e94b6c92",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/nfl-coaches-hot-seat-rankings-mike-mccarthys-steelers-cowboys",
+      "title": "NFL coaches hot seat rankings: Is Mike McCarthy's job really safe? Are Cowboys looking for new HC?",
+      "summary": "McCarthy is one of several coaches who are under the microscope",
+      "publishedAt": "2026-12-01T13:44:18Z",
+      "teamIds": [
+        "6"
+      ]
+    },
     {
       "id": "08da35b564834380",
       "source": "espn",
@@ -132,7 +200,7 @@
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50645975/ravens-blown-double-digit-leads-reach-historic-levels",
       "title": "The opposite of clutch: Ravens' blown double-digit leads reach historic levels",
-      "summary": "Ravens' Derrick Henry is 'all out of answers' after Baltimore's record-tying 5th blown double-digit lead.",
+      "summary": "Ravens running back Derrick Henry was \"all out of answers\" after Baltimore's record-tying fifth blown double-digit lead.",
       "publishedAt": "2026-12-01T11:00:10Z",
       "teamIds": [
         "33"
@@ -143,7 +211,7 @@
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50645836/green-bay-packers-jordan-love-one-dimensional-offense",
       "title": "What's missing from Packers' formula for sustained winning?",
-      "summary": "A one-dimensional offense has left Green Bay in a precarious situation as they attempt to reach the playoffs.",
+      "summary": "A one-dimensional offense has left Green Bay in a precarious situation as it attempts to reach the playoffs.",
       "publishedAt": "2026-12-01T11:00:04Z",
       "teamIds": [
         "9"
@@ -153,7 +221,7 @@
       "id": "bdadb0442ddfac99",
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50647159/san-francisco-49ers-defensive-line-improvements-bosa-buckner",
-      "title": "How the 49ers' pass rush founds its rhythm for nine sacks against the Seahawks",
+      "title": "How the 49ers' pass rush found its rhythm for nine sacks against the Seahawks",
       "summary": "The 49ers' pass rush has been \"knocking on the door\" for a big game this season. It finally broke out with nine sacks against the Seahawks in Week 12.",
       "publishedAt": "2026-12-01T11:00:01Z",
       "teamIds": [
@@ -334,6 +402,19 @@
       "teamIds": [
         "29",
         "27"
+      ]
+    },
+    {
+      "id": "f1d228abaddf04ff",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/2026-nfl-playoff-picture-standings-bills-49ers-10-wins-rams-patriots-wild-card",
+      "title": "2026 NFL playoff picture, standings: Bills, 49ers reach 10 wins; Panthers have firm grip on NFC South",
+      "summary": "A comprehensive look at all seven seeds in the AFC and NFC and the teams on the outside looking in",
+      "publishedAt": "2026-12-01T04:18:55Z",
+      "teamIds": [
+        "2",
+        "29",
+        "25"
       ]
     },
     {
@@ -589,6 +670,18 @@
       "title": "Monday Night Football: Bucs LB SirVocea Dennis is inactive",
       "summary": "Panthers tight end Feleipe Franks (wrist) and outside linebacker Thomas Incoom (calf) are dressed for Monday Night Football.",
       "publishedAt": "2026-12-01T00:16:21Z",
+      "teamIds": [
+        "29",
+        "27"
+      ]
+    },
+    {
+      "id": "025cf152f1f13fc2",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/buccaneers-panthers-how-to-watch-prediction-odds-spread-nfc-south",
+      "title": "Buccaneers vs. Panthers prediction: How Tampa Bay can cut into Carolina's NFC South lead on 'MNF'",
+      "summary": "How to watch, what to know and a prediction for the Monday night contest in Tampa Bay",
+      "publishedAt": "2026-12-01T00:15:15Z",
       "teamIds": [
         "29",
         "27"
@@ -1560,93 +1653,6 @@
       "title": "Fantasy football free agent pickups: Can Joe Milton repeat Week 12's success?",
       "summary": "Eric Karabell lists the top available players worth adding for the week ahead.",
       "publishedAt": "2026-11-30T15:25:04Z",
-      "teamIds": []
-    },
-    {
-      "id": "a349783b91f3ee1e",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/titans-171-points-allowed-in-last-four-games-is-most-in-four-game-stretch-since-the-2021-jets",
-      "title": "Titans' 171 points allowed in last four games is most in four-game stretch since the 2021 Jets",
-      "summary": "The Titans opened Sunday's game against the Jaguars by allowing points on Jacksonville's first five possessions, which meant they allowed their opponents to score points on 18 straight non-kneeldown possessions before they finally forced a punt in the third quarter.",
-      "publishedAt": "2026-11-30T15:21:24Z",
-      "teamIds": [
-        "30",
-        "20",
-        "10"
-      ]
-    },
-    {
-      "id": "0f0f396d5920186f",
-      "source": "espn",
-      "url": "https://espn.com/espn/betting/story/_/id/50453286/nfl-week-12-odds-panthers-buccaneers-betting-preview-props",
-      "title": "Panthers-Buccaneers betting: Give edge to Tampa Bay defense in NFC South tilt?",
-      "summary": "Odds, analysis and recommended plays to help you bet the Panthers-Buccaneers matchup Monday night.",
-      "publishedAt": "2026-11-30T15:19:28Z",
-      "teamIds": [
-        "29",
-        "27"
-      ]
-    },
-    {
-      "id": "221e7e8a882170a9",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/deshaun-watsons-injury-is-expected-to-end-his-season",
-      "title": "Deshaun Watson's knee injury is \"expected\" to end his season",
-      "summary": "Watson's time in Cleveland is likely done. The question is when, and where, he'll get another opportunity.",
-      "publishedAt": "2026-11-30T15:16:41Z",
-      "teamIds": []
-    },
-    {
-      "id": "8ad5845f106af302",
-      "source": "espn",
-      "url": "https://espn.com/fantasy/football/story/_/id/47879613/fantasy-football-2026-offensive-depth-charts",
-      "title": "Fantasy football 2026 offensive depth charts",
-      "summary": "Your guide to each NFL team's most valuable offensive players from a fantasy standpoint for the 2026 season.",
-      "publishedAt": "2026-11-30T15:14:01Z",
-      "teamIds": []
-    },
-    {
-      "id": "e37f066035ec4b9e",
-      "source": "cbs",
-      "url": "https://cbssports.com/betting/news/panthers-vs-buccaneers-odds-nfl-week-12-picks-player-props-experts-best-bets-for-monday-night-football",
-      "title": "Panthers vs. Buccaneers odds, NFL Week 12 picks, player props: Expert's best bets for Monday Night Football",
-      "summary": "CBS Sports NFL expert Will Brinson shares his top picks and props for Monday Night Football in NFL Week 12",
-      "publishedAt": "2026-11-30T15:04:37Z",
-      "teamIds": [
-        "29",
-        "27"
-      ]
-    },
-    {
-      "id": "400a348cecca65e3",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50644672/do-giants-chance-win-nfc-east",
-      "title": "Do the Giants have a chance to win the NFC East?",
-      "summary": null,
-      "publishedAt": "2026-11-30T14:49:57Z",
-      "teamIds": [
-        "19"
-      ]
-    },
-    {
-      "id": "c1bfd6caea790aa4",
-      "source": "cbs",
-      "url": "https://cbssports.com/betting/news/buccaneers-vs-panthers-odds-prediction-betting-preview-start-time-monday-night-football-picks-best-bets",
-      "title": "Buccaneers vs. Panthers odds, prediction, betting preview, start time: Monday Night Football picks, best bets",
-      "summary": "Best bets and betting preview for Panthers vs. Buccaneers on Monday Night Football",
-      "publishedAt": "2026-11-30T14:49:11Z",
-      "teamIds": [
-        "29",
-        "27"
-      ]
-    },
-    {
-      "id": "005b64f73dccd071",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/john-harbaugh-gets-his-200th-win",
-      "title": "John Harbaugh gets his 200th win",
-      "summary": "There's another new member of the 200 club.",
-      "publishedAt": "2026-11-30T14:48:03Z",
       "teamIds": []
     }
   ]
