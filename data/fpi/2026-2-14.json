@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "season": 2026,
+  "seasonType": 2,
+  "week": 14,
+  "updatedAt": "2026-12-01T07:47:28Z",
+  "games": [
+    {
+      "gameId": "401873109",
+      "kickoffUtc": "2026-12-11T01:15:00Z",
+      "homeId": "17",
+      "awayId": "16",
+      "pHome": 0.271,
+      "pAway": 0.727,
+      "fetchedAt": "2026-12-01T07:47:28Z",
+      "locked": false
+    },
+    {
+      "gameId": "401873110",
+      "kickoffUtc": "2026-12-13T18:00:00Z",
+      "homeId": "5",
+      "awayId": "1",
+      "pHome": 0.45,
+      "pAway": 0.546,
+      "fetchedAt": "2026-12-01T07:47:28Z",
+      "locked": false
+    },
+    {
+      "gameId": "401873111",
+      "kickoffUtc": "2026-12-13T18:00:00Z",
+      "homeId": "15",
+      "awayId": "3",
+      "pHome": 0.129,
+      "pAway": 0.87,
+      "fetchedAt": "2026-12-01T07:47:28Z",
+      "locked": false
+    },
+    {
+      "gameId": "401873112",
+      "kickoffUtc": "2026-12-13T18:00:00Z",
+      "homeId": "20",
+      "awayId": "7",
+      "pHome": 0.301,
+      "pAway": 0.697,
+      "fetchedAt": "2026-12-01T07:47:28Z",
+      "locked": false
+    },
+    {
+      "gameId": "401873113",
+      "kickoffUtc": "2026-12-13T18:00:00Z",
+      "homeId": "28",
+      "awayId": "34",
+      "pHome": 0.365,
+      "pAway": 0.632,
+      "fetchedAt": "2026-12-01T07:47:28Z",
+      "locked": false
+    },
+    {
+      "gameId": "401873114",
+      "kickoffUtc": "2026-12-13T18:00:00Z",
+      "homeId": "21",
+      "awayId": "11",
+      "pHome": 0.45,
+      "pAway": 0.546,
+      "fetchedAt": "2026-12-01T07:47:28Z",
+      "locked": false
+    },
+    {
+      "gameId": "401873115",
+      "kickoffUtc": "2026-12-13T18:00:00Z",
+      "homeId": "29",
+      "awayId": "18",
+      "pHome": 0.614,
+      "pAway": 0.383,
+      "fetchedAt": "2026-12-01T07:47:28Z",
+      "locked": false
+    },
+    {
+      "gameId": "401873116",
+      "kickoffUtc": "2026-12-13T18:00:00Z",
+      "homeId": "33",
+      "awayId": "27",
+      "pHome": 0.381,
+      "pAway": 0.616,
+      "fetchedAt": "2026-12-01T07:47:28Z",
+      "locked": false
+    },
+    {
+      "gameId": "401873117",
+      "kickoffUtc": "2026-12-13T18:00:00Z",
+      "homeId": "8",
+      "awayId": "10",
+      "pHome": 0.864,
+      "pAway": 0.135,
+      "fetchedAt": "2026-12-01T04:47:26Z",
+      "locked": false
+    },
+    {
+      "gameId": "401873118",
+      "kickoffUtc": "2026-12-13T21:05:00Z",
+      "homeId": "13",
+      "awayId": "24",
+      "pHome": 0.368,
+      "pAway": 0.629,
+      "fetchedAt": "2026-12-01T07:47:28Z",
+      "locked": false
+    },
+    {
+      "gameId": "401873119",
+      "kickoffUtc": "2026-12-13T21:25:00Z",
+      "homeId": "4",
+      "awayId": "12",
+      "pHome": 0.472,
+      "pAway": 0.524,
+      "fetchedAt": "2026-12-01T07:47:28Z",
+      "locked": false
+    },
+    {
+      "gameId": "401873120",
+      "kickoffUtc": "2026-12-13T21:25:00Z",
+      "homeId": "25",
+      "awayId": "14",
+      "pHome": 0.624,
+      "pAway": 0.373,
+      "fetchedAt": "2026-12-01T07:47:28Z",
+      "locked": false
+    },
+    {
+      "gameId": "401873121",
+      "kickoffUtc": "2026-12-13T21:25:00Z",
+      "homeId": "26",
+      "awayId": "19",
+      "pHome": 0.751,
+      "pAway": 0.247,
+      "fetchedAt": "2026-12-01T07:47:28Z",
+      "locked": false
+    },
+    {
+      "gameId": "401873122",
+      "kickoffUtc": "2026-12-14T01:20:00Z",
+      "homeId": "9",
+      "awayId": "2",
+      "pHome": 0.375,
+      "pAway": 0.622,
+      "fetchedAt": "2026-12-01T07:47:28Z",
+      "locked": false
+    },
+    {
+      "gameId": "401873123",
+      "kickoffUtc": "2026-12-15T01:15:00Z",
+      "homeId": "30",
+      "awayId": "23",
+      "pHome": 0.658,
+      "pAway": 0.339,
+      "fetchedAt": "2026-12-01T07:47:28Z",
+      "locked": false
+    }
+  ]
+}

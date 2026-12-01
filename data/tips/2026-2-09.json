@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 9,
-  "updatedAt": "2026-11-08T21:47:16Z",
+  "updatedAt": "2026-11-10T01:47:18Z",
   "maxDeviations": 0,
   "tips": [
     {
@@ -353,22 +353,22 @@
         "fetchedAt": "2026-11-02T22:47:20Z"
       },
       "changedSinceFirst": false,
-      "locked": false,
-      "lockedAt": null
+      "locked": true,
+      "lockedAt": "2026-11-09T01:47:19Z"
     },
     {
       "gameId": "401873051",
       "kickoffUtc": "2026-11-10T01:15:00Z",
       "odds": {
         "provider": "DraftKings",
-        "spreadHome": 3,
-        "overUnder": 43.5,
-        "fetchedAt": "2026-11-08T15:47:18Z"
+        "spreadHome": 3.5,
+        "overUnder": 45.5,
+        "fetchedAt": "2026-11-09T18:47:20Z"
       },
-      "pHome": 0.4121,
+      "pHome": 0.3977,
       "pickTeamId": "2",
-      "pickProb": 0.5879,
-      "level": "unklar",
+      "pickProb": 0.6023,
+      "level": "favorit",
       "deviation": false,
       "firstPickTeamId": "2",
       "firstOdds": {
@@ -378,8 +378,8 @@
         "fetchedAt": "2026-11-02T22:47:20Z"
       },
       "changedSinceFirst": false,
-      "locked": false,
-      "lockedAt": null
+      "locked": true,
+      "lockedAt": "2026-11-10T01:47:18Z"
     }
   ],
   "tiebreakers": [
@@ -393,8 +393,8 @@
     {
       "gameId": "401873051",
       "slot": "monday",
-      "homePoints": 20,
-      "awayPoints": 23,
+      "homePoints": 21,
+      "awayPoints": 25,
       "basis": "quote"
     }
   ]

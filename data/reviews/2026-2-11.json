@@ -1,0 +1,181 @@
+{
+  "schemaVersion": 2,
+  "season": 2026,
+  "seasonType": 2,
+  "week": 11,
+  "updatedAt": "2026-11-24T04:47:26Z",
+  "complete": true,
+  "games": [
+    {
+      "gameId": "401873066",
+      "pickTeamId": "34",
+      "favoriteTeamId": "34",
+      "winnerTeamId": "34",
+      "final": true,
+      "correct": true,
+      "deviation": false,
+      "deviationEffect": null
+    },
+    {
+      "gameId": "401873067",
+      "pickTeamId": "12",
+      "favoriteTeamId": "12",
+      "winnerTeamId": "12",
+      "final": true,
+      "correct": true,
+      "deviation": false,
+      "deviationEffect": null
+    },
+    {
+      "gameId": "401873068",
+      "pickTeamId": "29",
+      "favoriteTeamId": "29",
+      "winnerTeamId": "29",
+      "final": true,
+      "correct": true,
+      "deviation": false,
+      "deviationEffect": null
+    },
+    {
+      "gameId": "401873070",
+      "pickTeamId": "2",
+      "favoriteTeamId": "2",
+      "winnerTeamId": "2",
+      "final": true,
+      "correct": true,
+      "deviation": false,
+      "deviationEffect": null
+    },
+    {
+      "gameId": "401873071",
+      "pickTeamId": "3",
+      "favoriteTeamId": "3",
+      "winnerTeamId": "3",
+      "final": true,
+      "correct": true,
+      "deviation": false,
+      "deviationEffect": null
+    },
+    {
+      "gameId": "401873072",
+      "pickTeamId": "8",
+      "favoriteTeamId": "8",
+      "winnerTeamId": "8",
+      "final": true,
+      "correct": true,
+      "deviation": false,
+      "deviationEffect": null
+    },
+    {
+      "gameId": "401873073",
+      "pickTeamId": "6",
+      "favoriteTeamId": "6",
+      "winnerTeamId": "6",
+      "final": true,
+      "correct": true,
+      "deviation": false,
+      "deviationEffect": null
+    },
+    {
+      "gameId": "401873076",
+      "pickTeamId": "23",
+      "favoriteTeamId": "23",
+      "winnerTeamId": "21",
+      "final": true,
+      "correct": false,
+      "deviation": false,
+      "deviationEffect": null
+    },
+    {
+      "gameId": "401873074",
+      "pickTeamId": "24",
+      "favoriteTeamId": "24",
+      "winnerTeamId": "20",
+      "final": true,
+      "correct": false,
+      "deviation": false,
+      "deviationEffect": null
+    },
+    {
+      "gameId": "401873069",
+      "pickTeamId": "30",
+      "favoriteTeamId": "30",
+      "winnerTeamId": "19",
+      "final": true,
+      "correct": false,
+      "deviation": false,
+      "deviationEffect": null
+    },
+    {
+      "gameId": "401873075",
+      "pickTeamId": "7",
+      "favoriteTeamId": "7",
+      "winnerTeamId": "7",
+      "final": true,
+      "correct": true,
+      "deviation": false,
+      "deviationEffect": null
+    },
+    {
+      "gameId": "401873077",
+      "pickTeamId": "25",
+      "favoriteTeamId": "25",
+      "winnerTeamId": "25",
+      "final": true,
+      "correct": true,
+      "deviation": false,
+      "deviationEffect": null
+    },
+    {
+      "gameId": "401873078",
+      "pickTeamId": "4",
+      "favoriteTeamId": "4",
+      "winnerTeamId": "28",
+      "final": true,
+      "correct": false,
+      "deviation": false,
+      "deviationEffect": null
+    }
+  ],
+  "points": 9,
+  "tipped": 13,
+  "deviationNet": 0,
+  "tiebreakers": [
+    {
+      "gameId": "401873066",
+      "slot": "thursday",
+      "predictedHome": 29,
+      "predictedAway": 16,
+      "actualHome": 26,
+      "actualAway": 3,
+      "diff": 16
+    },
+    {
+      "gameId": "401873078",
+      "slot": "monday",
+      "predictedHome": 24,
+      "predictedAway": 31,
+      "actualHome": 22,
+      "actualAway": 20,
+      "diff": 13
+    }
+  ],
+  "opinionCompare": {
+    "opinions": 13,
+    "scored": 13,
+    "marketHits": 9,
+    "aiHits": 10,
+    "marketHitRate": 0.6923,
+    "aiHitRate": 0.7692,
+    "marketBrier": 0.1789,
+    "aiBrier": 0.1751,
+    "disagreements": [
+      {
+        "gameId": "401873078",
+        "marketPickTeamId": "4",
+        "aiPickTeamId": "28",
+        "winnerTeamId": "28"
+      }
+    ]
+  }
+}

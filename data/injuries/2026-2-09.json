@@ -1142,7 +1142,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-11-09T00:01:02Z",
+    "takenAt": "2026-11-10T01:30:53Z",
     "games": [
       {
         "gameId": "401873037",
@@ -2157,17 +2157,6 @@
             "status": "Out"
           },
           {
-            "athleteId": "4259545",
-            "name": "D'Andre Swift",
-            "pos": "RB",
-            "teamId": "3",
-            "teamAbbr": "CHI",
-            "roles": [
-              "rushing"
-            ],
-            "status": null
-          },
-          {
             "athleteId": "4431611",
             "name": "Caleb Williams",
             "pos": "QB",
@@ -2175,13 +2164,14 @@
             "teamAbbr": "CHI",
             "roles": [
               "qb",
-              "passing"
+              "passing",
+              "rushing"
             ],
             "status": null
           },
           {
-            "athleteId": "4685278",
-            "name": "Luther Burden III",
+            "athleteId": "4869748",
+            "name": "Zavion Thomas",
             "pos": "WR",
             "teamId": "3",
             "teamAbbr": "CHI",
@@ -2203,24 +2193,14 @@
             "status": null
           },
           {
-            "athleteId": "3116165",
-            "name": "Chris Godwin Jr.",
-            "pos": "WR",
-            "teamId": "27",
-            "teamAbbr": "TB",
-            "roles": [
-              "receiving"
-            ],
-            "status": null
-          },
-          {
             "athleteId": "4596448",
             "name": "Bucky Irving",
             "pos": "RB",
             "teamId": "27",
             "teamAbbr": "TB",
             "roles": [
-              "rushing"
+              "rushing",
+              "receiving"
             ],
             "status": null
           }
@@ -2230,6 +2210,17 @@
         "gameId": "401873051",
         "kickoffUtc": "2026-11-10T01:15:00Z",
         "players": [
+          {
+            "athleteId": "3915416",
+            "name": "DJ Moore",
+            "pos": "WR",
+            "teamId": "2",
+            "teamAbbr": "BUF",
+            "roles": [
+              "receiving"
+            ],
+            "status": null
+          },
           {
             "athleteId": "3918298",
             "name": "Josh Allen",
@@ -2254,13 +2245,14 @@
             "status": null
           },
           {
-            "athleteId": "4385690",
-            "name": "Dalton Kincaid",
-            "pos": "TE",
-            "teamId": "2",
-            "teamAbbr": "BUF",
+            "athleteId": "2573079",
+            "name": "Carson Wentz",
+            "pos": "QB",
+            "teamId": "16",
+            "teamAbbr": "MIN",
             "roles": [
-              "receiving"
+              "qb",
+              "passing"
             ],
             "status": null
           },
@@ -2282,15 +2274,14 @@
             "teamId": "16",
             "teamAbbr": "MIN",
             "roles": [
-              "qb",
-              "passing"
+              "qb"
             ],
             "status": "Out"
           },
           {
-            "athleteId": "4262921",
-            "name": "Justin Jefferson",
-            "pos": "WR",
+            "athleteId": "4036133",
+            "name": "T.J. Hockenson",
+            "pos": "TE",
             "teamId": "16",
             "teamAbbr": "MIN",
             "roles": [

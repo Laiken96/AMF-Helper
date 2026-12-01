@@ -1,0 +1,434 @@
+{
+  "schemaVersion": 1,
+  "season": 2026,
+  "seasonType": 2,
+  "week": 12,
+  "updatedAt": "2026-11-30T19:20:57Z",
+  "model": "claude-haiku-5-5",
+  "opinions": [
+    {
+      "gameId": "401873079",
+      "createdAt": "2026-11-25T19:01:31Z",
+      "winnerTeamId": "14",
+      "pWinner": 0.6,
+      "marketPickTeamId": "14",
+      "marketProb": 0.5735,
+      "reasoning": "Die Rams sind zu Hause und haben vier Spiele in Folge gewonnen, Myles Garrett ist ohne Designation dabei und die Defensive gilt als stark. Entgegen der Meldung ohne bekannte Ausfälle fehlen den Rams die Linemen Steve Avila und Coleman Shelton sowie TE Terrance Ferguson, während bei den Packers Micah Parsons zurückkehren soll, Josh Jacobs aber fraglich ist.",
+      "sources": [
+        {
+          "title": "Rams Injury Report, Week 12 vs. Packers (therams.com)",
+          "url": "https://www.therams.com/news/rams-injury-report-week-12-2026-vs-packers-steve-avila-terrance-ferguson-coleman-shelton-kobie-turner"
+        },
+        {
+          "title": "NFL Week 12 injury report: Player statuses for all 16 games (NFL.com)",
+          "url": "https://amp.nfl.com/news/nfl-week-12-injury-report-2026-season"
+        },
+        {
+          "title": "Rams Week 12 injury report vs. Packers (Yahoo Sports)",
+          "url": "https://sports.yahoo.com/nfl/articles/rams-week-12-injury-report-172923572.html"
+        },
+        {
+          "title": "Packers list eight questionable vs. Rams (packers.com)",
+          "url": "https://www.packers.com/news/packers-list-eight-questionable-vs-rams-week-12-injury-report"
+        }
+      ]
+    },
+    {
+      "gameId": "401873081",
+      "createdAt": "2026-11-26T12:01:29Z",
+      "winnerTeamId": "8",
+      "pWinner": 0.56,
+      "marketPickTeamId": "3",
+      "marketProb": 0.5442,
+      "reasoning": "Beide Teams stehen bei 8-2, die Lions sind zuhause ungeschlagen (6-0) und haben einen Sechs-Spiele-Lauf, während die Bears mit Kyler Gordon, Elijah Hicks und Roschon Johnson drei Ausfälle in Defensive und Backfield verkraften müssen. Ein Ausfall des Lions-Verteidigers Skyler Gill-Howard steht ebenfalls fest, die Liste der fraglichen Spieler ist auf beiden Seiten lang. Knapper Vorteil für Detroit wegen Heimstärke und der Schwäche der Bears-Defensive gegen tiefe Pässe, die Partie gilt aber als sehr ausgeglichen.",
+      "sources": [
+        {
+          "title": "Bears vs. Lions (Nov 26, 2026) Live Score - ESPN",
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873081/bears-lions"
+        },
+        {
+          "title": "Bears vs. Lions Injury Report: Kyler Gordon Out, Tyrique Stevenson Limited - Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/bears-vs-lions-injury-report-215000540.html"
+        },
+        {
+          "title": "Bears-Lions Thanksgiving Day game preview | 2026 Week 12",
+          "url": "https://www.chicagobears.com/news/bears-lions-thanksgiving-day-game-preview-2026-week-12&gsessionid=jul5zQA2-EiWsppBnAaKfSzVCKabm2K6Z9XFNYmhMfnjQZzl1-20mQ"
+        },
+        {
+          "title": "Detroit Lions vs. Chicago Bears preview: 4 key stats - Prideofdetroit",
+          "url": "https://www.prideofdetroit.com/detroit-lions-analysis/182805/detroit-lions-vs-chicago-bears-preview-4-key-stats"
+        }
+      ]
+    },
+    {
+      "gameId": "401873080",
+      "createdAt": "2026-11-26T15:31:13Z",
+      "winnerTeamId": "6",
+      "pWinner": 0.68,
+      "marketPickTeamId": "6",
+      "marketProb": 0.7355,
+      "reasoning": "Die Eagles müssen ohne Jalen Hurts auskommen, der auf der Injured Reserve steht, und laut Yahoo Sports startet Joe Milton III. Dallas spielt zu Hause mit Dak Prescott, der laut Yahoo als Teil einer rollenden Offense beschrieben wird, und mehrere Eagles-Defensivspieler wie Ebiketie und Jones fallen aus, während Dallas nur Booker, Ferguson und Mingo verliert. Ich sehe die Cowboys deshalb klar vorn, mit Unsicherheit wegen der kurzen Woche und fehlender Wetterdaten.",
+      "sources": [
+        {
+          "title": "Eagles QB Jalen Hurts on IR due to blood clot, expected to be out indefinitely (ESPN)",
+          "url": "https://www.espn.com/nfl/story/_/id/50202417/sources-eagles-place-jalen-hurts-ir-due-blood-clot"
+        },
+        {
+          "title": "Week 12 Injury Report: Cowboys Down 2 Offensive Starters on Thanksgiving (Yahoo Sports)",
+          "url": "https://sports.yahoo.com/nfl/articles/week-12-injury-report-cowboys-203500840.html"
+        },
+        {
+          "title": "Two offensive starters among four Dallas Cowboys ruled out for Thanksgiving game (Yahoo Sports)",
+          "url": "https://sports.yahoo.com/nfl/articles/two-offensive-starters-among-four-215939942.html"
+        },
+        {
+          "title": "Dee Winters, Jaishawn Barham Clear Dallas Cowboys Injury Report (Dallas Sports Journal)",
+          "url": "https://dallassportsjournal.com/cowboys-eagles-final-injury-report-winters-barham-thompson/"
+        }
+      ]
+    },
+    {
+      "gameId": "401873082",
+      "createdAt": "2026-11-26T19:20:50Z",
+      "winnerTeamId": "2",
+      "pWinner": 0.6,
+      "marketPickTeamId": "2",
+      "marketProb": 0.5879,
+      "reasoning": "Die Bills sind Heimteam, bekommen mit Spencer Brown einen Starter zurück und haben bei Regen und Wind von 25 bis 40 mph den Vorteil, weil sie ihre bisherigen Heimspiele bei trockenem Wetter bestritten haben. Die Chiefs verlieren Running Back Kenneth Walker, Right Tackle Jaylon Moore und DT Omarr Norman-Lott, während Mahomes nur als fraglich gelistet ist und die Bills mehrere Startspieler im Status Questionable haben. Die Chiefs gewinnen mit 8-2 eine starke Saison, deshalb bleibt die Partie trotz des Heimvorteils eng.",
+      "sources": [
+        {
+          "title": "Chiefs-Bills Week 12 Final injury report: Kenneth Walker ruled out",
+          "url": "https://www.arrowheadpride.com/kansas-city-chiefs-injuries/217609/chiefs-bills-week-12-final-injury-report-kenneth-walker-ruled-out"
+        },
+        {
+          "title": "NFL Week 12 injury report: Player statuses for all 16 games",
+          "url": "https://www.nfl.com/news/nfl-week-12-injury-report-2026-season"
+        },
+        {
+          "title": "Week 12 Injury Report | Chiefs vs Bills",
+          "url": "https://www.chiefs.com/news/week-12-injury-report-chiefs-vs-bills-2026"
+        },
+        {
+          "title": "Chiefs vs Bills Weather Forecast: Thanksgiving Rain & Wind",
+          "url": "https://www.covers.com/nfl/chiefs-vs-bills-weather-report-thanksgiving-nov-26-2026"
+        }
+      ]
+    },
+    {
+      "gameId": "401873083",
+      "createdAt": "2026-11-27T14:01:25Z",
+      "winnerTeamId": "7",
+      "pWinner": 0.68,
+      "marketPickTeamId": "7",
+      "marketProb": 0.6306,
+      "reasoning": "Die Broncos (8-2) sind laut Verletzungsberichten deutlich gesünder, während bei den Steelers Highsmith, Skowronek und Dunker fehlen und Mason Rudolph als Quarterback startet. Die Dobbins-Sperre wiegt wenig, da Jonah Coleman die Backfield-Rolle bereits übernommen hat und Dobbins zuletzt kaum Snaps bekam.",
+      "sources": [
+        {
+          "title": "Steelers Week 12 Final Injury Report: Game Status vs. Broncos",
+          "url": "https://sports.yahoo.com/nfl/articles/steelers-week-12-final-injury-215116866.html"
+        },
+        {
+          "title": "Broncos vs. Steelers injury report for Week 12 - Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/broncos-vs-steelers-injury-report-224500219.html"
+        },
+        {
+          "title": "Steelers' Last-Minute Injury News Is a Double-Edged Sword for Broncos - Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/steelers-last-minute-injury-news-200027396.html"
+        },
+        {
+          "title": "Broncos' Sean Payton: J.K. Dobbins suspended one game for detrimental conduct",
+          "url": "https://www.espn.com/nfl/story/_/id/50586087/broncos-payton-says-rb-dobbins-suspended-one-game"
+        }
+      ]
+    },
+    {
+      "gameId": "401873084",
+      "createdAt": "2026-11-29T12:01:28Z",
+      "winnerTeamId": "16",
+      "pWinner": 0.66,
+      "marketPickTeamId": "16",
+      "marketProb": 0.6849,
+      "reasoning": "Die Vikings (7-3) spielen zuhause und haben die bessere Bilanz, auch wenn sie zuletzt eine Niederlagenserie hatten und Darrisaw, Addison sowie Rodgers fehlen. Die Falcons (3-7) müssen auf fünf Spieler verzichten, darunter Bergeron, Dotson und Hellams, und haben laut Vorschau die drittschwächste Passverteidigung der Liga. Die ESPN-Angabe ohne bekannte Ausfälle passt nicht zu den aktuellen Verletzungsberichten, deshalb habe ich diese höher gewichtet.",
+      "sources": [
+        {
+          "title": "Falcons injury report: 5 players ruled out against Minnesota Vikings",
+          "url": "https://www.atlantafalcons.com/news/falcons-injury-report-minnesota-vikings-bergeron-dotson-bowman-branch-hellams"
+        },
+        {
+          "title": "Vikings Final Injury Report: Kevin O'Connell delivers big news about the availability of multiple starters vs. Falcons",
+          "url": "https://sports.yahoo.com/nfl/articles/vikings-final-injury-report-kevin-200033510.html"
+        },
+        {
+          "title": "Falcons vs Vikings Preview: Atlanta at Minnesota",
+          "url": "https://www.beatlinesports.com/2026/11/16/beatline-nfl-atl-at-min-2026-11-29/"
+        },
+        {
+          "title": "Vikes Views: Who Ya Got? Atlanta Falcons at Minnesota Vikings",
+          "url": "https://www.dailynorseman.com/minnesota-vikings-discussion-chat-message-board/102078/vikes-views-who-ya-got-atlanta-falcons-at-minnesota-vikings"
+        }
+      ]
+    },
+    {
+      "gameId": "401873085",
+      "createdAt": "2026-11-29T12:01:41Z",
+      "winnerTeamId": "34",
+      "pWinner": 0.7,
+      "marketPickTeamId": "34",
+      "marketProb": 0.6849,
+      "reasoning": "Die Texans sind Heimteam und haben den klareren Vorteil, weil die Ravens nach sechs Niederlagen in Folge ohne Lamar Jackson antreten und mit Jacoby Brissett einen Ersatzmann spielen lassen. Baltimore muss zudem auf Nnamdi Madubuike, Vega Ioane und Jaylinn Hawkins verzichten, während Houston trotz der Ausfälle von Danielle Hunter und Kayshon Boutte mit C.J. Stroud und einer starken Pass Rush gut aufgestellt ist.",
+      "sources": [
+        {
+          "title": "Vega Ioane Has Hand Injury, Among Three Ravens Ruled Out vs. Texans",
+          "url": "https://www.baltimoreravens.com/news/injury-report-ravens-texans-vega-ioane-nnamdi-madubuike-2026"
+        },
+        {
+          "title": "Baltimore Ravens: Injury Report - Ravens @ Texans (Game Status)",
+          "url": "https://russellstreetreport.com/2026/11/27/injury-report/injury-report-ravens-texans-game-status-friday/"
+        },
+        {
+          "title": "NFL IR Tracker 2026: Every Player on Injured Reserve",
+          "url": "https://www.sharpfootballanalysis.com/analysis/nfl-injury-report-ir-tracker/"
+        },
+        {
+          "title": "Everything You Need to Know: Ravens vs. Texans",
+          "url": "https://www.baltimoreravens.com/news/ravens-texans-game-preview-week-12-2026-jacoby-brissett-derrick-henry-will-anderson-jr-six-game-losing-streak"
+        }
+      ]
+    },
+    {
+      "gameId": "401873087",
+      "createdAt": "2026-11-29T12:01:52Z",
+      "winnerTeamId": "4",
+      "pWinner": 0.68,
+      "marketPickTeamId": "4",
+      "marketProb": 0.7592,
+      "reasoning": "Die Bengals sind mit 7-3 klar besser platziert als die Saints mit 3-7 und spielen zuhause, während New Orleans ohne TE Juwan Johnson auskommen muss und bei Fant, Fuaga und Richards Fragezeichen hat. Bei Cincinnati fehlen Dalton Risner und Jalen Davis, Tee Higgins ist fraglich, wird aber laut Berichten kaum als ernstes Problem gesehen. Wetter mit leichtem Regen und Wind um 10 mph dürfte den Angriff beider Seiten etwas bremsen, ändert das Kräfteverhältnis aber kaum.",
+      "sources": [
+        {
+          "title": "Saints vs. Bengals (Nov 29, 2026) Live Score - ESPN",
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873087/saints-bengals"
+        },
+        {
+          "title": "Bengals vs. Saints Injury Report: Tee Higgins questionable; Juwan Johnson out",
+          "url": "https://www.cincyjungle.com/cincinnati-bengals-injuries/206797/saints-injury-report-tee-higgins-juwan-johnson"
+        },
+        {
+          "title": "Saints-Bengals injury report: McCoy cleared, Higgins questionable",
+          "url": "https://www.louisianasports.net/2026/11/27/saints-bengals-injury-report-mccoy-cleared-higgins-questionable/latest-stories/"
+        },
+        {
+          "title": "Saints At Bengals Weather Forecast",
+          "url": "https://www.nflweather.com/games/2026/week-12/saints-at-bengals"
+        }
+      ]
+    },
+    {
+      "gameId": "401873088",
+      "createdAt": "2026-11-29T12:02:02Z",
+      "winnerTeamId": "19",
+      "pWinner": 0.7,
+      "marketPickTeamId": "19",
+      "marketProb": 0.6306,
+      "reasoning": "Die Giants (6-3-1) sind das deutlich bessere Team gegenüber den Colts (3-8), die mit Anthony Richardson als Starter in ein neues Offensivkonzept gehen und bereits fünf verletzte Spieler melden. Trotz des Ausfalls von DT Shelby Harris und S Elijah Campbell bei den Giants spricht die Gesamtform klar für New York, auch wenn ein Richardson-Comeback und die Lücken in der Colts-Offensive Unsicherheit bringen. Wetterdaten konnte ich nicht finden.",
+      "sources": [
+        {
+          "title": "Giants vs. Colts (Nov 29, 2026) Live Score - ESPN",
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873088/giants-colts"
+        },
+        {
+          "title": "Injury Report: Statuses for Giants vs. Colts - giants.com",
+          "url": "https://www.giants.com/news/injury-report-statuses-for-giants-vs-colts"
+        },
+        {
+          "title": "5 Colts players out vs. Giants, 2 questionable - Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/5-colts-players-vs-giants-010521989.html"
+        },
+        {
+          "title": "Giants at Colts: What to watch for - FOX59",
+          "url": "https://fox59.com/sports/giants-at-colts-what-to-watch-for/"
+        }
+      ]
+    },
+    {
+      "gameId": "401873089",
+      "createdAt": "2026-11-29T12:10:48Z",
+      "winnerTeamId": "20",
+      "pWinner": 0.6,
+      "marketPickTeamId": "20",
+      "marketProb": 0.6716,
+      "reasoning": "Die Dolphins (1-9) müssen ohne Malik Willis auskommen, der auf Injured Reserve steht, und Kyle McCord startet seinen ersten NFL-Start für Miami. Zusätzlich fehlen CB JuJu Brents, P Bradley Pinion und WR Jared Wayne, während die Jets (3-8) mit Geno Smith als Starter nur Omar Cooper Jr. verlieren und Breece Hall zurückkehrt, weshalb ich die Gäste leicht vorne sehe.",
+      "sources": [
+        {
+          "title": "NFL.com Injury Report Week 12 2026",
+          "url": "https://www.nfl.com/injuries/"
+        },
+        {
+          "title": "Dolphins Injury Report",
+          "url": "https://www.miamidolphins.com/team/injury-report/"
+        },
+        {
+          "title": "Jets Injury Report Week 12 Friday",
+          "url": "https://www.newyorkjets.com/news/jets-injury-report-week-12-vs-dolphins-friday-11-27-2026"
+        },
+        {
+          "title": "Miami Dolphins Game Preview vs. New York Jets",
+          "url": "https://www.miamidolphins.com/news/game-preview-miami-dolphins-vs-new-york-jets-x4346"
+        }
+      ]
+    },
+    {
+      "gameId": "401873090",
+      "createdAt": "2026-11-29T12:10:57Z",
+      "winnerTeamId": "30",
+      "pWinner": 0.8,
+      "marketPickTeamId": "30",
+      "marketProb": 0.8413,
+      "reasoning": "Die Jaguars sind zuhause klar stärker: Sie haben die Hinrunde 40:23 gewonnen, Trevor Lawrence ist Starter, und die Titans liegen mit 1:9 deutlich zurück. Die Titans verlieren zudem Cor'Dale Flott und Terrell Burgess in der Secondary, und ihre Defense hat zuletzt wiederholt über 40 Punkte zugelassen, während bei Jacksonville nur RB Bhayshul Tuten und WR Parker Washington fehlen. Wetterdaten habe ich nicht gefunden, daher gilt die Einschätzung ohne Berücksichtigung des Wetters.",
+      "sources": [
+        {
+          "title": "Titans vs. Jaguars (Nov 29, 2026) Live Score - ESPN",
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873090/titans-jaguars"
+        },
+        {
+          "title": "Titans Injury Update: Final Status of Fernando Carmona vs. Jaguars - Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/titans-injury-final-status-fernando-214822511.html"
+        },
+        {
+          "title": "Can Tennessee Keep Up With Trevor Lawrence and the Jaguars?",
+          "url": "https://www.therx.com/nfl/titans-vs-jaguars-prediction-week-12-2026/56348/"
+        }
+      ]
+    },
+    {
+      "gameId": "401873093",
+      "createdAt": "2026-11-29T15:10:50Z",
+      "winnerTeamId": "17",
+      "pWinner": 0.7,
+      "marketPickTeamId": "17",
+      "marketProb": 0.5879,
+      "reasoning": "Die Patriots (5-5) treffen auf die 1-9 Chargers, die ohne Justin Herbert und mit dem Erststarter DJ Uiagalelei sowie ohne Daiyan Henley und Keaton Mitchell antreten. New England muss zwar auf Drake Maye, A.J. Brown, Carlton Davis III und Romeo Doubs verzichten und startet mit Tommy DeVito, hat aber die deutlich stabilere Bilanz. Das Wetter spielt im Dach-Stadion SoFi keine Rolle, daher entscheiden vor allem die Quarterback-Situation und die Ausfälle in der Defensive der Chargers zugunsten der Patriots.",
+      "sources": [
+        {
+          "title": "Patriots vs. Chargers (Nov 29, 2026) Live Score - ESPN",
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873093/patriots-chargers"
+        },
+        {
+          "title": "Patriots vs. Chargers Friday injury report - Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/patriots-vs-chargers-friday-injury-191511480.html"
+        },
+        {
+          "title": "How to Watch Patriots vs. Chargers - Fox Sports",
+          "url": "https://www.foxsports.com/stories/nfl/how-to-watch-patriots-vs-chargers-tv-channel-live-stream-time-nov-29-2026"
+        },
+        {
+          "title": "Patriots vs. Chargers weather forecast - Pat's Pulpit",
+          "url": "https://www.patspulpit.com/new-england-patriots-game-information/145343/patriots-vs-chargers-weather-forecast-nfl-week-12"
+        }
+      ]
+    },
+    {
+      "gameId": "401873091",
+      "createdAt": "2026-11-29T15:31:09Z",
+      "winnerTeamId": "25",
+      "pWinner": 0.6,
+      "marketPickTeamId": "26",
+      "marketProb": 0.5442,
+      "reasoning": "Die 49ers sind mit 9-1 deutlich besser platziert, spielen zuhause im Levi's Stadium und haben Mac Jones als Ersatz für den ausgefallenen Brock Purdy, der bis zuletzt keine Trainingseinheit absolvierte. Die Seahawks (6-4) bekommen mit Sam Darnold ihren Stammquarterback zurück, verlieren aber Abraham Lucas, Quenton Nelson und Jarran Reed, und Jaxon Smith-Njigba war zuletzt nur eingeschränkt im Training. Ich sehe die 49ers knapp vorn, weil die Lücke auf der QB-Position durch die starke Bilanz und das Heimrecht teilweise aufgefangen wird.",
+      "sources": [
+        {
+          "title": "49ers QB Brock Purdy OUT for Week 12 vs Seahawks, Mac Jones to start - Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/49ers-qb-brock-purdy-week-225051533.html"
+        },
+        {
+          "title": "Brock Purdy (ankle) ruled out for 49ers' game vs. Seahawks; Mac Jones to start at QB",
+          "url": "https://www.nfl.com/news/brock-purdy-ankle-out-49ers-seahawks-mac-jones-start"
+        },
+        {
+          "title": "Seahawks Final Injury Report, Lawrence, Cross, Reed, Purdy, More - Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/seahawks-final-injury-report-lawrence-224605334.html"
+        },
+        {
+          "title": "49ers get encouraging Mike Evans injury update ahead of Seahawks game",
+          "url": "https://49erswebzone.com/articles/205599-49ers-encouraging-injury-update-seahawks"
+        }
+      ]
+    },
+    {
+      "gameId": "401873092",
+      "createdAt": "2026-11-29T15:31:21Z",
+      "winnerTeamId": "28",
+      "pWinner": 0.72,
+      "marketPickTeamId": "28",
+      "marketProb": 0.6849,
+      "reasoning": "Die Commanders haben mit Jayden Daniels den Quarterback, der ihre jüngsten Siege geprägt hat, und sie haben drei der letzten vier Spiele gewonnen. Die Cardinals (3-8) müssen mit Josh Johnson, dem vierten Startquarterback der Saison, auskommen, nachdem Carson Beck wegen Rückenproblemen ausfällt und auch Gaines fehlt. Der Vorsprung ist aber nicht überwältigend, da Washington selbst nur 4-5-1 steht und in der Defensive mit dem Ausfall von Amik Robertson zurechtkommen muss.",
+      "sources": [
+        {
+          "title": "How to Watch Commanders vs. Cardinals: Final Injury Report (SI)",
+          "url": "https://www.si.com/nfl/commanders/onsi/commanders-cardinals-how-to-watch-tv-stream-radio"
+        },
+        {
+          "title": "Carson Beck ruled out to miss second straight game (AZFamily/AP)",
+          "url": "https://www.azfamily.com/2026/11/27/cardinals-qb-carson-beck-miss-second-straight-game-veteran-johnson-will-start/"
+        },
+        {
+          "title": "Commanders have major opportunity (urgent.news)",
+          "url": "https://urgent.news/2026/11/29/commanders-have-major-opportunity"
+        }
+      ]
+    },
+    {
+      "gameId": "401873086",
+      "createdAt": "2026-11-29T19:20:52Z",
+      "winnerTeamId": "5",
+      "pWinner": 0.7,
+      "marketPickTeamId": "5",
+      "marketProb": 0.6716,
+      "reasoning": "Die Browns sind mit 6-4 und 4-0 zu Hause in starker Form, während die Raiders mit 4-7 auswärts 3-3 stehen und ohne Jackson Powers-Johnson sowie drei Defensive Tackles antreten müssen. Brock Bowers ist laut Insider-Meldungen wohl eher nicht spielfähig, und Denzel Boston sowie Derek Barnett fehlen oder sind fraglich, was die Browns ebenfalls schwächt, aber die Raiders-Ausfälle in der Line wiegen schwerer. Ich sehe Cleveland deshalb klar vorne, mit einer Unsicherheit wegen der Wetterbedingungen und der offenen Status-Fragen.",
+      "sources": [
+        {
+          "title": "Las Vegas Raiders at Cleveland Browns Game Page - ESPN",
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873086/raiders-browns"
+        },
+        {
+          "title": "Brock Bowers Questionable, Four Raiders Ruled Out Against Browns - Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/brock-bowers-questionable-four-raiders-044516306.html"
+        },
+        {
+          "title": "Is Brock Bowers Playing Tonight vs Browns - Yahoo Sports",
+          "url": "https://sports.yahoo.com/fantasy/articles/brock-bowers-playing-tonight-vs-142205789.html"
+        },
+        {
+          "title": "Browns final injury report: Denzel Boston's status in doubt - Dawg Pound Daily",
+          "url": "https://dawgpounddaily.com/browns-final-injury-report-denzel-boston-s-status-in-doubt-isaiah-mcguire-cleared-01m8feytd8fx"
+        }
+      ]
+    },
+    {
+      "gameId": "401873094",
+      "createdAt": "2026-11-30T19:20:57Z",
+      "winnerTeamId": "29",
+      "pWinner": 0.6,
+      "marketPickTeamId": "27",
+      "marketProb": 0.6023,
+      "reasoning": "Die Panthers (5-5) kommen mit zwei Siegen in Folge und führen die NFC South, während die Bucs (3-7) zwei Niederlagen in Serie haben. Bei Carolina fehlen die Linebacker Bobby Okereke und Pat Jones, aber Tetairoa McMillan und Bryce Young sind einsatzbereit, und die Bucs müssen auf Josh Hayes verzichten sowie Teile ihrer Secondary angeschlagen aufbieten. Da Tampa Bay die Hinspiel-Partie zwar mit 43-13 gewann, spricht die aktuelle Form eher für die Panthers, zumal die Bucs unter Verletzungsdruck stehen.",
+      "sources": [
+        {
+          "title": "How to watch Tampa Bay Buccaneers vs Carolina Panthers NFL game LIVE",
+          "url": "https://goal.com/en/news/live-stream-online-tv-where-to-watch-tampa-bay-buccaneers-v-carolina-panthers/blt1d713c5c094710ee"
+        },
+        {
+          "title": "NFL predictions: Scores and picks for Week 12 between the Buccaneers and Panthers",
+          "url": "https://bucsnation.com/tampa-bay-buccaneers-odds/69962/buccaneers-vs-panthers-predictions-week-12-picks"
+        },
+        {
+          "title": "Four takeaways from Saturday, including run defense, McMillan status, and more",
+          "url": "https://panthers.com/news/four-takeaways-from-saturday-including-run-defense-mcmillan-status-and-more"
+        },
+        {
+          "title": "Panthers key injury absence vs. Buccaneers could set the stage for a monster Bucky Irving performance",
+          "url": "https://thepewterplank.com/panthers-key-injury-absence-vs-buccaneers-could-set-the-stage-for-a-monster-bucky-irving-performance"
+        }
+      ]
+    }
+  ]
+}
