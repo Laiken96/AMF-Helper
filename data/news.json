@@ -1,13 +1,112 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T16:47:27Z",
+  "updatedAt": "2026-12-01T17:47:27Z",
   "items": [
+    {
+      "id": "4140f45240976dc9",
+      "source": "espn",
+      "url": "https://espn.com/college-football/story/_/id/50655136/quarterback-brendan-sorsby-accepts-invitation-senior-bowl",
+      "title": "Quarterback Brendan Sorsby accepts invitation to Senior Bowl",
+      "summary": "Quarterback Brendan Sorsby, who was ruled permanently ineligible by the NCAA for placing more than 9,000 wagers on college and professional sports over four years, has accepted an invitation to compete in the Senior Bowl.",
+      "publishedAt": "2026-12-01T17:45:31Z",
+      "teamIds": []
+    },
+    {
+      "id": "dd1e38efde305e75",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50655342/ryans-updates-anderson-status",
+      "title": "Ryans updates on Will Anderson's status",
+      "summary": "DJ Bien-Aime provides an update on Will Anderson's eye injury ahead of the Texans' game against the Steelers.",
+      "publishedAt": "2026-12-01T17:44:45Z",
+      "teamIds": [
+        "34",
+        "23"
+      ]
+    },
+    {
+      "id": "c6819f5a79008c40",
+      "source": "espn",
+      "url": "https://espn.com/fantasy/football/story/_/id/50654856/2026-fantasy-football-knockout-leagues-pickups-week-13",
+      "title": "Allen, Chase, Likely and more Knockout league pickups for Week 13",
+      "summary": "As the number of teams shrink, the number of stars available in Knockout leagues grows. Here are the ones to get.",
+      "publishedAt": "2026-12-01T17:40:49Z",
+      "teamIds": []
+    },
+    {
+      "id": "43f7b10108c22010",
+      "source": "espn",
+      "url": "https://espn.com/fantasy/football/story/_/id/50117108/fantasy-football-2026-strength-schedule-rest-season",
+      "title": "Strength of schedule (SOS): Every team's year-to-date and rest-of-season ratings",
+      "summary": "Ranking each team's remaining schedule and how it might impact every position's fantasy performance.",
+      "publishedAt": "2026-12-01T17:27:35Z",
+      "teamIds": []
+    },
+    {
+      "id": "3e1c6b35669511fd",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/nick-sirianni-joe-milton-made-every-type-of-play-you-could-make-on-thanksgiving",
+      "title": "Nick Sirianni: Joe Milton made every type of play you could make on Thanksgiving",
+      "summary": "Joe Milton's arm strength and ability to make plays as a runner have been in evidence since he entered the NFL, but questions about the overall makeup of the game have worked against his chances of earning a full-time role as a starting quarterback.",
+      "publishedAt": "2026-12-01T17:26:20Z",
+      "teamIds": []
+    },
+    {
+      "id": "6204b820d313a865",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50654889/steelers-dt-derrick-harmon-headed-back-ir",
+      "title": "Sources: Steelers DT Derrick Harmon headed back to IR with nagging foot injury",
+      "summary": "Steelers defensive lineman Derrick Harmon is heading back to injured reserve with a nagging foot injury, team sources confirmed to ESPN.",
+      "publishedAt": "2026-12-01T17:09:42Z",
+      "teamIds": [
+        "23"
+      ]
+    },
+    {
+      "id": "f4ab7a5923f24019",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/nfl-2026-award-show-changes",
+      "title": "NFL makes three massive changes to 'NFL Honors' awards show, tabs Academy Award winner to host",
+      "summary": "The NFL's annual awards show will move to Saturday, stream exclusively on Netflix and welcome ticketed fans for the first time, with Jamie Foxx serving as host",
+      "publishedAt": "2026-12-01T17:01:36Z",
+      "teamIds": []
+    },
+    {
+      "id": "a251392ab9dc3499",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50654675/why-mike-clay-feels-good-raiders-upcoming-schedule-fantasy",
+      "title": "Why Mike Clay feels good about Raiders' upcoming schedule for fantasy",
+      "summary": null,
+      "publishedAt": "2026-12-01T16:54:36Z",
+      "teamIds": [
+        "13"
+      ]
+    },
+    {
+      "id": "6364a2e1b1f1854e",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/kyle-shanahan-mac-jones-played-his-tail-off-especially-versus-that-defense",
+      "title": "Kyle Shanahan: Mac Jones played his tail off, especially versus that defense",
+      "summary": "49ers backup quarterback Mac Jones made his first start of the season on Sunday, helping San Francisco beat Seattle 20-17.",
+      "publishedAt": "2026-12-01T16:51:56Z",
+      "teamIds": [
+        "25"
+      ]
+    },
+    {
+      "id": "e73ae4e1d71cffaa",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50654634/why-field-yates-concerned-jeremiyah-love-being-shut-down",
+      "title": "Why Field Yates is concerned about Jeremiyah Love being shut down",
+      "summary": null,
+      "publishedAt": "2026-12-01T16:51:23Z",
+      "teamIds": []
+    },
     {
       "id": "603612eb35f0273b",
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50654457/super-bowl-xli-pregame-alicia-keys",
       "title": "ESPN, NFL announce Alicia Keys as pregame performer for Super Bowl LXI",
-      "summary": "The 17-time Grammy Award-winning artist will be the Super Bowl's opening act on Feb. 14, 2027.",
+      "summary": "The 17-time Grammy-winning artist will be the Super Bowl's opening act Feb. 14, 2027.",
       "publishedAt": "2026-12-01T16:45:25Z",
       "teamIds": []
     },
@@ -30,6 +129,15 @@
       "teamIds": [
         "6"
       ]
+    },
+    {
+      "id": "e192e6115380dbbd",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/best-under-the-radar-offseason-addition-nfl-contender-deebo-samuel",
+      "title": "Best under-the-radar offseason addition for every NFL contender: Deebo Samuel shines in reunion",
+      "summary": "Plus, one undrafted rookie makes the list",
+      "publishedAt": "2026-12-01T16:38:15Z",
+      "teamIds": []
     },
     {
       "id": "e668ab327ac946a3",
@@ -642,6 +750,19 @@
       "teamIds": [
         "29",
         "27"
+      ]
+    },
+    {
+      "id": "64168b5c883c03a2",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/2027-nfl-draft-order-full-list-of-first-round-picks-team-needs-after-week-12",
+      "title": "2027 NFL Draft order: Full list of first-round picks, team needs after Week 12",
+      "summary": "Tennessee leads a three-way race with the Chargers and Dolphins for the No. 1 overall pick, while the Jets control three selections in the top 12",
+      "publishedAt": "2026-12-01T04:39:13Z",
+      "teamIds": [
+        "24",
+        "15",
+        "20"
       ]
     },
     {
@@ -1518,137 +1639,6 @@
       "summary": "A look at made Nix and Penix Jr. successful in college, what's gone wrong in the NFL and what it means for the next QB class",
       "publishedAt": "2026-11-30T19:42:37Z",
       "teamIds": []
-    },
-    {
-      "id": "2854d0959b3f0081",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/josh-allen-trevor-lawrence-jonathan-taylor-among-nominees-for-art-rooney-sportsmanship-award",
-      "title": "Josh Allen, Trevor Lawrence, Jonathan Taylor among nominees for Art Rooney Sportsmanship Award",
-      "summary": "Thirty-two players have been announced as nominees for the NFL's Art Rooney Sportsmanship Award, which goes each year to one player who exemplifies the qualities of good sportsmanship.",
-      "publishedAt": "2026-11-30T19:41:54Z",
-      "teamIds": []
-    },
-    {
-      "id": "5866e47e93cb3510",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/todd-monken-shedeur-sanders-has-grown-leaps-and-bounds-i-expect-him-to-play-well",
-      "title": "Todd Monken: Shedeur Sanders has grown leaps and bounds, I expect him to play well",
-      "summary": "With Deshaun Watson out for the season, Shedeur Sanders will now take over as Cleveland's starting quarterback.",
-      "publishedAt": "2026-11-30T19:41:36Z",
-      "teamIds": []
-    },
-    {
-      "id": "113a6cbc817ccf84",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/falcons-signing-daniel-jones-report-former-colts-starter-new-home-being-released",
-      "title": "Falcons signing Daniel Jones, per report: Former Colts starter finds new home after being released",
-      "summary": "Michael Penix Jr. remains the starter but has struggled of late",
-      "publishedAt": "2026-11-30T19:36:57Z",
-      "teamIds": [
-        "1",
-        "11"
-      ]
-    },
-    {
-      "id": "6e6c4c1607cdecf1",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50646697/broncos-defensive-line-coach-jamar-cain-dies-46",
-      "title": "Broncos defensive line coach Jamar Cain dies at 46",
-      "summary": "Denver Broncos defensive line coach Jamar Cain has died, the team announced Monday. He was 46 years old.",
-      "publishedAt": "2026-11-30T19:33:25Z",
-      "teamIds": [
-        "7"
-      ]
-    },
-    {
-      "id": "3bdbac5be1ca5469",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/deshaun-watson-injury-browns-quarterback-carted-off-leg-raiders",
-      "title": "Deshaun Watson injury: Browns QB out for the season with knee injury, requires multiple surgeries",
-      "summary": "A replay angle appears to show Deshaun Watson's left knee hyperextending before the Browns quarterback was carted off during Sunday's loss to the Las Vegas Raiders",
-      "publishedAt": "2026-11-30T19:31:24Z",
-      "teamIds": [
-        "5",
-        "13"
-      ]
-    },
-    {
-      "id": "acbb20b11f21369f",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/broncos-defensive-line-coach-jamar-cain-dies-46",
-      "title": "Broncos defensive line coach Jamar Cain dies at 46",
-      "summary": "Cain was in his fourth season with the Broncos and was promoted in 2024.",
-      "publishedAt": "2026-11-30T19:28:01Z",
-      "teamIds": [
-        "7"
-      ]
-    },
-    {
-      "id": "be38738f82068dde",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50646751/browns-qb-deshaun-watson-tibial-fracture-ligament-damage",
-      "title": "Browns QB Deshaun Watson has tibial fracture, ligament damage, team says",
-      "summary": "Browns quarterback Deshaun Watson suffered a fractured left tibial plateau and ligament damage to his knee during Sunday night's loss.",
-      "publishedAt": "2026-11-30T19:24:02Z",
-      "teamIds": [
-        "5"
-      ]
-    },
-    {
-      "id": "60d64160f067b3f1",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/browns-deshaun-watson-out-for-season-will-need-second-surgery",
-      "title": "Browns: Deshaun Watson out for season, will need second surgery",
-      "summary": "Cleveland announced Watson suffered a fractured left tibial plateau and ligament damage to his knee.",
-      "publishedAt": "2026-11-30T19:13:21Z",
-      "teamIds": [
-        "5"
-      ]
-    },
-    {
-      "id": "0cf667ac64d3ae8d",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50646626/texans-optimistic-de-anderson-plays-vs-steelers",
-      "title": "Texans 'optimistic' DE Anderson will play vs. Steelers",
-      "summary": "Texans coach DeMeco Ryans is \"optimistic\" that All-Pro defensive end Will Anderson Jr. will be available to play against the Steelers.",
-      "publishedAt": "2026-11-30T19:01:12Z",
-      "teamIds": [
-        "34"
-      ]
-    },
-    {
-      "id": "a4d632f14f91c871",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/commanders-antonio-williams-expected-to-have-surgery-miss-few-weeks",
-      "title": "Commanders expected to lose one of their top WRs to injury as Washington challenges for NFC East",
-      "summary": "Rookie Antonio Williams could miss just a few weeks or the rest of the year, depending on the procedure, leaving Jayden Daniels without a key target in the middle of Washington's NFC East chase",
-      "publishedAt": "2026-11-30T18:57:20Z",
-      "teamIds": [
-        "28"
-      ]
-    },
-    {
-      "id": "f65d0d438a25c18d",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/broncos-dl-coach-jamar-cain-dies-at-46",
-      "title": "Broncos DL coach Jamar Cain dies at 46",
-      "summary": "The Broncos made a sad announcement on Monday afternoon.",
-      "publishedAt": "2026-11-30T18:54:27Z",
-      "teamIds": [
-        "7"
-      ]
-    },
-    {
-      "id": "92f0aa3c58b9299e",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/daniel-jones-agrees-to-join-falcons-practice-squad",
-      "title": "Daniel Jones agrees to join Falcons practice squad",
-      "summary": "After the Colts released Jones earlier this month, the QB is heading to Atlanta.",
-      "publishedAt": "2026-11-30T18:51:46Z",
-      "teamIds": [
-        "1",
-        "11"
-      ]
     }
   ]
 }
