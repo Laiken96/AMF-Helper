@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 14,
-  "updatedAt": "2026-12-01T07:47:28Z",
+  "updatedAt": "2026-12-01T18:47:25Z",
   "games": [
     {
       "gameId": "401873109",
@@ -96,22 +96,22 @@
       "locked": false
     },
     {
+      "gameId": "401873119",
+      "kickoffUtc": "2026-12-13T18:00:00Z",
+      "homeId": "4",
+      "awayId": "12",
+      "pHome": 0.472,
+      "pAway": 0.524,
+      "fetchedAt": "2026-12-01T07:47:28Z",
+      "locked": false
+    },
+    {
       "gameId": "401873118",
       "kickoffUtc": "2026-12-13T21:05:00Z",
       "homeId": "13",
       "awayId": "24",
       "pHome": 0.368,
       "pAway": 0.629,
-      "fetchedAt": "2026-12-01T07:47:28Z",
-      "locked": false
-    },
-    {
-      "gameId": "401873119",
-      "kickoffUtc": "2026-12-13T21:25:00Z",
-      "homeId": "4",
-      "awayId": "12",
-      "pHome": 0.472,
-      "pAway": 0.524,
       "fetchedAt": "2026-12-01T07:47:28Z",
       "locked": false
     },
