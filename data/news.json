@@ -1,7 +1,88 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T03:47:31Z",
+  "updatedAt": "2026-12-01T04:47:28Z",
   "items": [
+    {
+      "id": "26344d91389e0f3c",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50649382/carolina-panthers-tampa-bay-buccaneers-mnf-week-12",
+      "title": "Panthers, Chuba Hubbard run over Bucs in NFC South showdown",
+      "summary": "The 27-year-old running back helped guide Carolina's first win in Tampa since Oct. 29, 2017, and he did it in style.",
+      "publishedAt": "2026-12-01T04:38:57Z",
+      "teamIds": [
+        "29",
+        "27"
+      ]
+    },
+    {
+      "id": "3eb8266c4ce262da",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/lawyer-says-jim-mora-is-considering-legal-action-against-colorado-state",
+      "title": "Lawyer says Jim Mora is considering legal action against Colorado State",
+      "summary": "Colorado State coach Jim Mora won't go on leave quietly.",
+      "publishedAt": "2026-12-01T04:36:26Z",
+      "teamIds": []
+    },
+    {
+      "id": "6168b0714de84413",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50650455/bryce-young-brags-chuba-hubbard-wild-performance-mnf",
+      "title": "Bryce Young brags on Chuba Hubbard after wild performance on MNF",
+      "summary": null,
+      "publishedAt": "2026-12-01T04:32:06Z",
+      "teamIds": [
+        "29",
+        "27"
+      ]
+    },
+    {
+      "id": "6abf910222a69167",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50638586/nfl-week-12-trolls",
+      "title": "Panthers poke fun at Buccaneers after big 'MNF' victory to lead NFL trolls",
+      "summary": "NFL teams around the league stayed petty during the holiday week, led by the Carolina Panthers.",
+      "publishedAt": "2026-12-01T04:29:35Z",
+      "teamIds": [
+        "29",
+        "27"
+      ]
+    },
+    {
+      "id": "992e5888b531b0da",
+      "source": "espn",
+      "url": "https://espn.com/nfl/recap?gameId=401873094",
+      "title": "Chuba Hubbard runs for 198 yards and 3 touchdowns, leading the Panthers to a 38-20 rout of the Bucs",
+      "summary": "Chuba Hubbard ran for a career-high 198 yards and three touchdowns, and the Carolina Panthers beat the Tampa Bay Buccaneers 38-20 Monday night to gain a stranglehold in the NFC South.",
+      "publishedAt": "2026-12-01T04:27:34Z",
+      "teamIds": [
+        "29",
+        "27"
+      ]
+    },
+    {
+      "id": "e05035ee4ccbc217",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-panthers-crush-bucs-38-20",
+      "title": "Monday Night Football: Panthers crush Bucs 38-20",
+      "summary": "Bryce Young, Jalen Coker and Chuba Hubbard had huge nights as the Panthers gained 494 yards.",
+      "publishedAt": "2026-12-01T04:22:08Z",
+      "teamIds": [
+        "29",
+        "27"
+      ]
+    },
+    {
+      "id": "1e6bb28477b6ff8e",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50650380/chuba-hubbard-rushes-3-scores-panthers-take-bucs",
+      "title": "Chuba Hubbard rushes for 3 scores as Panthers take down Bucs",
+      "summary": null,
+      "publishedAt": "2026-12-01T04:16:06Z",
+      "teamIds": [
+        "29",
+        "27"
+      ]
+    },
     {
       "id": "012f9acf02313e93",
       "source": "pft",
@@ -789,6 +870,18 @@
       ]
     },
     {
+      "id": "3bdbac5be1ca5469",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/deshaun-watson-injury-browns-quarterback-carted-off-leg-raiders",
+      "title": "Deshaun Watson injury: Browns QB out for the season with knee injury, requires multiple surgeries",
+      "summary": "A replay angle appears to show Deshaun Watson's left knee hyperextending before the Browns quarterback was carted off during Sunday's loss to the Las Vegas Raiders",
+      "publishedAt": "2026-11-30T19:31:24Z",
+      "teamIds": [
+        "5",
+        "13"
+      ]
+    },
+    {
       "id": "acbb20b11f21369f",
       "source": "cbs",
       "url": "https://cbssports.com/nfl/news/broncos-defensive-line-coach-jamar-cain-dies-46",
@@ -1316,13 +1409,12 @@
       "id": "f1d228abaddf04ff",
       "source": "cbs",
       "url": "https://cbssports.com/nfl/news/2026-nfl-playoff-picture-standings-bills-49ers-10-wins-rams-patriots-wild-card",
-      "title": "2026 NFL playoff picture, standings: Bills, 49ers reach 10 wins; Rams, Patriots leap in",
+      "title": "2026 NFL playoff picture, standings: Bills, 49ers reach 10 wins; Panthers have firm grip on NFC South",
       "summary": "A comprehensive look at all seven seeds in the AFC and NFC and the teams on the outside looking in",
       "publishedAt": "2026-11-30T14:17:45Z",
       "teamIds": [
         "2",
-        "14",
-        "17",
+        "29",
         "25"
       ]
     },
@@ -1376,12 +1468,13 @@
       "id": "a6c55227c3b488a9",
       "source": "cbs",
       "url": "https://cbssports.com/nfl/news/nfl-week-12-grades-giants-colts-bengals-saints",
-      "title": "NFL Week 12 grades: 49ers earn high marks for stunning comeback, Giants get 'C+' for wild win",
-      "summary": "John Harbaugh orchestrated a comeback win, but it wasn't pretty",
+      "title": "NFL Week 12 grades: Buccaneers fail in NFC South showdown, 49ers earn high marks for stunning comeback",
+      "summary": "John Harbaugh orchestrated a comeback win, but it wasn't pretty for the Giants",
       "publishedAt": "2026-11-30T13:51:50Z",
       "teamIds": [
         "19",
-        "25"
+        "25",
+        "27"
       ]
     },
     {
@@ -1561,94 +1654,6 @@
       "publishedAt": "2026-11-30T11:00:03Z",
       "teamIds": [
         "23"
-      ]
-    },
-    {
-      "id": "8cb4cc8c375bafa9",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50634829/dallas-cowboys-dak-prescott-thanksgiving-eagles",
-      "title": "Dak Prescott's red-hot November goes to waste for Cowboys",
-      "summary": "Dallas exits November at 2-3 despite Prescott leading the offense to some lofty scoring.",
-      "publishedAt": "2026-11-30T11:00:01Z",
-      "teamIds": [
-        "6"
-      ]
-    },
-    {
-      "id": "be80023b52272fef",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/49745176/2026-nfl-playoff-predictions-afc-nfc-odds-super-bowl",
-      "title": "2026 NFL playoff picture: AFC, NFC seed projections, chances to make postseason",
-      "summary": "We're looking ahead to how the 14-team playoff picture could line up -- and who will win divisions -- en route to the Super Bowl.",
-      "publishedAt": "2026-11-30T11:00:01Z",
-      "teamIds": []
-    },
-    {
-      "id": "5472cf921b1dd83c",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-are-the-betting-favorites-to-earn-the-seventh-and-final-afc-playoff-berth",
-      "title": "Texans are the betting favorites to earn the seventh and final AFC playoff berth",
-      "summary": "Right now, the Texans are on the outside looking in at the NFL playoff race.",
-      "publishedAt": "2026-11-30T10:43:22Z",
-      "teamIds": [
-        "34"
-      ]
-    },
-    {
-      "id": "566656fa0fe6be0b",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/aaron-rodgers-tua-tagovailoa-daniel-jones-among-qbs-available-for-browns",
-      "title": "Aaron Rodgers, Tua Tagovailoa, Daniel Jones among QBs available for Browns",
-      "summary": "With Browns quarterback Deshaun Watson likely out for the season, Cleveland may look to add a quarterback.",
-      "publishedAt": "2026-11-30T09:58:24Z",
-      "teamIds": [
-        "5"
-      ]
-    },
-    {
-      "id": "b78ccfa0479cc628",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-deshaun-watson-hospitalized-browns-fear-torn-acl-and-more-damage-in-his-knee",
-      "title": "Report: Deshaun Watson hospitalized, Browns fear torn ACL and more damage in his knee",
-      "summary": "Watson is expected to miss the rest of the season after injuring his knee in Sunday night's loss to the Raiders.",
-      "publishedAt": "2026-11-30T09:34:07Z",
-      "teamIds": [
-        "5",
-        "13"
-      ]
-    },
-    {
-      "id": "62770d7ecd30e723",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50642409/raiders-qb-fernando-mendoza-leads-second-half-comeback-vs-browns-first-win-starter",
-      "title": "Raiders QB Fernando Mendoza leads comeback vs. Browns for first win as starter",
-      "summary": "Raiders rookie QB Fernando Mendoza led a second-half comeback in primetime Sunday at Cleveland to earn his first career win as a starter.",
-      "publishedAt": "2026-11-30T07:42:03Z",
-      "teamIds": [
-        "13"
-      ]
-    },
-    {
-      "id": "b6f2479e208a3f97",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50639103/falcons-equipment-staff-gifts-kirk-cousins-pound-cake",
-      "title": "Falcons' equipment staff gifts Kirk Cousins pound cake",
-      "summary": "Falcons' equipment staff gift Kirk Cousins pound cake",
-      "publishedAt": "2026-11-30T05:49:40Z",
-      "teamIds": [
-        "1",
-        "16"
-      ]
-    },
-    {
-      "id": "e0fa7b6c6ab9ea44",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50641755/browns-qb-deshaun-watson-suffers-significant-leg-injury",
-      "title": "Sources: Deshaun Watson expected to miss rest of season, faces 'long road' back",
-      "summary": "Browns quarterback Deshaun Watson suffered a left knee injury that is expected to end his season, sources told NFL Network and ESPN.",
-      "publishedAt": "2026-11-30T05:46:37Z",
-      "teamIds": [
-        "5"
       ]
     }
   ]

@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 1,
+  "season": 2026,
+  "seasonType": 2,
+  "week": 14,
+  "updatedAt": "2026-12-01T04:47:26Z",
+  "source": "espn-pickem",
+  "games": [
+    {
+      "gameId": "401873109",
+      "homeId": "17",
+      "awayId": "16",
+      "homeShare": 0.48,
+      "awayShare": 0.52,
+      "total": 41980,
+      "scoringFormatId": 1,
+      "fetchedAt": "2026-12-01T04:47:26Z",
+      "locked": false
+    },
+    {
+      "gameId": "401873110",
+      "homeId": "5",
+      "awayId": "1",
+      "homeShare": 0.493,
+      "awayShare": 0.507,
+      "total": 39108,
+      "scoringFormatId": 1,
+      "fetchedAt": "2026-12-01T04:47:26Z",
+      "locked": false
+    },
+    {
+      "gameId": "401873111",
+      "homeId": "15",
+      "awayId": "3",
+      "homeShare": 0.041,
+      "awayShare": 0.959,
+      "total": 38533,
+      "scoringFormatId": 1,
+      "fetchedAt": "2026-12-01T04:47:26Z",
+      "locked": false
+    },
+    {
+      "gameId": "401873112",
+      "homeId": "20",
+      "awayId": "7",
+      "homeShare": 0.052,
+      "awayShare": 0.948,
+      "total": 38379,
+      "scoringFormatId": 1,
+      "fetchedAt": "2026-12-01T04:47:26Z",
+      "locked": false
+    },
+    {
+      "gameId": "401873113",
+      "homeId": "28",
+      "awayId": "34",
+      "homeShare": 0.227,
+      "awayShare": 0.773,
+      "total": 38108,
+      "scoringFormatId": 1,
+      "fetchedAt": "2026-12-01T04:47:26Z",
+      "locked": false
+    },
+    {
+      "gameId": "401873114",
+      "homeId": "21",
+      "awayId": "11",
+      "homeShare": 0.841,
+      "awayShare": 0.159,
+      "total": 38227,
+      "scoringFormatId": 1,
+      "fetchedAt": "2026-12-01T04:47:26Z",
+      "locked": false
+    },
+    {
+      "gameId": "401873115",
+      "homeId": "29",
+      "awayId": "18",
+      "homeShare": 0.865,
+      "awayShare": 0.135,
+      "total": 38068,
+      "scoringFormatId": 1,
+      "fetchedAt": "2026-12-01T04:47:26Z",
+      "locked": false
+    },
+    {
+      "gameId": "401873116",
+      "homeId": "33",
+      "awayId": "27",
+      "homeShare": 0.738,
+      "awayShare": 0.262,
+      "total": 38070,
+      "scoringFormatId": 1,
+      "fetchedAt": "2026-12-01T04:47:26Z",
+      "locked": false
+    },
+    {
+      "gameId": "401873117",
+      "homeId": "8",
+      "awayId": "10",
+      "homeShare": 0.974,
+      "awayShare": 0.026,
+      "total": 38503,
+      "scoringFormatId": 1,
+      "fetchedAt": "2026-12-01T04:47:26Z",
+      "locked": false
+    },
+    {
+      "gameId": "401873118",
+      "homeId": "13",
+      "awayId": "24",
+      "homeShare": 0.591,
+      "awayShare": 0.409,
+      "total": 38049,
+      "scoringFormatId": 1,
+      "fetchedAt": "2026-12-01T04:47:26Z",
+      "locked": false
+    },
+    {
+      "gameId": "401873119",
+      "homeId": "4",
+      "awayId": "12",
+      "homeShare": 0.595,
+      "awayShare": 0.405,
+      "total": 38128,
+      "scoringFormatId": 1,
+      "fetchedAt": "2026-12-01T04:47:26Z",
+      "locked": false
+    },
+    {
+      "gameId": "401873120",
+      "homeId": "25",
+      "awayId": "14",
+      "homeShare": 0.596,
+      "awayShare": 0.404,
+      "total": 38070,
+      "scoringFormatId": 1,
+      "fetchedAt": "2026-12-01T04:47:26Z",
+      "locked": false
+    },
+    {
+      "gameId": "401873121",
+      "homeId": "26",
+      "awayId": "19",
+      "homeShare": 0.885,
+      "awayShare": 0.115,
+      "total": 37960,
+      "scoringFormatId": 1,
+      "fetchedAt": "2026-12-01T04:47:26Z",
+      "locked": false
+    },
+    {
+      "gameId": "401873122",
+      "homeId": "9",
+      "awayId": "2",
+      "homeShare": 0.173,
+      "awayShare": 0.827,
+      "total": 38073,
+      "scoringFormatId": 1,
+      "fetchedAt": "2026-12-01T04:47:26Z",
+      "locked": false
+    },
+    {
+      "gameId": "401873123",
+      "homeId": "30",
+      "awayId": "23",
+      "homeShare": 0.848,
+      "awayShare": 0.152,
+      "total": 37869,
+      "scoringFormatId": 1,
+      "fetchedAt": "2026-12-01T04:47:26Z",
+      "locked": false
+    }
+  ]
+}
