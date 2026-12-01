@@ -836,4 +836,4 @@ R130 Duo Testseite unter der seitlichen Leiste (D060)
     Vorbedingung: duo-test.html live, iPhone Duo zugeklappt.
     Schritt: Seite im Safari Tab und als Home Bildschirm App öffnen, hoch und quer, mit cover und ohne cover. Lineal und Hintergrund unter der Leiste ansehen, orange und grüne Tippfelder antippen, Bericht kopieren.
     Erwartet: Bericht mit inner, screen, insets und Tapzählern für jede Variante. Daraus Entscheid, ob die App Hintergründe unter die Leiste ziehen kann.
-    Status: bestanden lokal 2026-12-01 (382 x 580, 594 x 368, 951 x 585, ohne waagrechtes Scrollen, keine Fehler), offen Nutzer am Gerät
+    Status: bestanden lokal 2026-12-01. Nutzer am Gerät 2026-12-01, Home Bildschirm App: innen hoch 669 x 951 volle Breite (Insets 82 oben, 34 unten). Innen quer 867 breit bei outer 951, aussen hoch 382 bei screen 466, aussen quer Spalte links. Spalte schwarz, Lineal endet am Layoutrand, äussere Tippfelder nie erreichbar, Insets links und rechts 0. Innen quer zusätzlich client Höhe 587 statt 669 (wie R115). Ergebnis: iOS schneidet die Spalte aus dem App Fenster, nicht behebbar. Safari Tab nicht getestet, Thema geschlossen (D060)
