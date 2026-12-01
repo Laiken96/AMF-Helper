@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 12,
-  "fetchedAt": "2026-12-01T01:47:23Z",
+  "fetchedAt": "2026-12-01T02:47:21Z",
   "source": "espn",
   "games": [
     {
@@ -345,9 +345,9 @@
       "homeId": "27",
       "awayId": "29",
       "status": "in_progress",
-      "statusDetail": "0:02 - 1st",
-      "homeScore": 0,
-      "awayScore": 3,
+      "statusDetail": "Halftime",
+      "homeScore": 7,
+      "awayScore": 17,
       "venue": "Raymond James Stadium",
       "neutralSite": false,
       "venueInfo": {

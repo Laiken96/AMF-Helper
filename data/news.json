@@ -1,7 +1,55 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T01:47:28Z",
+  "updatedAt": "2026-12-01T02:47:26Z",
   "items": [
+    {
+      "id": "5e121722b35cd804",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50649571/former-baltimore-ravens-pro-bowl-haloti-ngata-dies-42",
+      "title": "Former Ravens Pro Bowl DT Haloti Ngata dies at 42",
+      "summary": "Haloti Ngata, one of the most dominant defensive tackles of his era, has died, according to his agent.",
+      "publishedAt": "2026-12-01T02:45:37Z",
+      "teamIds": [
+        "33",
+        "8",
+        "21"
+      ]
+    },
+    {
+      "id": "08ebf7d4975bd294",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/chuba-hubbard-gives-panthers-10-0-lead",
+      "title": "Chuba Hubbard gives Panthers 10-0 lead",
+      "summary": "Chuba Hubbard has the Buccaneers in a hole.",
+      "publishedAt": "2026-12-01T02:05:54Z",
+      "teamIds": [
+        "29",
+        "27"
+      ]
+    },
+    {
+      "id": "e43b9f84bccb6e18",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/ravens-great-haloti-ngata-dies-at-42",
+      "title": "Ravens great Haloti Ngata dies at 42",
+      "summary": "Haloti Ngata, an All-Pro defensive lineman and one of the stalwarts of a Super Bowl-winning Ravens defense, has died at the age of 42.",
+      "publishedAt": "2026-12-01T01:56:59Z",
+      "teamIds": [
+        "33"
+      ]
+    },
+    {
+      "id": "4ad3a24a3125a530",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/rams-te-tyler-higbee-a-limited-practice-participant",
+      "title": "Rams TE Tyler Higbee a limited practice participant",
+      "summary": "Rams tight end Tyler Higbee bruised a lung in last Wednesday's win over the Packers.",
+      "publishedAt": "2026-12-01T01:50:38Z",
+      "teamIds": [
+        "9",
+        "14"
+      ]
+    },
     {
       "id": "c2d68ccfbe3762dc",
       "source": "pft",
@@ -113,8 +161,8 @@
       "id": "a7558583801d698d",
       "source": "pft",
       "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-panthers-rb-jonathon-brooks-is-active-bucs-lb-sirvocea-dennis-is-inactive",
-      "title": "Monday Night Football: Panthers RB Jonathon Brooks is active; Bucs LB SirVocea Dennis is inactive",
-      "summary": "The Panthers listed three players as questionable for Monday Night Football.",
+      "title": "Monday Night Football: Bucs LB SirVocea Dennis is inactive",
+      "summary": "Panthers tight end Feleipe Franks (wrist) and outside linebacker Thomas Incoom (calf) are dressed for Monday Night Football.",
       "publishedAt": "2026-12-01T00:16:21Z",
       "teamIds": [
         "29",
@@ -1600,50 +1648,6 @@
         "5",
         "13"
       ]
-    },
-    {
-      "id": "5966d5510b4322e3",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/sunday-night-football-fernando-mendoza-gets-first-win-raiders-defeat-browns-16-13",
-      "title": "Sunday Night Football: Fernando Mendoza gets first win, Raiders defeat Browns 16-13",
-      "summary": "Fernando Mendoza has win No. 1.",
-      "publishedAt": "2026-11-30T04:37:57Z",
-      "teamIds": [
-        "5",
-        "13"
-      ]
-    },
-    {
-      "id": "30e03992e63721c1",
-      "source": "espn",
-      "url": "https://espn.com/nfl/recap?gameId=401873086",
-      "title": "Mendoza gets 1st win as NFL quarterback as Raiders edge Browns 16-13, Watson injured late",
-      "summary": "Fernando Mendoza got his first victory as an NFL quarterback Sunday night with plenty of support from his Las Vegas teammates.",
-      "publishedAt": "2026-11-30T04:35:33Z",
-      "teamIds": [
-        "5",
-        "13"
-      ]
-    },
-    {
-      "id": "32c7ff3f320971a3",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50641553/rhamondre-stevenson-4-tds-helps-patriots-end-skid",
-      "title": "Rhamondre Stevenson (4 TDs) helps Patriots end skid, take down Chargers",
-      "summary": "Rhamondre Stevenson totaled 109 rushing yards and 31 receiving yards, becoming the fourth Patriots player to score four TDs in a game.",
-      "publishedAt": "2026-11-30T04:25:45Z",
-      "teamIds": [
-        "17"
-      ]
-    },
-    {
-      "id": "8a0b82f6078ea66c",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50633042/week-12-highlights-sunday-best-plays-touchdowns-2026",
-      "title": "Week 12 NFL highlights: Best plays, moments, touchdowns, more",
-      "summary": "Check here for all of the top moments, TDs and analysis from Sunday's games.",
-      "publishedAt": "2026-11-30T04:24:46Z",
-      "teamIds": []
     }
   ]
 }
