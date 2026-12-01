@@ -1174,7 +1174,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-01T01:30:53Z",
+    "takenAt": "2026-12-01T01:40:41Z",
     "games": [
       {
         "gameId": "401873079",
@@ -2392,8 +2392,7 @@
             "teamId": "29",
             "teamAbbr": "CAR",
             "roles": [
-              "rushing",
-              "receiving"
+              "rushing"
             ],
             "status": null
           },
@@ -2407,6 +2406,17 @@
               "qb"
             ],
             "status": "Out"
+          },
+          {
+            "athleteId": "4685472",
+            "name": "Tetairoa McMillan",
+            "pos": "WR",
+            "teamId": "29",
+            "teamAbbr": "CAR",
+            "roles": [
+              "receiving"
+            ],
+            "status": null
           },
           {
             "athleteId": "4685720",
