@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 12,
-  "fetchedAt": "2026-11-30T04:47:22Z",
+  "fetchedAt": "2026-12-01T01:47:23Z",
   "source": "espn",
   "games": [
     {
@@ -344,10 +344,10 @@
       "kickoffUtc": "2026-12-01T01:15:00Z",
       "homeId": "27",
       "awayId": "29",
-      "status": "scheduled",
-      "statusDetail": "11/30 - 8:15 PM EST",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "in_progress",
+      "statusDetail": "0:02 - 1st",
+      "homeScore": 0,
+      "awayScore": 3,
       "venue": "Raymond James Stadium",
       "neutralSite": false,
       "venueInfo": {
