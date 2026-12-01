@@ -1,7 +1,60 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T12:47:28Z",
+  "updatedAt": "2026-12-01T13:47:25Z",
   "items": [
+    {
+      "id": "08da35b564834380",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50653489/does-aaron-rodgers-deserve-credit-calling-mike-mccarthy",
+      "title": "Does Aaron Rodgers deserve credit for calling out Mike McCarthy?",
+      "summary": null,
+      "publishedAt": "2026-12-01T13:36:28Z",
+      "teamIds": [
+        "23"
+      ]
+    },
+    {
+      "id": "e1e5345d206a9994",
+      "source": "espn",
+      "url": "https://espn.com/fantasy/football/story/_/id/50646432/fantasy-football-waiver-wire-pickups-week-13",
+      "title": "Fantasy football: Live Week 13 free agent pickups advice with ESPN expert",
+      "summary": "ESPN fantasy football expert Eric Moody is here to answer your pressing questions live from noon to 1 p.m. ET.",
+      "publishedAt": "2026-12-01T13:03:15Z",
+      "teamIds": []
+    },
+    {
+      "id": "c20e6b6e838bf8aa",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/early-predictions-top-2027-nfl-free-agents-landing-spots-puka-nacua-george-pickens",
+      "title": "Early predictions for top 2027 NFL free agents: Potential landing spots for Puka Nacua, George Pickens, more",
+      "summary": "Where these standouts land will define the free agency cycle",
+      "publishedAt": "2026-12-01T12:48:25Z",
+      "teamIds": []
+    },
+    {
+      "id": "ab117913c2125d68",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/6-lessons-learned-nfl-week-12-malachi-fields-giants-afc-playoff-hunt",
+      "title": "6 lessons learned in NFL Week 12: Underrated rookie to keep eye on, plus messy AFC playoff hunt",
+      "summary": "The Giants finding a mid-round gem who looks like a big-time contributor for their offense is among the many things we learned in Week 12",
+      "publishedAt": "2026-12-01T12:47:20Z",
+      "teamIds": [
+        "19"
+      ]
+    },
+    {
+      "id": "42b772a7732b780a",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/worry-meter-for-afc-contenders-hitting-midseason-slumps-broncos-jaguars",
+      "title": "Worry meter for AFC contenders hitting midseason slumps: Broncos, Jaguars have big concerns",
+      "summary": "The Bills have put some distance between themselves and the rest of the pack",
+      "publishedAt": "2026-12-01T12:45:23Z",
+      "teamIds": [
+        "2",
+        "7",
+        "30"
+      ]
+    },
     {
       "id": "cdfec25046d63bbe",
       "source": "pft",
@@ -243,6 +296,19 @@
       "publishedAt": "2026-12-01T04:29:35Z",
       "teamIds": [
         "29",
+        "27"
+      ]
+    },
+    {
+      "id": "a6c55227c3b488a9",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/nfl-week-12-grades-giants-colts-bengals-saints",
+      "title": "NFL Week 12 grades: Buccaneers fail in NFC South showdown, 49ers earn high marks for stunning comeback",
+      "summary": "John Harbaugh orchestrated a comeback win, but it wasn't pretty for the Giants",
+      "publishedAt": "2026-12-01T04:27:55Z",
+      "teamIds": [
+        "19",
+        "25",
         "27"
       ]
     },
@@ -1582,77 +1648,6 @@
       "summary": "There's another new member of the 200 club.",
       "publishedAt": "2026-11-30T14:48:03Z",
       "teamIds": []
-    },
-    {
-      "id": "44c4b043db0984e8",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/nfl-week-13-early-odds-spreads-road-favorites-chiefs-rams",
-      "title": "NFL Week 13 early odds: No place like home? 9 road favorites on deck, including Chiefs at Rams",
-      "summary": "Buffalo, Houston and Washington are among the road favorites",
-      "publishedAt": "2026-11-30T14:42:47Z",
-      "teamIds": [
-        "12",
-        "14"
-      ]
-    },
-    {
-      "id": "025cf152f1f13fc2",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/buccaneers-panthers-how-to-watch-prediction-odds-spread-nfc-south",
-      "title": "Buccaneers vs. Panthers prediction: How Tampa Bay can cut into Carolina's NFC South lead on 'MNF'",
-      "summary": "How to watch, what to know and a prediction for the Monday night contest in Tampa Bay",
-      "publishedAt": "2026-11-30T14:21:55Z",
-      "teamIds": [
-        "29",
-        "27"
-      ]
-    },
-    {
-      "id": "099935efb0be50bc",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/can-shedeur-sanders-save-browns-season-clevelands-playoff-chances-deshaun-watson-injury",
-      "title": "Can Shedeur Sanders save the Browns season? Examining Cleveland's playoff chances after Deshaun Watson injury",
-      "summary": "After flashing star potential with a 297-yard outing in Week 9, the second-year passer inherits a 6-5 squad",
-      "publishedAt": "2026-11-30T14:19:57Z",
-      "teamIds": [
-        "5"
-      ]
-    },
-    {
-      "id": "f1d228abaddf04ff",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/2026-nfl-playoff-picture-standings-bills-49ers-10-wins-rams-patriots-wild-card",
-      "title": "2026 NFL playoff picture, standings: Bills, 49ers reach 10 wins; Panthers have firm grip on NFC South",
-      "summary": "A comprehensive look at all seven seeds in the AFC and NFC and the teams on the outside looking in",
-      "publishedAt": "2026-11-30T14:17:45Z",
-      "teamIds": [
-        "2",
-        "29",
-        "25"
-      ]
-    },
-    {
-      "id": "b12f49600cc4eea8",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/falcons-have-given-no-thought-to-a-quarterback-change",
-      "title": "Falcons have given no thought to a quarterback change",
-      "summary": "The Falcons were tied with the Vikings at the start of the fourth quarter on Sunday, but the final 15 minutes were not their finest hour.",
-      "publishedAt": "2026-11-30T14:04:14Z",
-      "teamIds": [
-        "1",
-        "16"
-      ]
-    },
-    {
-      "id": "e77b51c552e37f74",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/demeco-ryans-blake-fisher-put-himself-in-a-bad-position-shouldnt-do-what-he-was-doing",
-      "title": "DeMeco Ryans: Blake Fisher put himself in a bad position, shouldn't do what he was doing",
-      "summary": "Texans head coach DeMeco Ryans addressed a video posted to social media last week that showed offensive tackle Blake Fisher involved in a physical altercation with a woman during his postgame press conference on Sunday.",
-      "publishedAt": "2026-11-30T13:55:23Z",
-      "teamIds": [
-        "34"
-      ]
     }
   ]
 }
