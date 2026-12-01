@@ -831,3 +831,9 @@ R129 KI Zweitmeinung blind (D059)
     Schritt: push.yml Meinungsschritt.
     Erwartet: Prompt ohne Spread, Over/Under und Marktwahrscheinlichkeit, Meinung mit Quellen gespeichert, marketPickTeamId und marketProb weiter in der Datei für den Vergleich.
     Status: bestanden lokal 2026-11-09 per Test, echt ab Week 10, Auswertung nach Week 13
+
+R130 Duo Testseite unter der seitlichen Leiste (D060)
+    Vorbedingung: duo-test.html live, iPhone Duo zugeklappt.
+    Schritt: Seite im Safari Tab und als Home Bildschirm App öffnen, hoch und quer, mit cover und ohne cover. Lineal und Hintergrund unter der Leiste ansehen, orange und grüne Tippfelder antippen, Bericht kopieren.
+    Erwartet: Bericht mit inner, screen, insets und Tapzählern für jede Variante. Daraus Entscheid, ob die App Hintergründe unter die Leiste ziehen kann.
+    Status: bestanden lokal 2026-12-01 (382 x 580, 594 x 368, 951 x 585, ohne waagrechtes Scrollen, keine Fehler), offen Nutzer am Gerät

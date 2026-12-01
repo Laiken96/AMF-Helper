@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="de-CH">
+  <head>
+    <meta charset="UTF-8" />
+    <meta id="vp" name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <script>
+      // Variante per URL: ?fit=auto schaltet viewport-fit=cover ab, ?bg=solid zeigt einfarbigen Hintergrund
+      (function () {
+        var p = new URLSearchParams(location.search);
+        if (p.get("fit") === "auto")
+          document.getElementById("vp").setAttribute("content", "width=device-width, initial-scale=1");
+        if (p.get("bg") === "solid") document.documentElement.classList.add("solid");
+      })();
+    </script>
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#0B0E13" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Duo Test" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <title>Duo Test</title>
+    <style>
+      /* Testseite für das iPhone Duo (R130): Malt Safari bzw. die Home Bildschirm App Inhalte unter der
+         seitlichen Leiste, und kommen Taps dort an? Eigenständig, ohne Abhängigkeit zur App. */
+      :root {
+        --sat: env(safe-area-inset-top, 0px);
+        --sar: env(safe-area-inset-right, 0px);
+        --sab: env(safe-area-inset-bottom, 0px);
+        --sal: env(safe-area-inset-left, 0px);
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html {
+        /* Streifenmuster: erscheint es unter der Leiste, malt die Seite dort. Einfarbig heisst Safari füllt nur */
+        background: repeating-linear-gradient(45deg, #0b0e13 0 14px, #1d3a5c 14px 28px);
+        color: #e8ecf2;
+        font: 15px/1.4 -apple-system, system-ui, sans-serif;
+        -webkit-text-size-adjust: 100%;
+        touch-action: manipulation;
+      }
+      html.solid {
+        background: #0b0e13;
+      }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        padding: max(12px, var(--sat)) max(16px, var(--sar)) max(16px, var(--sab)) max(16px, var(--sal));
+      }
+      h1 {
+        font-size: 18px;
+        margin: 0 0 6px;
+      }
+      p {
+        margin: 6px 0;
+        max-width: 70ch;
+      }
+      .box {
+        background: rgba(11, 14, 19, 0.88);
+        border: 1px solid #2c3746;
+        border-radius: 12px;
+        padding: 10px 12px;
+        margin: 10px 0;
+      }
+      pre {
+        margin: 0;
+        white-space: pre-wrap;
+        word-break: break-word;
+        font: 12px/1.35 ui-monospace, Menlo, monospace;
+      }
+      .row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+      }
+      button,
+      .btn {
+        min-height: 44px;
+        padding: 0 14px;
+        border-radius: 10px;
+        border: 1px solid #3b4b60;
+        background: #1a2330;
+        color: #e8ecf2;
+        font: inherit;
+        text-decoration: none;
+        display: inline-flex;
+        align-items: center;
+      }
+      .btn.on {
+        background: #2f6fd6;
+        border-color: #2f6fd6;
+      }
+      /* Lineal über die ganze Breite und 160 px über beide Ränder hinaus. Fixierte Elemente vergrössern
+         die Scrollfläche nicht, die Seite bleibt also ohne waagrechtes Scrollen. */
+      .ruler {
+        position: fixed;
+        left: -160px;
+        right: -160px;
+        top: 46%;
+        height: 64px;
+        background: repeating-linear-gradient(90deg, #ff2d95 0 20px, #ffd60a 20px 40px);
+        z-index: 5;
+        pointer-events: none;
+      }
+      .tick {
+        position: absolute;
+        top: 0;
+        width: 40px;
+        margin-left: -20px;
+        text-align: center;
+        font: 700 13px/64px ui-monospace, Menlo, monospace;
+        color: #000;
+      }
+      .edge {
+        position: fixed;
+        top: 46%;
+        height: 64px;
+        width: 2px;
+        background: #00e676;
+        z-index: 6;
+        pointer-events: none;
+      }
+      .edge.l {
+        left: 0;
+      }
+      .edge.r {
+        right: 0;
+      }
+      /* Tippfelder: aussen liegen ganz ausserhalb des Layouts, innen direkt am Rand */
+      .zone {
+        position: fixed;
+        top: 26%;
+        width: 70px;
+        height: 70px;
+        z-index: 7;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        font: 700 12px/1.2 -apple-system, system-ui, sans-serif;
+        color: #000;
+        border-radius: 8px;
+        user-select: none;
+        -webkit-user-select: none;
+      }
+      .zone.out {
+        background: #ff9f0a;
+      }
+      .zone.in {
+        background: #30d158;
+      }
+      #zoneRout {
+        right: -70px;
+      }
+      #zoneRin {
+        right: 0;
+      }
+      #zoneLout {
+        left: -70px;
+      }
+      #zoneLin {
+        left: 0;
+      }
+      /* Kopfband über die volle Breite wie ein Header Hintergrund, der unter die Leiste laufen soll */
+      .band {
+        position: fixed;
+        left: -160px;
+        right: -160px;
+        bottom: 0;
+        height: calc(28px + var(--sab));
+        background: #2f6fd6;
+        z-index: 4;
+        pointer-events: none;
+      }
+      .spacer {
+        height: 60vh;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Duo Test</h1>
+    <p>
+      Prüft, ob die Seite unter der seitlichen Safari Leiste malen kann und ob Taps dort ankommen. Im Safari Tab und
+      als Home Bildschirm App testen, jeweils zugeklappt hoch und quer.
+    </p>
+
+    <div class="box">
+      <p><b>So ablesen</b></p>
+      <p>1. Gelb und pink gestreiftes Lineal in der Mitte: Welche Zahl siehst du ganz am Rand unter der Leiste? Grüne Linie = Layoutrand.</p>
+      <p>2. Hintergrund unter der Leiste gestreift (Seite malt) oder einfarbig (Safari füllt nur)?</p>
+      <p>3. Orange Felder liegen ausserhalb des Layouts, grüne am Rand. Antippen und Zähler prüfen.</p>
+      <p>4. Unten «Bericht kopieren» und mir den Text schicken.</p>
+    </div>
+
+    <div class="box">
+      <div class="row">
+        <a class="btn" id="fitCover" href="?fit=cover">cover</a>
+        <a class="btn" id="fitAuto" href="?fit=auto">ohne cover</a>
+        <a class="btn" id="bgSolid" href="?bg=solid">einfarbig</a>
+        <button id="copy" type="button">Bericht kopieren</button>
+        <button id="clear" type="button">Taps leeren</button>
+      </div>
+    </div>
+
+    <div class="box"><pre id="out">lädt</pre></div>
+    <div class="box"><pre id="taps">Noch keine Taps</pre></div>
+    <div class="spacer"></div>
+    <p>Ende der Seite</p>
+
+    <div class="band"></div>
+    <div class="ruler" id="ruler"></div>
+    <div class="edge l"></div>
+    <div class="edge r"></div>
+    <div class="zone out" id="zoneLout">L aussen<span>0</span></div>
+    <div class="zone in" id="zoneLin">L innen<span>0</span></div>
+    <div class="zone in" id="zoneRin">R innen<span>0</span></div>
+    <div class="zone out" id="zoneRout">R aussen<span>0</span></div>
+    <div id="probe" style="position: fixed; visibility: hidden; pointer-events: none; padding: var(--sat) var(--sar) var(--sab) var(--sal)"></div>
+
+    <script>
+      (function () {
+        var params = new URLSearchParams(location.search);
+        var fit = params.get("fit") === "auto" ? "auto" : "cover";
+        document.getElementById(fit === "auto" ? "fitAuto" : "fitCover").classList.add("on");
+        if (params.get("bg") === "solid") document.getElementById("bgSolid").classList.add("on");
+
+        var counts = { zoneLout: 0, zoneLin: 0, zoneRin: 0, zoneRout: 0 };
+        var tapLog = [];
+
+        function mq(q) {
+          try {
+            var m = window.matchMedia(q);
+            if (m.media === "not all") return "unbekannt";
+            return m.matches ? "ja" : "nein";
+          } catch (e) {
+            return "Fehler";
+          }
+        }
+
+        function insets() {
+          var s = getComputedStyle(document.getElementById("probe"));
+          return [s.paddingTop, s.paddingRight, s.paddingBottom, s.paddingLeft]
+            .map(function (v) {
+              return Math.round(parseFloat(v) || 0);
+            })
+            .join(" ");
+        }
+
+        function drawRuler() {
+          var r = document.getElementById("ruler");
+          r.innerHTML = "";
+          var w = window.innerWidth;
+          for (var x = -160; x <= w + 160; x += 40) {
+            var t = document.createElement("div");
+            t.className = "tick";
+            t.style.left = x + 160 + "px";
+            t.textContent = String(x);
+            r.appendChild(t);
+          }
+        }
+
+        function report() {
+          var vv = window.visualViewport;
+          var standalone = navigator.standalone === true || mq("(display-mode: standalone)") === "ja";
+          var lines = [
+            "Zeit " + new Date().toISOString().slice(0, 19).replace("T", " ") + " UTC",
+            "Modus " + (standalone ? "Home Bildschirm App" : "Safari Tab") + ", fit " + fit + ", bg " + (params.get("bg") || "streifen"),
+            "Lage " + (mq("(orientation: landscape)") === "ja" ? "quer" : "hoch"),
+            "inner " + window.innerWidth + " x " + window.innerHeight,
+            "client " + document.documentElement.clientWidth + " x " + document.documentElement.clientHeight,
+            "outer " + window.outerWidth + " x " + window.outerHeight,
+            "screen " + screen.width + " x " + screen.height,
+            "visual " + (vv ? Math.round(vv.width) + " x " + Math.round(vv.height) + " offset " + Math.round(vv.offsetLeft) + "/" + Math.round(vv.offsetTop) + " scale " + vv.scale.toFixed(2) : "fehlt"),
+            "dpr " + window.devicePixelRatio,
+            "insets oben rechts unten links " + insets(),
+            "device-posture folded " + mq("(device-posture: folded)"),
+            "horizontal-viewport-segments 2 " + mq("(horizontal-viewport-segments: 2)"),
+            "Tippfelder L aussen " + counts.zoneLout + ", L innen " + counts.zoneLin + ", R innen " + counts.zoneRin + ", R aussen " + counts.zoneRout,
+          ];
+          document.getElementById("out").textContent = lines.join("\n");
+          return lines.join("\n");
+        }
+
+        function update() {
+          drawRuler();
+          report();
+        }
+
+        Object.keys(counts).forEach(function (id) {
+          document.getElementById(id).addEventListener("pointerdown", function () {
+            counts[id] += 1;
+            this.querySelector("span").textContent = String(counts[id]);
+            report();
+          });
+        });
+
+        document.addEventListener(
+          "pointerdown",
+          function (e) {
+            var t = e.target && e.target.id ? "#" + e.target.id : e.target ? e.target.tagName.toLowerCase() : "?";
+            tapLog.unshift("x " + Math.round(e.clientX) + " y " + Math.round(e.clientY) + " " + t);
+            tapLog = tapLog.slice(0, 10);
+            document.getElementById("taps").textContent = "Letzte Taps (x relativ zum Layoutrand links)\n" + tapLog.join("\n");
+          },
+          true,
+        );
+
+        document.getElementById("clear").addEventListener("click", function () {
+          tapLog = [];
+          Object.keys(counts).forEach(function (id) {
+            counts[id] = 0;
+            document.getElementById(id).querySelector("span").textContent = "0";
+          });
+          document.getElementById("taps").textContent = "Noch keine Taps";
+          report();
+        });
+
+        document.getElementById("copy").addEventListener("click", function () {
+          var text = report() + "\n" + tapLog.join("\n");
+          var btn = this;
+          function done(msg) {
+            btn.textContent = msg;
+            setTimeout(function () {
+              btn.textContent = "Bericht kopieren";
+            }, 1500);
+          }
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).then(
+              function () {
+                done("Kopiert");
+              },
+              function () {
+                done("Kopieren fehlgeschlagen");
+              },
+            );
+          } else {
+            done("Kopieren nicht möglich");
+          }
+        });
+
+        window.addEventListener("resize", update);
+        window.addEventListener("orientationchange", function () {
+          setTimeout(update, 300);
+        });
+        if (window.visualViewport) window.visualViewport.addEventListener("resize", update);
+        update();
+        setTimeout(update, 500);
+      })();
+    </script>
+  </body>
+</html>
