@@ -1,7 +1,25 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T22:47:30Z",
+  "updatedAt": "2026-12-01T23:47:24Z",
   "items": [
+    {
+      "id": "4193acb478b80f12",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50657745/why-bucky-irving-start-fantasy-week",
+      "title": "Why Bucky Irving is a must start in fantasy this week",
+      "summary": null,
+      "publishedAt": "2026-12-01T23:40:28Z",
+      "teamIds": []
+    },
+    {
+      "id": "3700951a95d8554d",
+      "source": "espn",
+      "url": "https://espn.com/fantasy/football/story/_/id/49309401/fantasy-football-knockout-rankings-top-200",
+      "title": "Fantasy football Knockout league: 6-team rankings for leagues starting Week 13",
+      "summary": "Rankings for knockout leagues, where the lowest-scoring team is eliminated and the last team standing wins.",
+      "publishedAt": "2026-12-01T22:48:26Z",
+      "teamIds": []
+    },
     {
       "id": "42598f9455d821bc",
       "source": "pft",
@@ -1584,29 +1602,6 @@
       "teamIds": [
         "29",
         "27"
-      ]
-    },
-    {
-      "id": "e43b9f84bccb6e18",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/ravens-great-haloti-ngata-dies-at-42",
-      "title": "Ravens great Haloti Ngata dies at 42",
-      "summary": "Haloti Ngata, an All-Pro defensive lineman and one of the stalwarts of a Super Bowl-winning Ravens defense, has died at the age of 42.",
-      "publishedAt": "2026-12-01T01:56:59Z",
-      "teamIds": [
-        "33"
-      ]
-    },
-    {
-      "id": "4ad3a24a3125a530",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/rams-te-tyler-higbee-a-limited-practice-participant",
-      "title": "Rams TE Tyler Higbee a limited practice participant",
-      "summary": "Rams tight end Tyler Higbee bruised a lung in last Wednesday's win over the Packers.",
-      "publishedAt": "2026-12-01T01:50:38Z",
-      "teamIds": [
-        "9",
-        "14"
       ]
     }
   ]
