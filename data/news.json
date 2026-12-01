@@ -1,7 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T07:47:30Z",
+  "updatedAt": "2026-12-01T08:47:28Z",
   "items": [
+    {
+      "id": "988f9814f04c54d7",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/baker-mayfield-the-field-was-horrible-i-wasnt-able-to-get-great-footing-on-monday-night",
+      "title": "Baker Mayfield: The field was horrible, I wasn't able to get great footing on Monday night",
+      "summary": "Mayfield was asked what is going wrong with the Bucs' passing game, and the first thing he mentioned was the Raymond James Stadium playing surface.",
+      "publishedAt": "2026-12-01T08:37:18Z",
+      "teamIds": [
+        "27"
+      ]
+    },
     {
       "id": "42ccc406fef6e152",
       "source": "espn",
@@ -32,6 +43,18 @@
       "title": "Chuba Hubbard rushes for three scores as Panthers take down Bucs",
       "summary": null,
       "publishedAt": "2026-12-01T06:23:47Z",
+      "teamIds": [
+        "29",
+        "27"
+      ]
+    },
+    {
+      "id": "224eb176d36e08c5",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-12",
+      "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 12",
+      "summary": "The Panthers are in control in the NFC South after beating the Buccaneers on Monday night, and six of the NFL's eight divisions have clear favorites, while only the AFC West and NFC North are still close races.",
+      "publishedAt": "2026-12-01T05:45:00Z",
       "teamIds": [
         "29",
         "27"
@@ -1635,31 +1658,6 @@
       "publishedAt": "2026-11-30T11:35:52Z",
       "teamIds": [
         "19"
-      ]
-    },
-    {
-      "id": "25b0ccf44e4b9ddd",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/kyle-shanahan-i-think-deebo-samuels-the-greatest-gadget-player-of-all-time",
-      "title": "Kyle Shanahan: I think Deebo Samuel's the greatest gadget player of all time",
-      "summary": "The 49ers needed their best players to lead them back from a 14-point deficit in the second half against the Seahawks and they came through on both sides of the ball.",
-      "publishedAt": "2026-11-30T11:24:42Z",
-      "teamIds": [
-        "26",
-        "25"
-      ]
-    },
-    {
-      "id": "17aa93c879a1c555",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/colts-enter-bye-at-3-9-and-theres-no-reason-to-think-shane-steichen-will-be-fired",
-      "title": "Colts enter bye at 3-9, and there's no reason to think Shane Steichen will be fired",
-      "summary": "On one hand, the Colts blew a 10-point lead at home against the Giants on Sunday — the same as they had six weeks earlier against the Titans.",
-      "publishedAt": "2026-11-30T11:13:19Z",
-      "teamIds": [
-        "11",
-        "19",
-        "10"
       ]
     }
   ]
