@@ -422,3 +422,10 @@ Jeder Entscheid vier Zeilen. Neue Einträge unten anhängen, alte nie löschen. 
 - Entscheid: Entscheid des Nutzers. Der Prompt der KI Zweitmeinung enthält keine Quote und keine Marktwahrscheinlichkeit mehr, und das Modell soll nicht nach Quoten oder Buchmacher Tipps suchen. Die Marktwerte werden weiter zur Meinung gespeichert, nur für den Vergleich. Der Schattenmodus (D040) beginnt für die blinde Messung neu mit Week 10 und läuft 4 Wochen bis Week 13, danach Entscheid mit Trefferquote, Brier Score und Fällen mit abweichendem Sieger
 - Begründung: In Week 9 übernahm das Modell in 14 von 14 Spielen den Favoriten des Marktes, die Prozente lagen meist 1 bis 5 Punkte daneben (Brier 0.133 gegen Markt 0.128). Mit Quote im Prompt kann die Zweitmeinung keinen eigenen Wert zeigen
 - Verworfen: Begründung jetzt schon im Spielblatt zeigen, Abschalten (Wahl des Nutzers)
+
+## D060 Testseite Duo Aussendisplay (OutSpan Abklärung)
+
+- Datum: 2026-12-01
+- Entscheid: Wunsch des Nutzers. Eigenständige Testseite public/duo-test.html (live unter /AMF-Helper/duo-test.html) klärt am Gerät, ob die Seite im Duo zugeklappt unter der seitlichen Safari Leiste malen kann und ob Taps dort ankommen, im Safari Tab und als Home Bildschirm App. Lineal und Tippfelder über den Layoutrand hinaus, Messwerte und Bericht zum Kopieren, Varianten mit und ohne viewport-fit=cover. Die App bleibt unverändert. Erst nach den Messwerten Entscheid, ob die Funktion von OutSpan (Hintergründe unter die Leiste, Klickbares frei) in der App per CSS nachgebaut wird
+- Begründung: WebKit (Safari 27.1) schreibt, Webinhalt füllt den Bereich hinter den seitlichen Bedienelementen derzeit nicht, Safari färbt ihn mit der Seitenfarbe. OutSpan ist eine Safari Erweiterung und speist vermutlich CSS ein. Ob das auch ohne Erweiterung und in der Home Bildschirm App wirkt, ist nicht belegt. Der Prompt mit reinem CSS und ohne JS Erkennung hätte D053 und R113 gebrochen
+- Verworfen: Prompt ohne Messung umsetzen, JS Erkennung des Duo entfernen
