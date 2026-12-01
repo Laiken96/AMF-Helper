@@ -1174,7 +1174,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-01T01:20:39Z",
+    "takenAt": "2026-12-01T01:30:53Z",
     "games": [
       {
         "gameId": "401873079",
@@ -2421,6 +2421,18 @@
             "status": null
           },
           {
+            "athleteId": "3052587",
+            "name": "Baker Mayfield",
+            "pos": "QB",
+            "teamId": "27",
+            "teamAbbr": "TB",
+            "roles": [
+              "qb",
+              "passing"
+            ],
+            "status": null
+          },
+          {
             "athleteId": "3120590",
             "name": "Easton Stick",
             "pos": "QB",
@@ -2430,6 +2442,17 @@
               "qb"
             ],
             "status": "Out"
+          },
+          {
+            "athleteId": "4243331",
+            "name": "Cade Otton",
+            "pos": "TE",
+            "teamId": "27",
+            "teamAbbr": "TB",
+            "roles": [
+              "receiving"
+            ],
+            "status": null
           },
           {
             "athleteId": "4596448",
