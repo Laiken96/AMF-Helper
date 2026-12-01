@@ -1,7 +1,61 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T19:47:27Z",
+  "updatedAt": "2026-12-01T20:47:33Z",
   "items": [
+    {
+      "id": "d77d4853b15a1846",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/49907062/aaron-rodgers-2026-nfl-season-steelers-packers-jets-tracking-records-milestones",
+      "title": "Week-by-week tracker of Aaron Rodgers' final season before it took a turn",
+      "summary": "The veteran quarterback ranks third in career passing TDs and fifth in passing yardage all-time. Here's the latest on Rodgers.",
+      "publishedAt": "2026-12-01T20:45:10Z",
+      "teamIds": [
+        "23"
+      ]
+    },
+    {
+      "id": "f57753178b2fea19",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/rams-expect-steve-avila-tyler-higbee-to-play-thursday",
+      "title": "Rams expect Steve Avila, Tyler Higbee to play Thursday",
+      "summary": "Rams left guard Steve Avila is on the right track to return to the lineup for Thursday's game against the Chiefs.",
+      "publishedAt": "2026-12-01T20:35:44Z",
+      "teamIds": [
+        "12",
+        "14"
+      ]
+    },
+    {
+      "id": "52a820cfb953de6f",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/chiefs-again-list-kenneth-walker-as-full-participant-for-tuesdays-practice",
+      "title": "Chiefs again list Kenneth Walker as full participant for Tuesday's practice",
+      "summary": "Chiefs head coach Andy Reid noted that Kenneth Walker did a nice job during practice this week.",
+      "publishedAt": "2026-12-01T20:32:54Z",
+      "teamIds": [
+        "12"
+      ]
+    },
+    {
+      "id": "336c5103fe639bff",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/ben-johnson-bears-have-confidence-not-complacency",
+      "title": "Ben Johnson: Bears have confidence, not complacency",
+      "summary": "The Bears are 9-2, in first place in the best division in the NFL, and are among the handful of teams that have legitimate Super Bowl aspirations this season.",
+      "publishedAt": "2026-12-01T20:19:20Z",
+      "teamIds": [
+        "3"
+      ]
+    },
+    {
+      "id": "a5d77d6ddb02ae3c",
+      "source": "espn",
+      "url": "https://espn.com/fantasy/football/story/_/id/49954186/fantasy-football-rankings-consistency-ratings-start-sit-value",
+      "title": "Fantasy football consistency ratings: 2024 to 2026",
+      "summary": "The consistency ratings weigh both how consistent and how start-worthy players have been from 2024 to 2026.",
+      "publishedAt": "2026-12-01T19:46:39Z",
+      "teamIds": []
+    },
     {
       "id": "28747fe37d1e7d3a",
       "source": "espn",
@@ -788,6 +842,17 @@
       ]
     },
     {
+      "id": "1541d4e407310c54",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/broncos-players-coaches-mourn-loss-dl-coach-jamar-cain",
+      "title": "Broncos players, coaches mourn the loss of DL coach Jamar Cain",
+      "summary": "Denver announced the death of Cain on Monday, saying he died unexpectedly at 46-years-old",
+      "publishedAt": "2026-12-01T13:35:12Z",
+      "teamIds": [
+        "7"
+      ]
+    },
+    {
       "id": "e1e5345d206a9994",
       "source": "espn",
       "url": "https://espn.com/fantasy/football/story/_/id/50646432/fantasy-football-waiver-wire-pickups-week-13",
@@ -1553,70 +1618,6 @@
         "33",
         "34",
         "23"
-      ]
-    },
-    {
-      "id": "7e579e3aaf282cc3",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50648036/cardinals-start-kedon-slovis-qb-carson-beck-out",
-      "title": "Cardinals to start Kedon Slovis at QB if Carson Beck is out",
-      "summary": "Cardinals quarterback Carson Beck is expected to start Sunday after missing the past two games with back spasms. If Beck can't go, Kedon Slovis would start.",
-      "publishedAt": "2026-11-30T22:47:03Z",
-      "teamIds": [
-        "22"
-      ]
-    },
-    {
-      "id": "fe9fa223143e971a",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50647954/vikings-waive-wr-jennings-weeks-trade-talks-49ers",
-      "title": "Vikings waive WR Jauan Jennings, claim WR Cody White",
-      "summary": "The Vikings waived Jauan Jennings on Monday, weeks after he expressed his desire remain with Minnesota after the 49ers tried to reacquire him in a trade.",
-      "publishedAt": "2026-11-30T22:44:53Z",
-      "teamIds": [
-        "16"
-      ]
-    },
-    {
-      "id": "94d913beb54ed5e4",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-waive-wr-jauan-jennings",
-      "title": "Vikings waive WR Jauan Jennings",
-      "summary": "The Vikings are moving on from wide receiver Jauan Jennings.",
-      "publishedAt": "2026-11-30T22:38:34Z",
-      "teamIds": [
-        "16"
-      ]
-    },
-    {
-      "id": "e7236bd6a9d8eeb6",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/tua-tagovailoa-clears-waivers-becomes-a-free-agent",
-      "title": "Tua Tagovailoa clears waivers, becomes a free agent",
-      "summary": "Tua Tagovailoa is officially a free agent.",
-      "publishedAt": "2026-11-30T22:30:57Z",
-      "teamIds": []
-    },
-    {
-      "id": "bafeeeb24c827b3f",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50647675/49ers-optimistic-qb-purdy-return-practice-week",
-      "title": "49ers optimistic QB Purdy will return to practice this week",
-      "summary": "49ers quarterback Brock Purdy could return to practice as early as Wednesday this week, Kyle Shanahan said Monday.",
-      "publishedAt": "2026-11-30T22:30:01Z",
-      "teamIds": [
-        "25"
-      ]
-    },
-    {
-      "id": "491f5f8db9e7ea49",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50647798/beck-go-slovis-start-cardinals",
-      "title": "Mike LaFleur: If Beck can't go, Slovis will start for Cardinals",
-      "summary": null,
-      "publishedAt": "2026-11-30T22:27:45Z",
-      "teamIds": [
-        "22"
       ]
     }
   ]
