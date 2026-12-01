@@ -6,7 +6,7 @@
   "baselineFrom": "2026-12-03T05:00:00Z",
   "baseline": null,
   "current": {
-    "takenAt": "2026-12-01T21:10:41Z",
+    "takenAt": "2026-12-01T22:10:35Z",
     "games": [
       {
         "gameId": "401873096",
@@ -1009,6 +1009,17 @@
               "passing"
             ],
             "status": null
+          },
+          {
+            "athleteId": "3924327",
+            "name": "Drew Lock",
+            "pos": "QB",
+            "teamId": "26",
+            "teamAbbr": "SEA",
+            "roles": [
+              "qb"
+            ],
+            "status": "Injured Reserve"
           },
           {
             "athleteId": "4430878",
