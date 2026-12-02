@@ -6,7 +6,7 @@
   "baselineFrom": "2026-12-03T05:00:00Z",
   "baseline": null,
   "current": {
-    "takenAt": "2026-12-02T23:20:38Z",
+    "takenAt": "2026-12-02T23:30:57Z",
     "games": [
       {
         "gameId": "401873096",
@@ -143,17 +143,6 @@
             "status": null
           },
           {
-            "athleteId": "4241464",
-            "name": "Mac Jones",
-            "pos": "QB",
-            "teamId": "25",
-            "teamAbbr": "SF",
-            "roles": [
-              "qb"
-            ],
-            "status": "Questionable"
-          },
-          {
             "athleteId": "4361741",
             "name": "Brock Purdy",
             "pos": "QB",
@@ -163,7 +152,7 @@
               "qb",
               "passing"
             ],
-            "status": "Questionable"
+            "status": null
           }
         ]
       },
@@ -660,7 +649,7 @@
             "roles": [
               "rushing"
             ],
-            "status": null
+            "status": "Questionable"
           },
           {
             "athleteId": "4869645",
