@@ -1,7 +1,106 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T20:47:28Z",
+  "updatedAt": "2026-12-02T21:47:30Z",
   "items": [
+    {
+      "id": "51d2a07046ac9c32",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaxon-smith-njigba-in-uncharted-territory-with-53-of-seahawks-receiving-yards",
+      "title": "Jaxon Smith-Njigba in uncharted territory with 53% of Seahawks' receiving yards",
+      "summary": "Jaxon Smith-Njigba has more receiving yards this season than everyone else on the Seahawks combined, an achievement unlike any in living memory for a wide receiver.",
+      "publishedAt": "2026-12-02T21:42:40Z",
+      "teamIds": [
+        "26"
+      ]
+    },
+    {
+      "id": "0942af810e030f3b",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-burrow-listed-as-limited-in-practice-expects-to-feel-great-sunday",
+      "title": "Joe Burrow listed as limited in practice, expects to feel great Sunday",
+      "summary": "Bengals quarterback Joe Burrow was listed as a limited participant in practice on Wednesday, but there's no sign of concern about his ankle injury impacting his readiness for Sunday's game against the Browns.",
+      "publishedAt": "2026-12-02T21:41:26Z",
+      "teamIds": [
+        "4",
+        "5"
+      ]
+    },
+    {
+      "id": "ca61aafd93c43b29",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/baker-mayfield-reiterates-that-the-field-conditions-were-horrible-on-monday-night",
+      "title": "Baker Mayfield reiterates that the field conditions were \"horrible\" on Monday night",
+      "summary": "After Monday night's loss to the Panthers, Buccaneers quarterback Baker Mayfield said \"the field was horrible\" (while also saying he wasn't blaming the conditions for his performance).",
+      "publishedAt": "2026-12-02T21:26:06Z",
+      "teamIds": [
+        "29",
+        "27"
+      ]
+    },
+    {
+      "id": "e0d57d6fed0ef80b",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50666703/fbi-investigation-fraud-former-nfl-players",
+      "title": "FBI investigating alleged scam that snared former NFL players",
+      "summary": "Athletes, others lost fortunes to alleged mastermind, who was found dead in a swimming pool",
+      "publishedAt": "2026-12-02T21:23:30Z",
+      "teamIds": []
+    },
+    {
+      "id": "8af42048403d8a07",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/buccaneers-place-kenneth-gainwell-on-ir",
+      "title": "Buccaneers place Kenneth Gainwell on IR",
+      "summary": "The Buccaneers will be without one of their key offensive contributors for at least the next four weeks.",
+      "publishedAt": "2026-12-02T21:23:29Z",
+      "teamIds": [
+        "27"
+      ]
+    },
+    {
+      "id": "c4dbd2557c4655bc",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/abdul-carter-malik-nabers-cam-skattebo-did-not-practice-wednesday",
+      "title": "Abdul Carter, Malik Nabers, Cam Skattebo did not practice Wednesday",
+      "summary": "The Giants were missing a handful of key players at practice on Wednesday.",
+      "publishedAt": "2026-12-02T21:22:40Z",
+      "teamIds": [
+        "19"
+      ]
+    },
+    {
+      "id": "533a7263e2623d95",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/derrick-moore-malcolm-rodriguez-out-of-practice-for-lions",
+      "title": "Derrick Moore, Malcolm Rodriguez out of practice for Lions",
+      "summary": "Lions rookie defensive end Derrick Moore has been on a hot streak in recent weeks, but he was not on the field when the team practiced on Wednesday.",
+      "publishedAt": "2026-12-02T21:13:44Z",
+      "teamIds": [
+        "8"
+      ]
+    },
+    {
+      "id": "e9d8aef0bcf6d332",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/an-agents-take-deshaun-watson-expensive-exit-cleveland-browns-contract",
+      "title": "An Agent's Take: Deshaun Watson's expensive exit from his Cleveland Browns contract",
+      "summary": "Watson's knee injury ends any chance of returning to Cleveland in 2027, but a post-June 1 release leaves the Browns with an $86 million dead cap hit",
+      "publishedAt": "2026-12-02T21:12:04Z",
+      "teamIds": [
+        "5"
+      ]
+    },
+    {
+      "id": "a9adfc371c58ba60",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/robert-saleh-wont-hand-play-calling-to-dc-gus-bradley-im-going-to-see-it-through",
+      "title": "Robert Saleh won't hand play-calling to DC Gus Bradley: \"I'm going to see it through\"",
+      "summary": "It’s been a rough go for Robert Saleh’s defense in his first year as head coach of the Titans.",
+      "publishedAt": "2026-12-02T21:03:46Z",
+      "teamIds": [
+        "10"
+      ]
+    },
     {
       "id": "c929dfa2b444d539",
       "source": "espn",
@@ -1517,97 +1616,6 @@
       "teamIds": [
         "12",
         "14"
-      ]
-    },
-    {
-      "id": "52a820cfb953de6f",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/chiefs-again-list-kenneth-walker-as-full-participant-for-tuesdays-practice",
-      "title": "Chiefs again list Kenneth Walker as full participant for Tuesday's practice",
-      "summary": "Chiefs head coach Andy Reid noted that Kenneth Walker did a nice job during practice this week.",
-      "publishedAt": "2026-12-01T20:32:54Z",
-      "teamIds": [
-        "12"
-      ]
-    },
-    {
-      "id": "336c5103fe639bff",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/ben-johnson-bears-have-confidence-not-complacency",
-      "title": "Ben Johnson: Bears have confidence, not complacency",
-      "summary": "The Bears are 9-2, in first place in the best division in the NFL, and are among the handful of teams that have legitimate Super Bowl aspirations this season.",
-      "publishedAt": "2026-12-01T20:19:20Z",
-      "teamIds": [
-        "3"
-      ]
-    },
-    {
-      "id": "a5d77d6ddb02ae3c",
-      "source": "espn",
-      "url": "https://espn.com/fantasy/football/story/_/id/49954186/fantasy-football-rankings-consistency-ratings-start-sit-value",
-      "title": "Fantasy football consistency ratings: 2024 to 2026",
-      "summary": "The consistency ratings weigh both how consistent and how start-worthy players have been from 2024 to 2026.",
-      "publishedAt": "2026-12-01T19:46:39Z",
-      "teamIds": []
-    },
-    {
-      "id": "28747fe37d1e7d3a",
-      "source": "espn",
-      "url": "https://espn.com/espn/betting/story/_/id/48476156/2026-nfl-awards-betting-odds-mvp-rookie-year-offensive-defensive-player-coach",
-      "title": "2026 NFL awards tracker: Odds for MVP, Rookie of the Year and more",
-      "summary": "Who are the favorites to win seasonlong honors? Here are the odds for MVP, Rookie of the Year and more.",
-      "publishedAt": "2026-12-01T19:40:39Z",
-      "teamIds": []
-    },
-    {
-      "id": "bfdf2525abe547b7",
-      "source": "espn",
-      "url": "https://espn.com/espn/betting/story/_/id/47809892/2026-super-bowl-lxi-odds-nfl-sports-betting-season-win-totals-playoffs",
-      "title": "Super Bowl LXI odds: All 32 teams' odds to win the championship",
-      "summary": "Every NFL team's win total, as well as odds to win the division, the conference and Super Bowl LXI.",
-      "publishedAt": "2026-12-01T19:40:15Z",
-      "teamIds": []
-    },
-    {
-      "id": "f84dd36a7f2d8b5f",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50656167/saints-shough-expected-miss-weeks-least",
-      "title": "Sources: Saints QB Tyler Shough out indefinitely due to separated shoulder",
-      "summary": "Saints quarterback Tyler Shough is out indefinitely because of a separated shoulder he suffered in Sunday's loss to the Bengals, sources said.",
-      "publishedAt": "2026-12-01T19:39:14Z",
-      "teamIds": [
-        "18"
-      ]
-    },
-    {
-      "id": "dbcea17e24b59ba3",
-      "source": "espn",
-      "url": "https://espn.com/fantasy/football/story/_/id/50119375/2026-fantasy-football-rankings-start-sit",
-      "title": "Fantasy football consistency ratings for 2026",
-      "summary": "The consistency ratings weigh how consistent, as well as how start-worthy, players have been in ESPN fantasy football leagues in 2026.",
-      "publishedAt": "2026-12-01T19:38:21Z",
-      "teamIds": []
-    },
-    {
-      "id": "156ea290bb0ec2e2",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50656072/panthers-plan-activate-rb-jonathon-brooks-groin-ir",
-      "title": "Panthers planning to activate RB Jonathon Brooks (groin) from injured reserve",
-      "summary": "The Panthers plan to activate RB Jonathon Brooks (groin) from injured reserve before his 21-day practice window closes Wednesday, according to coach Dave Canales.",
-      "publishedAt": "2026-12-01T19:33:50Z",
-      "teamIds": [
-        "29"
-      ]
-    },
-    {
-      "id": "a710b7f1e94b6c92",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/nfl-coaches-hot-seat-rankings-mike-mccarthys-steelers-cowboys",
-      "title": "NFL coaches hot seat rankings: Is Mike McCarthy's job really safe? Are Cowboys looking for new HC?",
-      "summary": "McCarthy is one of several coaches who are under the microscope",
-      "publishedAt": "2026-12-01T19:26:59Z",
-      "teamIds": [
-        "6"
       ]
     }
   ]
