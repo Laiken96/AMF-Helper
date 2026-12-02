@@ -6,7 +6,7 @@
   "baselineFrom": "2026-12-03T05:00:00Z",
   "baseline": null,
   "current": {
-    "takenAt": "2026-12-02T21:40:41Z",
+    "takenAt": "2026-12-02T21:50:36Z",
     "games": [
       {
         "gameId": "401873096",
@@ -86,17 +86,6 @@
         "gameId": "401873095",
         "kickoffUtc": "2026-12-06T18:00:00Z",
         "players": [
-          {
-            "athleteId": "2969939",
-            "name": "Jameis Winston",
-            "pos": "QB",
-            "teamId": "19",
-            "teamAbbr": "NYG",
-            "roles": [
-              "qb"
-            ],
-            "status": "Questionable"
-          },
           {
             "athleteId": "4433970",
             "name": "J.J. McCarthy",
@@ -226,7 +215,7 @@
               "qb",
               "passing"
             ],
-            "status": "Injured Reserve"
+            "status": null
           },
           {
             "athleteId": "4685702",
@@ -248,7 +237,7 @@
             "roles": [
               "receiving"
             ],
-            "status": "Questionable"
+            "status": null
           }
         ]
       },
