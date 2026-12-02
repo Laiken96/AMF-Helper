@@ -1,7 +1,95 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T22:47:32Z",
+  "updatedAt": "2026-12-02T23:47:27Z",
   "items": [
+    {
+      "id": "5cb08db87a507b9c",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50668765/saints-plan-put-tyler-shough-shoulder-ir",
+      "title": "Saints don't plan to put Tyler Shough on IR due to shoulder injury",
+      "summary": "Kellen Moore said the Saints won't put QB Tyler Shough on injured reserve as he recovers from a shoulder injury.",
+      "publishedAt": "2026-12-02T23:43:15Z",
+      "teamIds": [
+        "18"
+      ]
+    },
+    {
+      "id": "878df78b0d005be3",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50667468/commanders-brandon-aiyuk-say-paid-11m-no-11",
+      "title": "Brandon Aiyuk won't say if he paid $1.1M for No. 11 jersey with Commanders",
+      "summary": "Brandon Aiyuk said he and Luke McCaffrey \"worked out a great deal\" so he could wear No. 11 with the Commanders, but didn't confirm or deny paying $1.1 million for it.",
+      "publishedAt": "2026-12-02T23:43:13Z",
+      "teamIds": [
+        "28"
+      ]
+    },
+    {
+      "id": "1883e2a35eb2cc37",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50668757/steelers-extending-stadium-lease-2045-455m-renovation",
+      "title": "Steelers extending stadium lease through 2045",
+      "summary": "The Steelers' current lease at Acrisure Stadium expires in 2031. They would spend $305 million on the renovation while the state would cover $150 million.",
+      "publishedAt": "2026-12-02T23:41:32Z",
+      "teamIds": [
+        "23"
+      ]
+    },
+    {
+      "id": "1d97a2ea4fa1a608",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50667988/lions-rb-jahmyr-gibbs-nfl-mvp-case",
+      "title": "Lions RB Jahmyr Gibbs making case to become NFL's first non-QB MVP since 2012",
+      "summary": "Gibbs leads the NFL in rushing, scrimmage yards and touchdowns. He is making his case to be the first RB since 2012 to win MVP.",
+      "publishedAt": "2026-12-02T23:37:08Z",
+      "teamIds": [
+        "8"
+      ]
+    },
+    {
+      "id": "a86c5ca6be139567",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/justin-herbert-returns-to-practice-as-a-limited-participant",
+      "title": "Justin Herbert returns to practice as a limited participant",
+      "summary": "Chargers quarterback Justin Herbert is moving closer to clearing the concussion protocol.",
+      "publishedAt": "2026-12-02T23:32:49Z",
+      "teamIds": [
+        "24"
+      ]
+    },
+    {
+      "id": "c8b8d89c3b45bfc8",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/daniel-jones-wont-get-a-ton-of-reps-with-falcons-wants-to-learn-and-grow",
+      "title": "Daniel Jones won't get \"a ton of reps\" with Falcons, wants to \"learn and grow\"",
+      "summary": "Daniel Jones is now a member of the Falcons, but his arrival in Atlanta won't lead to an immediate change to the team's practice routine.",
+      "publishedAt": "2026-12-02T23:18:53Z",
+      "teamIds": [
+        "1"
+      ]
+    },
+    {
+      "id": "c86202a8a337b9fc",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/devonta-smith-missed-practice-on-wednesday",
+      "title": "DeVonta Smith missed practice on Wednesday",
+      "summary": "Eagles wide receiver DeVonta Smith had a career game on Thanksgiving, but he wasn't able to get on the practice field Wednesday.",
+      "publishedAt": "2026-12-02T23:08:09Z",
+      "teamIds": [
+        "21"
+      ]
+    },
+    {
+      "id": "82fd7ef4f06aa856",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/giants-claim-von-miller-off-waivers",
+      "title": "Giants claim Von Miller off waivers; Future Hall of Famer joins NFC East leader to bolster pass rush",
+      "summary": "The Giants add a future Hall of Famer to their NFC East division title push",
+      "publishedAt": "2026-12-02T22:49:27Z",
+      "teamIds": [
+        "19"
+      ]
+    },
     {
       "id": "464aa45b07ecdd15",
       "source": "espn",
@@ -29,7 +117,7 @@
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50667780/giants-claim-pass-rusher-von-miller-waivers",
       "title": "Pass rusher Von Miller staying in NFC East after Giants claim him off waivers",
-      "summary": "Pass rusher Von Miller was claimed off waivers by the Giants on Wednesday a day after he was waived by the Cowboys.",
+      "summary": "Pass rusher Von Miller was claimed off waivers by the Giants on Wednesday, a day after he was waived by the Cowboys.",
       "publishedAt": "2026-12-02T22:26:39Z",
       "teamIds": [
         "6",
@@ -208,7 +296,7 @@
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50666481/broncos-rb-jk-dobbins-process-parting-ways",
       "title": "Broncos waive RB J.K. Dobbins a week after suspending him",
-      "summary": "The Broncos waived running back J.K. Dobbins on Wednesday.",
+      "summary": "The Broncos waived running back J.K. Dobbins following his suspension last week for \"conduct detrimental.\" He is now subject to waivers.",
       "publishedAt": "2026-12-02T20:26:52Z",
       "teamIds": [
         "7"
@@ -1535,91 +1623,6 @@
       "publishedAt": "2026-12-01T21:56:34Z",
       "teamIds": [
         "19"
-      ]
-    },
-    {
-      "id": "b54785ce9ce9dd68",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/eagles-waive-rb-jaydon-blue",
-      "title": "Eagles waive RB Jaydon Blue",
-      "summary": "The Eagles announced a roster move on Tuesday afternoon.",
-      "publishedAt": "2026-12-01T21:49:01Z",
-      "teamIds": [
-        "21"
-      ]
-    },
-    {
-      "id": "5fa47891fcdf25fd",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jauan-jennings-clears-waivers-free-to-sign-with-any-team",
-      "title": "Jauan Jennings clears waivers, free to sign with any team",
-      "summary": "There is a new receiver on the free agent market.",
-      "publishedAt": "2026-12-01T21:45:55Z",
-      "teamIds": []
-    },
-    {
-      "id": "149681843fffee39",
-      "source": "cbs",
-      "url": "https://cbssports.com/betting/news/nfl-odds-picks-predictions-week-13-2026",
-      "title": "Week 13 NFL odds, picks, predictions: Computer model backs Lions and Commanders",
-      "summary": "SportsLine's advanced model has simulated every game on the Week 13 NFL schedule 10,000 times and locked in its NFL best bets today",
-      "publishedAt": "2026-12-01T21:35:50Z",
-      "teamIds": [
-        "8",
-        "28"
-      ]
-    },
-    {
-      "id": "1f3e4a1bde15a7c8",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jets-waive-de-nate-lynn",
-      "title": "Jets waive DE Nate Lynn",
-      "summary": "The Jets waived edge rusher Nate Lynn, the team announced Tuesday.",
-      "publishedAt": "2026-12-01T21:33:46Z",
-      "teamIds": [
-        "20"
-      ]
-    },
-    {
-      "id": "5041244d02e8f321",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/dolphins-put-ronnie-harrison-malik-washington-on-injured-reserve",
-      "title": "Dolphins put Ronnie Harrison, Malik Washington on injured reserve",
-      "summary": "The Dolphins opened up a pair of spots on their 53-man roster on Tuesday.",
-      "publishedAt": "2026-12-01T21:32:34Z",
-      "teamIds": [
-        "15"
-      ]
-    },
-    {
-      "id": "be80023b52272fef",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/49745176/2026-nfl-playoff-predictions-afc-nfc-odds-super-bowl",
-      "title": "2026 NFL playoff picture: Chances to make it, risers and fallers after Week 12",
-      "summary": "As we enter Week 13, we're looking ahead to how the 14-team playoff picture could line up en route to the Super Bowl. Which teams can still make the field?",
-      "publishedAt": "2026-12-01T21:24:38Z",
-      "teamIds": []
-    },
-    {
-      "id": "e9a6e0d8f869c28e",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/dallas-cowboys-waive-veteran-von-miller-as-defensive-struggles-continue",
-      "title": "Dallas defensive woes: Cowboys waives veteran pass rusher Von Miller as struggles continue",
-      "summary": "The former Super Bowl MVP played just 12 games in Dallas after signing with the Cowboys this past offseason",
-      "publishedAt": "2026-12-01T21:23:13Z",
-      "teamIds": [
-        "6"
-      ]
-    },
-    {
-      "id": "abd325179232b4b9",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50656723/cowboys-waive-pass-rusher-miller-nfl-active-sacks-leader",
-      "title": "Cowboys waive pass rusher Von Miller, NFL's active sacks leader",
-      "summary": "The Cowboys have waived eight-time Pro Bowler Von Miller, who had signed a one-year contract with the team in the offseason.",
-      "publishedAt": "2026-12-01T21:21:24Z",
-      "teamIds": [
-        "6"
       ]
     }
   ]
