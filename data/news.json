@@ -1,7 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T06:47:28Z",
+  "updatedAt": "2026-12-02T10:47:22Z",
   "items": [
+    {
+      "id": "ade5ab30c717cb92",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/with-chiefs-next-win-andy-reid-clinches-his-22nd-winning-season",
+      "title": "With Chiefs' next win, Andy Reid clinches his 22nd winning season",
+      "summary": "Reid is currently tied with Bill Belichick for the fourth-most winning seasons ever.",
+      "publishedAt": "2026-12-02T09:50:08Z",
+      "teamIds": [
+        "12"
+      ]
+    },
     {
       "id": "2cb2152bf14ec9ee",
       "source": "espn",
@@ -1573,19 +1584,6 @@
       "publishedAt": "2026-12-01T04:29:35Z",
       "teamIds": [
         "29",
-        "27"
-      ]
-    },
-    {
-      "id": "a6c55227c3b488a9",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/nfl-week-12-grades-giants-colts-bengals-saints",
-      "title": "NFL Week 12 grades: Buccaneers fail in NFC South showdown, 49ers earn high marks for stunning comeback",
-      "summary": "John Harbaugh orchestrated a comeback win, but it wasn't pretty for the Giants",
-      "publishedAt": "2026-12-01T04:27:55Z",
-      "teamIds": [
-        "19",
-        "25",
         "27"
       ]
     }
