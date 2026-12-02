@@ -1,7 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T02:47:24Z",
+  "updatedAt": "2026-12-02T03:47:36Z",
   "items": [
+    {
+      "id": "7ee329ccc36d29e3",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jim-mora-strongly-denies-colorado-states-allegations",
+      "title": "Jim Mora strongly denies Colorado State's allegations",
+      "summary": "Long-time NFL and college coach Jim Mora, who previously coached the Falcons and Seahawks, is fighting back against his recent firing by Colorado State for cause.",
+      "publishedAt": "2026-12-02T03:02:02Z",
+      "teamIds": [
+        "1",
+        "26"
+      ]
+    },
     {
       "id": "363f4e970ef5f0c1",
       "source": "pft",
@@ -1577,19 +1589,6 @@
       "teamIds": [
         "29",
         "27"
-      ]
-    },
-    {
-      "id": "f1d228abaddf04ff",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/2026-nfl-playoff-picture-standings-bills-49ers-10-wins-rams-patriots-wild-card",
-      "title": "2026 NFL playoff picture, standings: Bills, 49ers reach 10 wins; Panthers have firm grip on NFC South",
-      "summary": "A comprehensive look at all seven seeds in the AFC and NFC and the teams on the outside looking in",
-      "publishedAt": "2026-12-01T04:18:55Z",
-      "teamIds": [
-        "2",
-        "29",
-        "25"
       ]
     }
   ]
