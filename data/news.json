@@ -1,16 +1,85 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T13:47:26Z",
+  "updatedAt": "2026-12-02T14:47:27Z",
   "items": [
+    {
+      "id": "91740cd7daff3774",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50664174/rome-odunze-week-13-fantasy-preview",
+      "title": "Rome Odunze's Week 13 fantasy preview",
+      "summary": null,
+      "publishedAt": "2026-12-02T14:40:11Z",
+      "teamIds": []
+    },
+    {
+      "id": "815cf9609f8cffe2",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-primetime-documentary-will-debut-on-february-11",
+      "title": "NFL Primetime documentary will debut on February 11",
+      "summary": "Yes, an NFL Primetime documentary is coming.",
+      "publishedAt": "2026-12-02T14:32:07Z",
+      "teamIds": []
+    },
+    {
+      "id": "41a8db9a90e78bbd",
+      "source": "espn",
+      "url": "https://espn.com/fantasy/football/story/_/id/50660984/fantasy-football-rankings-start-sit-matchup-qb-rb-wr-te",
+      "title": "Fantasy football matchup ranks: Sam Darnold, Stefon Diggs with prime matchups",
+      "summary": "The most and least favorable matchups in the NFL for this week's games at the four key fantasy positions.",
+      "publishedAt": "2026-12-02T14:23:17Z",
+      "teamIds": []
+    },
+    {
+      "id": "629dfed61a2b4b39",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/lions-sign-bobby-wagner-detroit-2026-nfl-playoffs",
+      "title": "Lions signing Bobby Wagner: Detroit adds 10-time Pro Bowler for NFC North stretch run",
+      "summary": "The 10-time Pro Bowler and Super Bowl champion starts on the practice squad as Detroit adds veteran depth for the tight NFC North race",
+      "publishedAt": "2026-12-02T14:17:23Z",
+      "teamIds": [
+        "8"
+      ]
+    },
+    {
+      "id": "38d19ba421aac161",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50664062/bobby-wagner-brings-veteran-presence-lions-defense",
+      "title": "Bobby Wagner brings veteran presence to Lions defense",
+      "summary": null,
+      "publishedAt": "2026-12-02T14:12:51Z",
+      "teamIds": [
+        "8"
+      ]
+    },
+    {
+      "id": "017e4c9e6585ac2e",
+      "source": "cbs",
+      "url": "https://cbssports.com/mlb/news/mlb-lockout-begins-iowa-replaces-alabama-in-cfp-bracket-nfl-qb-injuries-pile-up",
+      "title": "MLB lockout begins; Iowa replaces Alabama in CFP bracket; NFL QB injuries pile up",
+      "summary": "Plus Pete Prisco's Week 13 NFL Power Rankings",
+      "publishedAt": "2026-12-02T13:58:24Z",
+      "teamIds": []
+    },
     {
       "id": "1f4476e5ce6f5281",
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50663787/sources-6-all-pro-lb-bobby-wagner-signing-lions",
-      "title": "Sources: 6-time All-Pro LB Bobby Wagner signing with Lions",
+      "title": "Sources: 6-time All-Pro LB Bobby Wagner signing with banged-up Lions",
       "summary": "Six-time first-team All-Pro linebacker Bobby Wagner, who most recently played for the Commanders, is signing with the Lions, sources told NFL Network's Ian Rapoport.",
       "publishedAt": "2026-12-02T13:44:40Z",
       "teamIds": [
         "8"
+      ]
+    },
+    {
+      "id": "2aac736a597b7729",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/nfl-afc-playoff-picture-ranking-deshaun-watson-injury",
+      "title": "AFC playoff picture: Ranking six wild-card contenders after Deshaun Watson's season-ending injury",
+      "summary": "Deshaun Watson's season-ending knee injury leaves the Browns among several AFC contenders relying on backup quarterbacks as the wild-card race intensifies",
+      "publishedAt": "2026-12-02T13:43:56Z",
+      "teamIds": [
+        "5"
       ]
     },
     {
@@ -292,7 +361,9 @@
       "title": "Warren Sapp arrested, accused of shoving officer after records request",
       "summary": "Former NFL star Warren Sapp was arrested Tuesday in Florida for alleged battery on a law enforcement officer, resisting an officer with violence and trespass in an occupied structure or conveyance.",
       "publishedAt": "2026-12-02T01:36:53Z",
-      "teamIds": []
+      "teamIds": [
+        "27"
+      ]
     },
     {
       "id": "23f2b14cd268aec7",
@@ -558,6 +629,15 @@
       ]
     },
     {
+      "id": "be80023b52272fef",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/49745176/2026-nfl-playoff-predictions-afc-nfc-odds-super-bowl",
+      "title": "2026 NFL playoff picture: Chances to make it, risers and fallers after Week 12",
+      "summary": "As we enter Week 13, we're looking ahead to how the 14-team playoff picture could line up en route to the Super Bowl. Which teams can still make the field?",
+      "publishedAt": "2026-12-01T21:24:38Z",
+      "teamIds": []
+    },
+    {
       "id": "e9a6e0d8f869c28e",
       "source": "cbs",
       "url": "https://cbssports.com/nfl/news/dallas-cowboys-waive-veteran-von-miller-as-defensive-struggles-continue",
@@ -754,8 +834,7 @@
       "summary": null,
       "publishedAt": "2026-12-01T19:24:56Z",
       "teamIds": [
-        "1",
-        "8"
+        "1"
       ]
     },
     {
@@ -1493,93 +1572,6 @@
       "publishedAt": "2026-12-01T13:36:28Z",
       "teamIds": [
         "23"
-      ]
-    },
-    {
-      "id": "1541d4e407310c54",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/broncos-players-coaches-mourn-loss-dl-coach-jamar-cain",
-      "title": "Broncos players, coaches mourn the loss of DL coach Jamar Cain",
-      "summary": "Denver announced the death of Cain on Monday, saying he died unexpectedly at 46-years-old",
-      "publishedAt": "2026-12-01T13:35:12Z",
-      "teamIds": [
-        "7"
-      ]
-    },
-    {
-      "id": "e1e5345d206a9994",
-      "source": "espn",
-      "url": "https://espn.com/fantasy/football/story/_/id/50646432/fantasy-football-waiver-wire-pickups-week-13",
-      "title": "Fantasy football: Live Week 13 free agent pickups advice with ESPN expert",
-      "summary": "ESPN fantasy football expert Eric Moody is here to answer your pressing questions live from noon to 1 p.m. ET.",
-      "publishedAt": "2026-12-01T13:03:15Z",
-      "teamIds": []
-    },
-    {
-      "id": "9e9084f78093f22e",
-      "source": "espn",
-      "url": "https://espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
-      "title": "Fantasy football buzz: How Shough injury affects Olave, Tyson and others",
-      "summary": "How to value the Saints' top options with Spencer Rattler under center.",
-      "publishedAt": "2026-12-01T12:53:00Z",
-      "teamIds": [
-        "29",
-        "27"
-      ]
-    },
-    {
-      "id": "c20e6b6e838bf8aa",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/early-predictions-top-2027-nfl-free-agents-landing-spots-puka-nacua-george-pickens",
-      "title": "Early predictions for top 2027 NFL free agents: Potential landing spots for Puka Nacua, George Pickens, more",
-      "summary": "Where these standouts land will define the free agency cycle",
-      "publishedAt": "2026-12-01T12:48:25Z",
-      "teamIds": []
-    },
-    {
-      "id": "ab117913c2125d68",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/6-lessons-learned-nfl-week-12-malachi-fields-giants-afc-playoff-hunt",
-      "title": "6 lessons learned in NFL Week 12: Underrated rookie to keep eye on, plus messy AFC playoff hunt",
-      "summary": "The Giants finding a mid-round gem who looks like a big-time contributor for their offense is among the many things we learned in Week 12",
-      "publishedAt": "2026-12-01T12:47:20Z",
-      "teamIds": [
-        "19"
-      ]
-    },
-    {
-      "id": "42b772a7732b780a",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/worry-meter-for-afc-contenders-hitting-midseason-slumps-broncos-jaguars",
-      "title": "Worry meter for AFC contenders hitting midseason slumps: Broncos, Jaguars have big concerns",
-      "summary": "The Bills have put some distance between themselves and the rest of the pack",
-      "publishedAt": "2026-12-01T12:45:23Z",
-      "teamIds": [
-        "2",
-        "7",
-        "30"
-      ]
-    },
-    {
-      "id": "cdfec25046d63bbe",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/eric-decosta-results-are-disappointing-but-jesse-minter-is-right-person-to-lead-ravens",
-      "title": "Eric DeCosta: Results are disappointing, but Jesse Minter is right person to lead Ravens",
-      "summary": "The Ravens entered their bye week on a seven-game losing streak and that's not where anyone in the organization hoped to be 12 games into Jesse Minter's first season as their head coach.",
-      "publishedAt": "2026-12-01T12:13:23Z",
-      "teamIds": [
-        "33"
-      ]
-    },
-    {
-      "id": "e6e5723f25a4b523",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/chuba-hubbard-monday-night-was-big-for-what-were-trying-to-build",
-      "title": "Chuba Hubbard: Monday night was big for what we're trying to build",
-      "summary": "The Panthers have separated themselves from the pack in the NFC South over the last three games and running back Chuba Hubbard has played a leading role in that effort.",
-      "publishedAt": "2026-12-01T12:01:22Z",
-      "teamIds": [
-        "29"
       ]
     }
   ]
