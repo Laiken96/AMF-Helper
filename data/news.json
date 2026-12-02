@@ -1,7 +1,20 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T04:39:38Z",
+  "updatedAt": "2026-12-02T06:47:28Z",
   "items": [
+    {
+      "id": "2cb2152bf14ec9ee",
+      "source": "espn",
+      "url": "https://espn.com/espn/story/_/id/50660974/chuba-hubbard-steals-show-mnf-continues-phenomenal-run-carolina-panthers",
+      "title": "Chuba Hubbard steals the show in MNF as he continues phenomenal run for Carolina Panthers",
+      "summary": "Chuba Hubbard's three-touchdown game on Monday Night Football propelled the Carolina Panthers to a 38-20 win over the Tampa Bay Buccaneers as he extended his run to seven rushing touchdowns in the span of three games.",
+      "publishedAt": "2026-12-02T06:21:35Z",
+      "teamIds": [
+        "29",
+        "26",
+        "27"
+      ]
+    },
     {
       "id": "5cb8f285454783e7",
       "source": "pft",
@@ -1573,18 +1586,6 @@
       "teamIds": [
         "19",
         "25",
-        "27"
-      ]
-    },
-    {
-      "id": "992e5888b531b0da",
-      "source": "espn",
-      "url": "https://espn.com/nfl/recap?gameId=401873094",
-      "title": "Chuba Hubbard runs for 198 yards and 3 touchdowns, leading the Panthers to a 38-20 rout of the Bucs",
-      "summary": "Chuba Hubbard, Bryce Young and Jalen Coker had their way against a top defense to give the Carolina Panthers a stranglehold in the NFC South.",
-      "publishedAt": "2026-12-01T04:27:34Z",
-      "teamIds": [
-        "29",
         "27"
       ]
     }
