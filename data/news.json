@@ -1,7 +1,99 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T15:47:27Z",
+  "updatedAt": "2026-12-02T16:47:29Z",
   "items": [
+    {
+      "id": "cd09bf2a114509d9",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50664848/better-week-13-start",
+      "title": "Jameson Williams vs. Tetairoa McMillan: Who's the better Week 13 start?",
+      "summary": null,
+      "publishedAt": "2026-12-02T16:43:28Z",
+      "teamIds": []
+    },
+    {
+      "id": "f061dda2ca8a9781",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50664909/stephen-strong-message-jerry-jones-cowboys",
+      "title": "Stephen A. has a strong message for Jerry Jones about the Cowboys",
+      "summary": null,
+      "publishedAt": "2026-12-02T16:40:38Z",
+      "teamIds": [
+        "6",
+        "9"
+      ]
+    },
+    {
+      "id": "16c00a50871345c0",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50664806/better-week-13-start",
+      "title": "Kirk Cousins vs. Baker Mayfield: Who's the better Week 13 start?",
+      "summary": null,
+      "publishedAt": "2026-12-02T16:40:37Z",
+      "teamIds": []
+    },
+    {
+      "id": "d073e8c35a732f44",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaguars-designate-s-caleb-ransaw-for-return-wont-activate-de-b-j-green",
+      "title": "Jaguars designate S Caleb Ransaw for return, won't activate DE B.J. Green",
+      "summary": "The Jaguars announced a pair of moves involving players on injured reserve on Wednesday.",
+      "publishedAt": "2026-12-02T16:33:36Z",
+      "teamIds": [
+        "30"
+      ]
+    },
+    {
+      "id": "da86192219e968ca",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50664815/better-week-13-start",
+      "title": "Javonte Williams vs. Jonah Coleman: Who's the better Week 13 start?",
+      "summary": null,
+      "publishedAt": "2026-12-02T16:30:10Z",
+      "teamIds": []
+    },
+    {
+      "id": "514f29a30737c118",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/liam-coen-parker-washington-is-feeling-better-for-sure",
+      "title": "Liam Coen: Parker Washington is feeling better for sure",
+      "summary": "After missing last weekend’s win over the Titans, there’s a chance receiver Parker Washington could return for Sunday’s game against the Bears.",
+      "publishedAt": "2026-12-02T16:29:14Z",
+      "teamIds": [
+        "3",
+        "10"
+      ]
+    },
+    {
+      "id": "c8e66ec90a002eb3",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-lions-becomes-second-regular-season-game-to-crack-50-milllion",
+      "title": "Bears-Lions becomes second regular-season game to crack 50 milllion",
+      "summary": "Early Thanksgiving game on CBS averages 50.242 million.",
+      "publishedAt": "2026-12-02T16:14:17Z",
+      "teamIds": [
+        "3",
+        "8"
+      ]
+    },
+    {
+      "id": "a5cb12d257460706",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50664763/greg-dulcich-week-13-fantasy-preview",
+      "title": "Greg Dulcich's Week 13 fantasy preview",
+      "summary": null,
+      "publishedAt": "2026-12-02T16:02:25Z",
+      "teamIds": []
+    },
+    {
+      "id": "7f5ad07627ca9ec6",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/one-week-later-its-more-clear-than-ever-that-the-aaron-rodgers-mike-mccarthy-reunion-was-destined-to-fail",
+      "title": "One week later, it's more clear than ever that the Aaron Rodgers-Mike McCarthy reunion was destined to fail",
+      "summary": "One week ago today, the latest bout of explosive verbal diarrhea from Aaron Rodgers turned everything upside down in Pittsburgh.",
+      "publishedAt": "2026-12-02T15:42:53Z",
+      "teamIds": []
+    },
     {
       "id": "bed6e4a214abdfd3",
       "source": "espn",
@@ -262,7 +354,7 @@
       "id": "815bcaff5fc0a59c",
       "source": "cbs",
       "url": "https://cbssports.com/nfl/news/nfl-week-13-upset-alert-home-underdogs-steelers-and-giants",
-      "title": "NFL Week 13 upset alert: Why these five home underdogs could lose, including Steelers and Giants",
+      "title": "NFL Week 13 upset alert: Why these five home underdogs could pull shockers, including Steelers and Giants",
       "summary": "Plus, Tennessee could shock the Commanders in Nashville",
       "publishedAt": "2026-12-02T12:35:51Z",
       "teamIds": [
@@ -922,6 +1014,17 @@
       ]
     },
     {
+      "id": "a710b7f1e94b6c92",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/nfl-coaches-hot-seat-rankings-mike-mccarthys-steelers-cowboys",
+      "title": "NFL coaches hot seat rankings: Is Mike McCarthy's job really safe? Are Cowboys looking for new HC?",
+      "summary": "McCarthy is one of several coaches who are under the microscope",
+      "publishedAt": "2026-12-01T19:26:59Z",
+      "teamIds": [
+        "6"
+      ]
+    },
+    {
       "id": "b5016e9fc1a14120",
       "source": "espn",
       "url": "https://espn.com/video/clip/_/id/50656031/barry-sanders-fan-jahmyr-gibbs-bijan-robinson",
@@ -1340,6 +1443,18 @@
       ]
     },
     {
+      "id": "beb30aa342731a17",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/2026-nfl-playoff-picture-ranking-nfc-contenders-seahawks-rams-lions",
+      "title": "2026 NFL playoff picture: Ranking NFC wild card contenders, from roaring Lions to sliding Seahawks",
+      "summary": "Which teams in the NFC wild card race are on pace to qualify for the postseason through the side door?",
+      "publishedAt": "2026-12-01T16:27:58Z",
+      "teamIds": [
+        "8",
+        "26"
+      ]
+    },
+    {
       "id": "5415b1d87e1fda6e",
       "source": "pft",
       "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/brendan-sorbsy-has-accepted-an-invitation-to-the-senior-bowl",
@@ -1459,112 +1574,6 @@
         "9",
         "25"
       ]
-    },
-    {
-      "id": "8a38377f9d763ccf",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/eric-decosta-says-lamar-jackson-contract-talks-are-probably-in-the-same-place-that-theyve-been",
-      "title": "Eric DeCosta says Lamar Jackson contract talks are \"probably in the same place\" that they've been",
-      "summary": "As the Ravens come to terms with the fact that the 2026 season is a lost cause, their focus will turn to 2027.",
-      "publishedAt": "2026-12-01T15:23:16Z",
-      "teamIds": [
-        "33"
-      ]
-    },
-    {
-      "id": "2ab0e89861ddf0d2",
-      "source": "espn",
-      "url": "https://espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26main-49797082/fantasy-football-rankings-2026-qb-rb-wr-te-dst",
-      "title": "Fantasy football rankings Week 13: PPR and superflex",
-      "summary": "Weekly composite ranks for each position in PPR and IDP formats, as well as Eric Karabell's superflex ranks.",
-      "publishedAt": "2026-12-01T15:21:17Z",
-      "teamIds": []
-    },
-    {
-      "id": "6539751c3bdee292",
-      "source": "espn",
-      "url": "https://espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50648539/nfl-fantasy-football-rankings-2026-dst-defense",
-      "title": "Fantasy football rankings for Week 13: D/ST",
-      "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-      "publishedAt": "2026-12-01T15:16:51Z",
-      "teamIds": []
-    },
-    {
-      "id": "1bc4ac7a77f92b4f",
-      "source": "cbs",
-      "url": "https://cbssports.com/betting/news/week-13-nfl-odds-picks-predictions-computer-model-backs-lions-and-commanders",
-      "title": "Week 13 NFL odds, picks, predictions: Computer model backs Lions and Commanders",
-      "summary": "SportsLine's advanced model has simulated every game on the Week 13 NFL schedule 10,000 times and locked in its NFL best bets today",
-      "publishedAt": "2026-12-01T15:11:14Z",
-      "teamIds": [
-        "8",
-        "28"
-      ]
-    },
-    {
-      "id": "9a2e6c90f1fe3c86",
-      "source": "espn",
-      "url": "https://espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50648638/nfl-fantasy-football-rankings-2026-idp",
-      "title": "Fantasy football rankings for Week 13: IDP",
-      "summary": "Weekly fantasy football draft rankings for IDP leagues from Mike Clay, Tristan H. Cockcroft and Eric Moody.",
-      "publishedAt": "2026-12-01T15:10:28Z",
-      "teamIds": []
-    },
-    {
-      "id": "2a4f5d3cfd9403c2",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaguars-to-sign-ol-cody-ford-to-practice-squad",
-      "title": "Jaguars to sign OL Cody Ford to practice squad",
-      "summary": "The Jaguars lost left tackle Walker Little for the season to a knee injury and they are moving to add some experienced depth to the offensive line this week.",
-      "publishedAt": "2026-12-01T15:08:31Z",
-      "teamIds": [
-        "30"
-      ]
-    },
-    {
-      "id": "b42b35d2adfa8f1c",
-      "source": "espn",
-      "url": "https://espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50648493/nfl-fantasy-football-rankings-2026-k-kicker",
-      "title": "Fantasy football rankings for Week 13: Kicker",
-      "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-      "publishedAt": "2026-12-01T15:06:37Z",
-      "teamIds": []
-    },
-    {
-      "id": "b42c71406c519ec7",
-      "source": "espn",
-      "url": "https://espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50648358/nfl-fantasy-football-rankings-2026-te-tight-end",
-      "title": "Fantasy football rankings for Week 13: Tight end",
-      "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-      "publishedAt": "2026-12-01T15:03:40Z",
-      "teamIds": []
-    },
-    {
-      "id": "a5e260f1241f0a11",
-      "source": "espn",
-      "url": "https://espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50648261/nfl-fantasy-football-rankings-2026-wr-wide-receiver",
-      "title": "Fantasy football rankings for Week 13: Wide receiver",
-      "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-      "publishedAt": "2026-12-01T15:02:28Z",
-      "teamIds": []
-    },
-    {
-      "id": "502db3b49c7b0ae3",
-      "source": "espn",
-      "url": "https://espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50648044/nfl-fantasy-football-rankings-2026-rb-running-back",
-      "title": "Fantasy football rankings for Week 13: Running back",
-      "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-      "publishedAt": "2026-12-01T14:59:25Z",
-      "teamIds": []
-    },
-    {
-      "id": "f89fc60b724a1a65",
-      "source": "espn",
-      "url": "https://espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50647884/nfl-fantasy-football-rankings-2026-qb-quarterback",
-      "title": "Fantasy football rankings for Week 13: Quarterback",
-      "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-      "publishedAt": "2026-12-01T14:57:51Z",
-      "teamIds": []
     }
   ]
 }
