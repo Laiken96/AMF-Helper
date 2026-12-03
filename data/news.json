@@ -1,7 +1,74 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T17:47:29Z",
+  "updatedAt": "2026-12-03T18:47:20Z",
   "items": [
+    {
+      "id": "5b97859adb837e44",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50669619/nfl-art-basel-miami-beach",
+      "title": "What inspired the NFL's appearance at Art Basel Miami Beach?",
+      "summary": "The league's Miami programming will be led by a first look at portrait photographer Andy Gotts' \"GLORIOUS\" series, which will feature a number of NFL greats.",
+      "publishedAt": "2026-12-03T18:42:19Z",
+      "teamIds": []
+    },
+    {
+      "id": "e25f5789e7b32b17",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-hope-to-have-wr-dezhaun-stribling-back-at-practice-in-mid-december",
+      "title": "49ers hope to have WR De'Zhaun Stribling back at practice in mid-December",
+      "summary": "49ers rookie wide receiver De'Zhaun Stribling's work over the summer raised hope that the second-round pick would contribute right off the bat, but those hopes were dashed by an ankle injury in Week 1.",
+      "publishedAt": "2026-12-03T18:30:58Z",
+      "teamIds": [
+        "25"
+      ]
+    },
+    {
+      "id": "8d52795c2fbddd72",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-13-2026-nfl-picks",
+      "title": "PFT's Week 13 2026 NFL picks",
+      "summary": "A guess for the outcome of all 14 games played in the first weekend of December.",
+      "publishedAt": "2026-12-03T18:25:35Z",
+      "teamIds": []
+    },
+    {
+      "id": "6775915c59cdf7a4",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/dan-campbell-lions-still-control-our-destiny-even-after-loss-to-bears",
+      "title": "Dan Campbell: Lions still control our destiny even after loss to Bears",
+      "summary": "The Lions' hopes of winning the NFC North were dealt a blow when they lost to the Bears on Thanksgiving, but head coach Dan Campbell told his team that whether they win the division remains up to them.",
+      "publishedAt": "2026-12-03T18:22:10Z",
+      "teamIds": [
+        "3",
+        "8"
+      ]
+    },
+    {
+      "id": "fdbe0587b5806aa4",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/will-joey-porter-jr-break-tendency-shadow-jaxon-smith-njigba-cowboys-playoff-hopes",
+      "title": "Will Joey Porter Jr. have to shadow Jaxon Smith-Njigba to keep Cowboys' playoff hopes alive?",
+      "summary": "Porter Jr. hasn't chased down an individual wide receiver this season in Dallas, but the NFL's best wide receiver might demand it",
+      "publishedAt": "2026-12-03T18:09:08Z",
+      "teamIds": [
+        "6"
+      ]
+    },
+    {
+      "id": "2238f202957c56d0",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/four-nfl-teams-can-be-eliminated-from-playoff-race-week-13",
+      "title": "These four NFL teams can be eliminated from the playoff race in Week 13: Ranking who will be knocked out first",
+      "summary": "Arizona tops the list despite having more wins than the Chargers, Dolphins and Titans, as a simple loss to the Eagles would seal the Cardinals' postseason fate",
+      "publishedAt": "2026-12-03T17:42:07Z",
+      "teamIds": [
+        "22",
+        "24",
+        "15",
+        "21",
+        "10"
+      ]
+    },
     {
       "id": "9e9084f78093f22e",
       "source": "espn",
@@ -1580,70 +1647,6 @@
       "teamIds": [
         "6",
         "21"
-      ]
-    },
-    {
-      "id": "4713e1d2fff269a5",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/harold-fannin-in-concussion-protocol-wont-practice-wednesday",
-      "title": "Harold Fannin in concussion protocol, won't practice Wednesday",
-      "summary": "Browns tight end Harold Fannin will not practice on Wednesday as he’s been placed in concussion protocol.",
-      "publishedAt": "2026-12-02T18:17:05Z",
-      "teamIds": [
-        "5"
-      ]
-    },
-    {
-      "id": "96f480398327b4dd",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50665688/where-daniel-dopp-ranking-ollie-gordon-week-13",
-      "title": "Where Daniel Dopp is ranking Ollie Gordon in Week 13",
-      "summary": null,
-      "publishedAt": "2026-12-02T18:16:25Z",
-      "teamIds": []
-    },
-    {
-      "id": "ad2d4a536aae2c8e",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-open-isiah-pachecos-21-day-practice-window",
-      "title": "Lions open Isiah Pacheco's 21-day practice window",
-      "summary": "The Lions are getting a potential key offensive player back on the practice field.",
-      "publishedAt": "2026-12-02T18:08:49Z",
-      "teamIds": [
-        "8"
-      ]
-    },
-    {
-      "id": "894120d042e68c29",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50658903/los-angeles-chargers-dvoa-worst-teams-ranking",
-      "title": "How bad are the 2026 Chargers? Ranking the franchise's worst teams using DVOA",
-      "summary": "Aaron Schatz used DVOA to rank the Chargers' all-time worst teams. Where does the 2026 squad land?",
-      "publishedAt": "2026-12-02T17:58:50Z",
-      "teamIds": [
-        "24"
-      ]
-    },
-    {
-      "id": "4ab169d83e034d74",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50665450/shedeur-sanders-important-browns-qb1",
-      "title": "Sanders: 'Important for me to be myself' as Browns' QB1 with Watson out",
-      "summary": "Shedeur Sanders said Wednesday that it is \"important for me to be myself\" as he steps in as the Browns' starting quarterback.",
-      "publishedAt": "2026-12-02T17:58:32Z",
-      "teamIds": [
-        "5"
-      ]
-    },
-    {
-      "id": "4fdc8b40aef29a07",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/steelers-s-deshon-elliott-headed-to-ir-likely-out-for-season",
-      "title": "Steelers S DeShon Elliott headed to IR, likely out for season",
-      "summary": "One of Pittsburgh’s defensive players is likely going to miss the rest of the 2026 season.",
-      "publishedAt": "2026-12-02T17:54:15Z",
-      "teamIds": [
-        "23"
       ]
     }
   ]
