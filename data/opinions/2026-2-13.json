@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "season": 2026,
+  "seasonType": 2,
+  "week": 13,
+  "updatedAt": "2026-12-03T19:20:55Z",
+  "model": "claude-haiku-5-5",
+  "opinions": [
+    {
+      "gameId": "401873096",
+      "createdAt": "2026-12-03T19:20:55Z",
+      "winnerTeamId": "14",
+      "pWinner": 0.57,
+      "marketPickTeamId": "12",
+      "marketProb": 0.5442,
+      "reasoning": "Die offiziellen Berichte nennen entgegen der ESPN-Meldung mehrere Chiefs-Ausfälle, darunter Rechtsgarde Trey Smith, Rechtstackle Jaylon Moore und WR Jalen Royals, während Mahomes und Walker spielen sollen. Die Rams kommen mit fünf Siegen in Folge und einer starken Defensive (10,4 Punkte pro Spiel in dieser Serie) sowie zurückkehrendem Linksgardisten Steve Avila zu Hause ins Spiel, obwohl Center Coleman Shelton und mehrere WR fehlen. Daher sehe ich einen knappen Vorteil für die Rams.",
+      "sources": [
+        {
+          "title": "Chiefs-Rams Week 13 Final Injury Report: 4 Chiefs ruled out",
+          "url": "https://www.arrowheadpride.com/kansas-city-chiefs-injuries/218219/chiefs-rams-week-13-final-injury-report-4-chiefs-ruled-out"
+        },
+        {
+          "title": "NFL Week 13 injury update: Chiefs' Kenneth Walker III returns vs. Rams",
+          "url": "https://www.cbssports.com/nfl/news/nfl-week-13-injury-updates-chiefs-kenneth-walker-iii-returns/"
+        },
+        {
+          "title": "Rams' final injury report is good news for beating Chiefs in the trenches",
+          "url": "https://ramblinfan.com/rams-final-injury-report-good-news-beating-chiefs-trenches"
+        },
+        {
+          "title": "Rams vs. Chiefs prediction: Can Los Angeles' defense shut down Patrick Mahomes and Kansas City?",
+          "url": "https://www.cbssports.com/nfl/news/rams-vs-chiefs-prediction-how-to-watch-tnf/"
+        }
+      ]
+    }
+  ]
+}

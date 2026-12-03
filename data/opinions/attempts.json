@@ -2,12 +2,6 @@
   "schemaVersion": 1,
   "entries": [
     {
-      "gameId": "401873036",
-      "attempts": 1,
-      "lastAt": "2026-11-02T19:40:55Z",
-      "lastResult": "ok"
-    },
-    {
       "gameId": "401873037",
       "attempts": 1,
       "lastAt": "2026-11-05T19:20:59Z",
@@ -353,6 +347,12 @@
       "gameId": "401873094",
       "attempts": 1,
       "lastAt": "2026-11-30T19:20:57Z",
+      "lastResult": "ok"
+    },
+    {
+      "gameId": "401873096",
+      "attempts": 1,
+      "lastAt": "2026-12-03T19:20:55Z",
       "lastResult": "ok"
     }
   ]
