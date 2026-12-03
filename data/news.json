@@ -1,7 +1,29 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T05:13:35Z",
+  "updatedAt": "2026-12-03T09:47:37Z",
   "items": [
+    {
+      "id": "555a31a2b997840f",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/justin-jefferson-on-talk-that-hes-lost-a-step-i-know-who-i-am-as-a-player",
+      "title": "Justin Jefferson on talk that he's lost a step: \"I know who I am as a player\"",
+      "summary": "Vikings receiver Justin Jefferson has had a down year in 2026.",
+      "publishedAt": "2026-12-03T09:23:58Z",
+      "teamIds": [
+        "16"
+      ]
+    },
+    {
+      "id": "ebf7870d3c7c9a1b",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/treveyon-henderson-is-back-with-the-patriots-as-he-recovers-from-neurological-symptoms",
+      "title": "TreVeyon Henderson is back with the Patriots as he recovers from neurological symptoms",
+      "summary": "Henderson remains on injured reserve but is eligible to return to play in two weeks.",
+      "publishedAt": "2026-12-03T08:43:03Z",
+      "teamIds": [
+        "17"
+      ]
+    },
     {
       "id": "2b8991287e27b4ac",
       "source": "espn",
@@ -1613,27 +1635,6 @@
       "publishedAt": "2026-12-02T01:36:53Z",
       "teamIds": [
         "27"
-      ]
-    },
-    {
-      "id": "23f2b14cd268aec7",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/colorado-state-fires-jim-mora-for-cause",
-      "title": "Colorado State fires Jim Mora for cause",
-      "summary": "In less than a day, \"administrative leave\" morphed simply into \"leave.\"",
-      "publishedAt": "2026-12-02T00:48:20Z",
-      "teamIds": []
-    },
-    {
-      "id": "a3ced5211337ab49",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/packers-rams-thanksgiving-eve-game-averages-16-5-million-on-netflix",
-      "title": "Packers-Rams Thanksgiving Eve game averages 16.5 million on Netflix",
-      "summary": "Good not great performance for captive Wednesday night audience.",
-      "publishedAt": "2026-12-02T00:27:49Z",
-      "teamIds": [
-        "9",
-        "14"
       ]
     }
   ]
