@@ -1,7 +1,48 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T12:47:27Z",
+  "updatedAt": "2026-12-03T13:47:33Z",
   "items": [
+    {
+      "id": "5219d3b8f98cb580",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/it-wouldnt-shock-me-if-nfl-week-13-sam-darnold-bounces-back",
+      "title": "It wouldn't shock me if ... for NFL Week 13: Sam Darnold bounces back in big way vs. Cowboys",
+      "summary": "Our five bold calls for Week 13 include more struggles for Chiefs' kicking game and a sluggish showing from Joe Burrow",
+      "publishedAt": "2026-12-03T13:00:35Z",
+      "teamIds": [
+        "6",
+        "12"
+      ]
+    },
+    {
+      "id": "dc0ba55df4372fbd",
+      "source": "cbs",
+      "url": "https://cbssports.com/betting/news/week-13-nfl-betting-odds-lines-totals-spreads",
+      "title": "Week 13 NFL odds, lines, totals, spreads for every game, including Chiefs-Rams, Bengals-Browns, Jaguars-Bears",
+      "summary": "See the latest Week 13 NFL odds, spreads, moneylines and totals for every game, including Chiefs-Rams, Steelers-Texans and Seahawks-Cowboys.",
+      "publishedAt": "2026-12-03T12:30:32Z",
+      "teamIds": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "34",
+        "30",
+        "12",
+        "14",
+        "23",
+        "26"
+      ]
+    },
+    {
+      "id": "d986aeca92d3f529",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/2026-nfl-mvp-chase-jahmyr-gibbs-looking-to-make-history-in-more-ways-than-one",
+      "title": "2026 NFL MVP chase: Jahmyr Gibbs looking to make history in more ways than one",
+      "summary": "Gibbs has a chance to have an historic season that could disrupt the MVP norm",
+      "publishedAt": "2026-12-03T12:15:27Z",
+      "teamIds": []
+    },
     {
       "id": "ddf519e71bdc7741",
       "source": "pft",
@@ -29,7 +70,7 @@
       "id": "5e6ba357dbd49a50",
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50665589/shadowboxing-nfl-locker-rooms-rams-seahawks-browns",
-      "title": "How shadowboxing is taking over NFL locker rooms: 'It's rock-paper-scissors on steroids.'",
+      "title": "How shadowboxing is taking over NFL locker rooms: 'It's Rock, Paper, Scissors on steroids.'",
       "summary": "The two-player game tests reaction time, anticipation and misdirection and has created deeper bonds within teams.",
       "publishedAt": "2026-12-03T11:48:34Z",
       "teamIds": []
@@ -111,7 +152,7 @@
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50666412/chiefs-dynasty-2022-nfl-draft-class-mcduffie-karlaftis",
       "title": "Inside the Kansas City Chiefs' 2022 draft class that built a dynasty",
-      "summary": "Thursday's game against the Rams marks the first time KC will face of member of its historic 2022 draft class.",
+      "summary": "Thursday's game against the Rams marks the first time KC will face a member of its historic 2022 draft class.",
       "publishedAt": "2026-12-03T11:00:11Z",
       "teamIds": [
         "12"
@@ -1583,44 +1624,6 @@
       "summary": "The standings are one thing, but how much we trust those teams is completely different",
       "publishedAt": "2026-12-02T12:57:45Z",
       "teamIds": []
-    },
-    {
-      "id": "4e433848445e36fa",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/warren-sapp-arrested-video-florida-police",
-      "title": "Warren Sapp arrested after confrontation with Florida officers, bodycam video released",
-      "summary": "Authorities released bodycam footage showing the confrontation that preceded the former Buccaneers star's arrest",
-      "publishedAt": "2026-12-02T12:44:49Z",
-      "teamIds": [
-        "27"
-      ]
-    },
-    {
-      "id": "815bcaff5fc0a59c",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/nfl-week-13-upset-alert-home-underdogs-steelers-and-giants",
-      "title": "NFL Week 13 upset alert: Why these five home underdogs could pull shockers, including Steelers and Giants",
-      "summary": "Plus, Tennessee could shock the Commanders in Nashville",
-      "publishedAt": "2026-12-02T12:35:51Z",
-      "teamIds": [
-        "19",
-        "23",
-        "28"
-      ]
-    },
-    {
-      "id": "85ce79839c173f9c",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/nfl-week-13-expert-picks-best-bets-vikings-panthers-titans-steelers-upsets",
-      "title": "NFL Week 13 expert picks, best bets: Vikings cool off Panthers, Titans and Steelers pull off upsets",
-      "summary": "Tyler Sullivan picks every game on the Week 13 schedule, including five locks against the spread",
-      "publishedAt": "2026-12-02T12:30:55Z",
-      "teamIds": [
-        "29",
-        "16",
-        "23",
-        "10"
-      ]
     }
   ]
 }
