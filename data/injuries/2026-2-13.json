@@ -1058,7 +1058,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-03T23:30:57Z",
+    "takenAt": "2026-12-03T23:50:38Z",
     "games": [
       {
         "gameId": "401873096",
@@ -2096,17 +2096,6 @@
             "status": null
           },
           {
-            "athleteId": "3924327",
-            "name": "Drew Lock",
-            "pos": "QB",
-            "teamId": "26",
-            "teamAbbr": "SEA",
-            "roles": [
-              "qb"
-            ],
-            "status": "Injured Reserve"
-          },
-          {
             "athleteId": "4430878",
             "name": "Jaxon Smith-Njigba",
             "pos": "WR",
@@ -2292,6 +2281,16 @@
       "kind": "neu",
       "from": null,
       "to": "Questionable"
+    },
+    {
+      "gameId": "401873108",
+      "athleteId": "3924327",
+      "name": "Drew Lock",
+      "pos": "QB",
+      "teamAbbr": "SEA",
+      "kind": "weg",
+      "from": "Injured Reserve",
+      "to": null
     }
   ]
 }
