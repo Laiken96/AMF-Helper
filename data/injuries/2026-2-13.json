@@ -1058,7 +1058,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-03T20:20:37Z",
+    "takenAt": "2026-12-03T20:40:48Z",
     "games": [
       {
         "gameId": "401873096",
@@ -2008,7 +2008,7 @@
             "roles": [
               "receiving"
             ],
-            "status": null
+            "status": "Questionable"
           },
           {
             "athleteId": "4569987",
@@ -2197,6 +2197,16 @@
       "name": "James Cook III",
       "pos": "RB",
       "teamAbbr": "BUF",
+      "kind": "neu",
+      "from": null,
+      "to": "Questionable"
+    },
+    {
+      "gameId": "401873107",
+      "athleteId": "4047650",
+      "name": "DK Metcalf",
+      "pos": "WR",
+      "teamAbbr": "PIT",
       "kind": "neu",
       "from": null,
       "to": "Questionable"
