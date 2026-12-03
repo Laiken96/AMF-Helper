@@ -1,7 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T09:47:37Z",
+  "updatedAt": "2026-12-03T10:47:24Z",
   "items": [
+    {
+      "id": "242ff6ec207aa055",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/bryce-young-tiptoes-around-tampa-field-condition-talk",
+      "title": "Bryce Young tiptoes around Tampa field condition talk",
+      "summary": "Buccaneers quarterback Baker Mayfield said after Monday's loss to the Panthers, and again on Wednesday, that the field conditions at Raymond James Stadium were \"horrible.\"",
+      "publishedAt": "2026-12-03T09:52:48Z",
+      "teamIds": [
+        "29",
+        "27"
+      ]
+    },
     {
       "id": "555a31a2b997840f",
       "source": "pft",
@@ -1624,17 +1636,6 @@
       "teamIds": [
         "12",
         "14"
-      ]
-    },
-    {
-      "id": "9895f5e55c9ff4b6",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50658525/warren-sapp-arrested-accused-shoving-officer-records-request",
-      "title": "Warren Sapp arrested, accused of shoving officer after records request",
-      "summary": "Former NFL star Warren Sapp was arrested Tuesday in Florida for alleged battery on a law enforcement officer, resisting an officer with violence and trespass in an occupied structure or conveyance.",
-      "publishedAt": "2026-12-02T01:36:53Z",
-      "teamIds": [
-        "27"
       ]
     }
   ]
