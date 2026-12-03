@@ -1058,7 +1058,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-03T17:40:44Z",
+    "takenAt": "2026-12-03T17:50:38Z",
     "games": [
       {
         "gameId": "401873096",
@@ -1489,7 +1489,7 @@
             "roles": [
               "receiving"
             ],
-            "status": null
+            "status": "Questionable"
           },
           {
             "athleteId": "4882093",
@@ -2117,6 +2117,16 @@
       "name": "Brock Purdy",
       "pos": "QB",
       "teamAbbr": "SF",
+      "kind": "neu",
+      "from": null,
+      "to": "Questionable"
+    },
+    {
+      "gameId": "401873100",
+      "athleteId": "4432620",
+      "name": "Parker Washington",
+      "pos": "WR",
+      "teamAbbr": "JAX",
       "kind": "neu",
       "from": null,
       "to": "Questionable"
