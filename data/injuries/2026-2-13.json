@@ -1058,7 +1058,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-03T17:50:38Z",
+    "takenAt": "2026-12-03T18:40:36Z",
     "games": [
       {
         "gameId": "401873096",
@@ -1278,7 +1278,7 @@
             "roles": [
               "receiving"
             ],
-            "status": null
+            "status": "Questionable"
           }
         ]
       },
@@ -2117,6 +2117,16 @@
       "name": "Brock Purdy",
       "pos": "QB",
       "teamAbbr": "SF",
+      "kind": "neu",
+      "from": null,
+      "to": "Questionable"
+    },
+    {
+      "gameId": "401873097",
+      "athleteId": "5083076",
+      "name": "Harold Fannin Jr.",
+      "pos": "TE",
+      "teamAbbr": "CLE",
       "kind": "neu",
       "from": null,
       "to": "Questionable"
