@@ -1058,7 +1058,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-03T21:50:36Z",
+    "takenAt": "2026-12-03T22:30:57Z",
     "games": [
       {
         "gameId": "401873096",
@@ -1529,7 +1529,7 @@
               "qb",
               "passing"
             ],
-            "status": null
+            "status": "Questionable"
           },
           {
             "athleteId": "4685382",
@@ -2198,6 +2198,16 @@
       "name": "Bhayshul Tuten",
       "pos": "RB",
       "teamAbbr": "JAX",
+      "kind": "neu",
+      "from": null,
+      "to": "Questionable"
+    },
+    {
+      "gameId": "401873101",
+      "athleteId": "4038941",
+      "name": "Justin Herbert",
+      "pos": "QB",
+      "teamAbbr": "LAC",
       "kind": "neu",
       "from": null,
       "to": "Questionable"
