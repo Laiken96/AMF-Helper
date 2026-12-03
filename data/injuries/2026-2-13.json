@@ -1058,7 +1058,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-03T19:20:36Z",
+    "takenAt": "2026-12-03T20:01:24Z",
     "games": [
       {
         "gameId": "401873096",
@@ -1774,7 +1774,7 @@
             "roles": [
               "rushing"
             ],
-            "status": null
+            "status": "Questionable"
           },
           {
             "athleteId": "4040715",
@@ -1797,7 +1797,7 @@
             "roles": [
               "receiving"
             ],
-            "status": null
+            "status": "Questionable"
           }
         ]
       },
@@ -2167,6 +2167,26 @@
       "name": "Bhayshul Tuten",
       "pos": "RB",
       "teamAbbr": "JAX",
+      "kind": "neu",
+      "from": null,
+      "to": "Questionable"
+    },
+    {
+      "gameId": "401873104",
+      "athleteId": "3929630",
+      "name": "Saquon Barkley",
+      "pos": "RB",
+      "teamAbbr": "PHI",
+      "kind": "neu",
+      "from": null,
+      "to": "Questionable"
+    },
+    {
+      "gameId": "401873104",
+      "athleteId": "4241478",
+      "name": "DeVonta Smith",
+      "pos": "WR",
+      "teamAbbr": "PHI",
       "kind": "neu",
       "from": null,
       "to": "Questionable"
