@@ -1,7 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T03:47:25Z",
+  "updatedAt": "2026-12-03T05:13:35Z",
   "items": [
+    {
+      "id": "2b8991287e27b4ac",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50668032/sean-payton-remembers-defensive-line-coach-jamar-cain",
+      "title": "Sean Payton remembers defensive line coach Jamar Cain",
+      "summary": null,
+      "publishedAt": "2026-12-03T04:55:07Z",
+      "teamIds": [
+        "7"
+      ]
+    },
     {
       "id": "edf345e3b3dcec7a",
       "source": "pft",
@@ -1623,17 +1634,6 @@
       "teamIds": [
         "9",
         "14"
-      ]
-    },
-    {
-      "id": "ad352b6ab9611b14",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-waive-cb-isaac-yiadom",
-      "title": "Bears waive CB Isaac Yiadom",
-      "summary": "The Bears waived cornerback Isaac Yiadom, according to the NFL's personnel notice.",
-      "publishedAt": "2026-12-02T00:12:12Z",
-      "teamIds": [
-        "3"
       ]
     }
   ]
