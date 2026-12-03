@@ -1058,7 +1058,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-03T05:01:08Z",
+    "takenAt": "2026-12-03T16:50:36Z",
     "games": [
       {
         "gameId": "401873096",
@@ -1204,7 +1204,7 @@
               "qb",
               "passing"
             ],
-            "status": null
+            "status": "Questionable"
           }
         ]
       },
@@ -2110,5 +2110,16 @@
       }
     ]
   },
-  "changes": []
+  "changes": [
+    {
+      "gameId": "401873095",
+      "athleteId": "4361741",
+      "name": "Brock Purdy",
+      "pos": "QB",
+      "teamAbbr": "SF",
+      "kind": "neu",
+      "from": null,
+      "to": "Questionable"
+    }
+  ]
 }
