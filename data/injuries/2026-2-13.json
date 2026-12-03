@@ -1058,7 +1058,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-03T16:50:36Z",
+    "takenAt": "2026-12-03T17:40:44Z",
     "games": [
       {
         "gameId": "401873096",
@@ -1500,7 +1500,7 @@
             "roles": [
               "rushing"
             ],
-            "status": null
+            "status": "Questionable"
           }
         ]
       },
@@ -2117,6 +2117,16 @@
       "name": "Brock Purdy",
       "pos": "QB",
       "teamAbbr": "SF",
+      "kind": "neu",
+      "from": null,
+      "to": "Questionable"
+    },
+    {
+      "gameId": "401873100",
+      "athleteId": "4882093",
+      "name": "Bhayshul Tuten",
+      "pos": "RB",
+      "teamAbbr": "JAX",
       "kind": "neu",
       "from": null,
       "to": "Questionable"
