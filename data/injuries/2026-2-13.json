@@ -1058,7 +1058,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-03T22:40:39Z",
+    "takenAt": "2026-12-03T23:30:57Z",
     "games": [
       {
         "gameId": "401873096",
@@ -1204,6 +1204,17 @@
               "rushing"
             ],
             "status": null
+          },
+          {
+            "athleteId": "4241464",
+            "name": "Mac Jones",
+            "pos": "QB",
+            "teamId": "25",
+            "teamAbbr": "SF",
+            "roles": [
+              "qb"
+            ],
+            "status": "Questionable"
           },
           {
             "athleteId": "4361741",
@@ -1551,7 +1562,7 @@
             "roles": [
               "receiving"
             ],
-            "status": null
+            "status": "Questionable"
           },
           {
             "athleteId": "3052587",
@@ -2154,6 +2165,16 @@
     },
     {
       "gameId": "401873095",
+      "athleteId": "4241464",
+      "name": "Mac Jones",
+      "pos": "QB",
+      "teamAbbr": "SF",
+      "kind": "neu",
+      "from": null,
+      "to": "Questionable"
+    },
+    {
+      "gameId": "401873095",
       "athleteId": "4361741",
       "name": "Brock Purdy",
       "pos": "QB",
@@ -2217,6 +2238,16 @@
       "athleteId": "4038941",
       "name": "Justin Herbert",
       "pos": "QB",
+      "teamAbbr": "LAC",
+      "kind": "neu",
+      "from": null,
+      "to": "Questionable"
+    },
+    {
+      "gameId": "401873101",
+      "athleteId": "4686612",
+      "name": "Tre' Harris",
+      "pos": "WR",
       "teamAbbr": "LAC",
       "kind": "neu",
       "from": null,
