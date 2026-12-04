@@ -1,7 +1,76 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T03:47:22Z",
+  "updatedAt": "2026-12-04T04:47:24Z",
   "items": [
+    {
+      "id": "001de27df84b70ea",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50679770/2026-nfl-week-13-rams-chiefs-mahomes-stafford",
+      "title": "Patrick Mahomes, Kenneth Walker lead Chiefs to 17-10 win over Rams",
+      "summary": "Despite throwing two interceptions, Patrick Mahomes and the defense pulled off a fourth-quarter win over the Rams.",
+      "publishedAt": "2026-12-04T04:41:53Z",
+      "teamIds": [
+        "12",
+        "14"
+      ]
+    },
+    {
+      "id": "14c5e0cc901fb906",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50681702/chiefs-outlast-rams-road-back-forth-battle",
+      "title": "Chiefs outlast Rams on the road in back-and-forth battle",
+      "summary": null,
+      "publishedAt": "2026-12-04T04:35:30Z",
+      "teamIds": [
+        "12",
+        "14"
+      ]
+    },
+    {
+      "id": "ff08ded82da70eba",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/dk-metcalf-gives-lukewarm-asessment-of-mason-rudolph",
+      "title": "DK Metcalf gives lukewarm asessment of Mason Rudolph",
+      "summary": "Aaron Rodgers is out, Mason Rudolph is in.",
+      "publishedAt": "2026-12-04T04:29:45Z",
+      "teamIds": []
+    },
+    {
+      "id": "9b6e3023c68b3fc7",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-chiefs-stymie-rams-17-10",
+      "title": "Thursday Night Football: Chiefs stymie Rams 17-10",
+      "summary": "The Chiefs were the better team, outgaining the Rams 399 to 238.",
+      "publishedAt": "2026-12-04T04:19:50Z",
+      "teamIds": [
+        "12",
+        "14"
+      ]
+    },
+    {
+      "id": "a0d16e088678b4c2",
+      "source": "espn",
+      "url": "https://espn.com/nfl/recap?gameId=401873096",
+      "title": "Kenneth Walker's 4th-quarter TD run and a strong defense send Chiefs to 17-10 win over Rams",
+      "summary": "Kenneth Walker rushed for the go-ahead touchdown with 10:55 to play, Patrick Mahomes passed for 315 yards and the Kansas City Chiefs snapped the Los Angeles Rams' five-game winning streak with a 17-10 victory Thursday night.",
+      "publishedAt": "2026-12-04T04:14:33Z",
+      "teamIds": [
+        "12",
+        "14"
+      ]
+    },
+    {
+      "id": "5dcd163eca507db4",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/chiefs-lead-rams-17-10-in-fourth-quarter-on-kenneth-walkers-td",
+      "title": "Chiefs lead Rams 17-10 in fourth quarter on Kenneth Walker's TD",
+      "summary": "The Chiefs are in the end zone for the first time.",
+      "publishedAt": "2026-12-04T03:47:36Z",
+      "teamIds": [
+        "12",
+        "14"
+      ]
+    },
     {
       "id": "690017d876f2a349",
       "source": "espn",
@@ -1585,74 +1654,6 @@
       "publishedAt": "2026-12-03T10:43:55Z",
       "teamIds": [
         "20"
-      ]
-    },
-    {
-      "id": "242ff6ec207aa055",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/bryce-young-tiptoes-around-tampa-field-condition-talk",
-      "title": "Bryce Young tiptoes around Tampa field condition talk",
-      "summary": "Buccaneers quarterback Baker Mayfield said after Monday's loss to the Panthers, and again on Wednesday, that the field conditions at Raymond James Stadium were \"horrible.\"",
-      "publishedAt": "2026-12-03T09:52:48Z",
-      "teamIds": [
-        "29",
-        "27"
-      ]
-    },
-    {
-      "id": "555a31a2b997840f",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/justin-jefferson-on-talk-that-hes-lost-a-step-i-know-who-i-am-as-a-player",
-      "title": "Justin Jefferson on talk that he's lost a step: \"I know who I am as a player\"",
-      "summary": "Vikings receiver Justin Jefferson has had a down year in 2026.",
-      "publishedAt": "2026-12-03T09:23:58Z",
-      "teamIds": [
-        "16"
-      ]
-    },
-    {
-      "id": "ebf7870d3c7c9a1b",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/treveyon-henderson-is-back-with-the-patriots-as-he-recovers-from-neurological-symptoms",
-      "title": "TreVeyon Henderson is back with the Patriots as he recovers from neurological symptoms",
-      "summary": "Henderson remains on injured reserve but is eligible to return to play in two weeks.",
-      "publishedAt": "2026-12-03T08:43:03Z",
-      "teamIds": [
-        "17"
-      ]
-    },
-    {
-      "id": "2b8991287e27b4ac",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50668032/sean-payton-remembers-defensive-line-coach-jamar-cain",
-      "title": "Sean Payton remembers defensive line coach Jamar Cain",
-      "summary": null,
-      "publishedAt": "2026-12-03T04:55:07Z",
-      "teamIds": [
-        "7"
-      ]
-    },
-    {
-      "id": "86ddb3d3be1df19b",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/predicting-nfl-playoff-field-bracket-week-13-2026",
-      "title": "Predicting full 14-team NFL playoff field heading into Week 13: Patriots sneak in, Seahawks out",
-      "summary": "Here are the 14 teams projected to make the NFL playoffs this year",
-      "publishedAt": "2026-12-03T03:50:32Z",
-      "teamIds": [
-        "17",
-        "26"
-      ]
-    },
-    {
-      "id": "edf345e3b3dcec7a",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/joey-porter-jr-asks-cowboys-to-let-him-travel-with-jaxon-smith-njigba",
-      "title": "Joey Porter Jr. asks Cowboys to let him travel with Jaxon Smith-Njigba",
-      "summary": "No one has stopped Jaxon Smith-Njigba this season.",
-      "publishedAt": "2026-12-03T03:39:54Z",
-      "teamIds": [
-        "6"
       ]
     }
   ]
