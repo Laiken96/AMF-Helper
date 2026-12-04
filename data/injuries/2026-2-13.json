@@ -1058,7 +1058,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-04T17:30:57Z",
+    "takenAt": "2026-12-04T18:01:13Z",
     "games": [
       {
         "gameId": "401873096",
@@ -1778,6 +1778,17 @@
             "status": null
           },
           {
+            "athleteId": "4430841",
+            "name": "Carson Beck",
+            "pos": "QB",
+            "teamId": "22",
+            "teamAbbr": "ARI",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
+          },
+          {
             "athleteId": "3929630",
             "name": "Saquon Barkley",
             "pos": "RB",
@@ -2248,9 +2259,9 @@
       "name": "Carson Beck",
       "pos": "QB",
       "teamAbbr": "ARI",
-      "kind": "weg",
+      "kind": "wechsel",
       "from": "Doubtful",
-      "to": null
+      "to": "Out"
     },
     {
       "gameId": "401873105",
