@@ -1,7 +1,45 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T15:01:44Z",
+  "updatedAt": "2026-12-04T15:47:26Z",
   "items": [
+    {
+      "id": "192e4c903beff463",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50684733/chris-canty-adamant-chiefs-team-beat-afc",
+      "title": "Chris Canty adamant Chiefs are still the 'team to beat' in the AFC",
+      "summary": null,
+      "publishedAt": "2026-12-04T15:35:34Z",
+      "teamIds": [
+        "12"
+      ]
+    },
+    {
+      "id": "70fe8ee5d6e947b4",
+      "source": "espn",
+      "url": "https://espn.com/espn/betting/story/_/id/50672149/week-13-nfl-odds-touchdown-props-best-bets-sunday-games",
+      "title": "Week 13 betting preview: Analysis, best bets, TD predictions for Sunday",
+      "summary": "Our experts dive into the odds and player props for Week 13 and offer their betting tips and favorite plays.",
+      "publishedAt": "2026-12-04T15:35:24Z",
+      "teamIds": []
+    },
+    {
+      "id": "d4107d6d746a4871",
+      "source": "espn",
+      "url": "https://espn.com/espn/betting/story/_/id/50645025/2026-nfl-week-13-schedule-odds-point-spreads-totals",
+      "title": "NFL Week 13 odds for every game: Nine road teams favored",
+      "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 13.",
+      "publishedAt": "2026-12-04T15:30:58Z",
+      "teamIds": []
+    },
+    {
+      "id": "ae8189d41955a357",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/theres-a-growing-sense-that-joe-buck-troy-aikman-wont-make-it-to-the-super-bowl",
+      "title": "There's a growing sense that Joe Buck, Troy Aikman won't make it to the Super Bowl",
+      "summary": "It's one thing for everyone to know that Troy Aikman will leave ESPN after Super Bowl LXI.",
+      "publishedAt": "2026-12-04T15:12:06Z",
+      "teamIds": []
+    },
     {
       "id": "9d6c90b44c4958e6",
       "source": "espn",
@@ -740,6 +778,18 @@
       "teamIds": [
         "10",
         "28"
+      ]
+    },
+    {
+      "id": "d0c21c42e0503b32",
+      "source": "cbs",
+      "url": "https://cbssports.com/prediction/news/chiefs-vs-rams-first-touchdown-scorer-picks-td-predictions-nfl-week-13-thursday-night-football",
+      "title": "Chiefs vs. Rams first touchdown scorer picks, TD predictions for NFL Week 13 Thursday Night Football",
+      "summary": "Here's a look at first touchdown scorer prediction markets available at Kalshi for Chiefs vs. Rams NFL Week 13 on Thursday Night Football",
+      "publishedAt": "2026-12-04T00:00:38Z",
+      "teamIds": [
+        "12",
+        "14"
       ]
     },
     {
@@ -1584,62 +1634,6 @@
       "summary": "George Karlaftis has been named AFC defensive player of the month for November.",
       "publishedAt": "2026-12-03T17:18:07Z",
       "teamIds": []
-    },
-    {
-      "id": "6ecd301e21409b97",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/myles-price-named-the-nfc-special-teams-player-of-the-month",
-      "title": "Myles Price named the NFC special teams player of the month",
-      "summary": "Vikings wide receiver Myles Price has spent the season as the team's kickoff returner and he made a strong impression in that role in the team's November games.",
-      "publishedAt": "2026-12-03T17:18:04Z",
-      "teamIds": [
-        "16"
-      ]
-    },
-    {
-      "id": "3c3d564e83ba9e4e",
-      "source": "cbs",
-      "url": "https://cbssports.com/betting/news/rams-vs-chiefs-odds-picks-prediction-nfl-week-13-best-bets-player-props-for-thursday-night-football",
-      "title": "Rams vs. Chiefs odds, picks, prediction: NFL Week 13 best bets, player props for Thursday Night Football",
-      "summary": "Will Brinson breaks down his top value plays for Rams vs. Chiefs on Thursday Night Football, including a lean on the total and anytime touchdown scorers",
-      "publishedAt": "2026-12-03T17:15:43Z",
-      "teamIds": [
-        "12",
-        "14"
-      ]
-    },
-    {
-      "id": "e0b098d0deabdef3",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jeffery-simmons-named-the-nfc-defensive-player-of-the-month",
-      "title": "Jeffery Simmons named the NFC defensive player of the month",
-      "summary": "The Bears traded for defensive tackle Jeffery Simmons with the hope that he'd have an outsize impact on their defense and their hopes were realized right off the bat.",
-      "publishedAt": "2026-12-03T17:12:25Z",
-      "teamIds": [
-        "3"
-      ]
-    },
-    {
-      "id": "ab6a18058e9bc3d6",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-burrow-named-afc-offensive-player-of-the-month-for-november",
-      "title": "Joe Burrow named AFC offensive player of the month for November",
-      "summary": "Bengals quarterback Joe Burrow had an excellent November, and has now been named AFC offensive player of the month.",
-      "publishedAt": "2026-12-03T17:11:56Z",
-      "teamIds": [
-        "4"
-      ]
-    },
-    {
-      "id": "6f649e9e0de3c161",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-is-the-nfc-offensive-player-of-the-month",
-      "title": "Jahmyr Gibbs is the NFC offensive player of the month",
-      "summary": "The month of November was a fruitful one for Lions running back Jahmyr Gibbs.",
-      "publishedAt": "2026-12-03T17:07:02Z",
-      "teamIds": [
-        "8"
-      ]
     }
   ]
 }
