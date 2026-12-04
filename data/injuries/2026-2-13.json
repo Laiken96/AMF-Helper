@@ -1058,7 +1058,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-04T17:20:44Z",
+    "takenAt": "2026-12-04T17:30:57Z",
     "games": [
       {
         "gameId": "401873096",
@@ -1151,17 +1151,6 @@
         "kickoffUtc": "2026-12-06T18:00:00Z",
         "players": [
           {
-            "athleteId": "2969939",
-            "name": "Jameis Winston",
-            "pos": "QB",
-            "teamId": "19",
-            "teamAbbr": "NYG",
-            "roles": [
-              "qb"
-            ],
-            "status": "Questionable"
-          },
-          {
             "athleteId": "4433970",
             "name": "J.J. McCarthy",
             "pos": "QB",
@@ -1182,7 +1171,7 @@
             "roles": [
               "receiving"
             ],
-            "status": null
+            "status": "Questionable"
           },
           {
             "athleteId": "4696981",
@@ -2145,9 +2134,9 @@
     },
     {
       "gameId": "401873095",
-      "athleteId": "2969939",
-      "name": "Jameis Winston",
-      "pos": "QB",
+      "athleteId": "4595348",
+      "name": "Malik Nabers",
+      "pos": "WR",
       "teamAbbr": "NYG",
       "kind": "neu",
       "from": null,
