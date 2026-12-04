@@ -1058,7 +1058,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-04T18:46:57Z",
+    "takenAt": "2026-12-04T19:50:38Z",
     "games": [
       {
         "gameId": "401873096",
@@ -1541,7 +1541,7 @@
               "qb",
               "passing"
             ],
-            "status": null
+            "status": "Questionable"
           },
           {
             "athleteId": "4685382",
@@ -2097,6 +2097,17 @@
             "status": null
           },
           {
+            "athleteId": "3924327",
+            "name": "Drew Lock",
+            "pos": "QB",
+            "teamId": "26",
+            "teamAbbr": "SEA",
+            "roles": [
+              "qb"
+            ],
+            "status": "Injured Reserve"
+          },
+          {
             "athleteId": "4430878",
             "name": "Jaxon Smith-Njigba",
             "pos": "WR",
@@ -2224,6 +2235,16 @@
       "to": "Questionable"
     },
     {
+      "gameId": "401873101",
+      "athleteId": "4038941",
+      "name": "Justin Herbert",
+      "pos": "QB",
+      "teamAbbr": "LAC",
+      "kind": "neu",
+      "from": null,
+      "to": "Questionable"
+    },
+    {
       "gameId": "401873103",
       "athleteId": "4242512",
       "name": "Malik Willis",
@@ -2282,16 +2303,6 @@
       "kind": "neu",
       "from": null,
       "to": "Questionable"
-    },
-    {
-      "gameId": "401873108",
-      "athleteId": "3924327",
-      "name": "Drew Lock",
-      "pos": "QB",
-      "teamAbbr": "SEA",
-      "kind": "weg",
-      "from": "Injured Reserve",
-      "to": null
     }
   ]
 }
