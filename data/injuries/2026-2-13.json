@@ -1058,7 +1058,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-04T01:30:57Z",
+    "takenAt": "2026-12-04T01:40:39Z",
     "games": [
       {
         "gameId": "401873096",
@@ -1083,6 +1083,7 @@
             "teamId": "12",
             "teamAbbr": "KC",
             "roles": [
+              "rushing",
               "receiving"
             ],
             "status": null
