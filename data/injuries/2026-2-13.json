@@ -1058,7 +1058,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-04T19:50:38Z",
+    "takenAt": "2026-12-04T20:01:10Z",
     "games": [
       {
         "gameId": "401873096",
@@ -1227,7 +1227,7 @@
               "qb",
               "passing"
             ],
-            "status": null
+            "status": "Questionable"
           }
         ]
       },
@@ -1860,7 +1860,7 @@
             "roles": [
               "rushing"
             ],
-            "status": "Questionable"
+            "status": null
           },
           {
             "athleteId": "4427095",
@@ -2185,6 +2185,16 @@
       "to": "Questionable"
     },
     {
+      "gameId": "401873095",
+      "athleteId": "4361741",
+      "name": "Brock Purdy",
+      "pos": "QB",
+      "teamAbbr": "SF",
+      "kind": "neu",
+      "from": null,
+      "to": "Questionable"
+    },
+    {
       "gameId": "401873097",
       "athleteId": "3915511",
       "name": "Joe Burrow",
@@ -2283,16 +2293,6 @@
       "kind": "wechsel",
       "from": "Doubtful",
       "to": "Out"
-    },
-    {
-      "gameId": "401873105",
-      "athleteId": "4379399",
-      "name": "James Cook III",
-      "pos": "RB",
-      "teamAbbr": "BUF",
-      "kind": "neu",
-      "from": null,
-      "to": "Questionable"
     },
     {
       "gameId": "401873107",
