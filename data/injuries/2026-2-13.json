@@ -1058,7 +1058,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-04T00:50:48Z",
+    "takenAt": "2026-12-04T01:10:38Z",
     "games": [
       {
         "gameId": "401873096",
@@ -1584,7 +1584,7 @@
             "roles": [
               "receiving"
             ],
-            "status": "Questionable"
+            "status": null
           },
           {
             "athleteId": "3052587",
@@ -2249,16 +2249,6 @@
       "name": "Bhayshul Tuten",
       "pos": "RB",
       "teamAbbr": "JAX",
-      "kind": "neu",
-      "from": null,
-      "to": "Questionable"
-    },
-    {
-      "gameId": "401873101",
-      "athleteId": "4686612",
-      "name": "Tre' Harris",
-      "pos": "WR",
-      "teamAbbr": "LAC",
       "kind": "neu",
       "from": null,
       "to": "Questionable"
