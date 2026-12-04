@@ -1058,7 +1058,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-03T23:50:38Z",
+    "takenAt": "2026-12-04T00:01:09Z",
     "games": [
       {
         "gameId": "401873096",
@@ -1131,6 +1131,17 @@
               "rushing"
             ],
             "status": null
+          },
+          {
+            "athleteId": "4685522",
+            "name": "Ty Simpson",
+            "pos": "QB",
+            "teamId": "14",
+            "teamAbbr": "LAR",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
           }
         ]
       },
@@ -1777,17 +1788,6 @@
             "status": null
           },
           {
-            "athleteId": "4430841",
-            "name": "Carson Beck",
-            "pos": "QB",
-            "teamId": "22",
-            "teamAbbr": "ARI",
-            "roles": [
-              "qb"
-            ],
-            "status": "Doubtful"
-          },
-          {
             "athleteId": "3929630",
             "name": "Saquon Barkley",
             "pos": "RB",
@@ -2123,6 +2123,16 @@
   },
   "changes": [
     {
+      "gameId": "401873096",
+      "athleteId": "4685522",
+      "name": "Ty Simpson",
+      "pos": "QB",
+      "teamAbbr": "LAR",
+      "kind": "neu",
+      "from": null,
+      "to": "Out"
+    },
+    {
       "gameId": "401873095",
       "athleteId": "2969939",
       "name": "Jameis Winston",
@@ -2261,6 +2271,16 @@
       "kind": "neu",
       "from": null,
       "to": "Questionable"
+    },
+    {
+      "gameId": "401873104",
+      "athleteId": "4430841",
+      "name": "Carson Beck",
+      "pos": "QB",
+      "teamAbbr": "ARI",
+      "kind": "weg",
+      "from": "Doubtful",
+      "to": null
     },
     {
       "gameId": "401873105",
