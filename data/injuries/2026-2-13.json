@@ -1058,7 +1058,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-04T01:40:39Z",
+    "takenAt": "2026-12-04T01:50:43Z",
     "games": [
       {
         "gameId": "401873096",
@@ -1238,7 +1238,7 @@
               "qb",
               "passing"
             ],
-            "status": "Questionable"
+            "status": null
           }
         ]
       },
@@ -2157,16 +2157,6 @@
       "gameId": "401873095",
       "athleteId": "4241464",
       "name": "Mac Jones",
-      "pos": "QB",
-      "teamAbbr": "SF",
-      "kind": "neu",
-      "from": null,
-      "to": "Questionable"
-    },
-    {
-      "gameId": "401873095",
-      "athleteId": "4361741",
-      "name": "Brock Purdy",
       "pos": "QB",
       "teamAbbr": "SF",
       "kind": "neu",
