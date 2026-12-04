@@ -1058,7 +1058,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-04T21:31:02Z",
+    "takenAt": "2026-12-04T22:01:07Z",
     "games": [
       {
         "gameId": "401873096",
@@ -1552,7 +1552,7 @@
             "roles": [
               "receiving"
             ],
-            "status": null
+            "status": "Questionable"
           },
           {
             "athleteId": "3052587",
@@ -2208,6 +2208,16 @@
       "athleteId": "4038941",
       "name": "Justin Herbert",
       "pos": "QB",
+      "teamAbbr": "LAC",
+      "kind": "neu",
+      "from": null,
+      "to": "Questionable"
+    },
+    {
+      "gameId": "401873101",
+      "athleteId": "4686612",
+      "name": "Tre' Harris",
+      "pos": "WR",
       "teamAbbr": "LAC",
       "kind": "neu",
       "from": null,
