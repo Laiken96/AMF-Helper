@@ -1,7 +1,110 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T19:47:28Z",
+  "updatedAt": "2026-12-04T20:47:32Z",
   "items": [
+    {
+      "id": "fba928162535ba4b",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50686323/bears-te-loveland-rt-wright-cb-gordon-questionable",
+      "title": "Bears rule out TE Colston Loveland; RT Wright questionable after practice injury",
+      "summary": "The Bears will be without tight end Colston Loveland and have listed right tackle Darnell Wright and cornerback Kyler Gordon as questionable against the Jaguars.",
+      "publishedAt": "2026-12-04T20:45:16Z",
+      "teamIds": [
+        "3"
+      ]
+    },
+    {
+      "id": "8f668ff16680e359",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50686423/bengals-taylor-feels-good-burrow-higgins-playing",
+      "title": "Bengals' Taylor 'feels good' about QB Burrow, WR Higgins playing vs. Browns",
+      "summary": "Bengals QB Joe Burrow and WR Tee Higgins are listed as questionable, but coach Zac Taylor says he \"feels good\" about the pair's chances to play against the Browns.",
+      "publishedAt": "2026-12-04T20:36:42Z",
+      "teamIds": [
+        "4"
+      ]
+    },
+    {
+      "id": "8f6db736a2d42ede",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/kyler-gordon-darnell-wright-listed-as-questionable-for-bears",
+      "title": "Kyler Gordon, Darnell Wright listed as questionable for Bears",
+      "summary": "Bears cornerback Kyler Gordon returned to practice earlier this week, but the team is holding off on making a call about his status for Sunday's game against the Jaguars.",
+      "publishedAt": "2026-12-04T20:30:34Z",
+      "teamIds": [
+        "3",
+        "30"
+      ]
+    },
+    {
+      "id": "8c4eb41d2c2110f7",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/bengals-list-joe-burrow-tee-higgins-as-questionable-for-sunday-vs-browns",
+      "title": "Bengals list Joe Burrow, Tee Higgins as questionable for Sunday vs. Browns",
+      "summary": "Burrow was a limited participant in Friday's practice while Higgins was full.",
+      "publishedAt": "2026-12-04T20:24:17Z",
+      "teamIds": [
+        "4",
+        "5"
+      ]
+    },
+    {
+      "id": "16a2e39e6114f2dc",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/drew-lock-injury-out-for-season-sam-darnold-seahawks-qb",
+      "title": "Drew Lock is out for the season, giving Sam Darnold a crucial Seahawks opportunity",
+      "summary": "With Drew Lock headed for season-ending elbow surgery, Sam Darnold gets an important opportunity against a vulnerable Cowboys defense",
+      "publishedAt": "2026-12-04T20:15:49Z",
+      "teamIds": [
+        "6",
+        "26"
+      ]
+    },
+    {
+      "id": "dc84bd87c59ddf9b",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50686296/pat-mcafee-bummed-drew-lock-season-ending-injury",
+      "title": "Pat McAfee bummed out by Drew Lock's season-ending injury",
+      "summary": null,
+      "publishedAt": "2026-12-04T20:13:37Z",
+      "teamIds": [
+        "26"
+      ]
+    },
+    {
+      "id": "457820c24f73c993",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/michael-pittman-nothing-really-different-between-mason-rudolph-and-aaron-rodgers",
+      "title": "Michael Pittman: Nothing really different between Mason Rudolph and Aaron Rodgers",
+      "summary": "Steelers wide receiver Michael Pittman says not much has changed with the offense since Aaron Rodgers was cut and Mason Rudolph was promoted to starting quarterback.",
+      "publishedAt": "2026-12-04T19:54:57Z",
+      "teamIds": [
+        "23"
+      ]
+    },
+    {
+      "id": "2f56698769eb3be9",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/drew-lock-to-undergo-season-ending-elbow-surgery",
+      "title": "Drew Lock to undergo season-ending elbow surgery",
+      "summary": "For several weeks, there was some question as to whether or not the Seahawks would bench Sam Darnold for backup quarterback Drew Lock.",
+      "publishedAt": "2026-12-04T19:52:47Z",
+      "teamIds": [
+        "26"
+      ]
+    },
+    {
+      "id": "6540786c94f5484d",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/justin-herbert-listed-as-questionable-after-another-full-practice-friday",
+      "title": "Justin Herbert listed as questionable after another full practice Friday",
+      "summary": "Chargers quarterback Justin Herbert hasn't received final clearance from the concussion protocol, but signs point to him getting there before Sunday's game against the Buccaneers.",
+      "publishedAt": "2026-12-04T19:52:36Z",
+      "teamIds": [
+        "24",
+        "27"
+      ]
+    },
     {
       "id": "d61a739736686fa2",
       "source": "espn",
@@ -50,7 +153,7 @@
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50686132/falcons-michael-penix-getting-mri-back-iffy-vs-lions",
       "title": "Falcons' Michael Penix getting MRI on back, iffy vs. Lions",
-      "summary": "Falcons QB Michael Penix Jr. is getting an MRI for a \"back thing\" and is questionable for Sunday's game vs. Detroit. Andy Dalton would start if Penix can't go.",
+      "summary": "Falcons QB Michael Penix Jr. is getting an MRI for a \"back thing\" and is questionable for Sunday's game vs. Detroit. Andy Dalton will start if Penix can't go.",
       "publishedAt": "2026-12-04T19:27:13Z",
       "teamIds": [
         "1",
@@ -1533,105 +1636,6 @@
       "publishedAt": "2026-12-03T22:20:44Z",
       "teamIds": [
         "17"
-      ]
-    },
-    {
-      "id": "1f25607b0eab5daf",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/justin-herbert-upgraded-to-full-participant-thursday",
-      "title": "Justin Herbert upgraded to full participant Thursday",
-      "summary": "Chargers quarterback Justin Herbert returned to full participation in Thursday's practice, moving him a step closer to clearing concussion protocol.",
-      "publishedAt": "2026-12-03T22:20:27Z",
-      "teamIds": [
-        "24"
-      ]
-    },
-    {
-      "id": "4b252d737577aa82",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/troy-aikman-will-leave-espn-after-super-bowl-lxi-if-he-lasts-that-long",
-      "title": "Troy Aikman will leave ESPN after Super Bowl LXI (if he lasts that long)",
-      "summary": "Will Aikman and Buck make it to Valentine's Day?",
-      "publishedAt": "2026-12-03T22:19:21Z",
-      "teamIds": []
-    },
-    {
-      "id": "66b1a0e230881bcc",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-practiced-without-malik-nabers-abdul-carter-cam-skattebo-again-on-thursday",
-      "title": "Giants practiced without Malik Nabers, Abdul Carter, Cam Skattebo again on Thursday",
-      "summary": "There was no change in status for three Giants stars on Thursday's injury report.",
-      "publishedAt": "2026-12-03T22:18:16Z",
-      "teamIds": [
-        "19"
-      ]
-    },
-    {
-      "id": "1c2a9669f388a3c1",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50678577/packers-josh-jacobs-hoping-return-vs-saints",
-      "title": "Packers' Josh Jacobs hoping to return vs. Saints, may need to alter how he plays",
-      "summary": "If Josh Jacobs returns this week from hand surgery, the Packers running back will have to wear a makeshift, homemade glove to protect it.",
-      "publishedAt": "2026-12-03T22:11:34Z",
-      "teamIds": [
-        "9"
-      ]
-    },
-    {
-      "id": "9908ab2620f291dc",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/will-campbell-returns-to-patriots-practice",
-      "title": "Will Campbell returns to Patriots practice",
-      "summary": "Patriots left tackle Will Campbell saw an uptick in his practice work on Thursday.",
-      "publishedAt": "2026-12-03T22:09:49Z",
-      "teamIds": [
-        "17"
-      ]
-    },
-    {
-      "id": "e0161bcc28d40177",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/de-will-anderson-jr-returns-to-full-participation-wr-marvin-harrison-jr-sits-out-thursday",
-      "title": "DE Will Anderson Jr. returns to full participation; WR Marvin Harrison Jr. sits out Thursday",
-      "summary": "Texans defensive end Will Anderson returned to full participation at Thursday's practice.",
-      "publishedAt": "2026-12-03T21:59:23Z",
-      "teamIds": [
-        "34"
-      ]
-    },
-    {
-      "id": "35e90052077819a3",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-burrow-upgraded-to-full-participant-tee-higgins-limited-on-thursday",
-      "title": "Joe Burrow upgraded to full participant, Tee Higgins limited on Thursday",
-      "summary": "Both quarterback Joe Burrow and receiver Tee Higgins are trending in a positive direction on the Bengals' injury report.",
-      "publishedAt": "2026-12-03T21:55:04Z",
-      "teamIds": [
-        "4"
-      ]
-    },
-    {
-      "id": "0c30fa3937ec6492",
-      "source": "espn",
-      "url": "https://espn.com/nfl/preview?gameId=401873097",
-      "title": "Bengals brace for a 'rough and grimy' AFC North test as Browns turn to Shedeur Sanders",
-      "summary": "Joe Burrow and the Cincinnati Bengals are right where they want to be as the December stretch run begins on Sunday with a key AFC North road test against the Cleveland Browns.",
-      "publishedAt": "2026-12-03T21:51:32Z",
-      "teamIds": [
-        "4",
-        "5"
-      ]
-    },
-    {
-      "id": "21102929c133e379",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/wr-kavontae-turpin-sat-out-practice-thursday-but-og-tyler-booker-returned-to-limited-work",
-      "title": "WR KaVontae Turpin sat out practice Thursday, but OG Tyler Booker returned to limited work",
-      "summary": "Cowboys returner KaVontae Turpin did not practice Thursday as the team began preparations for their Monday night game against the Seahawks.",
-      "publishedAt": "2026-12-03T21:48:00Z",
-      "teamIds": [
-        "6",
-        "26"
       ]
     }
   ]
