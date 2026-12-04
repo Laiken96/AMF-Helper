@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 13,
-  "fetchedAt": "2026-12-04T01:47:21Z",
+  "fetchedAt": "2026-12-04T02:47:19Z",
   "source": "espn",
   "games": [
     {
@@ -15,9 +15,9 @@
       "homeId": "14",
       "awayId": "12",
       "status": "in_progress",
-      "statusDetail": "1:45 - 1st",
-      "homeScore": 0,
-      "awayScore": 0,
+      "statusDetail": "Halftime",
+      "homeScore": 7,
+      "awayScore": 9,
       "venue": "SoFi Stadium",
       "neutralSite": false,
       "venueInfo": {
