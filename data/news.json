@@ -1,7 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T05:47:27Z",
+  "updatedAt": "2026-12-04T06:05:41Z",
   "items": [
+    {
+      "id": "fc5abf8357088355",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50682233/rams-myles-garrett-matthew-stafford-not-sweating-injuries",
+      "title": "Rams' Myles Garrett, Matthew Stafford downplay injury concerns after loss",
+      "summary": "Myles Garrett and Matthew Stafford downplayed any injury concerns after Thursday night's loss to the Chiefs.",
+      "publishedAt": "2026-12-04T05:56:39Z",
+      "teamIds": [
+        "14"
+      ]
+    },
     {
       "id": "c69c696db68aeb08",
       "source": "cbs",
@@ -1644,17 +1655,6 @@
       "summary": "A rundown of the NFL's top 25 quarterbacks since 2000, broken down into four tiers",
       "publishedAt": "2026-12-03T11:00:34Z",
       "teamIds": []
-    },
-    {
-      "id": "ef931b450d9f4e66",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50666412/chiefs-dynasty-2022-nfl-draft-class-mcduffie-karlaftis",
-      "title": "Inside the Kansas City Chiefs' 2022 draft class that built a dynasty",
-      "summary": "Thursday's game against the Rams marks the first time KC will face a member of its historic 2022 draft class.",
-      "publishedAt": "2026-12-03T11:00:11Z",
-      "teamIds": [
-        "12"
-      ]
     }
   ]
 }
