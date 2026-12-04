@@ -1,7 +1,45 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T11:47:24Z",
+  "updatedAt": "2026-12-04T12:47:25Z",
   "items": [
+    {
+      "id": "31a7ed5b519eef45",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50656073/uras-agee-iv-ruse-nfl-player-social-media",
+      "title": "The strange case of the NFL player who never was",
+      "summary": "For years, Uras Agee IV portrayed himself as an NFL player. He had the helmet, the ring, the playbook. There was just one problem: He wasn't an NFL player.",
+      "publishedAt": "2026-12-04T12:41:39Z",
+      "teamIds": [
+        "6",
+        "27"
+      ]
+    },
+    {
+      "id": "0995f8c2ac401ce7",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/nfl-week-13-expert-picks-predictions-best-bets-spreads-teasers",
+      "title": "NFL Week 13 expert picks, predictions, best bets: Can Bengals outlast Browns? Who takes Giants-49ers matchup?",
+      "summary": "CBSSports.com and SportsLine break down every single NFL game in Week 13",
+      "publishedAt": "2026-12-04T12:35:51Z",
+      "teamIds": [
+        "4",
+        "5",
+        "19",
+        "25"
+      ]
+    },
+    {
+      "id": "557b61962873fc4b",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/broncos-oc-davis-webb-bo-nix-has-to-try-to-chase-down-players-who-intercept-him",
+      "title": "Broncos OC Davis Webb: Bo Nix has to try to chase down players who intercept him",
+      "summary": "Broncos quarterback Bo Nix made a major error with a throw late in the first half of last Friday's loss to the Steelers and he compounded it with his response.",
+      "publishedAt": "2026-12-04T11:58:44Z",
+      "teamIds": [
+        "7",
+        "23"
+      ]
+    },
     {
       "id": "b128a14b19a1d581",
       "source": "pft",
@@ -12,6 +50,15 @@
       "teamIds": [
         "12"
       ]
+    },
+    {
+      "id": "335e712bf5483685",
+      "source": "espn",
+      "url": "https://espn.com/fantasy/football/story/_/id/50646292/fantasy-playbook-projections-lineup-locks-week-13-shadow",
+      "title": "Fantasy playbook: Week 13's lineup locks and projected scores for each game",
+      "summary": "An all-encompassing look at the matchups to exploit or avoid and lineup locks in fantasy, as well as projected scores for all NFL games.",
+      "publishedAt": "2026-12-04T11:42:53Z",
+      "teamIds": []
     },
     {
       "id": "6df527d1353ec75c",
@@ -1602,49 +1649,6 @@
         "19",
         "25"
       ]
-    },
-    {
-      "id": "f254840eaece3fe3",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/brian-schottenheimer-i-dont-listen-to-the-noise-because-it-doesnt-help-me-do-my-job",
-      "title": "Brian Schottenheimer: I don't listen to the noise because it doesn't help me do my job",
-      "summary": "Cowboys owner Jerry Jones said on Wednesday that he won't give any thought to making a coaching change until the 2026 season is over and head coach Brian Schottenheimer was predictably asked about those comments when he held a press conference later in the day.",
-      "publishedAt": "2026-12-03T14:25:34Z",
-      "teamIds": [
-        "6"
-      ]
-    },
-    {
-      "id": "54f870d11932b6b0",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50675075/what-does-jj-mccarthy-need-do-upset-49ers",
-      "title": "What does J.J. McCarthy need to do to upset the 49ers?",
-      "summary": null,
-      "publishedAt": "2026-12-03T14:21:41Z",
-      "teamIds": [
-        "19",
-        "25"
-      ]
-    },
-    {
-      "id": "dc2b618694e8f1fa",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/tyrel-dodson-i-shouldve-had-a-pick-six-but-i-wanted-to-stiff-arm-baker-mayfield",
-      "title": "Tyrel Dodson: I should’ve had a pick-six, but I wanted to stiff-arm Baker Mayfield",
-      "summary": "In the fourth quarter on Monday night, Panthers linebacker Tyrel Dodson intercepted a Baker Mayfield pass at the goal line and appeared to have a clear path to a 100-yard pick-six, if he had cut to the outside and run down the sideline.",
-      "publishedAt": "2026-12-03T14:13:18Z",
-      "teamIds": [
-        "29"
-      ]
-    },
-    {
-      "id": "df10e59381563379",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/mahomes-stafford-nfl-lebron-nba-miami-national-signing-day",
-      "title": "Mahomes vs. Stafford in NFL Week 13; LeBron heats up from deep; Miami wins National Signing Day",
-      "summary": "Plus, the Pelicans agree to a late-night NBA trade with the Suns",
-      "publishedAt": "2026-12-03T14:03:47Z",
-      "teamIds": []
     }
   ]
 }
