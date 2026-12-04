@@ -1,13 +1,46 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T22:35:55Z",
+  "updatedAt": "2026-12-04T23:47:24Z",
   "items": [
+    {
+      "id": "8b92d6d79455248c",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/matthew-stafford-did-not-require-imaging-on-his-throwing-arm-friday",
+      "title": "Matthew Stafford did not require imaging on his throwing arm Friday",
+      "summary": "The Rams received good news on quarterback Matthew Stafford's throwing arm on Friday.",
+      "publishedAt": "2026-12-04T23:11:00Z",
+      "teamIds": [
+        "14"
+      ]
+    },
+    {
+      "id": "e78db5075d7b14b0",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/myles-garrett-week-to-week-with-hamstring-strain",
+      "title": "Myles Garrett week-to-week with a hamstring strain",
+      "summary": "Garrett was injured in Thursday night's loss to the Chiefs.",
+      "publishedAt": "2026-12-04T22:56:52Z",
+      "teamIds": [
+        "12"
+      ]
+    },
+    {
+      "id": "00728dd1f7718cb5",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/joe-burrow-injury-update-qb-left-practice-early-bengals-feel-good-chances-playing",
+      "title": "Joe Burrow injury update: QB left practice early, but Bengals still 'feel good' about his chances of playing",
+      "summary": "The Bengals operated with an abundance of caution after the team's transition to practicing outdoors to indoors.",
+      "publishedAt": "2026-12-04T22:39:01Z",
+      "teamIds": [
+        "4"
+      ]
+    },
     {
       "id": "a9bd1fbe00049a9e",
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50687151/rams-star-myles-garrett-week-week-hamstring-strain",
       "title": "Los Angeles Rams star Myles Garrett week-to-week with hamstring strain",
-      "summary": "Outside linebacker Myles Garrett, 30, is week-to-week with a hamstring strain, a Los Angeles Rams spokesperson said on Friday, a day after the veteran said he \"tweaked\" both of his hamstrings on separate plays in a loss to the Kansas City Chiefs.",
+      "summary": "Outside linebacker Myles Garrett, 30, is week-to-week with a hamstring strain, a Los Angeles Rams spokesperson said Friday, a day after the veteran said he \"tweaked\" both of his hamstrings on separate plays in a loss to the Kansas City Chiefs.",
       "publishedAt": "2026-12-04T22:34:45Z",
       "teamIds": [
         "14"
@@ -1606,40 +1639,6 @@
       "teamIds": [
         "10",
         "28"
-      ]
-    },
-    {
-      "id": "d0c21c42e0503b32",
-      "source": "cbs",
-      "url": "https://cbssports.com/prediction/news/chiefs-vs-rams-first-touchdown-scorer-picks-td-predictions-nfl-week-13-thursday-night-football",
-      "title": "Chiefs vs. Rams first touchdown scorer picks, TD predictions for NFL Week 13 Thursday Night Football",
-      "summary": "Here's a look at first touchdown scorer prediction markets available at Kalshi for Chiefs vs. Rams NFL Week 13 on Thursday Night Football",
-      "publishedAt": "2026-12-04T00:00:38Z",
-      "teamIds": [
-        "12",
-        "14"
-      ]
-    },
-    {
-      "id": "64e5640cdb22cca7",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50679113/seahawks-drew-lock-need-surgery-likely-done-season",
-      "title": "Seahawks' Drew Lock might need surgery, likely done for season",
-      "summary": "Seahawks coach Mike Macdonald said there's only a \"small chance\" that backup quarterback Drew Lock (elbow) will be able to return this season.",
-      "publishedAt": "2026-12-03T23:45:14Z",
-      "teamIds": [
-        "26"
-      ]
-    },
-    {
-      "id": "88283548e075f37c",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50678895/von-miller-says-contribute-joins-giants",
-      "title": "Von Miller says he can still contribute as he joins Giants",
-      "summary": "Von Miller thinks he has more to give on top of the 139.5 career sacks already on his resume.",
-      "publishedAt": "2026-12-03T23:44:49Z",
-      "teamIds": [
-        "19"
       ]
     }
   ]
