@@ -1058,7 +1058,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-04T00:01:09Z",
+    "takenAt": "2026-12-04T00:20:41Z",
     "games": [
       {
         "gameId": "401873096",
@@ -1097,6 +1097,17 @@
               "rushing"
             ],
             "status": null
+          },
+          {
+            "athleteId": "4567747",
+            "name": "Garrett Nussmeier",
+            "pos": "QB",
+            "teamId": "12",
+            "teamAbbr": "KC",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
           },
           {
             "athleteId": "12483",
@@ -2122,6 +2133,16 @@
     ]
   },
   "changes": [
+    {
+      "gameId": "401873096",
+      "athleteId": "4567747",
+      "name": "Garrett Nussmeier",
+      "pos": "QB",
+      "teamAbbr": "KC",
+      "kind": "neu",
+      "from": null,
+      "to": "Out"
+    },
     {
       "gameId": "401873096",
       "athleteId": "4685522",
