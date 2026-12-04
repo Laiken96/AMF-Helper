@@ -1,7 +1,88 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T17:47:22Z",
+  "updatedAt": "2026-12-04T18:47:25Z",
   "items": [
+    {
+      "id": "00020da446e0360e",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/browns-list-denzel-boston-harold-fannin-as-questionable-to-face-bengals",
+      "title": "Browns list Denzel Boston, Harold Fannin as questionable to face Bengals",
+      "summary": "Browns wide receiver Denzel Boston did not play in last Sunday night's loss to the Raiders and his status for this Sunday is very much up in the air.",
+      "publishedAt": "2026-12-04T18:39:00Z",
+      "teamIds": [
+        "4",
+        "5",
+        "13"
+      ]
+    },
+    {
+      "id": "94072050dc84a69c",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/10-second-runoff-rule-for-replay-review-will-eventually-cause-chaos",
+      "title": "10-second runoff rule for replay review will eventually cause chaos",
+      "summary": "There's a little-known quirk in the replay-review rules that will eventually cause chaos, if it's deployed during a playoff game.",
+      "publishedAt": "2026-12-04T18:29:43Z",
+      "teamIds": []
+    },
+    {
+      "id": "68bb679e1e34f56b",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/dan-quinn-well-decide-saturday-if-brandon-aiyuk-will-play-vs-titans",
+      "title": "Dan Quinn: We'll decide Saturday if Brandon Aiyuk will play vs. Titans",
+      "summary": "Will Brandon Aiyuk make his Commanders debut this weekend?",
+      "publishedAt": "2026-12-04T18:22:11Z",
+      "teamIds": [
+        "10",
+        "28"
+      ]
+    },
+    {
+      "id": "6dfe1d30eff709e4",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-rule-out-christian-barmore-carlton-davis",
+      "title": "Patriots rule out Christian Barmore, Carlton Davis",
+      "summary": "Patriots head coach Mike Vrabel offered some injury updates in his final press conference ahead of Sunday's game against the Bills.",
+      "publishedAt": "2026-12-04T18:21:52Z",
+      "teamIds": [
+        "2",
+        "17"
+      ]
+    },
+    {
+      "id": "c9922519c36c0169",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50685826/cardinals-slovis-make-1st-career-start-beck-ruled-out",
+      "title": "Cardinals QB Kedon Slovis to make 1st career start with Carson Beck ruled out",
+      "summary": "Cardinals coach Mike LaFleur said Friday that rookie quarterback Carson Beck will not play Sunday against the Eagles and that third-year quarterback Kedon Slovis will make his first career start.",
+      "publishedAt": "2026-12-04T18:21:41Z",
+      "teamIds": [
+        "22"
+      ]
+    },
+    {
+      "id": "a7e10e2d1675ae54",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/nflpa-and-nfl-announce-independent-review-jalen-hurts-blood-clot-diagnosis-treatment",
+      "title": "NFLPA and NFL announce independent review of Jalen Hurts' blood clot diagnosis and treatment",
+      "summary": "Hurts played in the Eagles' Week 5 game against the Jaguars despite having been diagnosed with a blood clot",
+      "publishedAt": "2026-12-04T17:52:17Z",
+      "teamIds": [
+        "30",
+        "21"
+      ]
+    },
+    {
+      "id": "5e4bfc2067c20aff",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/kedon-slovis-to-start-for-cardinals-carson-beck-ruled-out",
+      "title": "Kedon Slovis to start for Cardinals, Carson Beck ruled out",
+      "summary": "Signs pointed to Kedon Slovis getting the start at quarterback for the Cardinals against the Eagles all week and it became official on Friday.",
+      "publishedAt": "2026-12-04T17:42:09Z",
+      "teamIds": [
+        "22",
+        "21"
+      ]
+    },
     {
       "id": "e3a7b1bffe87706e",
       "source": "pft",
@@ -90,6 +171,15 @@
       "teamIds": [
         "30"
       ]
+    },
+    {
+      "id": "4b086970731ac84e",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/with-record-turnover-across-nfl-backup-quarterback-never-more-important",
+      "title": "With record turnover across the NFL, the backup quarterback has never been more important",
+      "summary": "There's a chance the league could have its 58th different starting QB in Week 13, breaking the NFL record for the first 13 weeks of a non-strike season, per the Associated Press.",
+      "publishedAt": "2026-12-04T16:51:36Z",
+      "teamIds": []
     },
     {
       "id": "397e4a3f96fdcb7a",
@@ -569,10 +659,11 @@
       "source": "cbs",
       "url": "https://cbssports.com/nfl/news/week-13-nfl-best-bets-vikings-justin-jefferson-nfc-north-winner",
       "title": "Week 13 NFL best bets: Back Vikings, Justin Jefferson to have big days, plus another big NFC North winner",
-      "summary": "These are the five best bets for NFL Week 13 action",
+      "summary": "The five best bets for NFL Week 13 action include a big day in New Orleans, a Vikings parlay and a surprising over for one Patriots pass-catcher. Plus, our expert picks for every Week 13 game",
       "publishedAt": "2026-12-04T12:46:55Z",
       "teamIds": [
-        "16"
+        "16",
+        "17"
       ]
     },
     {
@@ -592,7 +683,7 @@
       "source": "cbs",
       "url": "https://cbssports.com/nfl/news/nfl-week-13-expert-picks-predictions-best-bets-spreads-teasers",
       "title": "NFL Week 13 expert picks, predictions, best bets: Can Bengals outlast Browns? Who takes Giants-49ers matchup?",
-      "summary": "CBSSports.com and SportsLine break down every single NFL game in Week 13",
+      "summary": "Can the Borwns make the AFC North race interesting? Can Denver cover a two-touchdown spread? Will Carolina stay hot? CBSSports.com and SportsLine break down every single NFL game in Week 13",
       "publishedAt": "2026-12-04T12:35:51Z",
       "teamIds": [
         "4",
@@ -857,6 +948,18 @@
       ]
     },
     {
+      "id": "cf4bd83c06a6b042",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50677152/week-13-thursday-night-football-chiefs-rams-highlights",
+      "title": "Week 13 TNF highlights: Kenneth Walker III leads Chiefs over Rams with late TD",
+      "summary": "Catch up on all of the touchdowns and from the Chiefs win over the Rams on Thursday Night Football.",
+      "publishedAt": "2026-12-04T05:04:06Z",
+      "teamIds": [
+        "12",
+        "14"
+      ]
+    },
+    {
       "id": "6c34a3165e07de7b",
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/39286200/best-nfl-coaches-all-ranked-wins",
@@ -875,6 +978,18 @@
       "teamIds": [
         "12",
         "14"
+      ]
+    },
+    {
+      "id": "f7d04ef4970004f9",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50656912/nfl-week-13-uniforms",
+      "title": "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933",
+      "summary": "Here's a look at what each NFL team is wearing in Week 13, led by a throwback look from the Chicago Bears.",
+      "publishedAt": "2026-12-04T04:41:29Z",
+      "teamIds": [
+        "3",
+        "23"
       ]
     },
     {
@@ -1519,118 +1634,6 @@
       "teamIds": [
         "30",
         "26"
-      ]
-    },
-    {
-      "id": "2be0590f8916a4c9",
-      "source": "espn",
-      "url": "https://espn.com/nfl/preview?gameId=401873103",
-      "title": "Broncos mourn Jamar Cain: Chevelle tribute, patches planned as injury-ravaged Dolphins visit",
-      "summary": "The Miami Dolphins hobble into Denver with several key starters sidelined, including quarterback Malik Willis, running back De'Von Achane, defensive tackle Zach Sieler and wide receiver Malik...",
-      "publishedAt": "2026-12-03T20:58:32Z",
-      "teamIds": [
-        "7",
-        "15"
-      ]
-    },
-    {
-      "id": "59cf796365644cc2",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/drew-lock-is-unlikely-to-return-this-season",
-      "title": "Drew Lock is unlikely to return this season",
-      "summary": "The Seahawks went into the week considering a quarterback change, but that option went off the table when they placed Drew Lock on injured reserve on Tuesday.",
-      "publishedAt": "2026-12-03T20:53:39Z",
-      "teamIds": [
-        "26"
-      ]
-    },
-    {
-      "id": "7bf6c2ff2793ecdd",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50678064/why-matt-bowen-tj-hockenson-top-5-te-week-13",
-      "title": "Why Matt Bowen has T.J. Hockenson as a top-5 TE in Week 13",
-      "summary": null,
-      "publishedAt": "2026-12-03T20:52:36Z",
-      "teamIds": []
-    },
-    {
-      "id": "2f75ff2b92d31e98",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/gayle-benson-not-the-right-time-to-make-changes-when-the-season-ends-youll-know-something",
-      "title": "Gayle Benson: Not the right time to make changes, when the season ends, you'll know something",
-      "summary": "The Saints' owner reiterated on Thursday that she's not going to be making changes at GM or HC during the season.",
-      "publishedAt": "2026-12-03T20:51:21Z",
-      "teamIds": [
-        "18"
-      ]
-    },
-    {
-      "id": "b9beeff9ecdd079c",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/cardinals-designate-jeremiyah-love-to-return-from-injured-reserve",
-      "title": "Cardinals designate Jeremiyah Love to return from injured reserve",
-      "summary": "Cardinals rookie running back Jeremiyah Love was expected to practice Wednesday.",
-      "publishedAt": "2026-12-03T20:49:24Z",
-      "teamIds": [
-        "22"
-      ]
-    },
-    {
-      "id": "cf4db6387c8e7831",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50677925/broncos-sign-cb-mcmillian-new-4-year-deal-52m-deal",
-      "title": "Broncos sign CB McMillian to new 4-year, $52M deal",
-      "summary": "The Broncos have agreed to terms with CB Ja'Quan McMillian on a four-year extension through 2030 that's worth $52 million.",
-      "publishedAt": "2026-12-03T20:46:47Z",
-      "teamIds": [
-        "7"
-      ]
-    },
-    {
-      "id": "161b9c2c4bd4b8f8",
-      "source": "espn",
-      "url": "https://espn.com/nfl/preview?gameId=401873098",
-      "title": "Lions look to get back on track after disappointing loss to Chicago, facing the struggling Falcons",
-      "summary": "The Detroit Lions are eager to get cooking again after a fourth-quarter meltdown on Thanksgiving Day.",
-      "publishedAt": "2026-12-03T20:44:36Z",
-      "teamIds": [
-        "1",
-        "8"
-      ]
-    },
-    {
-      "id": "b7486c1180611ee2",
-      "source": "espn",
-      "url": "https://espn.com/nfl/preview?gameId=401873107",
-      "title": "Steelers are still adjusting to a new normal after Aaron Rodgers' exit as surging Houston visits",
-      "summary": "All is not fixed with the Pittsburgh Steelers.",
-      "publishedAt": "2026-12-03T20:44:34Z",
-      "teamIds": [
-        "34",
-        "23"
-      ]
-    },
-    {
-      "id": "37ea000ae5645ff8",
-      "source": "espn",
-      "url": "https://espn.com/nfl/preview?gameId=401873101",
-      "title": "Chargers face Buccaneers in matchup of struggling teams",
-      "summary": "Two struggling teams that entered the season with high expectations meet on the NFL schedule in Week 13.",
-      "publishedAt": "2026-12-03T20:44:32Z",
-      "teamIds": [
-        "24",
-        "27"
-      ]
-    },
-    {
-      "id": "757fea5fe8f6671e",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50677994/cardinals-rb-love-practices-play-bye",
-      "title": "Cardinals RB Jeremiyah Love (ankle) practices, won't play until after bye",
-      "summary": "The Cardinals opened the 21-day practice window for rookie running back Jeremiyah Love on Thursday, but he will not play at least until after the Cardinals' bye, which is next week.",
-      "publishedAt": "2026-12-03T20:40:24Z",
-      "teamIds": [
-        "22"
       ]
     }
   ]
