@@ -1058,7 +1058,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-04T22:20:39Z",
+    "takenAt": "2026-12-04T23:20:40Z",
     "games": [
       {
         "gameId": "401873096",
@@ -1279,7 +1279,7 @@
               "qb",
               "passing"
             ],
-            "status": null
+            "status": "Injured Reserve"
           },
           {
             "athleteId": "4685702",
@@ -2183,6 +2183,16 @@
       "kind": "neu",
       "from": null,
       "to": "Questionable"
+    },
+    {
+      "gameId": "401873097",
+      "athleteId": "3122840",
+      "name": "Deshaun Watson",
+      "pos": "QB",
+      "teamAbbr": "CLE",
+      "kind": "neu",
+      "from": null,
+      "to": "Injured Reserve"
     },
     {
       "gameId": "401873097",
