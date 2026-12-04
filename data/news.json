@@ -1,7 +1,38 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T00:47:59Z",
+  "updatedAt": "2026-12-04T01:47:26Z",
   "items": [
+    {
+      "id": "38d7a4eeb8da712b",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion",
+      "title": "NFL Week 13 arrivals: Travis Kelce's pinstripe look ahead of TNF tops fashion",
+      "summary": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
+      "publishedAt": "2026-12-04T01:34:05Z",
+      "teamIds": []
+    },
+    {
+      "id": "14aebd789f8af3a7",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/carson-beck-remains-out-of-practice-jeremiyah-love-limited-in-his-return",
+      "title": "Carson Beck remains out of practice; Jeremiyah Love limited in his return",
+      "summary": "Cardinals running back Jeremiyah Love practiced for the first time on Thursday.",
+      "publishedAt": "2026-12-04T01:04:01Z",
+      "teamIds": [
+        "22"
+      ]
+    },
+    {
+      "id": "d636e3019c2b58cf",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50679101/buffalo-bills-davison-igbinosun-matching-gloves",
+      "title": "Bills DB Davison Igbinosun breaks down use of matching glove color",
+      "summary": "The Bills' defensive backs adopted a position-wide glove-matching approach midseason, and the change matches an uptick in success. But it's not just the gloves.",
+      "publishedAt": "2026-12-04T00:48:29Z",
+      "teamIds": [
+        "2"
+      ]
+    },
     {
       "id": "6ca64a1e910f22fe",
       "source": "espn",
@@ -712,7 +743,7 @@
       "id": "cf4bd83c06a6b042",
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50677152/week-13-thursday-night-football-chiefs-rams-highlights",
-      "title": "Week 13 Thursday Night Football highlights: Chiefs to visit the Rams",
+      "title": "Week 13 Thursday Night Football highlights: Chiefs visit the Rams",
       "summary": "Catch all of the touchdowns and more as Patrick Mahomes and the Chiefs play the Los Angeles Rams on TNF.",
       "publishedAt": "2026-12-03T19:13:01Z",
       "teamIds": [
@@ -1625,39 +1656,6 @@
       "publishedAt": "2026-12-03T01:58:07Z",
       "teamIds": [
         "34"
-      ]
-    },
-    {
-      "id": "6f711e1fb7634d1d",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/former-vikings-rb-oscar-reed-dies-at-82",
-      "title": "Former Vikings RB Oscar Reed dies at 82",
-      "summary": "Former Vikings running back Oscar Reed, a member of the franchise's first three Super Bowl teams, has died.",
-      "publishedAt": "2026-12-03T01:52:36Z",
-      "teamIds": [
-        "16"
-      ]
-    },
-    {
-      "id": "d9afe52377e0f026",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50669454/broncos-lean-one-another-mourn-honor-jamar-cain",
-      "title": "Back at work, Broncos lean on one another as they mourn, honor Jamar Cain",
-      "summary": "Tributes to defensive line coach Jamar Cain could be seen throughout the Broncos' team complex Wednesday, when players spoke openly about how much he meant to them.",
-      "publishedAt": "2026-12-03T01:36:38Z",
-      "teamIds": [
-        "7"
-      ]
-    },
-    {
-      "id": "4615a0ed6f6c31a4",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/broncos-honor-jamar-cain-by-bringing-his-antique-chevelle-to-the-practice-field",
-      "title": "Broncos honor Jamar Cain by bringing his antique Chevelle to the practice field",
-      "summary": "Broncos defensive line coach Jamar Cain died suddenly on Monday, at the age of 46.",
-      "publishedAt": "2026-12-03T01:11:36Z",
-      "teamIds": [
-        "7"
       ]
     }
   ]

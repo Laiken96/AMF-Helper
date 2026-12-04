@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 13,
-  "updatedAt": "2026-12-04T00:47:56Z",
+  "updatedAt": "2026-12-04T01:47:22Z",
   "maxDeviations": 0,
   "tips": [
     {
@@ -28,8 +28,8 @@
         "fetchedAt": "2026-11-24T20:47:32Z"
       },
       "changedSinceFirst": false,
-      "locked": false,
-      "lockedAt": null
+      "locked": true,
+      "lockedAt": "2026-12-04T01:47:22Z"
     },
     {
       "gameId": "401873095",
