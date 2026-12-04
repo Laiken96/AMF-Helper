@@ -1,7 +1,40 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T04:47:24Z",
+  "updatedAt": "2026-12-04T05:47:27Z",
   "items": [
+    {
+      "id": "c69c696db68aeb08",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/myles-garrett-injury-update-hamstring-rams-chiefs-tnf",
+      "title": "Myles Garrett injury: Rams star pass rusher exits loss vs. Chiefs early with hamstring injuries",
+      "summary": "Garrett tweaked both of his hamstrings in the Thursday night matchup",
+      "publishedAt": "2026-12-04T05:23:40Z",
+      "teamIds": [
+        "12",
+        "14"
+      ]
+    },
+    {
+      "id": "029efdb8722245ac",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/matthew-stafford-downplays-apparent-arm-injury-suffered-in-first-half-on-thursday-night",
+      "title": "Matthew Stafford downplays apparent arm injury suffered in first half on Thursday night",
+      "summary": "Late in the first half of Thursday night's 17-10 loss to the Chiefs, Rams quarterback Matthew Stafford took a sack that seemed to injure his throwing arm.",
+      "publishedAt": "2026-12-04T05:04:27Z",
+      "teamIds": [
+        "12",
+        "14"
+      ]
+    },
+    {
+      "id": "6c34a3165e07de7b",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/39286200/best-nfl-coaches-all-ranked-wins",
+      "title": "Who are the winningest NFL coaches of all time?",
+      "summary": "From Belichick to Reid, there are many iconic coaches in NFL history. Who has the best career record? Check out the stat breakdown now.",
+      "publishedAt": "2026-12-04T04:48:01Z",
+      "teamIds": []
+    },
     {
       "id": "001de27df84b70ea",
       "source": "espn",
@@ -52,7 +85,7 @@
       "source": "espn",
       "url": "https://espn.com/nfl/recap?gameId=401873096",
       "title": "Kenneth Walker's 4th-quarter TD run and a strong defense send Chiefs to 17-10 win over Rams",
-      "summary": "Kenneth Walker rushed for the go-ahead touchdown with 10:55 to play, Patrick Mahomes passed for 315 yards and the Kansas City Chiefs snapped the Los Angeles Rams' five-game winning streak with a 17-10 victory Thursday night.",
+      "summary": "When the Kansas City Chiefs absolutely needed a fourth-down completion deep in Rams territory in the fourth quarter of a defensive battle, Patrick Mahomes got the ball to Travis Kelce.",
       "publishedAt": "2026-12-04T04:14:33Z",
       "teamIds": [
         "12",
@@ -876,8 +909,8 @@
       "id": "cf4bd83c06a6b042",
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50677152/week-13-thursday-night-football-chiefs-rams-highlights",
-      "title": "Week 13 Thursday Night Football highlights: Chiefs visit the Rams",
-      "summary": "Catch all of the touchdowns and more as Patrick Mahomes and the Chiefs play the Los Angeles Rams on TNF.",
+      "title": "Week 13 TNF highlights: Kenneth Walker III leads Chiefs over Rams with late TD",
+      "summary": "Catch up on all of the touchdowns and from the Chiefs win over the Rams on Thursday Night Football.",
       "publishedAt": "2026-12-03T19:13:01Z",
       "teamIds": [
         "12",
@@ -1621,39 +1654,6 @@
       "publishedAt": "2026-12-03T11:00:11Z",
       "teamIds": [
         "12"
-      ]
-    },
-    {
-      "id": "cc7e12e3282f7d44",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50655637/titans-no-huddle-offense-week-13",
-      "title": "Titans no-huddle offense seems to be working for Tennessee",
-      "summary": "After a rocky start to the season, the Tennessee Titans offense has hit a groove over the last six games.",
-      "publishedAt": "2026-12-03T11:00:02Z",
-      "teamIds": [
-        "10"
-      ]
-    },
-    {
-      "id": "d40f14d14ac0b2b2",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50668676/minnesota-vikings-rookie-caleb-banks-brian-flores",
-      "title": "The nuance behind Vikings rookie Caleb Banks' tough season",
-      "summary": "There's more than meets the eye when a rookie is finding his way in a Brian Flores defense.",
-      "publishedAt": "2026-12-03T11:00:01Z",
-      "teamIds": [
-        "16"
-      ]
-    },
-    {
-      "id": "1b4d25253fa261a6",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfls-arbitration-clause-takes-another-hit-in-new-jersey",
-      "title": "NFL's arbitration clause takes another hit, in New Jersey case against the Jets",
-      "summary": "The 32 independent businesses that make up the NFL have at least one specific business practice in common.",
-      "publishedAt": "2026-12-03T10:43:55Z",
-      "teamIds": [
-        "20"
       ]
     }
   ]
