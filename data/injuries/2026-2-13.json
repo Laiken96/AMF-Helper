@@ -1058,7 +1058,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-04T18:10:39Z",
+    "takenAt": "2026-12-04T18:46:57Z",
     "games": [
       {
         "gameId": "401873096",
@@ -1319,7 +1319,7 @@
               "qb",
               "passing"
             ],
-            "status": null
+            "status": "Questionable"
           },
           {
             "athleteId": "4426502",
@@ -2189,6 +2189,16 @@
       "name": "Harold Fannin Jr.",
       "pos": "TE",
       "teamAbbr": "CLE",
+      "kind": "neu",
+      "from": null,
+      "to": "Questionable"
+    },
+    {
+      "gameId": "401873098",
+      "athleteId": "4360423",
+      "name": "Michael Penix Jr.",
+      "pos": "QB",
+      "teamAbbr": "ATL",
       "kind": "neu",
       "from": null,
       "to": "Questionable"
