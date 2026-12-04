@@ -1058,7 +1058,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-04T16:50:37Z",
+    "takenAt": "2026-12-04T17:20:44Z",
     "games": [
       {
         "gameId": "401873096",
@@ -1193,7 +1193,7 @@
             "roles": [
               "rushing"
             ],
-            "status": null
+            "status": "Questionable"
           },
           {
             "athleteId": "3040151",
@@ -2148,6 +2148,16 @@
       "athleteId": "2969939",
       "name": "Jameis Winston",
       "pos": "QB",
+      "teamAbbr": "NYG",
+      "kind": "neu",
+      "from": null,
+      "to": "Questionable"
+    },
+    {
+      "gameId": "401873095",
+      "athleteId": "4696981",
+      "name": "Cam Skattebo",
+      "pos": "RB",
       "teamAbbr": "NYG",
       "kind": "neu",
       "from": null,
