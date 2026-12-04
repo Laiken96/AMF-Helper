@@ -1058,7 +1058,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-04T21:01:07Z",
+    "takenAt": "2026-12-04T21:10:38Z",
     "games": [
       {
         "gameId": "401873096",
@@ -1786,7 +1786,7 @@
             "roles": [
               "rushing"
             ],
-            "status": "Questionable"
+            "status": null
           },
           {
             "athleteId": "4040715",
@@ -2222,16 +2222,6 @@
       "kind": "neu",
       "from": null,
       "to": "Injured Reserve"
-    },
-    {
-      "gameId": "401873104",
-      "athleteId": "3929630",
-      "name": "Saquon Barkley",
-      "pos": "RB",
-      "teamAbbr": "PHI",
-      "kind": "neu",
-      "from": null,
-      "to": "Questionable"
     },
     {
       "gameId": "401873104",
