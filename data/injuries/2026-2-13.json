@@ -1058,7 +1058,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-04T01:50:43Z",
+    "takenAt": "2026-12-04T16:50:37Z",
     "games": [
       {
         "gameId": "401873096",
@@ -1724,7 +1724,7 @@
               "qb",
               "passing"
             ],
-            "status": null
+            "status": "Injured Reserve"
           },
           {
             "athleteId": "4711533",
@@ -2212,6 +2212,16 @@
       "kind": "neu",
       "from": null,
       "to": "Questionable"
+    },
+    {
+      "gameId": "401873103",
+      "athleteId": "4242512",
+      "name": "Malik Willis",
+      "pos": "QB",
+      "teamAbbr": "MIA",
+      "kind": "neu",
+      "from": null,
+      "to": "Injured Reserve"
     },
     {
       "gameId": "401873104",
