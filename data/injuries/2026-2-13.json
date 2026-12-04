@@ -1058,7 +1058,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-04T01:20:53Z",
+    "takenAt": "2026-12-04T01:30:57Z",
     "games": [
       {
         "gameId": "401873096",
@@ -1097,6 +1097,40 @@
               "qb"
             ],
             "status": "Out"
+          },
+          {
+            "athleteId": "12483",
+            "name": "Matthew Stafford",
+            "pos": "QB",
+            "teamId": "14",
+            "teamAbbr": "LAR",
+            "roles": [
+              "qb",
+              "passing"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4242557",
+            "name": "Colby Parkinson",
+            "pos": "TE",
+            "teamId": "14",
+            "teamAbbr": "LAR",
+            "roles": [
+              "receiving"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4429096",
+            "name": "Blake Corum",
+            "pos": "RB",
+            "teamId": "14",
+            "teamAbbr": "LAR",
+            "roles": [
+              "rushing"
+            ],
+            "status": null
           },
           {
             "athleteId": "4685522",
