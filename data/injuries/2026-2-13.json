@@ -1058,7 +1058,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-04T21:21:03Z",
+    "takenAt": "2026-12-04T21:31:02Z",
     "games": [
       {
         "gameId": "401873096",
@@ -1182,7 +1182,7 @@
             "roles": [
               "rushing"
             ],
-            "status": "Questionable"
+            "status": "Out"
           },
           {
             "athleteId": "3040151",
@@ -1512,7 +1512,7 @@
             "roles": [
               "rushing"
             ],
-            "status": "Questionable"
+            "status": "Out"
           }
         ]
       },
@@ -2161,7 +2161,7 @@
       "teamAbbr": "NYG",
       "kind": "neu",
       "from": null,
-      "to": "Questionable"
+      "to": "Out"
     },
     {
       "gameId": "401873097",
@@ -2201,7 +2201,7 @@
       "teamAbbr": "JAX",
       "kind": "neu",
       "from": null,
-      "to": "Questionable"
+      "to": "Out"
     },
     {
       "gameId": "401873101",
