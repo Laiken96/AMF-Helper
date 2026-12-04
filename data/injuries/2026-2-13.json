@@ -1058,7 +1058,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-04T20:01:10Z",
+    "takenAt": "2026-12-04T20:20:38Z",
     "games": [
       {
         "gameId": "401873096",
@@ -1207,17 +1207,6 @@
             "status": null
           },
           {
-            "athleteId": "4241464",
-            "name": "Mac Jones",
-            "pos": "QB",
-            "teamId": "25",
-            "teamAbbr": "SF",
-            "roles": [
-              "qb"
-            ],
-            "status": "Questionable"
-          },
-          {
             "athleteId": "4361741",
             "name": "Brock Purdy",
             "pos": "QB",
@@ -1245,7 +1234,7 @@
               "qb",
               "passing"
             ],
-            "status": null
+            "status": "Questionable"
           },
           {
             "athleteId": "4362238",
@@ -2031,7 +2020,7 @@
             "roles": [
               "receiving"
             ],
-            "status": "Questionable"
+            "status": null
           },
           {
             "athleteId": "4569987",
@@ -2176,16 +2165,6 @@
     },
     {
       "gameId": "401873095",
-      "athleteId": "4241464",
-      "name": "Mac Jones",
-      "pos": "QB",
-      "teamAbbr": "SF",
-      "kind": "neu",
-      "from": null,
-      "to": "Questionable"
-    },
-    {
-      "gameId": "401873095",
       "athleteId": "4361741",
       "name": "Brock Purdy",
       "pos": "QB",
@@ -2193,16 +2172,6 @@
       "kind": "neu",
       "from": null,
       "to": "Questionable"
-    },
-    {
-      "gameId": "401873097",
-      "athleteId": "3915511",
-      "name": "Joe Burrow",
-      "pos": "QB",
-      "teamAbbr": "CIN",
-      "kind": "weg",
-      "from": "Questionable",
-      "to": null
     },
     {
       "gameId": "401873097",
@@ -2293,16 +2262,6 @@
       "kind": "wechsel",
       "from": "Doubtful",
       "to": "Out"
-    },
-    {
-      "gameId": "401873107",
-      "athleteId": "4047650",
-      "name": "DK Metcalf",
-      "pos": "WR",
-      "teamAbbr": "PIT",
-      "kind": "neu",
-      "from": null,
-      "to": "Questionable"
     }
   ]
 }
