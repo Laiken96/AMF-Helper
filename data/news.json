@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T22:22:16Z",
+  "updatedAt": "2026-12-05T22:47:22Z",
   "items": [
     {
       "id": "e3665a7d455d43a7",
@@ -99,6 +99,18 @@
       "summary": "Identical amounts were levied in 2023 against the Saints, for an incident involving Cam Jordan.",
       "publishedAt": "2026-12-05T21:29:39Z",
       "teamIds": [
+        "18"
+      ]
+    },
+    {
+      "id": "5d812cda645eae7f",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/nfl-fines-saints-qb-tyler-shough-delaying-game-injury-bengals",
+      "title": "NFL fines Saints QB Tyler Shough for delaying game after he suffered injury vs. Bengals",
+      "summary": "Shough hurt his shoulder in Week 12, and the NFL claims he took a knee to delay the game instead of leaving the field",
+      "publishedAt": "2026-12-05T21:29:00Z",
+      "teamIds": [
+        "4",
         "18"
       ]
     },
@@ -371,6 +383,24 @@
       "teamIds": []
     },
     {
+      "id": "9d6c90b44c4958e6",
+      "source": "espn",
+      "url": "https://espn.com/fantasy/football/story/_/id/50644681/fantasy-football-superflex-rankings-2026-qb-rb-wr-te",
+      "title": "Fantasy football flex and superflex rankings for Week 13",
+      "summary": "Trying to decide between a couple of closely ranked players this week? Eric Karabell's ranks are here to help.",
+      "publishedAt": "2026-12-05T18:06:14Z",
+      "teamIds": []
+    },
+    {
+      "id": "2ab0e89861ddf0d2",
+      "source": "espn",
+      "url": "https://espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26main-49797082/fantasy-football-rankings-2026-qb-rb-wr-te-dst",
+      "title": "Fantasy football rankings Week 13: PPR and superflex",
+      "summary": "Weekly composite ranks for each position in PPR and IDP formats, as well as Eric Karabell's superflex ranks.",
+      "publishedAt": "2026-12-05T18:05:41Z",
+      "teamIds": []
+    },
+    {
       "id": "a5e260f1241f0a11",
       "source": "espn",
       "url": "https://espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50648261/nfl-fantasy-football-rankings-2026-wr-wide-receiver",
@@ -520,6 +550,15 @@
         "26",
         "25"
       ]
+    },
+    {
+      "id": "bb091053ab6feb68",
+      "source": "cbs",
+      "url": "https://cbssports.com/betting/news/nfl-odds-picks-brinsons-best-bets-player-props-anytime-td-scorers-for-sunday-nfl-week-13-matchups",
+      "title": "NFL odds, picks: Brinson's best bets, player props, anytime TD scorers for Sunday NFL Week 13 matchups",
+      "summary": "Back road favorites Detroit and Washington, take Minnesota to roll at home and get value on Bijan Robinson and Josh Jacobs",
+      "publishedAt": "2026-12-05T16:48:00Z",
+      "teamIds": []
     },
     {
       "id": "dd7f04331b84eaf9",
@@ -1606,44 +1645,6 @@
       "teamIds": [
         "3"
       ]
-    },
-    {
-      "id": "a4fe567749e6eafa",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50685022/yates-incredibly-optimistic-kenneth-walker-iii-fantasy-playoffs",
-      "title": "Yates 'incredibly optimistic' about Kenneth Walker III for fantasy playoffs",
-      "summary": null,
-      "publishedAt": "2026-12-04T16:21:28Z",
-      "teamIds": []
-    },
-    {
-      "id": "8ebdb4e518600a6a",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-add-p-bryce-baringer-to-practice-squad-due-to-jordan-stout-injury",
-      "title": "Giants add P Bryce Baringer to practice squad due to Jordan Stout injury",
-      "summary": "Giants punter Jordan Stout popped up on the team’s injury report on Thursday.",
-      "publishedAt": "2026-12-04T16:15:49Z",
-      "teamIds": [
-        "19"
-      ]
-    },
-    {
-      "id": "e1c7534c3ed0bd70",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50684951/why-its-hard-bench-jaylen-warren-fantasy",
-      "title": "Why it’s hard to bench Jaylen Warren in fantasy",
-      "summary": null,
-      "publishedAt": "2026-12-04T16:12:42Z",
-      "teamIds": []
-    },
-    {
-      "id": "479c0a639bb210e8",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50685050/why-joe-milton-iii-nice-short-term-fantasy-qb",
-      "title": "Why Joe Milton III could be a nice short-term fantasy QB",
-      "summary": null,
-      "publishedAt": "2026-12-04T16:12:23Z",
-      "teamIds": []
     }
   ]
 }
