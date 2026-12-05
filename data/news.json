@@ -1,7 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T11:47:22Z",
+  "updatedAt": "2026-12-05T12:47:23Z",
   "items": [
+    {
+      "id": "99b1346985ee09e3",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/cardinals-will-be-eliminated-this-week-with-a-loss-or-a-tie",
+      "title": "Cardinals will be eliminated this week with a loss or a tie",
+      "summary": "The Cardinals opted for their all-black uniforms last weekend against the Commanders.",
+      "publishedAt": "2026-12-05T12:28:19Z",
+      "teamIds": [
+        "22",
+        "28"
+      ]
+    },
     {
       "id": "e963a844ac5a15cf",
       "source": "espn",
@@ -1621,18 +1633,6 @@
       "title": "Thursday Night Football: Chiefs stymie Rams 17-10",
       "summary": "The Chiefs were the better team, outgaining the Rams 399 to 238.",
       "publishedAt": "2026-12-04T04:19:50Z",
-      "teamIds": [
-        "12",
-        "14"
-      ]
-    },
-    {
-      "id": "a0d16e088678b4c2",
-      "source": "espn",
-      "url": "https://espn.com/nfl/recap?gameId=401873096",
-      "title": "Kenneth Walker's 4th-quarter TD run and a strong defense send Chiefs to 17-10 win over Rams",
-      "summary": "When the Kansas City Chiefs absolutely needed a fourth-down completion deep in Rams territory in the fourth quarter of a defensive battle, Patrick Mahomes got the ball to Travis Kelce.",
-      "publishedAt": "2026-12-04T04:14:33Z",
       "teamIds": [
         "12",
         "14"
