@@ -1058,7 +1058,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-04T23:40:35Z",
+    "takenAt": "2026-12-05T00:01:10Z",
     "games": [
       {
         "gameId": "401873096",
@@ -1319,7 +1319,7 @@
               "qb",
               "passing"
             ],
-            "status": "Questionable"
+            "status": null
           },
           {
             "athleteId": "4426502",
@@ -1523,7 +1523,7 @@
             "roles": [
               "rushing"
             ],
-            "status": "Out"
+            "status": null
           }
         ]
       },
@@ -2203,26 +2203,6 @@
       "kind": "neu",
       "from": null,
       "to": "Questionable"
-    },
-    {
-      "gameId": "401873098",
-      "athleteId": "4360423",
-      "name": "Michael Penix Jr.",
-      "pos": "QB",
-      "teamAbbr": "ATL",
-      "kind": "neu",
-      "from": null,
-      "to": "Questionable"
-    },
-    {
-      "gameId": "401873100",
-      "athleteId": "4882093",
-      "name": "Bhayshul Tuten",
-      "pos": "RB",
-      "teamAbbr": "JAX",
-      "kind": "neu",
-      "from": null,
-      "to": "Out"
     },
     {
       "gameId": "401873101",
