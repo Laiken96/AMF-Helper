@@ -1,7 +1,76 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T19:47:30Z",
+  "updatedAt": "2026-12-05T20:47:23Z",
   "items": [
+    {
+      "id": "c97b8c5ecdbdf882",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-also-fined-kellen-moore-100-000-and-doug-nussmeier-50-000-for-tyler-shough-incident",
+      "title": "NFL also fined Kellen Moore $100,000 and Doug Nussmeier $50,000 for Tyler Shough incident",
+      "summary": "If the coaches told Shough to take a knee, why was Shough fined?",
+      "publishedAt": "2026-12-05T20:42:11Z",
+      "teamIds": []
+    },
+    {
+      "id": "abc87a6405d94afc",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50694733/source-seahawks-rookie-rb-jadarian-price-torn-acl",
+      "title": "Seahawks rookie RB Jadarian Price tore ACL in practice, source confirms",
+      "summary": "Seahawks rookie running back Jadarian Price will miss the rest of the season after he suffered a torn ACL in practice Thursday, a source confirmed to ESPN.",
+      "publishedAt": "2026-12-05T20:34:50Z",
+      "teamIds": [
+        "26"
+      ]
+    },
+    {
+      "id": "157d890e93b0a72c",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/nfl-week-13-anytime-td-best-bets-tony-pollard-will-score-during-tennessees-tornado-watch",
+      "title": "NFL week 13 anytime TD best bets: Tony Pollard will score during Tennessee's tornado watch",
+      "summary": "Plus-money value on Kyle Monangai and Nico Collins headlines a five-pick slate featuring stormy weather angles and red-zone workhorses",
+      "publishedAt": "2026-12-05T20:30:52Z",
+      "teamIds": []
+    },
+    {
+      "id": "e11c2453c79bc4a7",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-jadarian-price-out-for-season-with-torn-acl",
+      "title": "Report: Jadarian Price out for season with torn ACL",
+      "summary": "Price was injured in practice this week.",
+      "publishedAt": "2026-12-05T20:20:36Z",
+      "teamIds": []
+    },
+    {
+      "id": "dd7d51b16a641de3",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/nflpa-pushes-back-against-50-000-fine-for-tyler-shough-delaying-game-by-taking-knee-when-injured",
+      "title": "NFLPA pushes back against $50,000 fine for Tyler Shough delaying game by taking knee when injured",
+      "summary": "Shough dropped to a knee while exiting field in third quarter.",
+      "publishedAt": "2026-12-05T20:17:24Z",
+      "teamIds": []
+    },
+    {
+      "id": "ea8fad6e8eba1436",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50693489/sources-saints-shough-fined-50k-attempt-delay-game",
+      "title": "Sources: QB Shough fined $50K for taking knee, not leaving field after injury",
+      "summary": "Saints quarterback Tyler Shough was fined $50,000 by the NFL this week for taking a knee instead of leaving the playing field after injuring his shoulder in what the league determined was an attempt to delay the game, according to sources.",
+      "publishedAt": "2026-12-05T20:15:37Z",
+      "teamIds": [
+        "18"
+      ]
+    },
+    {
+      "id": "13bebd25ff4c0bef",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/ex-ravens-dc-wink-martindale-the-ravens-stink-because-of-guys-like-trey-hendrickson",
+      "title": "Ex-Ravens DC Wink Martindale: The Ravens stink because of guys like Trey Hendrickson",
+      "summary": "Longtime former Ravens defensive assistant coach Don \"Wink\" Martindale ripped defensive end Trey Hendrickson in assessing what has gone wrong in Baltimore this year.",
+      "publishedAt": "2026-12-05T19:46:44Z",
+      "teamIds": [
+        "33"
+      ]
+    },
     {
       "id": "161f0c43268e5726",
       "source": "pft",
@@ -1023,6 +1092,18 @@
       "teamIds": []
     },
     {
+      "id": "83e3f94bb58b56ae",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/week-13-nfl-best-bets-vikings-justin-jefferson-nfc-north-winner",
+      "title": "Week 13 NFL best bets: Back Vikings, Justin Jefferson to have big days, plus another big NFC North winner",
+      "summary": "The five best bets for NFL Week 13 action include a big day in New Orleans, a Vikings parlay and a surprising over for one Patriots pass-catcher. Plus, our expert picks for every Week 13 game",
+      "publishedAt": "2026-12-04T18:25:14Z",
+      "teamIds": [
+        "16",
+        "17"
+      ]
+    },
+    {
       "id": "68bb679e1e34f56b",
       "source": "pft",
       "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/dan-quinn-well-decide-saturday-if-brandon-aiyuk-will-play-vs-titans",
@@ -1556,100 +1637,6 @@
       "publishedAt": "2026-12-04T13:57:02Z",
       "teamIds": [
         "19"
-      ]
-    },
-    {
-      "id": "dfa57aa1dab5536b",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/hopium-index-rating-future-hope-titans-chargers-dolphins-nfls-worst-teams",
-      "title": "Hopium Index: Rating future hope for Titans, Chargers, Dolphins and more of the NFL's worst teams",
-      "summary": "There's not much left to play for with these teams, but some do have hope moving forward",
-      "publishedAt": "2026-12-04T13:42:55Z",
-      "teamIds": [
-        "24",
-        "15",
-        "10"
-      ]
-    },
-    {
-      "id": "9e9084f78093f22e",
-      "source": "espn",
-      "url": "https://espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
-      "title": "Fantasy football buzz: Walker reclaims lead role, Rams offense struggles again",
-      "summary": "The Chiefs backfield is once again Kenneth Walker's while the Rams are struggling without their wide receivers.",
-      "publishedAt": "2026-12-04T13:39:21Z",
-      "teamIds": [
-        "12",
-        "14"
-      ]
-    },
-    {
-      "id": "32435ae6bd2abc3e",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/chiefs-defense-rams-nfl-tnf-college-football-championship-picks-mlb-offseason-grades",
-      "title": "Chiefs' defense shuts down Rams; college football championship picks; MLB offseason grades",
-      "summary": "Plus, Tiger Woods is back on the golf course",
-      "publishedAt": "2026-12-04T13:31:34Z",
-      "teamIds": [
-        "12",
-        "14"
-      ]
-    },
-    {
-      "id": "15ffe0b5ed2b8ac1",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/kyler-murray-breaks-silence-vikings-trade-kirk-cousins",
-      "title": "Kyler Murray breaks silence on Vikings' trade for Kirk Cousins",
-      "summary": "Murray attributed the quarterback change to his injuries, though career-low production also contributed to Minnesota's decision to turn to Cousins",
-      "publishedAt": "2026-12-04T13:28:37Z",
-      "teamIds": [
-        "16"
-      ]
-    },
-    {
-      "id": "fc9297a9306bd339",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50684041/donte-whitner-dismisses-playoffs-rams",
-      "title": "'Hasta la vista, baby': Donte Whitner dismisses playoffs for Rams",
-      "summary": null,
-      "publishedAt": "2026-12-04T13:27:43Z",
-      "teamIds": [
-        "14"
-      ]
-    },
-    {
-      "id": "1d8a38c6765b9dfd",
-      "source": "cbs",
-      "url": "https://cbssports.com/betting/news/nfl-odds-picks-predictions-spreads-lines-best-bets-week-13-2026",
-      "title": "Week 13 NFL odds, picks, predictions: Computer model backs Lions and Commanders",
-      "summary": "SportsLine's advanced model has simulated every game on the Week 13 NFL schedule 10,000 times and locked in its NFL best bets today",
-      "publishedAt": "2026-12-04T13:01:26Z",
-      "teamIds": [
-        "8",
-        "28"
-      ]
-    },
-    {
-      "id": "31842ba16db1220d",
-      "source": "cbs",
-      "url": "https://cbssports.com/betting/news/nfl-odds-picks-predictions-lions-jaguars-keys-to-parlays-involving-favorites-underdogs-in-week-13",
-      "title": "NFL odds, picks, predictions: Lions, Jaguars keys to parlays involving favorites, underdogs in Week 13",
-      "summary": "SportsLine football expert Mike Tierney locks in his top parlays for Week 13 NFL games",
-      "publishedAt": "2026-12-04T13:01:24Z",
-      "teamIds": [
-        "8",
-        "30"
-      ]
-    },
-    {
-      "id": "4cb21a6e2fda1bc6",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/nfl-week-13-picks-odds-best-bets-shedeur-sanders-joe-burrow-eagles",
-      "title": "NFL Week 13 picks, odds, best bets: Shedeur Sanders covers vs. Joe Burrow, Joe Milton remains hot for Eagles",
-      "summary": "Jordan Dajani gives his picks for Week 13 of the 2026 NFL season",
-      "publishedAt": "2026-12-04T12:58:52Z",
-      "teamIds": [
-        "21"
       ]
     }
   ]
