@@ -1,7 +1,16 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T18:47:20Z",
+  "updatedAt": "2026-12-05T19:47:30Z",
   "items": [
+    {
+      "id": "161f0c43268e5726",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/could-a-window-open-for-bill-belichick-in-the-nfl",
+      "title": "Could a window open for Bill Belichick in the NFL?",
+      "summary": "The coaching carousel will commence in only 37 days, if not sooner.",
+      "publishedAt": "2026-12-05T19:36:12Z",
+      "teamIds": []
+    },
     {
       "id": "6af5fbec16562b7a",
       "source": "espn",
@@ -84,6 +93,15 @@
         "24",
         "27"
       ]
+    },
+    {
+      "id": "eb3bc5e251c17b83",
+      "source": "espn",
+      "url": "https://espn.com/fantasy/football/story/_/id/50674973/fantasy-football-streamers-last-minute-pickups-week-13",
+      "title": "Fantasy football last-minute pickups: Lemon, Perine among top candidates",
+      "summary": "Matt Bowen provides potential streamers or late fill-ins if injuries or bye weeks are affecting your roster.",
+      "publishedAt": "2026-12-05T18:09:57Z",
+      "teamIds": []
     },
     {
       "id": "ab35bc1952a74ad0",
@@ -483,6 +501,17 @@
       "teamIds": []
     },
     {
+      "id": "ba4ee49fb0738288",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50677030/san-francisco-49ers-red-zone-offense-shanahan-purdy-kittle",
+      "title": "Do the 49ers have the best red zone offense ever? Here's what the numbers say",
+      "summary": "The Niners have elite red zone efficiency, with the NFL's best scoring rates since at least 1978. What makes them so unstoppable inside the 20?",
+      "publishedAt": "2026-12-05T00:22:21Z",
+      "teamIds": [
+        "25"
+      ]
+    },
+    {
       "id": "b7b234ae3647f577",
       "source": "pft",
       "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/brock-purdy-did-not-travel-with-team-friday-is-questionable-for-personal-reasons",
@@ -521,6 +550,15 @@
       "teamIds": [
         "12"
       ]
+    },
+    {
+      "id": "335e712bf5483685",
+      "source": "espn",
+      "url": "https://espn.com/fantasy/football/story/_/id/50646292/fantasy-playbook-projections-lineup-locks-week-13-shadow",
+      "title": "Fantasy playbook: Week 13's lineup locks and projected scores for each game",
+      "summary": "An all-encompassing look at the matchups to exploit or avoid and lineup locks in fantasy, as well as projected scores for all NFL games.",
+      "publishedAt": "2026-12-04T22:52:38Z",
+      "teamIds": []
     },
     {
       "id": "00728dd1f7718cb5",
@@ -1612,56 +1650,6 @@
       "publishedAt": "2026-12-04T12:58:52Z",
       "teamIds": [
         "21"
-      ]
-    },
-    {
-      "id": "83e3f94bb58b56ae",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/week-13-nfl-best-bets-vikings-justin-jefferson-nfc-north-winner",
-      "title": "Week 13 NFL best bets: Back Vikings, Justin Jefferson to have big days, plus another big NFC North winner",
-      "summary": "The five best bets for NFL Week 13 action include a big day in New Orleans, a Vikings parlay and a surprising over for one Patriots pass-catcher. Plus, our expert picks for every Week 13 game",
-      "publishedAt": "2026-12-04T12:46:55Z",
-      "teamIds": [
-        "16",
-        "17"
-      ]
-    },
-    {
-      "id": "31a7ed5b519eef45",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50656073/uras-agee-iv-ruse-nfl-player-social-media",
-      "title": "The strange case of the NFL player who never was",
-      "summary": "For years, Uras Agee IV portrayed himself as an NFL player. He had the helmet, the ring, the playbook. There was just one problem: He wasn't an NFL player.",
-      "publishedAt": "2026-12-04T12:41:39Z",
-      "teamIds": [
-        "6",
-        "27"
-      ]
-    },
-    {
-      "id": "0995f8c2ac401ce7",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/nfl-week-13-expert-picks-predictions-best-bets-spreads-teasers",
-      "title": "NFL Week 13 expert picks, predictions, best bets: Can Bengals outlast Browns? Who takes Giants-49ers matchup?",
-      "summary": "Can the Borwns make the AFC North race interesting? Can Denver cover a two-touchdown spread? Will Carolina stay hot? CBSSports.com and SportsLine break down every single NFL game in Week 13",
-      "publishedAt": "2026-12-04T12:35:51Z",
-      "teamIds": [
-        "4",
-        "5",
-        "19",
-        "25"
-      ]
-    },
-    {
-      "id": "557b61962873fc4b",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/broncos-oc-davis-webb-bo-nix-has-to-try-to-chase-down-players-who-intercept-him",
-      "title": "Broncos OC Davis Webb: Bo Nix has to try to chase down players who intercept him",
-      "summary": "Broncos quarterback Bo Nix made a major error with a throw late in the first half of last Friday's loss to the Steelers and he compounded it with his response.",
-      "publishedAt": "2026-12-04T11:58:44Z",
-      "teamIds": [
-        "7",
-        "23"
       ]
     }
   ]
