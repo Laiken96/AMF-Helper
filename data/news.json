@@ -1,7 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T14:28:54Z",
+  "updatedAt": "2026-12-05T14:47:36Z",
   "items": [
+    {
+      "id": "a2b8db136fc3ad56",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-deshaun-watson-likely-to-miss-entire-2027-season",
+      "title": "Report: Deshaun Watson likely to miss entire 2027 season",
+      "summary": "The Browns' quarterback is done not just for this year, but likely for next year as well.",
+      "publishedAt": "2026-12-05T14:31:30Z",
+      "teamIds": [
+        "5"
+      ]
+    },
     {
       "id": "7ef400acd2dfb4e1",
       "source": "pft",
@@ -580,6 +591,18 @@
       "publishedAt": "2026-12-04T19:45:28Z",
       "teamIds": [
         "21"
+      ]
+    },
+    {
+      "id": "f7d04ef4970004f9",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50656912/nfl-week-13-uniforms",
+      "title": "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933",
+      "summary": "Here's a look at what each NFL team is wearing in Week 13, led by a throwback look from the Chicago Bears.",
+      "publishedAt": "2026-12-04T19:43:09Z",
+      "teamIds": [
+        "3",
+        "23"
       ]
     },
     {
@@ -1609,27 +1632,6 @@
       "title": "Week 13 TNF highlights: Kenneth Walker III leads Chiefs over Rams with late TD",
       "summary": "Catch up on all of the touchdowns and from the Chiefs win over the Rams on Thursday Night Football.",
       "publishedAt": "2026-12-04T05:04:06Z",
-      "teamIds": [
-        "12",
-        "14"
-      ]
-    },
-    {
-      "id": "6c34a3165e07de7b",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/39286200/best-nfl-coaches-all-ranked-wins",
-      "title": "Who are the winningest NFL coaches of all time?",
-      "summary": "From Belichick to Reid, there are many iconic coaches in NFL history. Who has the best career record? Check out the stat breakdown now.",
-      "publishedAt": "2026-12-04T04:48:01Z",
-      "teamIds": []
-    },
-    {
-      "id": "001de27df84b70ea",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50679770/2026-nfl-week-13-rams-chiefs-mahomes-stafford",
-      "title": "Patrick Mahomes, Kenneth Walker lead Chiefs to 17-10 win over Rams",
-      "summary": "Despite throwing two interceptions, Patrick Mahomes and the defense pulled off a fourth-quarter win over the Rams.",
-      "publishedAt": "2026-12-04T04:41:53Z",
       "teamIds": [
         "12",
         "14"
