@@ -1058,7 +1058,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-05T00:31:04Z",
+    "takenAt": "2026-12-05T00:50:42Z",
     "games": [
       {
         "gameId": "401873096",
@@ -1820,7 +1820,7 @@
               "qb",
               "passing"
             ],
-            "status": null
+            "status": "Injured Reserve"
           },
           {
             "athleteId": "4241478",
@@ -1831,7 +1831,7 @@
             "roles": [
               "receiving"
             ],
-            "status": "Questionable"
+            "status": null
           }
         ]
       },
@@ -2237,13 +2237,13 @@
     },
     {
       "gameId": "401873104",
-      "athleteId": "4241478",
-      "name": "DeVonta Smith",
-      "pos": "WR",
+      "athleteId": "4040715",
+      "name": "Jalen Hurts",
+      "pos": "QB",
       "teamAbbr": "PHI",
       "kind": "neu",
       "from": null,
-      "to": "Questionable"
+      "to": "Injured Reserve"
     },
     {
       "gameId": "401873104",
