@@ -3,18 +3,18 @@
   "season": 2026,
   "seasonType": 2,
   "week": 14,
-  "updatedAt": "2026-12-05T22:47:20Z",
+  "updatedAt": "2026-12-05T23:47:20Z",
   "source": "espn-pickem",
   "games": [
     {
       "gameId": "401873109",
       "homeId": "17",
       "awayId": "16",
-      "homeShare": 0.386,
-      "awayShare": 0.614,
-      "total": 53486,
+      "homeShare": 0.381,
+      "awayShare": 0.619,
+      "total": 54305,
       "scoringFormatId": 1,
-      "fetchedAt": "2026-12-05T10:47:26Z",
+      "fetchedAt": "2026-12-05T23:47:20Z",
       "locked": false
     },
     {
@@ -65,11 +65,11 @@
       "gameId": "401873114",
       "homeId": "21",
       "awayId": "11",
-      "homeShare": 0.851,
-      "awayShare": 0.149,
-      "total": 45483,
+      "homeShare": 0.856,
+      "awayShare": 0.144,
+      "total": 49729,
       "scoringFormatId": 1,
-      "fetchedAt": "2026-12-03T21:47:22Z",
+      "fetchedAt": "2026-12-05T23:47:20Z",
       "locked": false
     },
     {
