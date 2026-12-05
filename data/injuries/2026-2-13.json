@@ -1058,7 +1058,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-05T03:30:53Z",
+    "takenAt": "2026-12-05T18:10:40Z",
     "games": [
       {
         "gameId": "401873096",
@@ -1415,7 +1415,7 @@
             "roles": [
               "receiving"
             ],
-            "status": null
+            "status": "Questionable"
           },
           {
             "athleteId": "4819231",
@@ -1552,7 +1552,7 @@
               "qb",
               "passing"
             ],
-            "status": null
+            "status": "Questionable"
           },
           {
             "athleteId": "4685382",
@@ -2206,14 +2206,14 @@
       "to": "Questionable"
     },
     {
-      "gameId": "401873099",
-      "athleteId": "4248528",
-      "name": "Christian Watson",
-      "pos": "WR",
-      "teamAbbr": "GB",
-      "kind": "weg",
-      "from": "Questionable",
-      "to": null
+      "gameId": "401873101",
+      "athleteId": "4038941",
+      "name": "Justin Herbert",
+      "pos": "QB",
+      "teamAbbr": "LAC",
+      "kind": "neu",
+      "from": null,
+      "to": "Questionable"
     },
     {
       "gameId": "401873102",
