@@ -1058,7 +1058,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-05T00:20:35Z",
+    "takenAt": "2026-12-05T00:31:04Z",
     "games": [
       {
         "gameId": "401873096",
@@ -1174,6 +1174,17 @@
             "status": "Questionable"
           },
           {
+            "athleteId": "4689114",
+            "name": "Jaxson Dart",
+            "pos": "QB",
+            "teamId": "19",
+            "teamAbbr": "NYG",
+            "roles": [
+              "qb"
+            ],
+            "status": "Injured Reserve"
+          },
+          {
             "athleteId": "4696981",
             "name": "Cam Skattebo",
             "pos": "RB",
@@ -1182,7 +1193,7 @@
             "roles": [
               "rushing"
             ],
-            "status": "Out"
+            "status": null
           },
           {
             "athleteId": "3040151",
@@ -1541,7 +1552,7 @@
               "qb",
               "passing"
             ],
-            "status": "Questionable"
+            "status": null
           },
           {
             "athleteId": "4685382",
@@ -1563,7 +1574,7 @@
             "roles": [
               "receiving"
             ],
-            "status": "Questionable"
+            "status": null
           },
           {
             "athleteId": "3052587",
@@ -2166,13 +2177,13 @@
     },
     {
       "gameId": "401873095",
-      "athleteId": "4696981",
-      "name": "Cam Skattebo",
-      "pos": "RB",
+      "athleteId": "4689114",
+      "name": "Jaxson Dart",
+      "pos": "QB",
       "teamAbbr": "NYG",
       "kind": "neu",
       "from": null,
-      "to": "Out"
+      "to": "Injured Reserve"
     },
     {
       "gameId": "401873095",
@@ -2210,26 +2221,6 @@
       "name": "Harold Fannin Jr.",
       "pos": "TE",
       "teamAbbr": "CLE",
-      "kind": "neu",
-      "from": null,
-      "to": "Questionable"
-    },
-    {
-      "gameId": "401873101",
-      "athleteId": "4038941",
-      "name": "Justin Herbert",
-      "pos": "QB",
-      "teamAbbr": "LAC",
-      "kind": "neu",
-      "from": null,
-      "to": "Questionable"
-    },
-    {
-      "gameId": "401873101",
-      "athleteId": "4686612",
-      "name": "Tre' Harris",
-      "pos": "WR",
-      "teamAbbr": "LAC",
       "kind": "neu",
       "from": null,
       "to": "Questionable"
