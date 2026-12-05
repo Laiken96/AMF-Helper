@@ -1058,7 +1058,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-05T01:40:38Z",
+    "takenAt": "2026-12-05T01:50:37Z",
     "games": [
       {
         "gameId": "401873096",
@@ -1415,7 +1415,7 @@
             "roles": [
               "receiving"
             ],
-            "status": "Questionable"
+            "status": null
           },
           {
             "athleteId": "4819231",
@@ -2214,6 +2214,16 @@
       "kind": "neu",
       "from": null,
       "to": "Questionable"
+    },
+    {
+      "gameId": "401873099",
+      "athleteId": "4248528",
+      "name": "Christian Watson",
+      "pos": "WR",
+      "teamAbbr": "GB",
+      "kind": "weg",
+      "from": "Questionable",
+      "to": null
     },
     {
       "gameId": "401873104",
