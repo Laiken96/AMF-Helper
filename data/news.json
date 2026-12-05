@@ -1,7 +1,40 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T12:47:23Z",
+  "updatedAt": "2026-12-05T13:47:27Z",
   "items": [
+    {
+      "id": "bc32f9e1711e06b4",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/steelers-vs-texans-preview-how-to-watch-odds-prediction",
+      "title": "Steelers vs. Texans: Predicting which team will win pivotal AFC showdown with playoffs looming",
+      "summary": "How to watch and a full preview ahead of the Week 13 matchup",
+      "publishedAt": "2026-12-05T13:24:30Z",
+      "teamIds": [
+        "34",
+        "23"
+      ]
+    },
+    {
+      "id": "df68ad2c372dc696",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/patriots-vs-bills-how-to-watch-odds-spread-prediction-preview",
+      "title": "Patriots vs. Bills: How to watch AFC East matchup as Buffalo looks to even the score",
+      "summary": "Everything you need to know to catch the game",
+      "publishedAt": "2026-12-05T13:14:28Z",
+      "teamIds": [
+        "2",
+        "17"
+      ]
+    },
+    {
+      "id": "dbe366a85335fcf6",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/week-13-underrated-games-playoff-implications-49ers-giants-steelers-texans",
+      "title": "Week 13 underrated games: 3 under-the-radar games with playoff implications on the line",
+      "summary": "A look at three games to keep up with this weekend",
+      "publishedAt": "2026-12-05T13:02:49Z",
+      "teamIds": []
+    },
     {
       "id": "99b1346985ee09e3",
       "source": "pft",
@@ -294,8 +327,8 @@
       "id": "848a7f436cf14d8d",
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50686648/49ers-qb-purdy-ankle-good-go-vs-giants-says-shanahan",
-      "title": "49ers QB Brock Purdy (ankle) 'good to go' vs. Giants, says Kyle Shanahan",
-      "summary": "49ers head coach Kyle Shanahan says QB Brock Purdy is \"good to go\" against the Giants after missing last week's game with an ankle injury.",
+      "title": "Brock Purdy's ankle better as 49ers list QB as questionable for personal reasons",
+      "summary": "49ers coach Kyle Shanahan says Brock Purdy is \"good to go\" following an ankle injury, though the 49ers have listed the quarterback as questionable for personal reasons.",
       "publishedAt": "2026-12-04T21:40:35Z",
       "teamIds": [
         "25"
@@ -1603,39 +1636,6 @@
       "teamIds": [
         "3",
         "23"
-      ]
-    },
-    {
-      "id": "14c5e0cc901fb906",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50681702/chiefs-outlast-rams-road-back-forth-battle",
-      "title": "Chiefs outlast Rams on the road in back-and-forth battle",
-      "summary": null,
-      "publishedAt": "2026-12-04T04:35:30Z",
-      "teamIds": [
-        "12",
-        "14"
-      ]
-    },
-    {
-      "id": "ff08ded82da70eba",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/dk-metcalf-gives-lukewarm-asessment-of-mason-rudolph",
-      "title": "DK Metcalf gives lukewarm asessment of Mason Rudolph",
-      "summary": "Aaron Rodgers is out, Mason Rudolph is in.",
-      "publishedAt": "2026-12-04T04:29:45Z",
-      "teamIds": []
-    },
-    {
-      "id": "9b6e3023c68b3fc7",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-chiefs-stymie-rams-17-10",
-      "title": "Thursday Night Football: Chiefs stymie Rams 17-10",
-      "summary": "The Chiefs were the better team, outgaining the Rams 399 to 238.",
-      "publishedAt": "2026-12-04T04:19:50Z",
-      "teamIds": [
-        "12",
-        "14"
       ]
     }
   ]
