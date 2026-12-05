@@ -1058,7 +1058,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-05T22:01:03Z",
+    "takenAt": "2026-12-05T23:20:35Z",
     "games": [
       {
         "gameId": "401873096",
@@ -1172,17 +1172,6 @@
               "receiving"
             ],
             "status": null
-          },
-          {
-            "athleteId": "4689114",
-            "name": "Jaxson Dart",
-            "pos": "QB",
-            "teamId": "19",
-            "teamAbbr": "NYG",
-            "roles": [
-              "qb"
-            ],
-            "status": "Injured Reserve"
           },
           {
             "athleteId": "4696981",
@@ -2164,16 +2153,6 @@
       "kind": "neu",
       "from": null,
       "to": "Out"
-    },
-    {
-      "gameId": "401873095",
-      "athleteId": "4689114",
-      "name": "Jaxson Dart",
-      "pos": "QB",
-      "teamAbbr": "NYG",
-      "kind": "neu",
-      "from": null,
-      "to": "Injured Reserve"
     },
     {
       "gameId": "401873095",
