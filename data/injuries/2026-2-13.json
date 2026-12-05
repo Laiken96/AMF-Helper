@@ -1058,7 +1058,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-05T01:50:37Z",
+    "takenAt": "2026-12-05T02:30:55Z",
     "games": [
       {
         "gameId": "401873096",
@@ -1648,7 +1648,7 @@
             "roles": [
               "receiving"
             ],
-            "status": "Questionable"
+            "status": null
           },
           {
             "athleteId": "2976212",
@@ -2221,6 +2221,16 @@
       "name": "Christian Watson",
       "pos": "WR",
       "teamAbbr": "GB",
+      "kind": "weg",
+      "from": "Questionable",
+      "to": null
+    },
+    {
+      "gameId": "401873102",
+      "athleteId": "4871023",
+      "name": "Carnell Tate",
+      "pos": "WR",
+      "teamAbbr": "TEN",
       "kind": "weg",
       "from": "Questionable",
       "to": null
