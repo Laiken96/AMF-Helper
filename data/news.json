@@ -1,7 +1,31 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T00:47:20Z",
+  "updatedAt": "2026-12-05T02:47:37Z",
   "items": [
+    {
+      "id": "38c3aee80b297502",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/chip-kelly-returns-to-oregon-as-the-offensive-coordinator",
+      "title": "Chip Kelly returns to Oregon, as the offensive coordinator",
+      "summary": "Fourteen years after he left to become the head coach of the Eagles, Chip Kelly is returning to Oregon.",
+      "publishedAt": "2026-12-05T02:08:22Z",
+      "teamIds": [
+        "21"
+      ]
+    },
+    {
+      "id": "39289c274efec7a3",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/nfl-week-13-injury-report-49ers-deebo-samuel-out-jaguars-missing-key-pieces",
+      "title": "NFL Week 13 injury report: 49ers' Deebo Samuel out, Jaguars missing key pieces on offense",
+      "summary": "Get the latest Week 13 injury updates on Brock Purdy, Joe Burrow, Will Anderson Jr., the banged-up Giants and other notable NFL players",
+      "publishedAt": "2026-12-05T01:36:44Z",
+      "teamIds": [
+        "30",
+        "19",
+        "25"
+      ]
+    },
     {
       "id": "919f8f5ea9f564a3",
       "source": "pft",
@@ -1608,29 +1632,6 @@
       "publishedAt": "2026-12-04T01:04:01Z",
       "teamIds": [
         "22"
-      ]
-    },
-    {
-      "id": "d636e3019c2b58cf",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50679101/buffalo-bills-davison-igbinosun-matching-gloves",
-      "title": "Bills DB Davison Igbinosun breaks down use of matching glove color",
-      "summary": "The Bills' defensive backs adopted a position-wide glove-matching approach midseason, and the change matches an uptick in success. But it's not just the gloves.",
-      "publishedAt": "2026-12-04T00:48:29Z",
-      "teamIds": [
-        "2"
-      ]
-    },
-    {
-      "id": "6ca64a1e910f22fe",
-      "source": "espn",
-      "url": "https://espn.com/nfl/preview?gameId=401873099",
-      "title": "Packers look to stem a 2-game slide and start a playoff push against the struggling Saints",
-      "summary": "Experience tells Green Bay tight end Tucker Kraft that the Packers have no reason to let a recent two-game skid sow doubt about their playoff prospects.",
-      "publishedAt": "2026-12-04T00:43:33Z",
-      "teamIds": [
-        "9",
-        "18"
       ]
     }
   ]
