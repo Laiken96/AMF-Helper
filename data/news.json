@@ -1,7 +1,16 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T02:47:37Z",
+  "updatedAt": "2026-12-05T04:28:09Z",
   "items": [
+    {
+      "id": "22ffffa6a6e37d23",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-is-on-track-for-most-starting-quarterbacks-through-13-weeks-of-a-season",
+      "title": "NFL is on track for most starting quarterbacks through 13 weeks of a season",
+      "summary": "The NFL has a quarterback issue in 2026.",
+      "publishedAt": "2026-12-05T03:51:44Z",
+      "teamIds": []
+    },
     {
       "id": "38c3aee80b297502",
       "source": "pft",
@@ -1622,17 +1631,6 @@
       "summary": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
       "publishedAt": "2026-12-04T01:34:05Z",
       "teamIds": []
-    },
-    {
-      "id": "14aebd789f8af3a7",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/carson-beck-remains-out-of-practice-jeremiyah-love-limited-in-his-return",
-      "title": "Carson Beck remains out of practice; Jeremiyah Love limited in his return",
-      "summary": "Cardinals running back Jeremiyah Love practiced for the first time on Thursday.",
-      "publishedAt": "2026-12-04T01:04:01Z",
-      "teamIds": [
-        "22"
-      ]
     }
   ]
 }
