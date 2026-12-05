@@ -1,7 +1,41 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T15:47:26Z",
+  "updatedAt": "2026-12-05T17:47:23Z",
   "items": [
+    {
+      "id": "0403dd9719cac6e4",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/brandon-aiyuk-will-not-make-commanders-debut-this-weekend",
+      "title": "Brandon Aiyuk will not make Commanders debut this weekend",
+      "summary": "Brandon Aiyuk's Commanders debut will not come this weekend.",
+      "publishedAt": "2026-12-05T17:43:29Z",
+      "teamIds": [
+        "28"
+      ]
+    },
+    {
+      "id": "dd7f04331b84eaf9",
+      "source": "cbs",
+      "url": "https://cbssports.com/betting/news/nfl-odds-picks-predictions-spreads-lines-betting-advice-week-13-2026",
+      "title": "Week 13 NFL odds, picks, predictions: Computer model backs Lions and Commanders",
+      "summary": "SportsLine's advanced model has simulated every game on the Week 13 NFL schedule 10,000 times and locked in its NFL best bets today",
+      "publishedAt": "2026-12-05T16:47:31Z",
+      "teamIds": [
+        "8",
+        "28"
+      ]
+    },
+    {
+      "id": "1791d7ad07aab5ba",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/nfl-teams-have-expressed-interest-bill-belichick-landing-spots-cowboys-jets-titans",
+      "title": "NFL teams have reportedly expressed interest in Bill Belichick: Where former Pats HC could land",
+      "summary": "Belichick hasn't been in the NFL since the 2023 season, but could make a return in 2027",
+      "publishedAt": "2026-12-05T16:34:52Z",
+      "teamIds": [
+        "17"
+      ]
+    },
     {
       "id": "81c623df1a469e42",
       "source": "espn",
@@ -1601,39 +1635,6 @@
       "summary": "ESPN's Football Power Index projects the 2027 NFL draft order for Round 1, complete with each team's chances to pick in the top 10 and at No. 1 after Week 12.",
       "publishedAt": "2026-12-04T11:00:02Z",
       "teamIds": []
-    },
-    {
-      "id": "be80023b52272fef",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/49745176/2026-nfl-playoff-predictions-afc-nfc-odds-super-bowl",
-      "title": "2026 NFL playoff picture: Chances to make it, risers and fallers entering Week 13",
-      "summary": "As we enter Week 13, we're looking ahead to how the 14-team playoff picture could line up en route to the Super Bowl. Which teams can still make the field?",
-      "publishedAt": "2026-12-04T11:00:00Z",
-      "teamIds": []
-    },
-    {
-      "id": "0327279321f19671",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/broncos-steelers-on-black-friday-averages-15-63-million-down-from-the-2025-game",
-      "title": "Broncos-Steelers on Black Friday averaged 15.63 million, down from the 2025 game",
-      "summary": "Drama sells.",
-      "publishedAt": "2026-12-04T10:56:29Z",
-      "teamIds": [
-        "7",
-        "23"
-      ]
-    },
-    {
-      "id": "d0fe4f37577b86f3",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-13",
-      "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 13",
-      "summary": "Bills and 49ers are currently the No. 1 seeds.",
-      "publishedAt": "2026-12-04T10:38:06Z",
-      "teamIds": [
-        "2",
-        "25"
-      ]
     }
   ]
 }
