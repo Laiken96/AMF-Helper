@@ -1,7 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T04:28:09Z",
+  "updatedAt": "2026-12-05T09:47:26Z",
   "items": [
+    {
+      "id": "04c6e05874d77ba5",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-could-finish-this-season-with-the-best-red-zone-touchdown-rate-ever",
+      "title": "49ers could finish this season with the best red zone touchdown rate ever",
+      "summary": "The 49ers have scored touchdowns on 81.8 percent of their red zone possessions, the highest rate on record.",
+      "publishedAt": "2026-12-05T09:15:01Z",
+      "teamIds": [
+        "25"
+      ]
+    },
     {
       "id": "22ffffa6a6e37d23",
       "source": "pft",
@@ -1622,15 +1633,6 @@
       "teamIds": [
         "3"
       ]
-    },
-    {
-      "id": "38d7a4eeb8da712b",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion",
-      "title": "NFL Week 13 arrivals: Travis Kelce's pinstripe look ahead of TNF tops fashion",
-      "summary": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
-      "publishedAt": "2026-12-04T01:34:05Z",
-      "teamIds": []
     }
   ]
 }
