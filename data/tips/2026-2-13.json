@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 13,
-  "updatedAt": "2026-12-06T17:47:24Z",
+  "updatedAt": "2026-12-06T18:47:23Z",
   "maxDeviations": 0,
   "tips": [
     {
@@ -53,8 +53,8 @@
         "fetchedAt": "2026-11-24T20:47:32Z"
       },
       "changedSinceFirst": false,
-      "locked": false,
-      "lockedAt": null
+      "locked": true,
+      "lockedAt": "2026-12-06T18:47:23Z"
     },
     {
       "gameId": "401873097",
@@ -78,8 +78,8 @@
         "fetchedAt": "2026-11-24T20:47:32Z"
       },
       "changedSinceFirst": false,
-      "locked": false,
-      "lockedAt": null
+      "locked": true,
+      "lockedAt": "2026-12-06T18:47:23Z"
     },
     {
       "gameId": "401873098",
@@ -103,8 +103,8 @@
         "fetchedAt": "2026-11-24T20:47:32Z"
       },
       "changedSinceFirst": false,
-      "locked": false,
-      "lockedAt": null
+      "locked": true,
+      "lockedAt": "2026-12-06T18:47:23Z"
     },
     {
       "gameId": "401873099",
@@ -128,8 +128,8 @@
         "fetchedAt": "2026-11-24T20:47:32Z"
       },
       "changedSinceFirst": false,
-      "locked": false,
-      "lockedAt": null
+      "locked": true,
+      "lockedAt": "2026-12-06T18:47:23Z"
     },
     {
       "gameId": "401873100",
@@ -153,8 +153,8 @@
         "fetchedAt": "2026-11-24T20:47:32Z"
       },
       "changedSinceFirst": false,
-      "locked": false,
-      "lockedAt": null
+      "locked": true,
+      "lockedAt": "2026-12-06T18:47:23Z"
     },
     {
       "gameId": "401873101",
@@ -178,8 +178,8 @@
         "fetchedAt": "2026-11-24T20:47:32Z"
       },
       "changedSinceFirst": false,
-      "locked": false,
-      "lockedAt": null
+      "locked": true,
+      "lockedAt": "2026-12-06T18:47:23Z"
     },
     {
       "gameId": "401873102",
@@ -203,8 +203,8 @@
         "fetchedAt": "2026-11-24T20:47:32Z"
       },
       "changedSinceFirst": false,
-      "locked": false,
-      "lockedAt": null
+      "locked": true,
+      "lockedAt": "2026-12-06T18:47:23Z"
     },
     {
       "gameId": "401873103",
@@ -285,14 +285,14 @@
       "gameId": "401873106",
       "kickoffUtc": "2026-12-06T21:25:00Z",
       "odds": {
-        "provider": "DraftKings",
-        "spreadHome": -7,
+        "provider": "Draft Kings",
+        "spreadHome": -6.5,
         "overUnder": 44.5,
-        "fetchedAt": "2026-12-02T18:47:22Z"
+        "fetchedAt": "2026-12-06T18:47:23Z"
       },
-      "pHome": 0.698,
+      "pHome": 0.6849,
       "pickTeamId": "16",
-      "pickProb": 0.698,
+      "pickProb": 0.6849,
       "level": "favorit",
       "deviation": false,
       "firstPickTeamId": "16",
