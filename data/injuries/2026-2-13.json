@@ -1058,7 +1058,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-06T16:40:48Z",
+    "takenAt": "2026-12-06T16:50:34Z",
     "games": [
       {
         "gameId": "401873096",
@@ -1182,7 +1182,7 @@
             "roles": [
               "rushing"
             ],
-            "status": null
+            "status": "Out"
           },
           {
             "athleteId": "3040151",
@@ -1207,17 +1207,6 @@
             "status": null
           },
           {
-            "athleteId": "4241464",
-            "name": "Mac Jones",
-            "pos": "QB",
-            "teamId": "25",
-            "teamAbbr": "SF",
-            "roles": [
-              "qb"
-            ],
-            "status": "Questionable"
-          },
-          {
             "athleteId": "4361741",
             "name": "Brock Purdy",
             "pos": "QB",
@@ -1228,6 +1217,17 @@
               "passing"
             ],
             "status": null
+          },
+          {
+            "athleteId": "4430431",
+            "name": "Kurtis Rourke",
+            "pos": "QB",
+            "teamId": "25",
+            "teamAbbr": "SF",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
           }
         ]
       },
@@ -1245,7 +1245,7 @@
               "qb",
               "passing"
             ],
-            "status": "Questionable"
+            "status": null
           },
           {
             "athleteId": "4362238",
@@ -1330,7 +1330,7 @@
               "qb",
               "passing"
             ],
-            "status": "Questionable"
+            "status": null
           },
           {
             "athleteId": "4426502",
@@ -1353,6 +1353,17 @@
               "rushing"
             ],
             "status": null
+          },
+          {
+            "athleteId": "5344782",
+            "name": "Jack Strand",
+            "pos": "QB",
+            "teamId": "1",
+            "teamAbbr": "ATL",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
           },
           {
             "athleteId": "3046779",
@@ -1468,6 +1479,17 @@
         "gameId": "401873100",
         "kickoffUtc": "2026-12-06T18:00:00Z",
         "players": [
+          {
+            "athleteId": "15168",
+            "name": "Case Keenum",
+            "pos": "QB",
+            "teamId": "3",
+            "teamAbbr": "CHI",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
+          },
           {
             "athleteId": "4259545",
             "name": "D'Andre Swift",
@@ -1684,6 +1706,17 @@
               "rushing"
             ],
             "status": null
+          },
+          {
+            "athleteId": "4432722",
+            "name": "Athan Kaliakmanis",
+            "pos": "QB",
+            "teamId": "28",
+            "teamAbbr": "WSH",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
           }
         ]
       },
@@ -2178,13 +2211,33 @@
     },
     {
       "gameId": "401873095",
-      "athleteId": "4241464",
-      "name": "Mac Jones",
+      "athleteId": "4696981",
+      "name": "Cam Skattebo",
+      "pos": "RB",
+      "teamAbbr": "NYG",
+      "kind": "neu",
+      "from": null,
+      "to": "Out"
+    },
+    {
+      "gameId": "401873095",
+      "athleteId": "4430431",
+      "name": "Kurtis Rourke",
       "pos": "QB",
       "teamAbbr": "SF",
       "kind": "neu",
       "from": null,
-      "to": "Questionable"
+      "to": "Out"
+    },
+    {
+      "gameId": "401873097",
+      "athleteId": "3915511",
+      "name": "Joe Burrow",
+      "pos": "QB",
+      "teamAbbr": "CIN",
+      "kind": "weg",
+      "from": "Questionable",
+      "to": null
     },
     {
       "gameId": "401873097",
@@ -2198,13 +2251,23 @@
     },
     {
       "gameId": "401873098",
-      "athleteId": "4360423",
-      "name": "Michael Penix Jr.",
+      "athleteId": "5344782",
+      "name": "Jack Strand",
       "pos": "QB",
       "teamAbbr": "ATL",
       "kind": "neu",
       "from": null,
-      "to": "Questionable"
+      "to": "Out"
+    },
+    {
+      "gameId": "401873100",
+      "athleteId": "15168",
+      "name": "Case Keenum",
+      "pos": "QB",
+      "teamAbbr": "CHI",
+      "kind": "neu",
+      "from": null,
+      "to": "Out"
     },
     {
       "gameId": "401873101",
@@ -2225,6 +2288,16 @@
       "kind": "weg",
       "from": "Questionable",
       "to": null
+    },
+    {
+      "gameId": "401873102",
+      "athleteId": "4432722",
+      "name": "Athan Kaliakmanis",
+      "pos": "QB",
+      "teamAbbr": "WSH",
+      "kind": "neu",
+      "from": null,
+      "to": "Out"
     },
     {
       "gameId": "401873104",
