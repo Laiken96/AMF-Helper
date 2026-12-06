@@ -1058,7 +1058,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-06T13:10:43Z",
+    "takenAt": "2026-12-06T16:31:00Z",
     "games": [
       {
         "gameId": "401873096",
@@ -1637,7 +1637,7 @@
             "roles": [
               "receiving"
             ],
-            "status": null
+            "status": "Questionable"
           },
           {
             "athleteId": "2976212",
@@ -2203,16 +2203,6 @@
       "kind": "neu",
       "from": null,
       "to": "Questionable"
-    },
-    {
-      "gameId": "401873102",
-      "athleteId": "4871023",
-      "name": "Carnell Tate",
-      "pos": "WR",
-      "teamAbbr": "TEN",
-      "kind": "weg",
-      "from": "Questionable",
-      "to": null
     },
     {
       "gameId": "401873104",
