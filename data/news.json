@@ -1,7 +1,65 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T11:47:21Z",
+  "updatedAt": "2026-12-06T12:47:29Z",
   "items": [
+    {
+      "id": "a31a9639666ff2c7",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50701416/sources-falcons-qb-michael-penix-jr-set-start-vs-lions",
+      "title": "Falcons QB Michael Penix Jr. expected to start vs. Lions, sources say",
+      "summary": "Falcons quarterback Michael Penix Jr. is expected to start against the Lions, sources told ESPN and NFL Network, after a back injury popped up during the week and kept him out of practice Friday.",
+      "publishedAt": "2026-12-06T12:37:16Z",
+      "teamIds": [
+        "1"
+      ]
+    },
+    {
+      "id": "0859eaac0bb98ddd",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50691775/deshaun-watson-set-2nd-surgery-march-lcl-repair",
+      "title": "Deshaun Watson set for March surgery after LCL repair, but QB's future in doubt",
+      "summary": "Deshaun Watson's second knee surgery is not expected until March, making it challenging for the QB to return next season, sources told NFL Network and ESPN.",
+      "publishedAt": "2026-12-06T12:30:04Z",
+      "teamIds": [
+        "5"
+      ]
+    },
+    {
+      "id": "4b8fc1fe24701b06",
+      "source": "cbs",
+      "url": "https://cbssports.com/betting/news/nfl-odds-picks-predictions-today-spreads-betting-lines-week-13-2026",
+      "title": "Week 13 NFL odds, picks, predictions: Computer model backs Lions and Commanders",
+      "summary": "SportsLine's advanced model has simulated every game on the Week 13 NFL schedule 10,000 times and locked in its NFL best bets today",
+      "publishedAt": "2026-12-06T12:20:53Z",
+      "teamIds": [
+        "8",
+        "28"
+      ]
+    },
+    {
+      "id": "52aa0fa3cdc11f93",
+      "source": "cbs",
+      "url": "https://cbssports.com/betting/news/bengals-vs-browns-odds-picks-prediction-spread-nfl-week-13-betting-preview-best-bets",
+      "title": "Bengals vs. Browns odds, picks, prediction, spread: NFL Week 13 betting preview, best bets",
+      "summary": "Here's everything bettors need to know for Bengals vs. Browns in NFL Week 13",
+      "publishedAt": "2026-12-06T12:15:40Z",
+      "teamIds": [
+        "4",
+        "5"
+      ]
+    },
+    {
+      "id": "bc327472d4b43030",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50697224/sources-seahawks-tried-sign-daniel-jones-falcons",
+      "title": "Sources: Seahawks tried to sign Daniel Jones, but QB chose to stay with Falcons",
+      "summary": "The Seahawks tried to sign Daniel Jones off the Falcons' practice squad, but the QB chose to stay in Atlanta, sources told NFL Network.",
+      "publishedAt": "2026-12-06T12:15:06Z",
+      "teamIds": [
+        "1",
+        "26"
+      ]
+    },
     {
       "id": "bf09f1f1ae609efb",
       "source": "espn",
@@ -1587,73 +1645,14 @@
       ]
     },
     {
-      "id": "a7e10e2d1675ae54",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/nflpa-and-nfl-announce-independent-review-jalen-hurts-blood-clot-diagnosis-treatment",
-      "title": "NFLPA and NFL announce independent review of Jalen Hurts' blood clot diagnosis and treatment",
-      "summary": "Hurts played in the Eagles' Week 5 game against the Jaguars despite having been diagnosed with a blood clot",
-      "publishedAt": "2026-12-04T17:52:17Z",
-      "teamIds": [
-        "30",
-        "21"
-      ]
-    },
-    {
-      "id": "5e4bfc2067c20aff",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/kedon-slovis-to-start-for-cardinals-carson-beck-ruled-out",
-      "title": "Kedon Slovis to start for Cardinals, Carson Beck ruled out",
-      "summary": "Signs pointed to Kedon Slovis getting the start at quarterback for the Cardinals against the Eagles all week and it became official on Friday.",
-      "publishedAt": "2026-12-04T17:42:09Z",
-      "teamIds": [
-        "22",
-        "21"
-      ]
-    },
-    {
-      "id": "e3a7b1bffe87706e",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/zac-taylor-joe-burrow-tee-higgins-are-expected-to-play-vs-browns",
-      "title": "Zac Taylor: Joe Burrow, Tee Higgins are expected to play vs. Browns",
-      "summary": "The Bengals should have three of their top offensive players for Sunday's game against the Browns.",
-      "publishedAt": "2026-12-04T17:40:32Z",
-      "teamIds": [
-        "4",
-        "5"
-      ]
-    },
-    {
-      "id": "ac40081f8418a417",
+      "id": "44434944aaada260",
       "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50685354/nflpa-nfl-launch-review-jalen-hurts-medical-diagnosis",
-      "title": "NFLPA, NFL launch review of Jalen Hurts' medical diagnosis",
-      "summary": "The NFLPA and the NFL have launched a joint review of the events surrounding Jalen Hurts' diagnosis before and after the Eagles' game vs. the Jaguars in London.",
-      "publishedAt": "2026-12-04T17:39:36Z",
+      "url": "https://espn.com/nfl/story/_/id/50685450/titans-wr-chimere-dike-season-shoulder-injury",
+      "title": "Titans shut down Chimere Dike, say WR to have shoulder surgery",
+      "summary": "Chimere Dike, injured on a punt return last week against the Jaguars, will undergo shoulder surgery and miss the rest of the season, coach Robert Saleh said.",
+      "publishedAt": "2026-12-04T17:58:26Z",
       "teamIds": [
-        "21"
-      ]
-    },
-    {
-      "id": "0fced5c9fd6c6107",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/hammond-mayor-dubs-illinois-stadium-bill-a-nothing-burger",
-      "title": "Hammond mayor dubs Illinois stadium bill a \"nothing burger\"",
-      "summary": "As the dance continues to replace Soldier Field, the Bears' primary source of Illinois leverage remains fully committed to the bit.",
-      "publishedAt": "2026-12-04T17:38:22Z",
-      "teamIds": [
-        "3"
-      ]
-    },
-    {
-      "id": "53bfaa2c0387003b",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/panthers-list-rasheed-walker-monroe-freeling-as-questionable-for-sunday",
-      "title": "Panthers list Rasheed Walker, Monroe Freeling as questionable for Sunday",
-      "summary": "The Panthers have injury issues at both of their offensive tackle spots heading into Sunday's game against the Vikings.",
-      "publishedAt": "2026-12-04T17:35:13Z",
-      "teamIds": [
-        "29",
-        "16"
+        "10"
       ]
     }
   ]
