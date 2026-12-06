@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T13:40:15Z",
+  "updatedAt": "2026-12-06T13:47:20Z",
   "items": [
     {
       "id": "64edca5707489037",
@@ -1598,6 +1598,17 @@
       "teamIds": []
     },
     {
+      "id": "c9922519c36c0169",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50685826/cardinals-slovis-make-1st-career-start-beck-ruled-out",
+      "title": "Cardinals QB Kedon Slovis to make 1st career start with Carson Beck ruled out",
+      "summary": "Cardinals coach Mike LaFleur said Friday that rookie quarterback Carson Beck will not play Sunday against the Eagles and that third-year quarterback Kedon Slovis will make his first career start.",
+      "publishedAt": "2026-12-04T18:55:12Z",
+      "teamIds": [
+        "22"
+      ]
+    },
+    {
       "id": "00020da446e0360e",
       "source": "pft",
       "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/browns-list-denzel-boston-harold-fannin-as-questionable-to-face-bengals",
@@ -1641,18 +1652,6 @@
       "teamIds": [
         "10",
         "28"
-      ]
-    },
-    {
-      "id": "6dfe1d30eff709e4",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-rule-out-christian-barmore-carlton-davis",
-      "title": "Patriots rule out Christian Barmore, Carlton Davis",
-      "summary": "Patriots head coach Mike Vrabel offered some injury updates in his final press conference ahead of Sunday's game against the Bills.",
-      "publishedAt": "2026-12-04T18:21:52Z",
-      "teamIds": [
-        "2",
-        "17"
       ]
     }
   ]
