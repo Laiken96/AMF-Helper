@@ -1058,7 +1058,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-06T12:50:37Z",
+    "takenAt": "2026-12-06T13:10:43Z",
     "games": [
       {
         "gameId": "401873096",
@@ -1820,7 +1820,7 @@
             "roles": [
               "receiving"
             ],
-            "status": null
+            "status": "Questionable"
           }
         ]
       },
@@ -2223,6 +2223,16 @@
       "kind": "neu",
       "from": null,
       "to": "Injured Reserve"
+    },
+    {
+      "gameId": "401873104",
+      "athleteId": "4241478",
+      "name": "DeVonta Smith",
+      "pos": "WR",
+      "teamAbbr": "PHI",
+      "kind": "neu",
+      "from": null,
+      "to": "Questionable"
     },
     {
       "gameId": "401873104",
