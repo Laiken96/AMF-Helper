@@ -1058,7 +1058,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-06T20:20:37Z",
+    "takenAt": "2026-12-06T21:10:37Z",
     "games": [
       {
         "gameId": "401873096",
@@ -1770,17 +1770,6 @@
             "status": "Out"
           },
           {
-            "athleteId": "4372016",
-            "name": "Jaylen Waddle",
-            "pos": "WR",
-            "teamId": "7",
-            "teamAbbr": "DEN",
-            "roles": [
-              "receiving"
-            ],
-            "status": null
-          },
-          {
             "athleteId": "4426338",
             "name": "Bo Nix",
             "pos": "QB",
@@ -1789,6 +1778,17 @@
             "roles": [
               "qb",
               "passing"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4568490",
+            "name": "RJ Harvey",
+            "pos": "RB",
+            "teamId": "7",
+            "teamAbbr": "DEN",
+            "roles": [
+              "receiving"
             ],
             "status": null
           },
@@ -1802,40 +1802,6 @@
               "rushing"
             ],
             "status": null
-          },
-          {
-            "athleteId": "4242512",
-            "name": "Malik Willis",
-            "pos": "QB",
-            "teamId": "15",
-            "teamAbbr": "MIA",
-            "roles": [
-              "qb",
-              "passing"
-            ],
-            "status": null
-          },
-          {
-            "athleteId": "4711533",
-            "name": "Ollie Gordon II",
-            "pos": "RB",
-            "teamId": "15",
-            "teamAbbr": "MIA",
-            "roles": [
-              "rushing"
-            ],
-            "status": null
-          },
-          {
-            "athleteId": "4869645",
-            "name": "Caleb Douglas",
-            "pos": "WR",
-            "teamId": "15",
-            "teamAbbr": "MIA",
-            "roles": [
-              "receiving"
-            ],
-            "status": null
           }
         ]
       },
@@ -1844,8 +1810,19 @@
         "kickoffUtc": "2026-12-06T21:05:00Z",
         "players": [
           {
-            "athleteId": "4038524",
-            "name": "Gardner Minshew II",
+            "athleteId": "4373626",
+            "name": "Tyler Allgeier",
+            "pos": "RB",
+            "teamId": "22",
+            "teamAbbr": "ARI",
+            "roles": [
+              "rushing"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4428512",
+            "name": "Kedon Slovis",
             "pos": "QB",
             "teamId": "22",
             "teamAbbr": "ARI",
@@ -1856,24 +1833,13 @@
             "status": null
           },
           {
-            "athleteId": "4361307",
-            "name": "Trey McBride",
-            "pos": "TE",
+            "athleteId": "4699354",
+            "name": "Harrison Wallace III",
+            "pos": "WR",
             "teamId": "22",
             "teamAbbr": "ARI",
             "roles": [
               "receiving"
-            ],
-            "status": null
-          },
-          {
-            "athleteId": "4373626",
-            "name": "Tyler Allgeier",
-            "pos": "RB",
-            "teamId": "22",
-            "teamAbbr": "ARI",
-            "roles": [
-              "rushing"
             ],
             "status": null
           },
@@ -1887,40 +1853,6 @@
               "qb"
             ],
             "status": "Out"
-          },
-          {
-            "athleteId": "3929630",
-            "name": "Saquon Barkley",
-            "pos": "RB",
-            "teamId": "21",
-            "teamAbbr": "PHI",
-            "roles": [
-              "rushing"
-            ],
-            "status": null
-          },
-          {
-            "athleteId": "4040715",
-            "name": "Jalen Hurts",
-            "pos": "QB",
-            "teamId": "21",
-            "teamAbbr": "PHI",
-            "roles": [
-              "qb",
-              "passing"
-            ],
-            "status": null
-          },
-          {
-            "athleteId": "4241478",
-            "name": "DeVonta Smith",
-            "pos": "WR",
-            "teamId": "21",
-            "teamAbbr": "PHI",
-            "roles": [
-              "receiving"
-            ],
-            "status": null
           },
           {
             "athleteId": "4879250",
