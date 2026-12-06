@@ -6,7 +6,7 @@
   "baselineFrom": "2026-12-10T05:00:00Z",
   "baseline": null,
   "current": {
-    "takenAt": "2026-12-06T13:40:13Z",
+    "takenAt": "2026-12-06T16:47:21Z",
     "games": [
       {
         "gameId": "401873109",
@@ -96,7 +96,7 @@
               "qb",
               "passing"
             ],
-            "status": "Questionable"
+            "status": null
           },
           {
             "athleteId": "4426502",
@@ -130,7 +130,18 @@
               "qb",
               "passing"
             ],
-            "status": "Injured Reserve"
+            "status": null
+          },
+          {
+            "athleteId": "4431325",
+            "name": "Taylen Green",
+            "pos": "QB",
+            "teamId": "5",
+            "teamAbbr": "CLE",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
           },
           {
             "athleteId": "4685702",
@@ -160,6 +171,17 @@
         "gameId": "401873111",
         "kickoffUtc": "2026-12-13T18:00:00Z",
         "players": [
+          {
+            "athleteId": "15168",
+            "name": "Case Keenum",
+            "pos": "QB",
+            "teamId": "3",
+            "teamAbbr": "CHI",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
+          },
           {
             "athleteId": "4259545",
             "name": "D'Andre Swift",
@@ -567,6 +589,17 @@
             "status": null
           },
           {
+            "athleteId": "3120590",
+            "name": "Easton Stick",
+            "pos": "QB",
+            "teamId": "27",
+            "teamAbbr": "TB",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
+          },
+          {
             "athleteId": "4567750",
             "name": "Emeka Egbuka",
             "pos": "WR",
@@ -678,7 +711,7 @@
               "qb",
               "passing"
             ],
-            "status": "Questionable"
+            "status": null
           },
           {
             "athleteId": "4362238",
@@ -763,7 +796,7 @@
               "qb",
               "passing"
             ],
-            "status": "Questionable"
+            "status": null
           },
           {
             "athleteId": "4685382",
@@ -944,7 +977,7 @@
             "roles": [
               "receiving"
             ],
-            "status": "Questionable"
+            "status": null
           },
           {
             "athleteId": "4696981",
