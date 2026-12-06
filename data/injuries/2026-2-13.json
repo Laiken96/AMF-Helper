@@ -1058,7 +1058,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-06T16:31:00Z",
+    "takenAt": "2026-12-06T16:40:48Z",
     "games": [
       {
         "gameId": "401873096",
@@ -1171,7 +1171,7 @@
             "roles": [
               "receiving"
             ],
-            "status": "Questionable"
+            "status": null
           },
           {
             "athleteId": "4696981",
@@ -1279,7 +1279,18 @@
               "qb",
               "passing"
             ],
-            "status": "Injured Reserve"
+            "status": null
+          },
+          {
+            "athleteId": "4431325",
+            "name": "Taylen Green",
+            "pos": "QB",
+            "teamId": "5",
+            "teamAbbr": "CLE",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
           },
           {
             "athleteId": "4685702",
@@ -1541,7 +1552,7 @@
               "qb",
               "passing"
             ],
-            "status": "Questionable"
+            "status": null
           },
           {
             "athleteId": "4685382",
@@ -1576,6 +1587,17 @@
               "passing"
             ],
             "status": null
+          },
+          {
+            "athleteId": "3120590",
+            "name": "Easton Stick",
+            "pos": "QB",
+            "teamId": "27",
+            "teamAbbr": "TB",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
           },
           {
             "athleteId": "4567750",
@@ -1637,7 +1659,7 @@
             "roles": [
               "receiving"
             ],
-            "status": "Questionable"
+            "status": null
           },
           {
             "athleteId": "2976212",
@@ -2156,16 +2178,6 @@
     },
     {
       "gameId": "401873095",
-      "athleteId": "4595348",
-      "name": "Malik Nabers",
-      "pos": "WR",
-      "teamAbbr": "NYG",
-      "kind": "neu",
-      "from": null,
-      "to": "Questionable"
-    },
-    {
-      "gameId": "401873095",
       "athleteId": "4241464",
       "name": "Mac Jones",
       "pos": "QB",
@@ -2176,13 +2188,13 @@
     },
     {
       "gameId": "401873097",
-      "athleteId": "3122840",
-      "name": "Deshaun Watson",
+      "athleteId": "4431325",
+      "name": "Taylen Green",
       "pos": "QB",
       "teamAbbr": "CLE",
       "kind": "neu",
       "from": null,
-      "to": "Injured Reserve"
+      "to": "Out"
     },
     {
       "gameId": "401873098",
@@ -2196,13 +2208,23 @@
     },
     {
       "gameId": "401873101",
-      "athleteId": "4038941",
-      "name": "Justin Herbert",
+      "athleteId": "3120590",
+      "name": "Easton Stick",
       "pos": "QB",
-      "teamAbbr": "LAC",
+      "teamAbbr": "TB",
       "kind": "neu",
       "from": null,
-      "to": "Questionable"
+      "to": "Out"
+    },
+    {
+      "gameId": "401873102",
+      "athleteId": "4871023",
+      "name": "Carnell Tate",
+      "pos": "WR",
+      "teamAbbr": "TEN",
+      "kind": "weg",
+      "from": "Questionable",
+      "to": null
     },
     {
       "gameId": "401873104",
