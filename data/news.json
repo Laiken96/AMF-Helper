@@ -1,7 +1,29 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T12:47:29Z",
+  "updatedAt": "2026-12-06T13:40:15Z",
   "items": [
+    {
+      "id": "64edca5707489037",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/gio-lopezs-transfer-to-wake-forest-from-bill-belichicks-unc-pays-off",
+      "title": "Gio Lopez's transfer to Wake Forest from Bill Belichick's UNC pays off",
+      "summary": "One good thing has emerged from Bill Belichick's bad first season at North Carolina.",
+      "publishedAt": "2026-12-06T13:34:34Z",
+      "teamIds": []
+    },
+    {
+      "id": "4c1d2f29c41c60c2",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-daniel-jones-turned-down-offer-to-leave-falcons-practice-squad-for-seahawks",
+      "title": "Report: Daniel Jones turned down offer to leave Falcons' practice squad for Seahawks",
+      "summary": "After putting backup quarterback Drew Lock on injured reserve, the Seahawks signed quarterback Nick Mullens off the Jaguars' practice squad.",
+      "publishedAt": "2026-12-06T12:53:14Z",
+      "teamIds": [
+        "1",
+        "30",
+        "26"
+      ]
+    },
     {
       "id": "a31a9639666ff2c7",
       "source": "espn",
@@ -1631,28 +1653,6 @@
       "teamIds": [
         "2",
         "17"
-      ]
-    },
-    {
-      "id": "c9922519c36c0169",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50685826/cardinals-slovis-make-1st-career-start-beck-ruled-out",
-      "title": "Cardinals QB Kedon Slovis to make 1st career start with Carson Beck ruled out",
-      "summary": "Cardinals coach Mike LaFleur said Friday that rookie quarterback Carson Beck will not play Sunday against the Eagles and that third-year quarterback Kedon Slovis will make his first career start.",
-      "publishedAt": "2026-12-04T18:21:41Z",
-      "teamIds": [
-        "22"
-      ]
-    },
-    {
-      "id": "44434944aaada260",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50685450/titans-wr-chimere-dike-season-shoulder-injury",
-      "title": "Titans shut down Chimere Dike, say WR to have shoulder surgery",
-      "summary": "Chimere Dike, injured on a punt return last week against the Jaguars, will undergo shoulder surgery and miss the rest of the season, coach Robert Saleh said.",
-      "publishedAt": "2026-12-04T17:58:26Z",
-      "teamIds": [
-        "10"
       ]
     }
   ]
