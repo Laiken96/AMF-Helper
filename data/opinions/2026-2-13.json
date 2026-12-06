@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 13,
-  "updatedAt": "2026-12-06T12:11:08Z",
+  "updatedAt": "2026-12-06T15:11:03Z",
   "model": "claude-haiku-5-5",
   "opinions": [
     {
@@ -219,6 +219,60 @@
         {
           "title": "Titans lose Chimere Dike for the season (Yahoo Sports)",
           "url": "https://sports.yahoo.com/nfl/articles/tennessee-titans-lose-chimere-dike-002727638.html"
+        }
+      ]
+    },
+    {
+      "gameId": "401873103",
+      "createdAt": "2026-12-06T15:10:52Z",
+      "winnerTeamId": "7",
+      "pWinner": 0.83,
+      "marketPickTeamId": "7",
+      "marketProb": 0.9026,
+      "reasoning": "Denver ist mit 8-3 klar stärker als Miami mit 1-10, und die Broncos sind laut Berichten fast vollständig gesund, da nur TE Caleb Lohner fehlt und RB RJ Harvey nur fraglich ist. Bei Miami fehlen OT Austin Jackson, P Bradley Pinion und WR Jared Wayne, dazu stehen mehrere Defensiv- und Linienspieler auf fraglich, was im Widerspruch zur ESPN-Angabe ohne bekannte Ausfälle steht. Trotz der Heimnachteile der Broncos sehe ich sie deutlich vorne.",
+      "sources": [
+        {
+          "title": "Injury Report: Week 13 Dolphins at Broncos",
+          "url": "https://www.miamidolphins.com/news/injury-report-week-13-dolphins-at-broncos"
+        },
+        {
+          "title": "Denver Broncos Injury Report",
+          "url": "https://www.denverbroncos.com/team/injury-report/"
+        },
+        {
+          "title": "Denver Broncos vs. Miami Dolphins final injury report for Week 13",
+          "url": "https://www.milehighreport.com/denver-broncos-injuries/194305/broncos-vs-dolphins-injury-report-week-13"
+        },
+        {
+          "title": "Broncos Announce Massive Roster Move Before Dolphins Game",
+          "url": "https://sports.yahoo.com/nfl/articles/broncos-announce-massive-roster-move-002724550.html"
+        }
+      ]
+    },
+    {
+      "gameId": "401873104",
+      "createdAt": "2026-12-06T15:11:03Z",
+      "winnerTeamId": "21",
+      "pWinner": 0.68,
+      "marketPickTeamId": "21",
+      "marketProb": 0.6023,
+      "reasoning": "Die Cardinals verlieren QB Carson Beck, RB Jeremiyah Love, RB Bam Knight und LB Cody Simon, und Kedon Slovis startet als fünfter Cardinals-QB der Saison in seinem ersten NFL-Start. Die Eagles sind ohne Jalen Hurts (Injured Reserve) und ohne TE Dallas Goedert, S Marcus Epps und CB Jonathan Jones, dennoch sollte WR DeVonta Smith nach Teilnahme am Training wahrscheinlich spielen, was die Eagles im Vorteil sieht. Wegen der Unruhe auf der Cardinals-Position und der Ausfälle auf beiden Seiten halte ich die Eagles für den klaren, aber nicht überwältigenden Favoriten.",
+      "sources": [
+        {
+          "title": "NFL Week 13 injury report: Player statuses for all 14 games",
+          "url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season"
+        },
+        {
+          "title": "Kedon Slovis will be the Cardinals' fifth starting QB of the season on Sunday vs. Eagles",
+          "url": "https://www.azfamily.com/2026/12/04/kedon-slovis-will-be-cardinals-fifth-starting-qb-season-sunday-vs-eagles/"
+        },
+        {
+          "title": "Eagles-Cardinals Final Injury Report: DeVonta Smith questionable",
+          "url": "https://www.bleedinggreennation.com/philadelphia-eagles-injuries/192517/eagles-cardinals-final-injury-report-devonta-smith-questionable"
+        },
+        {
+          "title": "Injury Report: Week 13 vs Eagles",
+          "url": "https://www.azcardinals.com/news/injury-report-week-13-vs-eagles"
         }
       ]
     }
