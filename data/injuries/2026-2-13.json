@@ -1058,7 +1058,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-06T21:10:37Z",
+    "takenAt": "2026-12-06T21:20:39Z",
     "games": [
       {
         "gameId": "401873096",
@@ -1782,9 +1782,9 @@
             "status": null
           },
           {
-            "athleteId": "4568490",
-            "name": "RJ Harvey",
-            "pos": "RB",
+            "athleteId": "4600981",
+            "name": "Pat Bryant",
+            "pos": "WR",
             "teamId": "7",
             "teamAbbr": "DEN",
             "roles": [
@@ -1800,6 +1800,40 @@
             "teamAbbr": "DEN",
             "roles": [
               "rushing"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4433971",
+            "name": "Kyle McCord",
+            "pos": "QB",
+            "teamId": "15",
+            "teamAbbr": "MIA",
+            "roles": [
+              "qb",
+              "passing"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4711533",
+            "name": "Ollie Gordon II",
+            "pos": "RB",
+            "teamId": "15",
+            "teamAbbr": "MIA",
+            "roles": [
+              "rushing"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4869645",
+            "name": "Caleb Douglas",
+            "pos": "WR",
+            "teamId": "15",
+            "teamAbbr": "MIA",
+            "roles": [
+              "receiving"
             ],
             "status": null
           }
@@ -1853,6 +1887,40 @@
               "qb"
             ],
             "status": "Out"
+          },
+          {
+            "athleteId": "3929630",
+            "name": "Saquon Barkley",
+            "pos": "RB",
+            "teamId": "21",
+            "teamAbbr": "PHI",
+            "roles": [
+              "rushing"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4360698",
+            "name": "Joe Milton III",
+            "pos": "QB",
+            "teamId": "21",
+            "teamAbbr": "PHI",
+            "roles": [
+              "qb",
+              "passing"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4870795",
+            "name": "Makai Lemon",
+            "pos": "WR",
+            "teamId": "21",
+            "teamAbbr": "PHI",
+            "roles": [
+              "receiving"
+            ],
+            "status": null
           },
           {
             "athleteId": "4879250",
