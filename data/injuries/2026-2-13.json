@@ -1058,7 +1058,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-06T21:30:53Z",
+    "takenAt": "2026-12-06T21:40:36Z",
     "games": [
       {
         "gameId": "401873096",
@@ -1952,6 +1952,17 @@
             "status": null
           },
           {
+            "athleteId": "4373678",
+            "name": "Khalil Shakir",
+            "pos": "WR",
+            "teamId": "2",
+            "teamAbbr": "BUF",
+            "roles": [
+              "receiving"
+            ],
+            "status": null
+          },
+          {
             "athleteId": "4379399",
             "name": "James Cook III",
             "pos": "RB",
@@ -1959,6 +1970,18 @@
             "teamAbbr": "BUF",
             "roles": [
               "rushing"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4240391",
+            "name": "Tommy DeVito",
+            "pos": "QB",
+            "teamId": "17",
+            "teamAbbr": "NE",
+            "roles": [
+              "qb",
+              "passing"
             ],
             "status": null
           },
@@ -1983,6 +2006,17 @@
               "rushing"
             ],
             "status": null
+          },
+          {
+            "athleteId": "4831959",
+            "name": "Eli Raridon",
+            "pos": "TE",
+            "teamId": "17",
+            "teamAbbr": "NE",
+            "roles": [
+              "receiving"
+            ],
+            "status": null
           }
         ]
       },
@@ -1990,6 +2024,28 @@
         "gameId": "401873106",
         "kickoffUtc": "2026-12-06T21:25:00Z",
         "players": [
+          {
+            "athleteId": "4241416",
+            "name": "Chuba Hubbard",
+            "pos": "RB",
+            "teamId": "29",
+            "teamAbbr": "CAR",
+            "roles": [
+              "rushing"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4372780",
+            "name": "Tommy Tremble",
+            "pos": "TE",
+            "teamId": "29",
+            "teamAbbr": "CAR",
+            "roles": [
+              "receiving"
+            ],
+            "status": null
+          },
           {
             "athleteId": "4428993",
             "name": "Haynes King",
@@ -2000,6 +2056,18 @@
               "qb"
             ],
             "status": "Out"
+          },
+          {
+            "athleteId": "4685720",
+            "name": "Bryce Young",
+            "pos": "QB",
+            "teamId": "29",
+            "teamAbbr": "CAR",
+            "roles": [
+              "qb",
+              "passing"
+            ],
+            "status": null
           },
           {
             "athleteId": "14880",
