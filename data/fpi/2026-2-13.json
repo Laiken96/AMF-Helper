@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 13,
-  "updatedAt": "2026-12-06T07:40:35Z",
+  "updatedAt": "2026-12-06T18:01:01Z",
   "games": [
     {
       "gameId": "401873096",
@@ -23,7 +23,7 @@
       "pHome": 0.161,
       "pAway": 0.837,
       "fetchedAt": "2026-12-06T07:40:35Z",
-      "locked": false
+      "locked": true
     },
     {
       "gameId": "401873097",
@@ -33,7 +33,7 @@
       "pHome": 0.127,
       "pAway": 0.872,
       "fetchedAt": "2026-12-04T07:50:38Z",
-      "locked": false
+      "locked": true
     },
     {
       "gameId": "401873098",
@@ -43,7 +43,7 @@
       "pHome": 0.195,
       "pAway": 0.803,
       "fetchedAt": "2026-12-04T07:50:38Z",
-      "locked": false
+      "locked": true
     },
     {
       "gameId": "401873099",
@@ -53,7 +53,7 @@
       "pHome": 0.259,
       "pAway": 0.739,
       "fetchedAt": "2026-12-04T07:50:38Z",
-      "locked": false
+      "locked": true
     },
     {
       "gameId": "401873100",
@@ -63,7 +63,7 @@
       "pHome": 0.485,
       "pAway": 0.511,
       "fetchedAt": "2026-12-04T07:50:38Z",
-      "locked": false
+      "locked": true
     },
     {
       "gameId": "401873101",
@@ -73,7 +73,7 @@
       "pHome": 0.716,
       "pAway": 0.282,
       "fetchedAt": "2026-12-06T07:40:35Z",
-      "locked": false
+      "locked": true
     },
     {
       "gameId": "401873102",
@@ -83,7 +83,7 @@
       "pHome": 0.367,
       "pAway": 0.631,
       "fetchedAt": "2026-12-04T07:50:38Z",
-      "locked": false
+      "locked": true
     },
     {
       "gameId": "401873103",
