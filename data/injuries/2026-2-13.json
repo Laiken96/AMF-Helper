@@ -1058,7 +1058,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-06T19:50:34Z",
+    "takenAt": "2026-12-06T20:01:06Z",
     "games": [
       {
         "gameId": "401873096",
@@ -1878,8 +1878,8 @@
             "status": null
           },
           {
-            "athleteId": "4430841",
-            "name": "Carson Beck",
+            "athleteId": "5151948",
+            "name": "Joey Aguilar",
             "pos": "QB",
             "teamId": "22",
             "teamAbbr": "ARI",
@@ -2411,8 +2411,18 @@
       "name": "Carson Beck",
       "pos": "QB",
       "teamAbbr": "ARI",
-      "kind": "wechsel",
+      "kind": "weg",
       "from": "Doubtful",
+      "to": null
+    },
+    {
+      "gameId": "401873104",
+      "athleteId": "5151948",
+      "name": "Joey Aguilar",
+      "pos": "QB",
+      "teamAbbr": "ARI",
+      "kind": "neu",
+      "from": null,
       "to": "Out"
     }
   ]
