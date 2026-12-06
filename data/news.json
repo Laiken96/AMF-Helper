@@ -1,7 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T01:47:23Z",
+  "updatedAt": "2026-12-06T04:47:26Z",
   "items": [
+    {
+      "id": "8e0248011ff21cca",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/since-monday-night-loss-to-49ers-commanders-have-surged",
+      "title": "Since Week 6 loss to 49ers, Commanders have surged",
+      "summary": "In the marathon of a football season, some teams get worse — and some teams get better.",
+      "publishedAt": "2026-12-06T03:57:24Z",
+      "teamIds": [
+        "25",
+        "28"
+      ]
+    },
     {
       "id": "58c138f582ebe2e6",
       "source": "espn",
@@ -1632,17 +1644,6 @@
       "publishedAt": "2026-12-04T16:44:02Z",
       "teamIds": [
         "6"
-      ]
-    },
-    {
-      "id": "bcb65bf6c0b4ec4e",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/titans-wr-chimere-dike-out-for-season-with-shoulder-injury",
-      "title": "Titans WR Chimere Dike out for season with shoulder injury",
-      "summary": "The Titans will be down another wide receiver for the rest of the season.",
-      "publishedAt": "2026-12-04T16:43:29Z",
-      "teamIds": [
-        "10"
       ]
     }
   ]
