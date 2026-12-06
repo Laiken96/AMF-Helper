@@ -1,7 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T00:47:26Z",
+  "updatedAt": "2026-12-06T01:47:23Z",
   "items": [
+    {
+      "id": "58c138f582ebe2e6",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50697464/49ers-purdy-arrives-new-jersey-play-sun-vs-giants",
+      "title": "49ers' Brock Purdy arrives in New Jersey, to play Sunday vs. Giants",
+      "summary": "Brock Purdy, listed as questionable for Sunday's game against the Giants as he awaited the birth of his second child, has arrived in N.J. and is set to play.",
+      "publishedAt": "2026-12-06T01:29:16Z",
+      "teamIds": [
+        "25"
+      ]
+    },
     {
       "id": "be3d35876e7ed6c9",
       "source": "pft",
@@ -238,7 +249,7 @@
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50694733/source-seahawks-rookie-rb-jadarian-price-torn-acl",
       "title": "Seahawks rookie RB Price to miss rest of season after tearing ACL in practice",
-      "summary": "Seahawks rookie running back Jadarian Price will miss the rest of the season after suffering what head coach Mike Macdonald called a fluke injury to his ACL in practice.",
+      "summary": "Seahawks rookie running back Jadarian Price will miss the rest of the season after suffering what head coach Mike Macdonald called a fluke injury to an ACL in practice.",
       "publishedAt": "2026-12-05T20:34:50Z",
       "teamIds": [
         "26"
@@ -571,6 +582,15 @@
         "26",
         "25"
       ]
+    },
+    {
+      "id": "c7ec3dfaf754a956",
+      "source": "espn",
+      "url": "https://espn.com/fantasy/football/story/_/id/50685176/draftkings-nfl-dfs-values-week-13",
+      "title": "DraftKings DFS cheat sheet: Best values for Sunday's main slate",
+      "summary": "Build a winning DFS lineup with our DraftKings NFL Week 13 cheat sheet identifying the best stacks and values",
+      "publishedAt": "2026-12-05T16:49:54Z",
+      "teamIds": []
     },
     {
       "id": "bb091053ab6feb68",
@@ -1623,28 +1643,6 @@
       "publishedAt": "2026-12-04T16:43:29Z",
       "teamIds": [
         "10"
-      ]
-    },
-    {
-      "id": "e31422bfa3fa0a62",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/illinois-lawmakers-pass-bill-bears-to-stay-in-the-state-scrap-indiana-move",
-      "title": "Illinois lawmakers pass stadium bill that could keep Bears in-state amid plans for Indiana move",
-      "summary": "The bill allows for the creation of local stadium authorities to construct new sports stadiums",
-      "publishedAt": "2026-12-04T16:40:51Z",
-      "teamIds": [
-        "3"
-      ]
-    },
-    {
-      "id": "bc685ba10ecd515c",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/steelers-starting-qb-dk-metcalf-mason-rudolph-aaron-rodgers",
-      "title": "DK Metcalf gives blunt response when asked about Steelers QB Mason Rudolph",
-      "summary": "Following Aaron Rodgers' departure, DK Metcalf was asked about new Steelers starter Mason Rudolph and his response quickly grabbed attention",
-      "publishedAt": "2026-12-04T16:30:14Z",
-      "teamIds": [
-        "23"
       ]
     }
   ]
