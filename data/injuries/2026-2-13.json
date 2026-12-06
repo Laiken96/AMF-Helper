@@ -1058,7 +1058,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-06T18:40:34Z",
+    "takenAt": "2026-12-06T19:50:34Z",
     "games": [
       {
         "gameId": "401873096",
@@ -1759,6 +1759,17 @@
         "kickoffUtc": "2026-12-06T21:05:00Z",
         "players": [
           {
+            "athleteId": "4241820",
+            "name": "Sam Ehlinger",
+            "pos": "QB",
+            "teamId": "7",
+            "teamAbbr": "DEN",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
+          },
+          {
             "athleteId": "4372016",
             "name": "Jaylen Waddle",
             "pos": "WR",
@@ -1898,7 +1909,7 @@
               "qb",
               "passing"
             ],
-            "status": "Injured Reserve"
+            "status": null
           },
           {
             "athleteId": "4241478",
@@ -1909,7 +1920,18 @@
             "roles": [
               "receiving"
             ],
-            "status": "Questionable"
+            "status": null
+          },
+          {
+            "athleteId": "4879250",
+            "name": "Cole Payton",
+            "pos": "QB",
+            "teamId": "21",
+            "teamAbbr": "PHI",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
           }
         ]
       },
@@ -2364,24 +2386,24 @@
       "to": "Out"
     },
     {
+      "gameId": "401873103",
+      "athleteId": "4241820",
+      "name": "Sam Ehlinger",
+      "pos": "QB",
+      "teamAbbr": "DEN",
+      "kind": "neu",
+      "from": null,
+      "to": "Out"
+    },
+    {
       "gameId": "401873104",
-      "athleteId": "4040715",
-      "name": "Jalen Hurts",
+      "athleteId": "4879250",
+      "name": "Cole Payton",
       "pos": "QB",
       "teamAbbr": "PHI",
       "kind": "neu",
       "from": null,
-      "to": "Injured Reserve"
-    },
-    {
-      "gameId": "401873104",
-      "athleteId": "4241478",
-      "name": "DeVonta Smith",
-      "pos": "WR",
-      "teamAbbr": "PHI",
-      "kind": "neu",
-      "from": null,
-      "to": "Questionable"
+      "to": "Out"
     },
     {
       "gameId": "401873104",
