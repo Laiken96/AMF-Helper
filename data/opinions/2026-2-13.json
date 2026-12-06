@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 13,
-  "updatedAt": "2026-12-06T12:01:55Z",
+  "updatedAt": "2026-12-06T12:11:08Z",
   "model": "claude-haiku-5-5",
   "opinions": [
     {
@@ -138,6 +138,87 @@
         {
           "title": "Packers vs Saints Weather Forecast, Sunday, December 6",
           "url": "https://mysportsweather.com/nfl/2026-12-06/gb-no"
+        }
+      ]
+    },
+    {
+      "gameId": "401873100",
+      "createdAt": "2026-12-06T12:10:45Z",
+      "winnerTeamId": "3",
+      "pWinner": 0.67,
+      "marketPickTeamId": "3",
+      "marketProb": 0.5879,
+      "reasoning": "Die Jaguars müssen ohne Tuten, Washington, Strange, Milum und die verletzten Tackles Little und Jones auskommen, während bei den Bears nur Loveland sicher fehlt und Wright sowie Gordon fraglich sind. Dazu kommen Heimvorteil und erwarteter Regen in Soldier Field, was den Bears mit ihrem starken Laufspiel entgegenkommt. Die Jaguars bleiben mit Lawrence gefährlich, daher ist die Wahrscheinlichkeit nicht extrem hoch.",
+      "sources": [
+        {
+          "title": "Bears vs. Jaguars Week 13 Injury Report: Key Starters Out on Both Sides - Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/bears-vs-jaguars-week-13-142016255.html"
+        },
+        {
+          "title": "NFL Week 13 injury report: 49ers' Deebo Samuel out, Jaguars missing key pieces on offense - CBS Sports",
+          "url": "https://www.cbssports.com/nfl/news/nfl-week-13-injury-report-49ers-deebo-samuel-out-jaguars-missing-key-pieces/"
+        },
+        {
+          "title": "Jacksonville Jaguars Week 13 Injury Report",
+          "url": "https://www.bleachernation.com/bears/2026/12/04/jaguars-injury-report-4/"
+        },
+        {
+          "title": "Game Preview: Jaguars vs. Bears | 2026 Week 13",
+          "url": "https://www.chicagobears.com/news/game-preview-jaguars-vs-bears-2026-week-13"
+        }
+      ]
+    },
+    {
+      "gameId": "401873101",
+      "createdAt": "2026-12-06T12:10:58Z",
+      "winnerTeamId": "27",
+      "pWinner": 0.68,
+      "marketPickTeamId": "27",
+      "marketProb": 0.6716,
+      "reasoning": "Die Chargers sind mit 1-10 eine schwache Mannschaft, und Quarterback Justin Herbert kehrt nach einer Gehirnerschütterung zurück, obwohl sein Status auf questionable steht. Bei den Chargers fehlen zudem fünf Spieler, während die Buccaneers mit Antoine Winfield Jr. und Josh Hayes nur zwei Defensivspieler verlieren und Jalen McMillan noch fraglich ist. Daher sehe ich Tampa Bay zu Hause klar vorne, mit Abzügen wegen der Unsicherheit um Herbert.",
+      "sources": [
+        {
+          "title": "Buccaneers-Chargers Week 13 Injury Report: Winfield Out - BVM Sports",
+          "url": "https://bvmsports.com/2026/12/04/buccaneers-chargers-week-13-injury-report-winfield-out/"
+        },
+        {
+          "title": "Justin Herbert's imminent return headlines Chargers' final Week 13 injury report vs. Bucs - BoltBeat",
+          "url": "https://boltbeat.com/justin-herbert-s-imminent-return-headlines-chargers-week-13-injury-report-vs-bucs"
+        },
+        {
+          "title": "NFL Fans React As Chargers QB Justin Herbert Clears Concussion Protocol for Week 13 - Pro Football Network",
+          "url": "https://www.profootballnetwork.com/chargers-justin-herbert-concussion-protocol-week-13-reactions/"
+        },
+        {
+          "title": "Buccaneers Injury Update: Antoine Winfield Jr. and Josh Hayes Ruled Out vs Chargers - Yardbarker",
+          "url": "https://www.yardbarker.com/nfl/articles/buccaneers_injury_update_antoine_winfield_jr_and_josh_hayes_ruled_out_vs_chargers/s1_17135_44667857"
+        }
+      ]
+    },
+    {
+      "gameId": "401873102",
+      "createdAt": "2026-12-06T12:11:08Z",
+      "winnerTeamId": "28",
+      "pWinner": 0.68,
+      "marketPickTeamId": "28",
+      "marketProb": 0.6023,
+      "reasoning": "Die Commanders (5-5-1) treffen auf die Titans mit nur einem Sieg, und Quarterback Jayden Daniels ist laut Berichten fit. Bei Washington fehlen mit Williams, McCaffrey, Robertson und Kaho trotzdem mehrere Spieler, während bei Tennessee Dike, Moore und Zavala ausfallen. Insgesamt spricht die bessere Bilanz und Form klar für Washington auf Auswärtsbasis.",
+      "sources": [
+        {
+          "title": "Commanders-Titans Final Injury Report (Yahoo Sports)",
+          "url": "https://sports.yahoo.com/nfl/articles/commanders-titans-final-injury-report-222256006.html"
+        },
+        {
+          "title": "Jayden Daniels cleared to play as Washington Commanders head to Tennessee",
+          "url": "https://api.finexus.net/api/news/events/2efa3293-fae5-475f-a445-6e9bbb7c6a8d/html"
+        },
+        {
+          "title": "Tennessee Titans Injury Report (Titans offizielle Seite)",
+          "url": "https://www.tennesseetitans.com/team/injury-report/"
+        },
+        {
+          "title": "Titans lose Chimere Dike for the season (Yahoo Sports)",
+          "url": "https://sports.yahoo.com/nfl/articles/tennessee-titans-lose-chimere-dike-002727638.html"
         }
       ]
     }
