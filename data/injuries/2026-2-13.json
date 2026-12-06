@@ -1058,7 +1058,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-06T16:50:34Z",
+    "takenAt": "2026-12-06T17:01:03Z",
     "games": [
       {
         "gameId": "401873096",
@@ -1426,7 +1426,7 @@
             "roles": [
               "receiving"
             ],
-            "status": "Questionable"
+            "status": null
           },
           {
             "athleteId": "4819231",
@@ -1545,7 +1545,7 @@
             "roles": [
               "receiving"
             ],
-            "status": null
+            "status": "Out"
           },
           {
             "athleteId": "4882093",
@@ -1556,7 +1556,7 @@
             "roles": [
               "rushing"
             ],
-            "status": null
+            "status": "Out"
           }
         ]
       },
@@ -2255,6 +2255,36 @@
       "name": "Jack Strand",
       "pos": "QB",
       "teamAbbr": "ATL",
+      "kind": "neu",
+      "from": null,
+      "to": "Out"
+    },
+    {
+      "gameId": "401873099",
+      "athleteId": "4248528",
+      "name": "Christian Watson",
+      "pos": "WR",
+      "teamAbbr": "GB",
+      "kind": "weg",
+      "from": "Questionable",
+      "to": null
+    },
+    {
+      "gameId": "401873100",
+      "athleteId": "4432620",
+      "name": "Parker Washington",
+      "pos": "WR",
+      "teamAbbr": "JAX",
+      "kind": "neu",
+      "from": null,
+      "to": "Out"
+    },
+    {
+      "gameId": "401873100",
+      "athleteId": "4882093",
+      "name": "Bhayshul Tuten",
+      "pos": "RB",
+      "teamAbbr": "JAX",
       "kind": "neu",
       "from": null,
       "to": "Out"
