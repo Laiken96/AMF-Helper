@@ -1,7 +1,29 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T10:47:23Z",
+  "updatedAt": "2026-12-06T11:47:21Z",
   "items": [
+    {
+      "id": "bf09f1f1ae609efb",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50678214/jets-four-wins-geno-smith-accomplishments",
+      "title": "Why Geno Smith's production through 12 games is in line with only Tom Brady",
+      "summary": "New York QB Geno Smith's numbers through 12 games are in a realm in which only future Hall of Famer Tom Brady knows.",
+      "publishedAt": "2026-12-06T11:00:01Z",
+      "teamIds": [
+        "20"
+      ]
+    },
+    {
+      "id": "cd8d86a269f1b387",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50687893/patriots-notebook-eli-raridon-rookie-emerging",
+      "title": "Weekly Patriots notes: Rookie tight end Eli Raridon emerging as solid contributor",
+      "summary": "Raridon is coming off what coach Mike Vrabel called one of his best games of his rookie season. And he could be key for New England vs. the Bills.",
+      "publishedAt": "2026-12-06T11:00:01Z",
+      "teamIds": [
+        "17"
+      ]
+    },
     {
       "id": "0ed0b878390927bc",
       "source": "pft",
@@ -27,6 +49,34 @@
       ]
     },
     {
+      "id": "a15d7c1197bc3db6",
+      "source": "cbs",
+      "url": "https://cbssports.com/betting/news/panthers-vs-vikings-odds-picks-prediction-spread-nfl-week-13-betting-preview-best-bets",
+      "title": "Panthers vs. Vikings odds, picks, prediction, spread: NFL Week 13 betting preview, best bets",
+      "summary": "Here's everything bettors need to know for Panthers vs. Vikings in NFL Week 13",
+      "publishedAt": "2026-12-06T10:30:44Z",
+      "teamIds": [
+        "29",
+        "16"
+      ]
+    },
+    {
+      "id": "c8f73ca314de3d10",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/priscos-week-13-nfl-picks-chiefs-top-rams-on-tnf-bears-over-jaguars-in-thriller",
+      "title": "Prisco's Week 13 NFL picks: Bears edge Jaguars in thriller, Commanders win close one vs. Titans",
+      "summary": "Pete Prisco reveals all of his Week 13 picks, including the Steelers to edge the Texans",
+      "publishedAt": "2026-12-06T10:00:54Z",
+      "teamIds": [
+        "3",
+        "34",
+        "30",
+        "23",
+        "10",
+        "28"
+      ]
+    },
+    {
       "id": "46db5ef0d814aed6",
       "source": "pft",
       "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-can-be-the-first-player-ever-with-2-000-scrimmage-yards-through-12-games",
@@ -34,6 +84,18 @@
       "summary": "Gibbs, who has topped 250 scrimmage yards in two of his last three games, needs 246 on Sunday to reach 2,000 for the season.",
       "publishedAt": "2026-12-06T09:33:25Z",
       "teamIds": []
+    },
+    {
+      "id": "d0fe4f37577b86f3",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-13",
+      "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 13",
+      "summary": "Bills and 49ers are currently the No. 1 seeds.",
+      "publishedAt": "2026-12-06T08:38:00Z",
+      "teamIds": [
+        "2",
+        "25"
+      ]
     },
     {
       "id": "70fe8ee5d6e947b4",
@@ -1593,58 +1655,6 @@
         "29",
         "16"
       ]
-    },
-    {
-      "id": "44434944aaada260",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50685450/titans-wr-chimere-dike-season-shoulder-injury",
-      "title": "Titans shut down Chimere Dike, say WR to have shoulder surgery",
-      "summary": "Chimere Dike, injured on a punt return last week against the Jaguars, will undergo shoulder surgery and miss the rest of the season, coach Robert Saleh said.",
-      "publishedAt": "2026-12-04T17:33:50Z",
-      "teamIds": [
-        "10"
-      ]
-    },
-    {
-      "id": "8e81769ae4da8150",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-without-malik-nabers-abdul-carter-cam-skattebo-at-fridays-practice",
-      "title": "Giants without Malik Nabers, Abdul Carter, Cam Skattebo at Friday's practice",
-      "summary": "The Giants remained shorthanded at their final practice ahead of Sunday's game against the 49ers.",
-      "publishedAt": "2026-12-04T17:18:07Z",
-      "teamIds": [
-        "19",
-        "25"
-      ]
-    },
-    {
-      "id": "32f08b45b6090342",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-nflpa-launch-joint-investigation-regarding-jalen-hurtss-medical-diagnosis",
-      "title": "NFL, NFLPA launch joint investigation regarding Jalen Hurts's medical diagnosis",
-      "summary": "The findings, conclusions, and recommendations will be made public.",
-      "publishedAt": "2026-12-04T17:01:53Z",
-      "teamIds": []
-    },
-    {
-      "id": "14d508d94142001a",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50679746/injured-jaguars-enter-big-game-vs-bears-week-13",
-      "title": "Injured Jaguars hope to find a way to win in Week 13 vs. the 9-2 Bears",
-      "summary": "Jacksonville is struggling with injuries and entering a test against the Bears in Week 13. Can they pull through and stay near the top of the AFC standings?",
-      "publishedAt": "2026-12-04T17:00:04Z",
-      "teamIds": [
-        "30"
-      ]
-    },
-    {
-      "id": "4b086970731ac84e",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/with-record-turnover-across-nfl-backup-quarterback-never-more-important",
-      "title": "With record turnover across the NFL, the backup quarterback has never been more important",
-      "summary": "There's a chance the league could have its 58th different starting QB in Week 13, breaking the NFL record for the first 13 weeks of a non-strike season, per the Associated Press.",
-      "publishedAt": "2026-12-04T16:51:36Z",
-      "teamIds": []
     }
   ]
 }
