@@ -1058,7 +1058,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-06T21:20:39Z",
+    "takenAt": "2026-12-06T21:30:53Z",
     "games": [
       {
         "gameId": "401873096",
@@ -1900,6 +1900,17 @@
             "status": null
           },
           {
+            "athleteId": "4241478",
+            "name": "DeVonta Smith",
+            "pos": "WR",
+            "teamId": "21",
+            "teamAbbr": "PHI",
+            "roles": [
+              "receiving"
+            ],
+            "status": null
+          },
+          {
             "athleteId": "4360698",
             "name": "Joe Milton III",
             "pos": "QB",
@@ -1908,17 +1919,6 @@
             "roles": [
               "qb",
               "passing"
-            ],
-            "status": null
-          },
-          {
-            "athleteId": "4870795",
-            "name": "Makai Lemon",
-            "pos": "WR",
-            "teamId": "21",
-            "teamAbbr": "PHI",
-            "roles": [
-              "receiving"
             ],
             "status": null
           },
@@ -1952,17 +1952,6 @@
             "status": null
           },
           {
-            "athleteId": "4373678",
-            "name": "Khalil Shakir",
-            "pos": "WR",
-            "teamId": "2",
-            "teamAbbr": "BUF",
-            "roles": [
-              "receiving"
-            ],
-            "status": null
-          },
-          {
             "athleteId": "4379399",
             "name": "James Cook III",
             "pos": "RB",
@@ -1974,25 +1963,13 @@
             "status": null
           },
           {
-            "athleteId": "4427095",
-            "name": "DeMario Douglas",
-            "pos": "WR",
-            "teamId": "17",
-            "teamAbbr": "NE",
-            "roles": [
-              "receiving"
-            ],
-            "status": null
-          },
-          {
             "athleteId": "4431452",
             "name": "Drake Maye",
             "pos": "QB",
             "teamId": "17",
             "teamAbbr": "NE",
             "roles": [
-              "qb",
-              "passing"
+              "qb"
             ],
             "status": "Out"
           },
@@ -2014,17 +1991,6 @@
         "kickoffUtc": "2026-12-06T21:25:00Z",
         "players": [
           {
-            "athleteId": "4241416",
-            "name": "Chuba Hubbard",
-            "pos": "RB",
-            "teamId": "29",
-            "teamAbbr": "CAR",
-            "roles": [
-              "rushing"
-            ],
-            "status": null
-          },
-          {
             "athleteId": "4428993",
             "name": "Haynes King",
             "pos": "QB",
@@ -2036,22 +2002,11 @@
             "status": "Out"
           },
           {
-            "athleteId": "4685472",
-            "name": "Tetairoa McMillan",
-            "pos": "WR",
-            "teamId": "29",
-            "teamAbbr": "CAR",
-            "roles": [
-              "receiving"
-            ],
-            "status": null
-          },
-          {
-            "athleteId": "4685720",
-            "name": "Bryce Young",
+            "athleteId": "14880",
+            "name": "Kirk Cousins",
             "pos": "QB",
-            "teamId": "29",
-            "teamAbbr": "CAR",
+            "teamId": "16",
+            "teamAbbr": "MIN",
             "roles": [
               "qb",
               "passing"
@@ -2070,36 +2025,24 @@
             "status": "Out"
           },
           {
-            "athleteId": "3042519",
-            "name": "Aaron Jones Sr.",
-            "pos": "RB",
-            "teamId": "16",
-            "teamAbbr": "MIN",
-            "roles": [
-              "rushing"
-            ],
-            "status": null
-          },
-          {
-            "athleteId": "3917315",
-            "name": "Kyler Murray",
-            "pos": "QB",
-            "teamId": "16",
-            "teamAbbr": "MIN",
-            "roles": [
-              "qb",
-              "passing"
-            ],
-            "status": null
-          },
-          {
-            "athleteId": "4262921",
-            "name": "Justin Jefferson",
-            "pos": "WR",
+            "athleteId": "4036133",
+            "name": "T.J. Hockenson",
+            "pos": "TE",
             "teamId": "16",
             "teamAbbr": "MIN",
             "roles": [
               "receiving"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4565185",
+            "name": "Tai Felton",
+            "pos": "WR",
+            "teamId": "16",
+            "teamAbbr": "MIN",
+            "roles": [
+              "rushing"
             ],
             "status": null
           }
