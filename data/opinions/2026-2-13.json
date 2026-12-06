@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 13,
-  "updatedAt": "2026-12-06T15:11:03Z",
+  "updatedAt": "2026-12-06T15:31:21Z",
   "model": "claude-haiku-5-5",
   "opinions": [
     {
@@ -273,6 +273,56 @@
         {
           "title": "Injury Report: Week 13 vs Eagles",
           "url": "https://www.azcardinals.com/news/injury-report-week-13-vs-eagles"
+        }
+      ]
+    },
+    {
+      "gameId": "401873105",
+      "createdAt": "2026-12-06T15:31:09Z",
+      "winnerTeamId": "2",
+      "pWinner": 0.72,
+      "marketPickTeamId": "2",
+      "marketProb": 0.7355,
+      "reasoning": "Die Bills (10-1) sind klar besser besetzt und haben sieben Siege in Folge, während die Patriots ohne QB Drake Maye auskommen müssen und mit Tommy DeVito als Starter spielen. Bei den Patriots fallen zudem DT Christian Barmore und CB Carlton Davis aus, bei den Bills sind nur CB Christian Benford und DL T.J. Sanders fraglich. Die Auswärtsrolle und die Unsicherheit bei Allen relativieren das etwas, daher bleibt die Wahrscheinlichkeit moderat bei 72 Prozent.",
+      "sources": [
+        {
+          "title": "Buffalo Bills injury report vs. Patriots Week 13",
+          "url": "https://www.buffalobills.com/news/buffalo-bills-injury-report-vs-patriots-week-13"
+        },
+        {
+          "title": "Week 13 Injury Report: Patriots vs. Bills",
+          "url": "https://www.patriots.com/news/week-13-injury-report-patriots-vs-bills"
+        },
+        {
+          "title": "Patriots vs. Bills Preview: DeVito Starts, Maye Out",
+          "url": "https://thebostonreport.com/2026/12/05/patriots-bills-preview-devito-maye-out-december-6-2026/"
+        },
+        {
+          "title": "Bills have looked like the class of the AFC despite Josh Allen's struggles",
+          "url": "https://www.boston.com/sports/new-england-patriots/2026/12/04/patriots-bills-preview-prediction-josh-allen/"
+        }
+      ]
+    },
+    {
+      "gameId": "401873106",
+      "createdAt": "2026-12-06T15:31:21Z",
+      "winnerTeamId": "16",
+      "pWinner": 0.66,
+      "marketPickTeamId": "16",
+      "marketProb": 0.698,
+      "reasoning": "Die Vikings sind mit 8-3 und der besten Verteidigung der Liga (41 Sacks) als Heimteam klar der stärkere Favorit, obwohl Linebacker Cashman und Cornerback Rodgers fehlen und Addison fraglich ist. Bei den Panthers sind beide Starting Tackles Walker und Freeling fraglich, was dem ESPN-Hinweis auf keine bekannten Ausfälle widerspricht. Die Panthers haben drei Siege in Folge und Chuba Hubbard könnte gegen die anfällige Run-Defense der Vikings Akzente setzen, deshalb bleibt die Partie offen.",
+      "sources": [
+        {
+          "title": "Final Vikings Against Panthers Injury Report for Week 13 of 2026",
+          "url": "https://www.vikings.com/news/panthers-injury-report-week-13-2026-nfl-season"
+        },
+        {
+          "title": "Minnesota Vikings injury report vs Panthers: Jordan Addison update",
+          "url": "https://www.startribune.com/minnesota-vikings-carolina-panthers-injury-report-nfl-week-13-christian-darrisaw-jordan-addison/601932062"
+        },
+        {
+          "title": "Panthers vs. Vikings: How to Watch, TV Channel, Stream, Time",
+          "url": "https://bvmsports.com/2026/12/06/panthers-vs-vikings-how-to-watch-tv-channel-stream-time/"
         }
       ]
     }
