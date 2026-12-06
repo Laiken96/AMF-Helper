@@ -6,7 +6,7 @@
   "baselineFrom": "2026-12-10T05:00:00Z",
   "baseline": null,
   "current": {
-    "takenAt": "2026-12-06T16:47:21Z",
+    "takenAt": "2026-12-06T17:47:25Z",
     "games": [
       {
         "gameId": "401873109",
@@ -119,6 +119,17 @@
               "rushing"
             ],
             "status": null
+          },
+          {
+            "athleteId": "5344782",
+            "name": "Jack Strand",
+            "pos": "QB",
+            "teamId": "1",
+            "teamAbbr": "ATL",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
           },
           {
             "athleteId": "3122840",
@@ -387,6 +398,17 @@
               "rushing"
             ],
             "status": null
+          },
+          {
+            "athleteId": "4432722",
+            "name": "Athan Kaliakmanis",
+            "pos": "QB",
+            "teamId": "28",
+            "teamAbbr": "WSH",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
           }
         ]
       },
@@ -787,6 +809,17 @@
         "kickoffUtc": "2026-12-13T21:05:00Z",
         "players": [
           {
+            "athleteId": "3886812",
+            "name": "Jake Browning",
+            "pos": "QB",
+            "teamId": "24",
+            "teamAbbr": "LAC",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
+          },
+          {
             "athleteId": "4038941",
             "name": "Justin Herbert",
             "pos": "QB",
@@ -928,17 +961,6 @@
             "status": null
           },
           {
-            "athleteId": "4241464",
-            "name": "Mac Jones",
-            "pos": "QB",
-            "teamId": "25",
-            "teamAbbr": "SF",
-            "roles": [
-              "qb"
-            ],
-            "status": "Questionable"
-          },
-          {
             "athleteId": "4361741",
             "name": "Brock Purdy",
             "pos": "QB",
@@ -949,6 +971,17 @@
               "passing"
             ],
             "status": null
+          },
+          {
+            "athleteId": "4430431",
+            "name": "Kurtis Rourke",
+            "pos": "QB",
+            "teamId": "25",
+            "teamAbbr": "SF",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
           }
         ]
       },
@@ -988,7 +1021,7 @@
             "roles": [
               "rushing"
             ],
-            "status": null
+            "status": "Out"
           },
           {
             "athleteId": "3912547",
@@ -1096,7 +1129,7 @@
             "roles": [
               "receiving"
             ],
-            "status": "Questionable"
+            "status": null
           },
           {
             "athleteId": "4819231",
@@ -1136,7 +1169,7 @@
             "roles": [
               "receiving"
             ],
-            "status": null
+            "status": "Out"
           },
           {
             "athleteId": "4882093",
@@ -1147,7 +1180,7 @@
             "roles": [
               "rushing"
             ],
-            "status": null
+            "status": "Out"
           },
           {
             "athleteId": "8439",
