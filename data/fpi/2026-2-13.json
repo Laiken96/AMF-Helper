@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 13,
-  "updatedAt": "2026-12-04T07:50:38Z",
+  "updatedAt": "2026-12-06T07:40:35Z",
   "games": [
     {
       "gameId": "401873096",
@@ -20,9 +20,9 @@
       "kickoffUtc": "2026-12-06T18:00:00Z",
       "homeId": "19",
       "awayId": "25",
-      "pHome": 0.254,
-      "pAway": 0.744,
-      "fetchedAt": "2026-12-04T07:50:38Z",
+      "pHome": 0.161,
+      "pAway": 0.837,
+      "fetchedAt": "2026-12-06T07:40:35Z",
       "locked": false
     },
     {
@@ -70,9 +70,9 @@
       "kickoffUtc": "2026-12-06T18:00:00Z",
       "homeId": "27",
       "awayId": "24",
-      "pHome": 0.756,
-      "pAway": 0.242,
-      "fetchedAt": "2026-12-04T07:50:38Z",
+      "pHome": 0.716,
+      "pAway": 0.282,
+      "fetchedAt": "2026-12-06T07:40:35Z",
       "locked": false
     },
     {
@@ -100,9 +100,9 @@
       "kickoffUtc": "2026-12-06T21:05:00Z",
       "homeId": "22",
       "awayId": "21",
-      "pHome": 0.382,
-      "pAway": 0.615,
-      "fetchedAt": "2026-12-04T07:50:38Z",
+      "pHome": 0.403,
+      "pAway": 0.593,
+      "fetchedAt": "2026-12-06T07:40:35Z",
       "locked": false
     },
     {
