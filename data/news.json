@@ -1,7 +1,105 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T22:47:23Z",
+  "updatedAt": "2026-12-06T23:47:31Z",
   "items": [
+    {
+      "id": "12d777cdb374af76",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50708457/saleh-enthused-qb-ward-play-connection-wr-tate",
+      "title": "Titans' Saleh enthused by QB Ward's play, connection with WR Tate",
+      "summary": "Cam Ward gave something for Titans fans to be excited about after throwing for 285 yards and two TDs while connecting on big plays with rookie Carnell Tate.",
+      "publishedAt": "2026-12-06T23:45:42Z",
+      "teamIds": [
+        "10"
+      ]
+    },
+    {
+      "id": "e3ec6cc67ffb9d57",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50708715/shedeur-sanders-pays-homage-dad-deion-high-step-win",
+      "title": "Shedeur Sanders pays homage to dad Deion with high step in Browns' win",
+      "summary": "Shedeur Sanders paid homage to his father Deion Sanders with an impromptu high step as part of his 75-yard rushing effort in the Browns' victory.",
+      "publishedAt": "2026-12-06T23:45:32Z",
+      "teamIds": [
+        "5"
+      ]
+    },
+    {
+      "id": "815bea1159dadb8d",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50708668/giants-downplay-malik-nabers-sideline-outburst-loss-49ers",
+      "title": "Giants downplay Malik Nabers' sideline outburst in loss to 49ers",
+      "summary": "Giants receiver Malik Nabers was seen yelling in the direction of quarterback J.J. McCarthy and quarterbacks coach Brian Callahan during Sunday's loss to the 49ers. Those involved downplayed the situation after the game.",
+      "publishedAt": "2026-12-06T23:44:32Z",
+      "teamIds": [
+        "19"
+      ]
+    },
+    {
+      "id": "2cd8d10207806b1e",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-close-within-23-17-after-penalty-wipes-out-josh-allen-interception",
+      "title": "Bills close within 23-17 after penalty wipes out Josh Allen interception",
+      "summary": "Bills quarterback Josh Allen threw his 12th interception of the season in the first half of Sunday's game in New England and it looked like he threw another one in the third quarter.",
+      "publishedAt": "2026-12-06T23:35:43Z",
+      "teamIds": [
+        "2"
+      ]
+    },
+    {
+      "id": "9990a42b7dcb5826",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50708534/chase-brown-bengals-say-rushing-attack-needs-better",
+      "title": "Chase Brown, Bengals acknowledge frustration with ground game stuck in neutral",
+      "summary": "After another lackluster rushing game, Bengals RB Chase Brown acknowledged a bit of frustration with his lack of touches.",
+      "publishedAt": "2026-12-06T23:32:58Z",
+      "teamIds": [
+        "4"
+      ]
+    },
+    {
+      "id": "50730bdf9d1b2abe",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50708134/malik-mustapha-cj-west-exit-niners-win-injuries",
+      "title": "Malik Mustapha, C.J. West exit Niners' win with injuries",
+      "summary": "Malik Mustapha (forearm) and defensive tackle C.J. West (knee) left Sunday's win against the New York Giants because of injuries and did not return.",
+      "publishedAt": "2026-12-06T23:15:27Z",
+      "teamIds": [
+        "25"
+      ]
+    },
+    {
+      "id": "6cbe316c9648683a",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50708060/why-michael-florio-mixed-emotions-omarion-hampton-week-13",
+      "title": "Why Michael Florio has mixed emotions about Omarion Hampton's Week 13",
+      "summary": null,
+      "publishedAt": "2026-12-06T22:56:46Z",
+      "teamIds": []
+    },
+    {
+      "id": "f08d7ffa064fcffe",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/malik-nabers-j-j-mccarthy-sideline-outburst-giants-qb",
+      "title": "Malik Nabers explains sideline outburst directed at Giants QB J.J. McCarthy",
+      "summary": "The Giants' star receiver was captured demanding the ball during Sunday's loss, but McCarthy defended Nabers as an \"ultimate competitor\" whose intentions were pure",
+      "publishedAt": "2026-12-06T22:52:03Z",
+      "teamIds": [
+        "19"
+      ]
+    },
+    {
+      "id": "0acdef7cc224cc63",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/nfl-week-13-winners-and-losers-cam-ward-titans-bright-jaguars",
+      "title": "NFL Week 13 winners and losers: Cam Ward gives Titans bright future, Jaguars stack injuries and losses",
+      "summary": "The best and worst from the NFL's Week 13 Sunday slate includes an offensive surge in Tennessee and Jacksonville's mounting issues",
+      "publishedAt": "2026-12-06T22:46:25Z",
+      "teamIds": [
+        "30",
+        "10"
+      ]
+    },
     {
       "id": "71079c724c92f50d",
       "source": "espn",
@@ -12,6 +110,42 @@
       "teamIds": [
         "19",
         "25"
+      ]
+    },
+    {
+      "id": "64117423f59cca19",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/carson-schwesinger-injury-browns-season-ending-injury-win-bengals",
+      "title": "Carson Schwesinger injury: Browns star linebacker suffers season-ending injury in win over Bengals",
+      "summary": "Cleveland will have to forge ahead without the reigning Defensive Rookie of the Year",
+      "publishedAt": "2026-12-06T22:44:56Z",
+      "teamIds": [
+        "4",
+        "5"
+      ]
+    },
+    {
+      "id": "fbe6b407fbf8476a",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/shedeur-sanders-browns-history-bengals-upset-nfl-playoffs",
+      "title": "Shedeur Sanders high-steps into Browns history in upset of Bengals",
+      "summary": "Sanders kept Cleveland inside the AFC playoff picture in his first start since Deshaun Watson's season-ending leg injury",
+      "publishedAt": "2026-12-06T22:41:50Z",
+      "teamIds": [
+        "4",
+        "5"
+      ]
+    },
+    {
+      "id": "d0c634fa502b9f33",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/nfl-week-13-overreactions-shedeur-sanders-browns-packers",
+      "title": "Week 13 overreactions: Shedeur Sanders the Browns' answer at QB? Packers playoff-bound?",
+      "summary": "Plus, the temperature rises on one hot-seat coach",
+      "publishedAt": "2026-12-06T22:36:25Z",
+      "teamIds": [
+        "5",
+        "9"
       ]
     },
     {
@@ -127,6 +261,15 @@
       ]
     },
     {
+      "id": "9e9084f78093f22e",
+      "source": "espn",
+      "url": "https://espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
+      "title": "Fantasy football buzz: Leading scorers for Week 13 through Sunday's early games",
+      "summary": "A look at Week 13's leading fantasy scorers through Sunday's early games.",
+      "publishedAt": "2026-12-06T21:53:48Z",
+      "teamIds": []
+    },
+    {
       "id": "3b591be159b2412a",
       "source": "pft",
       "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/carson-schwesinger-to-have-surgery-sunday-night-on-tibia-fibula-fractures",
@@ -154,7 +297,7 @@
       "source": "espn",
       "url": "https://espn.com/nfl/recap?gameId=401873099",
       "title": "Jordan Love's 344 yards and 3 TDs lift the Packers over the reeling Saints, 33-20",
-      "summary": "Jordan Love passed for 344 yards and three touchdowns — including a 57-yarder to Christian Watson — and the Green Bay Packers ended a two-game skid with a 33-20 victory over the struggling New Orleans Saints on Sunday.",
+      "summary": "Green Bay Packers coach Matt LaFleur was relieved — but not entirely pleased — by the way his team looked against a struggling New Orleans Saints team that has come under intense criticism from its own fans.",
       "publishedAt": "2026-12-06T21:49:33Z",
       "teamIds": [
         "9",
@@ -291,7 +434,7 @@
       "source": "espn",
       "url": "https://espn.com/nfl/recap?gameId=401873098",
       "title": "Gibbs runs for touchdown and Lions defense dominates in 20-12 win over reeling Falcons",
-      "summary": "Jahmyr Gibbs ran for a third-quarter touchdown and Detroit's defense was dominant as the Lions beat the struggling Atlanta Falcons 20-12 on Sunday.",
+      "summary": "Jahmyr Gibbs couldn't do much to boost his hopes of remaining the NFL's rushing leader.",
       "publishedAt": "2026-12-06T21:31:33Z",
       "teamIds": [
         "1",
@@ -303,7 +446,7 @@
       "source": "espn",
       "url": "https://espn.com/nfl/recap?gameId=401873101",
       "title": "Baker Mayfield throws for a TD, runs for another to pace Buccaneers' 20-12 win over Chargers",
-      "summary": "Baker Mayfield threw for a touchdown and ran for another to help the Tampa Bay Buccaneers stop a three-game skid with a 20-12 victory over the sputtering Los Angeles Chargers on Sunday.",
+      "summary": "The Tampa Bay Buccaneers didn't save their season on Sunday, but they were encouraged by the way they played in beating the sputtering Los Angeles Chargers.",
       "publishedAt": "2026-12-06T21:26:33Z",
       "teamIds": [
         "24",
@@ -373,8 +516,8 @@
       "id": "320847d86b0ee034",
       "source": "espn",
       "url": "https://espn.com/nfl/recap?gameId=401873095",
-      "title": "Brock Purdy throws 4 TD passes as the 49ers pull away from the Giants 33-23",
-      "summary": "Brock Purdy capped off a whirlwind week by throwing four touchdown passes, and the NFC-best San Francisco 49ers moved to the",
+      "title": "Now a father of 2 girls, Brock Purdy throws 4 TD passes as the 49ers pull away from the Giants 33-23",
+      "summary": "Uncertainty hovered over the San Francisco 49ers this past week, when they realized they'd get Brock Purdy back from a sprained left ankle but then left for the East Coast",
       "publishedAt": "2026-12-06T21:14:34Z",
       "teamIds": [
         "19",
@@ -386,7 +529,7 @@
       "source": "espn",
       "url": "https://espn.com/nfl/recap?gameId=401873102",
       "title": "Cam Ward sparks Titans with an 83-yard TD on first play in a 27-20 win over Commanders",
-      "summary": "Cam Ward hit Carnell Tate for an 83-yard catch-and-run touchdown on the opening play, and the Tennessee Titans never trailed in beating",
+      "summary": "The Tennessee Titans' youth movement in their latest rebuild got a much-needed boost of confidence where it matters most Sunday.",
       "publishedAt": "2026-12-06T21:14:33Z",
       "teamIds": [
         "10",
@@ -613,7 +756,7 @@
       "id": "cbc3fada8bf405a4",
       "source": "cbs",
       "url": "https://cbssports.com/nfl/news/jayden-daniels-injury-update-commanders-titans",
-      "title": "Jayden Daniels injury: Commanders QB ruled out after exiting game twice vs. Titans",
+      "title": "Jayden Daniels injury: Commanders QB ruled out after exiting game twice vs. Titans, X-rays on ankle negative",
       "summary": "Daniels got hurt on the Commanders' second play from scrimmage",
       "publishedAt": "2026-12-06T19:43:57Z",
       "teamIds": [
@@ -637,8 +780,8 @@
       "id": "90e528538c1fda3f",
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50704855/lions-all-pro-ot-penei-sewell-carted-knee-injury",
-      "title": "Lions All-Pro OT Sewell believed to have MCL sprain but RB Gibbs (ankle) OK",
-      "summary": "Lions All-Pro offensive tackle Penei Sewell is believed to have suffered a sprained MCL, coach Dan Campbell said Sunday.",
+      "title": "Lions All-Pro OT Sewell suffers MCL sprain, but RB Gibbs (ankle) might be OK",
+      "summary": "Lions offensive tackle Penei Sewell suffered a sprained MCL, coach Dan Campbell said, but running back Jahmyr Gibbs appears to have avoided a major injury.",
       "publishedAt": "2026-12-06T19:39:16Z",
       "teamIds": [
         "8"
@@ -695,8 +838,8 @@
       "id": "03871a01a3c9d212",
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50704717/falcons-quarterback-michael-penix-suffers-shoulder-injury",
-      "title": "Falcons quarterback Michael Penix suffers shoulder injury against Lions",
-      "summary": "Falcons quarterback Michael Penix Jr. has been ruled out of Sunday's game against the Lions due to a left shoulder injury.",
+      "title": "MRI up next for Michael Penix Jr. after exiting Falcons' loss with shoulder injury",
+      "summary": "Following a 20-12 loss to the Detroit Lions, Atlanta Falcons coach Kevin Stefanski said Michael Penix Jr. will need an MRI on his left shoulder after being injured in the first quarter, and he would not speculate on how long the quarterback might be out.",
       "publishedAt": "2026-12-06T19:32:09Z",
       "teamIds": [
         "1"
@@ -1542,147 +1685,6 @@
         "23",
         "10",
         "28"
-      ]
-    },
-    {
-      "id": "46db5ef0d814aed6",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-can-be-the-first-player-ever-with-2-000-scrimmage-yards-through-12-games",
-      "title": "Jahmyr Gibbs can be the first player ever with 2,000 scrimmage yards through 12 games",
-      "summary": "Gibbs, who has topped 250 scrimmage yards in two of his last three games, needs 246 on Sunday to reach 2,000 for the season.",
-      "publishedAt": "2026-12-06T09:33:25Z",
-      "teamIds": []
-    },
-    {
-      "id": "d0fe4f37577b86f3",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-13",
-      "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 13",
-      "summary": "Bills and 49ers are currently the No. 1 seeds.",
-      "publishedAt": "2026-12-06T08:38:00Z",
-      "teamIds": [
-        "2",
-        "25"
-      ]
-    },
-    {
-      "id": "70fe8ee5d6e947b4",
-      "source": "espn",
-      "url": "https://espn.com/espn/betting/story/_/id/50672149/week-13-nfl-odds-touchdown-props-best-bets-sunday-games",
-      "title": "Week 13 betting preview: Analysis, best bets, TD predictions for Sunday",
-      "summary": "Our experts dive into the odds and player props for Week 13 and offer their betting tips and favorite plays.",
-      "publishedAt": "2026-12-06T08:20:14Z",
-      "teamIds": []
-    },
-    {
-      "id": "8e0248011ff21cca",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/since-monday-night-loss-to-49ers-commanders-have-surged",
-      "title": "Since Week 6 loss to 49ers, Commanders have surged",
-      "summary": "In the marathon of a football season, some teams get worse — and some teams get better.",
-      "publishedAt": "2026-12-06T03:57:24Z",
-      "teamIds": [
-        "25",
-        "28"
-      ]
-    },
-    {
-      "id": "f7d04ef4970004f9",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50656912/nfl-week-13-uniforms",
-      "title": "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933",
-      "summary": "Here's a look at what each NFL team is wearing in Week 13, led by a throwback look from the Chicago Bears.",
-      "publishedAt": "2026-12-06T02:28:13Z",
-      "teamIds": [
-        "3",
-        "23"
-      ]
-    },
-    {
-      "id": "58c138f582ebe2e6",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50697464/49ers-purdy-arrives-new-jersey-play-sun-vs-giants",
-      "title": "49ers' Brock Purdy arrives in New Jersey, to play Sunday vs. Giants",
-      "summary": "Brock Purdy, listed as questionable for Sunday's game against the Giants as he awaited the birth of his second child, has arrived in N.J. and is set to play.",
-      "publishedAt": "2026-12-06T01:29:16Z",
-      "teamIds": [
-        "25"
-      ]
-    },
-    {
-      "id": "abc87a6405d94afc",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50694733/source-seahawks-rookie-rb-jadarian-price-torn-acl",
-      "title": "Seahawks rookie RB Price to miss rest of season after tearing ACL in practice",
-      "summary": "Seahawks rookie running back Jadarian Price will miss the rest of the season after suffering what head coach Mike Macdonald called a fluke injury to an ACL in practice.",
-      "publishedAt": "2026-12-06T01:08:04Z",
-      "teamIds": [
-        "26"
-      ]
-    },
-    {
-      "id": "be3d35876e7ed6c9",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/packers-ceo-ed-policy-loss-to-rams-was-very-disappointing",
-      "title": "Packers CEO Ed Policy: Loss to Rams was \"very disappointing\"",
-      "summary": "After the 2025 season, Packers CEO Ed Policy decided to give coach Matt LaFleur and G.M.",
-      "publishedAt": "2026-12-06T00:42:55Z",
-      "teamIds": [
-        "9",
-        "14"
-      ]
-    },
-    {
-      "id": "b19be0b36caf2124",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/brock-purdy-arrives-in-new-jersey-is-upgraded-from-questionable",
-      "title": "Brock Purdy arrives in New Jersey, is upgraded from questionable",
-      "summary": "Purdy flew separately from San Francisco.",
-      "publishedAt": "2026-12-06T00:16:33Z",
-      "teamIds": []
-    },
-    {
-      "id": "23a8488de2892a6e",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50677208/bills-rookie-cb-davison-igbinosun-thriving",
-      "title": "Igbinosun has been one of NFL's best since giving up game winner vs. Patriots",
-      "summary": "Buffalo's second-round pick has used a short memory to help him earn the starting nod and improve over the season.",
-      "publishedAt": "2026-12-05T23:37:21Z",
-      "teamIds": [
-        "2"
-      ]
-    },
-    {
-      "id": "e3665a7d455d43a7",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/cowboys-rule-out-five-players-for-monday-night-football",
-      "title": "Cowboys rule out five players for Monday Night Football",
-      "summary": "The Cowboys ruled out five players for Monday Night Football.",
-      "publishedAt": "2026-12-05T21:59:40Z",
-      "teamIds": [
-        "6"
-      ]
-    },
-    {
-      "id": "a5ea585369f544fc",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/hunter-luepke-is-fined-13-888-for-jumping-into-salvation-army-kettle",
-      "title": "Hunter Luepke is fined $13,888 for jumping into Salvation Army kettle",
-      "summary": "Every year, the Cowboys park a giant Salvation Army kettle behind one of the end zones at AT&T Stadium.",
-      "publishedAt": "2026-12-05T21:57:24Z",
-      "teamIds": [
-        "6"
-      ]
-    },
-    {
-      "id": "9ccd2c38a9e7a53c",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/cardinals-elevate-wr-phillip-dorsett",
-      "title": "Cardinals elevate WR Phillip Dorsett",
-      "summary": "Cardinals wide receiver Zay Jones, who is on the practice squad, is out of elevations.",
-      "publishedAt": "2026-12-05T21:47:14Z",
-      "teamIds": [
-        "22"
       ]
     }
   ]
