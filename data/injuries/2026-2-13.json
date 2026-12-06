@@ -1058,7 +1058,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-06T18:30:58Z",
+    "takenAt": "2026-12-06T18:40:34Z",
     "games": [
       {
         "gameId": "401873096",
@@ -1344,9 +1344,20 @@
             "status": "Questionable"
           },
           {
-            "athleteId": "4430807",
-            "name": "Bijan Robinson",
-            "pos": "RB",
+            "athleteId": "4426502",
+            "name": "Drake London",
+            "pos": "WR",
+            "teamId": "1",
+            "teamAbbr": "ATL",
+            "roles": [
+              "receiving"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4870612",
+            "name": "Zachariah Branch",
+            "pos": "WR",
             "teamId": "1",
             "teamAbbr": "ATL",
             "roles": [
@@ -1502,28 +1513,6 @@
             "status": "Out"
           },
           {
-            "athleteId": "2973405",
-            "name": "Kalif Raymond",
-            "pos": "WR",
-            "teamId": "3",
-            "teamAbbr": "CHI",
-            "roles": [
-              "receiving"
-            ],
-            "status": null
-          },
-          {
-            "athleteId": "4259545",
-            "name": "D'Andre Swift",
-            "pos": "RB",
-            "teamId": "3",
-            "teamAbbr": "CHI",
-            "roles": [
-              "rushing"
-            ],
-            "status": null
-          },
-          {
             "athleteId": "4431611",
             "name": "Caleb Williams",
             "pos": "QB",
@@ -1532,6 +1521,18 @@
             "roles": [
               "qb",
               "passing"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4608686",
+            "name": "Kyle Monangai",
+            "pos": "RB",
+            "teamId": "3",
+            "teamAbbr": "CHI",
+            "roles": [
+              "rushing",
+              "receiving"
             ],
             "status": null
           },
@@ -1703,8 +1704,18 @@
             "teamAbbr": "WSH",
             "roles": [
               "qb",
-              "passing",
-              "rushing"
+              "passing"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4361577",
+            "name": "Dyami Brown",
+            "pos": "WR",
+            "teamId": "28",
+            "teamAbbr": "WSH",
+            "roles": [
+              "receiving"
             ],
             "status": null
           },
@@ -1729,6 +1740,17 @@
               "qb"
             ],
             "status": "Out"
+          },
+          {
+            "athleteId": "4575131",
+            "name": "Jacory Croskey-Merritt",
+            "pos": "RB",
+            "teamId": "28",
+            "teamAbbr": "WSH",
+            "roles": [
+              "rushing"
+            ],
+            "status": null
           }
         ]
       },
