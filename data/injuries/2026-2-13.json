@@ -1058,7 +1058,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-06T12:40:36Z",
+    "takenAt": "2026-12-06T12:50:37Z",
     "games": [
       {
         "gameId": "401873096",
@@ -1171,7 +1171,7 @@
             "roles": [
               "receiving"
             ],
-            "status": null
+            "status": "Questionable"
           },
           {
             "athleteId": "4696981",
@@ -2153,6 +2153,16 @@
       "kind": "neu",
       "from": null,
       "to": "Out"
+    },
+    {
+      "gameId": "401873095",
+      "athleteId": "4595348",
+      "name": "Malik Nabers",
+      "pos": "WR",
+      "teamAbbr": "NYG",
+      "kind": "neu",
+      "from": null,
+      "to": "Questionable"
     },
     {
       "gameId": "401873095",
