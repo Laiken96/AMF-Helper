@@ -1058,7 +1058,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-06T20:01:06Z",
+    "takenAt": "2026-12-06T20:10:38Z",
     "games": [
       {
         "gameId": "401873096",
@@ -1994,7 +1994,7 @@
               "qb",
               "passing"
             ],
-            "status": null
+            "status": "Out"
           },
           {
             "athleteId": "4569173",
@@ -2421,6 +2421,16 @@
       "name": "Joey Aguilar",
       "pos": "QB",
       "teamAbbr": "ARI",
+      "kind": "neu",
+      "from": null,
+      "to": "Out"
+    },
+    {
+      "gameId": "401873105",
+      "athleteId": "4431452",
+      "name": "Drake Maye",
+      "pos": "QB",
+      "teamAbbr": "NE",
       "kind": "neu",
       "from": null,
       "to": "Out"
