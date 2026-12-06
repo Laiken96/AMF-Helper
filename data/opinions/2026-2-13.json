@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 13,
-  "updatedAt": "2026-12-03T19:20:55Z",
+  "updatedAt": "2026-12-06T12:01:55Z",
   "model": "claude-haiku-5-5",
   "opinions": [
     {
@@ -30,6 +30,114 @@
         {
           "title": "Rams vs. Chiefs prediction: Can Los Angeles' defense shut down Patrick Mahomes and Kansas City?",
           "url": "https://www.cbssports.com/nfl/news/rams-vs-chiefs-prediction-how-to-watch-tnf/"
+        }
+      ]
+    },
+    {
+      "gameId": "401873095",
+      "createdAt": "2026-12-06T12:01:28Z",
+      "winnerTeamId": "25",
+      "pWinner": 0.68,
+      "marketPickTeamId": "25",
+      "marketProb": 0.7107,
+      "reasoning": "Die 49ers (10-1) fahren trotz Ausfall von WR Deebo Samuel als klar stärkeres Team zum Spiel, und Brock Purdy soll nach Kniffen um seine Knöchelverletzung und persönlichen Gründen spielen, wobei Mac Jones als Backup ebenfalls fraglich ist. Bei den Giants fehlen RB Cam Skattebo und wahrscheinlich Tyrone Tracy Jr., zudem sind WR Malik Nabers und OLB Abdul Carter fraglich, was die Offensive und Defensive deutlich schwächt. Wegen der unklaren QB-Lage bei SF bleibt die Unsicherheit spürbar, aber die Gesamtlage spricht für San Francisco.",
+      "sources": [
+        {
+          "title": "Injury Report: Statuses for Giants vs. 49ers (giants.com)",
+          "url": "https://www.giants.com/news/injury-report-statuses-new-york-giants-san-francisco-49ers-week-13-metlife-stadium-nfl"
+        },
+        {
+          "title": "Brock Purdy Set to Return, Deebo Samuel Sr. OUT vs. Giants (49ers.com)",
+          "url": "https://www.49ers.com/news/brock-purdy-set-to-return-deebo-samuel-sr-out-vs-giants-practice-report-sfvsnyg"
+        },
+        {
+          "title": "NFL Week 13 injury report: 49ers' Deebo Samuel out (CBS Sports)",
+          "url": "https://www.cbssports.com/nfl/news/nfl-week-13-injury-report-49ers-deebo-samuel-out-jaguars-missing-key-pieces/"
+        },
+        {
+          "title": "NY Giants-49ers injury report: Cam Skattebo out (Yahoo Sports)",
+          "url": "https://sports.yahoo.com/nfl/articles/ny-giants-49ers-injury-report-211624348.html"
+        }
+      ]
+    },
+    {
+      "gameId": "401873097",
+      "createdAt": "2026-12-06T12:01:37Z",
+      "winnerTeamId": "4",
+      "pWinner": 0.68,
+      "marketPickTeamId": "4",
+      "marketProb": 0.698,
+      "reasoning": "Die Bengals (8-3) reisen mit Joe Burrow, der trotz fraglichem Status (Knöchel) laut Berichten voraussichtlich spielt, und dem stark besetzten Passangriff nach Cleveland. Die Browns (6-5) müssen mit dem Debütanten Shedeur Sanders als Starter nach dem Ausfall von Deshaun Watson auskommen und haben zudem Verletzungsprobleme bei den Receivern, weshalb ich Cincinnati klar vorne sehe, mit einer Unsicherheit wegen Burrows Fitness und möglichem Regen.",
+      "sources": [
+        {
+          "title": "Week 13 Injury Report | Bengals at Browns (bengals.com)",
+          "url": "https://www.bengals.com/news/week-13-2026-injury-report-browns-bengals"
+        },
+        {
+          "title": "Shedeur Sanders becomes starting quarterback for the Browns ahead of Week 13 (clevelandbrowns.com)",
+          "url": "https://www.clevelandbrowns.com/news/shedeur-sanders-becomes-starting-quarterback-for-the-browns-ahead-of-week-13"
+        },
+        {
+          "title": "Is Joe Burrow playing today? Latest updates on Bengals QB, Week 13 (Yahoo Sports)",
+          "url": "https://sports.yahoo.com/nfl/articles/joe-burrow-playing-today-latest-103054081.html"
+        },
+        {
+          "title": "Bengals Week 13 injury report vs. Browns: Joe Burrow, Tee Higgins dealing with injuries (ClutchPoints)",
+          "url": "https://clutchpoints.com/nfl/cincinnati-bengals/bengals-week-13-injury-report-vs-browns-joe-burrow-tee-higgins-dealing-with-injuries"
+        }
+      ]
+    },
+    {
+      "gameId": "401873098",
+      "createdAt": "2026-12-06T12:01:47Z",
+      "winnerTeamId": "8",
+      "pWinner": 0.7,
+      "marketPickTeamId": "8",
+      "marketProb": 0.6849,
+      "reasoning": "Die Lions (8-3) reisen als deutlich bessere Mannschaft zu den Falcons (3-8). Bei den Falcons ist QB Michael Penix Jr. wegen seines Rückenproblems nur fraglich, und mit Dotson und Bowman fallen zwei weitere Spieler aus. Die Lions-Defensive ist durch den Ausfall von Rodriguez und Rakestraw geschwächt, was die Lage für die Falcons aber nur begrenzt verbessert.",
+      "sources": [
+        {
+          "title": "Lions, Falcons Week 13 injury report: Several starters trending the right way (Yahoo Sports)",
+          "url": "https://sports.yahoo.com/nfl/articles/lions-falcons-week-13-injury-211137511.html"
+        },
+        {
+          "title": "Falcons vs. Lions: Final Week 13 injury report with game designations (Yahoo Sports)",
+          "url": "https://sports.yahoo.com/nfl/articles/falcons-vs-lions-final-week-204829075.html"
+        },
+        {
+          "title": "Lions vs. Falcons Week 13 tracker: Injury updates, storylines, prediction, and more (Sidelion Report)",
+          "url": "https://sidelionreport.com/lions-vs-falcons-week-13-tracker-injury-updates-storylines-prediction-and-more-01m90vhw4dqp"
+        },
+        {
+          "title": "Falcons QB Michael Penix Jr. (back) undergoing MRI, questionable to play Sunday vs. Lions (NFL.com)",
+          "url": "https://www.nfl.com/teams/atlanta-falcons/"
+        }
+      ]
+    },
+    {
+      "gameId": "401873099",
+      "createdAt": "2026-12-06T12:01:55Z",
+      "winnerTeamId": "9",
+      "pWinner": 0.72,
+      "marketPickTeamId": "9",
+      "marketProb": 0.6716,
+      "reasoning": "Die Saints verlieren ihren Starter Tyler Shough, Spencer Rattler (1-13 als Starter) rückt ein, während die Packers (6-5) mit Jacobs, Golden und voraussichtlich Watson fast vollständig antreten können. Das Dach ist geschlossen, Wetter spielt keine Rolle, daher entscheidet vor allem der Qualitätsunterschied auf der QB-Position.",
+      "sources": [
+        {
+          "title": "Packers list 10 players questionable vs. Saints",
+          "url": "https://www.packers.com/news/packers-list-10-players-questionable-vs-saints-week-13-injury-report"
+        },
+        {
+          "title": "Sources: Saints QB Tyler Shough out indefinitely due to separated shoulder",
+          "url": "https://www.espn.com/nfl/story/_/id/50656167/saints-shough-expected-miss-weeks-least"
+        },
+        {
+          "title": "Packers wake up to a wave of good news just in time for their must-win game against the Saints",
+          "url": "https://atozsports.com/nfl/green-bay-packers-news/wave-of-good-news-josh-jacobs-christian-watson-matthew-golden/"
+        },
+        {
+          "title": "Packers vs Saints Weather Forecast, Sunday, December 6",
+          "url": "https://mysportsweather.com/nfl/2026-12-06/gb-no"
         }
       ]
     }

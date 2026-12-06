@@ -2,12 +2,6 @@
   "schemaVersion": 1,
   "entries": [
     {
-      "gameId": "401873037",
-      "attempts": 1,
-      "lastAt": "2026-11-05T19:20:59Z",
-      "lastResult": "ok"
-    },
-    {
       "gameId": "401873038",
       "attempts": 1,
       "lastAt": "2026-11-08T08:31:09Z",
@@ -353,6 +347,30 @@
       "gameId": "401873096",
       "attempts": 1,
       "lastAt": "2026-12-03T19:20:55Z",
+      "lastResult": "ok"
+    },
+    {
+      "gameId": "401873095",
+      "attempts": 1,
+      "lastAt": "2026-12-06T12:01:28Z",
+      "lastResult": "ok"
+    },
+    {
+      "gameId": "401873097",
+      "attempts": 1,
+      "lastAt": "2026-12-06T12:01:37Z",
+      "lastResult": "ok"
+    },
+    {
+      "gameId": "401873098",
+      "attempts": 1,
+      "lastAt": "2026-12-06T12:01:47Z",
+      "lastResult": "ok"
+    },
+    {
+      "gameId": "401873099",
+      "attempts": 1,
+      "lastAt": "2026-12-06T12:01:55Z",
       "lastResult": "ok"
     }
   ]
