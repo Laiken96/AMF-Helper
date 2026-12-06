@@ -1058,7 +1058,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-06T18:20:41Z",
+    "takenAt": "2026-12-06T18:30:58Z",
     "games": [
       {
         "gameId": "401873096",
@@ -1162,6 +1162,17 @@
             "status": null
           },
           {
+            "athleteId": "4040761",
+            "name": "Devin Singletary",
+            "pos": "RB",
+            "teamId": "19",
+            "teamAbbr": "NYG",
+            "roles": [
+              "rushing"
+            ],
+            "status": null
+          },
+          {
             "athleteId": "4433970",
             "name": "J.J. McCarthy",
             "pos": "QB",
@@ -1170,17 +1181,6 @@
             "roles": [
               "qb",
               "passing"
-            ],
-            "status": null
-          },
-          {
-            "athleteId": "4691889",
-            "name": "Greg Desrosiers Jr.",
-            "pos": "RB",
-            "teamId": "19",
-            "teamAbbr": "NYG",
-            "roles": [
-              "rushing"
             ],
             "status": null
           },
@@ -1293,6 +1293,17 @@
             "status": null
           },
           {
+            "athleteId": "4870653",
+            "name": "KC Concepcion",
+            "pos": "WR",
+            "teamId": "5",
+            "teamAbbr": "CLE",
+            "roles": [
+              "receiving"
+            ],
+            "status": null
+          },
+          {
             "athleteId": "5081397",
             "name": "Dylan Sampson",
             "pos": "RB",
@@ -1300,17 +1311,6 @@
             "teamAbbr": "CLE",
             "roles": [
               "rushing"
-            ],
-            "status": null
-          },
-          {
-            "athleteId": "5083076",
-            "name": "Harold Fannin Jr.",
-            "pos": "TE",
-            "teamId": "5",
-            "teamAbbr": "CLE",
-            "roles": [
-              "receiving"
             ],
             "status": null
           }
@@ -1321,8 +1321,8 @@
         "kickoffUtc": "2026-12-06T18:00:00Z",
         "players": [
           {
-            "athleteId": "4360423",
-            "name": "Michael Penix Jr.",
+            "athleteId": "14012",
+            "name": "Andy Dalton",
             "pos": "QB",
             "teamId": "1",
             "teamAbbr": "ATL",
@@ -1331,6 +1331,17 @@
               "passing"
             ],
             "status": null
+          },
+          {
+            "athleteId": "4360423",
+            "name": "Michael Penix Jr.",
+            "pos": "QB",
+            "teamId": "1",
+            "teamAbbr": "ATL",
+            "roles": [
+              "qb"
+            ],
+            "status": "Questionable"
           },
           {
             "athleteId": "4430807",
@@ -1429,6 +1440,17 @@
             "status": null
           },
           {
+            "athleteId": "4239996",
+            "name": "Travis Etienne Jr.",
+            "pos": "RB",
+            "teamId": "18",
+            "teamAbbr": "NO",
+            "roles": [
+              "rushing"
+            ],
+            "status": null
+          },
+          {
             "athleteId": "4360689",
             "name": "Tyler Shough",
             "pos": "QB",
@@ -1452,13 +1474,13 @@
             "status": null
           },
           {
-            "athleteId": "4569682",
-            "name": "Audric Estime",
-            "pos": "RB",
+            "athleteId": "4880281",
+            "name": "Jordyn Tyson",
+            "pos": "WR",
             "teamId": "18",
             "teamAbbr": "NO",
             "roles": [
-              "rushing"
+              "receiving"
             ],
             "status": null
           }
@@ -1514,6 +1536,17 @@
             "status": null
           },
           {
+            "athleteId": "3916433",
+            "name": "Jakobi Meyers",
+            "pos": "WR",
+            "teamId": "30",
+            "teamAbbr": "JAX",
+            "roles": [
+              "receiving"
+            ],
+            "status": null
+          },
+          {
             "athleteId": "4360310",
             "name": "Trevor Lawrence",
             "pos": "QB",
@@ -1521,17 +1554,7 @@
             "teamAbbr": "JAX",
             "roles": [
               "qb",
-              "passing"
-            ],
-            "status": null
-          },
-          {
-            "athleteId": "4362619",
-            "name": "Chris Rodriguez Jr.",
-            "pos": "RB",
-            "teamId": "30",
-            "teamAbbr": "JAX",
-            "roles": [
+              "passing",
               "rushing"
             ],
             "status": null
@@ -1600,17 +1623,6 @@
             "status": null
           },
           {
-            "athleteId": "3116165",
-            "name": "Chris Godwin Jr.",
-            "pos": "WR",
-            "teamId": "27",
-            "teamAbbr": "TB",
-            "roles": [
-              "receiving"
-            ],
-            "status": null
-          },
-          {
             "athleteId": "3120590",
             "name": "Easton Stick",
             "pos": "QB",
@@ -1620,6 +1632,17 @@
               "qb"
             ],
             "status": "Out"
+          },
+          {
+            "athleteId": "4243331",
+            "name": "Cade Otton",
+            "pos": "TE",
+            "teamId": "27",
+            "teamAbbr": "TB",
+            "roles": [
+              "receiving"
+            ],
+            "status": null
           },
           {
             "athleteId": "4596448",
@@ -1684,6 +1707,17 @@
               "rushing"
             ],
             "status": null
+          },
+          {
+            "athleteId": "4426348",
+            "name": "Jayden Daniels",
+            "pos": "QB",
+            "teamId": "28",
+            "teamAbbr": "WSH",
+            "roles": [
+              "qb"
+            ],
+            "status": "Questionable"
           },
           {
             "athleteId": "4432722",
@@ -2219,6 +2253,16 @@
     },
     {
       "gameId": "401873098",
+      "athleteId": "4360423",
+      "name": "Michael Penix Jr.",
+      "pos": "QB",
+      "teamAbbr": "ATL",
+      "kind": "neu",
+      "from": null,
+      "to": "Questionable"
+    },
+    {
+      "gameId": "401873098",
       "athleteId": "5344782",
       "name": "Jack Strand",
       "pos": "QB",
@@ -2276,6 +2320,16 @@
       "kind": "weg",
       "from": "Questionable",
       "to": null
+    },
+    {
+      "gameId": "401873102",
+      "athleteId": "4426348",
+      "name": "Jayden Daniels",
+      "pos": "QB",
+      "teamAbbr": "WSH",
+      "kind": "neu",
+      "from": null,
+      "to": "Questionable"
     },
     {
       "gameId": "401873102",
