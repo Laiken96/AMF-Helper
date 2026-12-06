@@ -1058,7 +1058,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-06T18:10:37Z",
+    "takenAt": "2026-12-06T18:20:41Z",
     "games": [
       {
         "gameId": "401873096",
@@ -1185,6 +1185,40 @@
             "status": null
           },
           {
+            "athleteId": "15818",
+            "name": "Keenan Allen",
+            "pos": "WR",
+            "teamId": "25",
+            "teamAbbr": "SF",
+            "roles": [
+              "receiving"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "3117251",
+            "name": "Christian McCaffrey",
+            "pos": "RB",
+            "teamId": "25",
+            "teamAbbr": "SF",
+            "roles": [
+              "rushing"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4361741",
+            "name": "Brock Purdy",
+            "pos": "QB",
+            "teamId": "25",
+            "teamAbbr": "SF",
+            "roles": [
+              "qb",
+              "passing"
+            ],
+            "status": null
+          },
+          {
             "athleteId": "4430431",
             "name": "Kurtis Rourke",
             "pos": "QB",
@@ -1247,6 +1281,18 @@
             "status": "Out"
           },
           {
+            "athleteId": "4432762",
+            "name": "Shedeur Sanders",
+            "pos": "QB",
+            "teamId": "5",
+            "teamAbbr": "CLE",
+            "roles": [
+              "qb",
+              "passing"
+            ],
+            "status": null
+          },
+          {
             "athleteId": "5081397",
             "name": "Dylan Sampson",
             "pos": "RB",
@@ -1254,6 +1300,17 @@
             "teamAbbr": "CLE",
             "roles": [
               "rushing"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "5083076",
+            "name": "Harold Fannin Jr.",
+            "pos": "TE",
+            "teamId": "5",
+            "teamAbbr": "CLE",
+            "roles": [
+              "receiving"
             ],
             "status": null
           }
@@ -1310,24 +1367,24 @@
             "status": null
           },
           {
-            "athleteId": "4374302",
-            "name": "Amon-Ra St. Brown",
-            "pos": "WR",
-            "teamId": "8",
-            "teamAbbr": "DET",
-            "roles": [
-              "receiving"
-            ],
-            "status": null
-          },
-          {
-            "athleteId": "4429795",
-            "name": "Jahmyr Gibbs",
+            "athleteId": "4912274",
+            "name": "Sione Vaki",
             "pos": "RB",
             "teamId": "8",
             "teamAbbr": "DET",
             "roles": [
               "rushing"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "5123663",
+            "name": "Isaac TeSlaa",
+            "pos": "WR",
+            "teamId": "8",
+            "teamAbbr": "DET",
+            "roles": [
+              "receiving"
             ],
             "status": null
           }
@@ -1337,6 +1394,18 @@
         "gameId": "401873099",
         "kickoffUtc": "2026-12-06T18:00:00Z",
         "players": [
+          {
+            "athleteId": "4036378",
+            "name": "Jordan Love",
+            "pos": "QB",
+            "teamId": "9",
+            "teamAbbr": "GB",
+            "roles": [
+              "qb",
+              "passing"
+            ],
+            "status": null
+          },
           {
             "athleteId": "4047365",
             "name": "Josh Jacobs",
@@ -1349,13 +1418,13 @@
             "status": null
           },
           {
-            "athleteId": "4239996",
-            "name": "Travis Etienne Jr.",
-            "pos": "RB",
-            "teamId": "18",
-            "teamAbbr": "NO",
+            "athleteId": "4701936",
+            "name": "Matthew Golden",
+            "pos": "WR",
+            "teamId": "9",
+            "teamAbbr": "GB",
             "roles": [
-              "rushing"
+              "receiving"
             ],
             "status": null
           },
@@ -1381,6 +1450,17 @@
               "passing"
             ],
             "status": null
+          },
+          {
+            "athleteId": "4569682",
+            "name": "Audric Estime",
+            "pos": "RB",
+            "teamId": "18",
+            "teamAbbr": "NO",
+            "roles": [
+              "rushing"
+            ],
+            "status": null
           }
         ]
       },
@@ -1398,6 +1478,17 @@
               "qb"
             ],
             "status": "Out"
+          },
+          {
+            "athleteId": "2973405",
+            "name": "Kalif Raymond",
+            "pos": "WR",
+            "teamId": "3",
+            "teamAbbr": "CHI",
+            "roles": [
+              "receiving"
+            ],
+            "status": null
           },
           {
             "athleteId": "4259545",
@@ -1419,17 +1510,6 @@
             "roles": [
               "qb",
               "passing"
-            ],
-            "status": null
-          },
-          {
-            "athleteId": "4685278",
-            "name": "Luther Burden III",
-            "pos": "WR",
-            "teamId": "3",
-            "teamAbbr": "CHI",
-            "roles": [
-              "receiving"
             ],
             "status": null
           },
@@ -1472,6 +1552,40 @@
               "qb"
             ],
             "status": "Out"
+          },
+          {
+            "athleteId": "4038941",
+            "name": "Justin Herbert",
+            "pos": "QB",
+            "teamId": "24",
+            "teamAbbr": "LAC",
+            "roles": [
+              "qb",
+              "passing"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4612826",
+            "name": "Ladd McConkey",
+            "pos": "WR",
+            "teamId": "24",
+            "teamAbbr": "LAC",
+            "roles": [
+              "receiving"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4685382",
+            "name": "Omarion Hampton",
+            "pos": "RB",
+            "teamId": "24",
+            "teamAbbr": "LAC",
+            "roles": [
+              "rushing"
+            ],
+            "status": null
           },
           {
             "athleteId": "3052587",
@@ -1525,6 +1639,17 @@
         "kickoffUtc": "2026-12-06T18:00:00Z",
         "players": [
           {
+            "athleteId": "3916148",
+            "name": "Tony Pollard",
+            "pos": "RB",
+            "teamId": "10",
+            "teamAbbr": "TEN",
+            "roles": [
+              "rushing"
+            ],
+            "status": null
+          },
+          {
             "athleteId": "4688380",
             "name": "Cam Ward",
             "pos": "QB",
@@ -1548,14 +1673,15 @@
             "status": null
           },
           {
-            "athleteId": "4426348",
-            "name": "Jayden Daniels",
+            "athleteId": "2576980",
+            "name": "Marcus Mariota",
             "pos": "QB",
             "teamId": "28",
             "teamAbbr": "WSH",
             "roles": [
               "qb",
-              "passing"
+              "passing",
+              "rushing"
             ],
             "status": null
           },
@@ -1569,17 +1695,6 @@
               "qb"
             ],
             "status": "Out"
-          },
-          {
-            "athleteId": "4575131",
-            "name": "Jacory Croskey-Merritt",
-            "pos": "RB",
-            "teamId": "28",
-            "teamAbbr": "WSH",
-            "roles": [
-              "rushing"
-            ],
-            "status": null
           }
         ]
       },
