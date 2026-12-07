@@ -1,7 +1,53 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T20:47:27Z",
+  "updatedAt": "2026-12-07T21:47:26Z",
   "items": [
+    {
+      "id": "8b82e9e224bc5b60",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-elevate-ls-jacob-bobenmoyer-to-face-cowboys",
+      "title": "Seahawks elevate LS Jacob Bobenmoyer to face Cowboys",
+      "summary": "The Seahawks added a long snapper to the roster for Monday night's home game against the Cowboys.",
+      "publishedAt": "2026-12-07T21:34:02Z",
+      "teamIds": [
+        "6",
+        "26"
+      ]
+    },
+    {
+      "id": "334307eeaf972830",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/ravens-sign-qb-austin-reed-to-practice-squad",
+      "title": "Ravens sign QB Austin Reed to practice squad",
+      "summary": "Returner/wide receiver Devin Duvernay isn't the only player returning to the Ravens.",
+      "publishedAt": "2026-12-07T21:24:24Z",
+      "teamIds": [
+        "33"
+      ]
+    },
+    {
+      "id": "53003e3b5f22acff",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-hopeful-abdul-carter-can-return-this-week",
+      "title": "Giants hopeful Abdul Carter can return this week",
+      "summary": "The Giants missed linebacker Abdul Carter in Sunday's loss to the 49ers and they don't know if they'll have him back for their Week 14 trip to Seattle.",
+      "publishedAt": "2026-12-07T20:48:53Z",
+      "teamIds": [
+        "19",
+        "25"
+      ]
+    },
+    {
+      "id": "3b7b1a2018529e82",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/sean-mcvay-matthew-stafford-did-not-receive-additional-treatment-on-his-right-arm",
+      "title": "Sean McVay: Matthew Stafford did not receive additional treatment on his right arm",
+      "summary": "While the Rams have dealt with a bevy of injuries this season, they won't have to add their quarterback to the list this week.",
+      "publishedAt": "2026-12-07T20:47:36Z",
+      "teamIds": [
+        "14"
+      ]
+    },
     {
       "id": "f791f89612634561",
       "source": "espn",
@@ -23,6 +69,18 @@
       "teamIds": [
         "22",
         "21"
+      ]
+    },
+    {
+      "id": "53732d671796915b",
+      "source": "cbs",
+      "url": "https://cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-cowboys-vs-seahawks-on-mnf-heat-vs-pacers-and-more",
+      "title": "Today's top games to watch, best bets, odds: Cowboys vs. Seahawks on MNF, Heat vs. Pacers and more",
+      "summary": "Find best bets and props for the biggest games in sports on Monday from the SportsLine Projection Model and top CBS Sports experts",
+      "publishedAt": "2026-12-07T20:30:49Z",
+      "teamIds": [
+        "6",
+        "26"
       ]
     },
     {
@@ -1615,65 +1673,6 @@
       "summary": null,
       "publishedAt": "2026-12-07T00:41:09Z",
       "teamIds": []
-    },
-    {
-      "id": "0a3d53506b194b16",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50709363/tommy-devito-patriots-stun-bills-26-24",
-      "title": "Tommy DeVito, Patriots stun Bills 26-24",
-      "summary": null,
-      "publishedAt": "2026-12-07T00:40:46Z",
-      "teamIds": [
-        "2",
-        "17"
-      ]
-    },
-    {
-      "id": "ac874f57d1361c27",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50709265/game-highlights",
-      "title": "Miami Dolphins vs. Denver Broncos: Game Highlights",
-      "summary": null,
-      "publishedAt": "2026-12-07T00:39:11Z",
-      "teamIds": [
-        "7",
-        "15"
-      ]
-    },
-    {
-      "id": "1ca3d4d9a140c5bf",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50708996/brock-purdy-whirlwind-weekend-49ers-win-giants",
-      "title": "Brock Purdy caps whirlwind weekend by leading 49ers to win",
-      "summary": "Brock Purdy made it from the Bay Area to the East Coast after the birth of his daughter Friday night to lead the Niners to a win over the Giants.",
-      "publishedAt": "2026-12-07T00:37:47Z",
-      "teamIds": [
-        "25"
-      ]
-    },
-    {
-      "id": "32107ac72ebf9926",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-smoke-panthers-30-17-to-move-to-9-3",
-      "title": "Vikings smoke Panthers 30-17 to move to 9-3",
-      "summary": "The Vikings raced past the Panthers on Sunday, winning 30-17.",
-      "publishedAt": "2026-12-07T00:36:23Z",
-      "teamIds": [
-        "29",
-        "16"
-      ]
-    },
-    {
-      "id": "d24a13417d261c20",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50709229/cardinals-win-39-38-thriller-eagles",
-      "title": "Cardinals win 39-38 thriller over the Eagles",
-      "summary": null,
-      "publishedAt": "2026-12-07T00:34:42Z",
-      "teamIds": [
-        "22",
-        "21"
-      ]
     }
   ]
 }
