@@ -1,7 +1,64 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T02:47:23Z",
+  "updatedAt": "2026-12-07T03:36:09Z",
   "items": [
+    {
+      "id": "5a5396695c8b7501",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50710839/vikings-justin-jefferson-vintage-performance-panthers",
+      "title": "Vikings WR Justin Jefferson delivers vintage performance vs. Panthers",
+      "summary": "Minnesota receiver Justin Jefferson was relieved after producing his best game in years in the Vikings' victory over the Panthers on Sunday.",
+      "publishedAt": "2026-12-07T03:27:08Z",
+      "teamIds": [
+        "16"
+      ]
+    },
+    {
+      "id": "a95aff4a39aa7765",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50710706/keon-coleman-inactive-disciplinary-reason-bills-lose",
+      "title": "Bills WR Keon Coleman inactive for loss to Patriots for 'disciplinary' reason",
+      "summary": "Buffalo Bills coach Joe Brady says it was a \"disciplinary\" decision that led to Keon Coleman not being active for the Bills' 26-24 loss to the New England Patriots on Sunday, but neither the coach nor the veteran wide receiver was willing to expound.",
+      "publishedAt": "2026-12-07T03:23:03Z",
+      "teamIds": [
+        "2",
+        "17"
+      ]
+    },
+    {
+      "id": "6de90fe6c1295a50",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/stefon-diggs-on-the-5-6-1-commanders-i-aint-never-been-on-no-sh-t-like-this",
+      "title": "Stefon Diggs on the 5-6-1 Commanders: \"I ain't never been on no sh-t like this\"",
+      "summary": "Veteran receiver Stefon Diggs managed to get out of Minnesota when he wasn't happy.",
+      "publishedAt": "2026-12-07T03:19:46Z",
+      "teamIds": [
+        "28"
+      ]
+    },
+    {
+      "id": "32aadffe2df99c72",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-take-10-7-lead-with-c-j-stroud-touchdown-pass",
+      "title": "Texans take 10-7 lead with C.J. Stroud touchdown pass",
+      "summary": "Houston started the third quarter with a 10-play, 80-yard scoring drive.",
+      "publishedAt": "2026-12-07T03:11:49Z",
+      "teamIds": [
+        "34"
+      ]
+    },
+    {
+      "id": "ac65f291399115bb",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/sunday-night-football-mason-rudolphs-late-td-pass-gives-steelers-7-3-halftime-lead",
+      "title": "Sunday Night Football: Mason Rudolph's late TD pass gives Steelers 7-3 halftime lead",
+      "summary": "The Steelers and Texans were scoreless for 29 of the first 30 minutes of their SNF matchup.",
+      "publishedAt": "2026-12-07T02:49:26Z",
+      "teamIds": [
+        "34",
+        "23"
+      ]
+    },
     {
       "id": "3dcfccabdad98368",
       "source": "espn",
@@ -29,7 +86,7 @@
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50710552/bills-joe-brady-stands-late-decisions-patriots",
       "title": "Bills' Joe Brady: No regrets not trying go-ahead field goal against Patriots",
-      "summary": "Joe Brady stood by his decision to try a fourth-and-goal sneak with Josh Allen rather than a field goal in the closing minutes Sunday with Buffalo down just 2.",
+      "summary": "Joe Brady stood by his decision to try a fourth-and-goal sneak with Josh Allen rather than a field goal in the closing minutes Sunday with Buffalo down by just two points.",
       "publishedAt": "2026-12-07T02:44:23Z",
       "teamIds": [
         "2",
@@ -41,7 +98,7 @@
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50710493/steelers-rb-rico-dowdle-ruled-concussion-vs-texans",
       "title": "Steelers RB Rico Dowdle ruled out with concussion vs. Texans",
-      "summary": "Steelers RB Rico Dowdle was ruled out with a concussion after taking a hard hit from Texans defensive back Jalen Pitre in the first quarter Sunday night's game.",
+      "summary": "Steelers RB Rico Dowdle was ruled out because of a concussion after taking a hard hit from Texans defensive back Jalen Pitre in the first quarter of Sunday night's game.",
       "publishedAt": "2026-12-07T02:37:37Z",
       "teamIds": [
         "23"
@@ -470,6 +527,15 @@
       ]
     },
     {
+      "id": "38d7a4eeb8da712b",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion",
+      "title": "Caleb Williams, Joe Burrow headline weatherproof Week 13 fashion",
+      "summary": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
+      "publishedAt": "2026-12-07T00:04:08Z",
+      "teamIds": []
+    },
+    {
       "id": "22a900b3be665288",
       "source": "espn",
       "url": "https://espn.com/fantasy/football/story/_/page/FFSundayHighLows-50707586/nfl-week-13-fantasy-football-winners-losers-injuries-rankings-more",
@@ -614,6 +680,30 @@
       "publishedAt": "2026-12-06T23:15:27Z",
       "teamIds": [
         "25"
+      ]
+    },
+    {
+      "id": "117f614dcec5b99b",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-take-20-10-lead-over-bills-into-halftime",
+      "title": "Patriots take 20-10 lead over Bills into halftime",
+      "summary": "The Patriots won without Drake Maye last week and they're up by double digits halfway through this week's contest.",
+      "publishedAt": "2026-12-06T22:58:14Z",
+      "teamIds": [
+        "2",
+        "17"
+      ]
+    },
+    {
+      "id": "8c8aa080f9506141",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/justin-jefferson-vikings-steam-roll-panthers-in-first-half-lead-20-0",
+      "title": "Justin Jefferson, Vikings steam roll Panthers in first half, lead 20-0",
+      "summary": "The Vikings are rolling toward their ninth win, holding a 20-0 lead on the Panthers at halftime.",
+      "publishedAt": "2026-12-06T22:57:13Z",
+      "teamIds": [
+        "29",
+        "16"
       ]
     },
     {
@@ -1599,96 +1689,6 @@
       "summary": "Brock Purdy was a late arrival to New Jersey this weekend, but the 49ers quarterback has not shown any sign of being thrown off his game so far.",
       "publishedAt": "2026-12-06T18:25:10Z",
       "teamIds": [
-        "25"
-      ]
-    },
-    {
-      "id": "16988e321956a7db",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jayden-daniels-carted-off-in-tennessee-questionable-with-ankle-injury",
-      "title": "Jayden Daniels carted off in Tennessee, questionable with ankle injury",
-      "summary": "Daniels injured his left leg on Washington's first offensive possession.",
-      "publishedAt": "2026-12-06T18:20:15Z",
-      "teamIds": []
-    },
-    {
-      "id": "afddf28c52d8ac51",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/michael-penix-jr-questionable-to-return-with-shoulder-injury",
-      "title": "Michael Penix Jr. questionable to return with shoulder injury",
-      "summary": "Falcons quarterback Michael Penix Jr. missed practice on Friday with a back issue, but he's now dealing with another injury early on in Sunday's game against the Lions.",
-      "publishedAt": "2026-12-06T18:19:15Z",
-      "teamIds": [
-        "1",
-        "8"
-      ]
-    },
-    {
-      "id": "430cf0734f10abf7",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jayden-daniels-heads-to-medical-tent-after-first-commanders-drive",
-      "title": "Jayden Daniels heads to medical tent after first Commanders drive",
-      "summary": "Sunday's game in Nashville is off to a bad start on both sides of the ball for the Commanders.",
-      "publishedAt": "2026-12-06T18:12:43Z",
-      "teamIds": [
-        "28"
-      ]
-    },
-    {
-      "id": "a0e88d9ba42c2ae7",
-      "source": "cbs",
-      "url": "https://cbssports.com/prediction/news/texans-vs-steelers-odds-nfl-week-13-predictions-sunday-night-football-first-touchdown-scorer-picks",
-      "title": "Texans vs. Steelers odds, NFL Week 13 predictions: Sunday Night Football first touchdown scorer picks",
-      "summary": "Here are our top picks for first touchdown prediction markets on Week 13's Houston Texans vs. Pittsburgh Steelers matchup",
-      "publishedAt": "2026-12-06T18:11:14Z",
-      "teamIds": [
-        "34",
-        "23"
-      ]
-    },
-    {
-      "id": "d4543f8c5d26ec20",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/browns-score-td-after-bengals-fumble-lead-7-0",
-      "title": "Browns score TD after Bengals fumble, lead 7-0",
-      "summary": "Cleveland’s defense has helped get the Browns off to their best start of the season.",
-      "publishedAt": "2026-12-06T18:10:46Z",
-      "teamIds": [
-        "4",
-        "5"
-      ]
-    },
-    {
-      "id": "d06c2d5b28d756bf",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/cam-ward-carnell-tate-get-titans-in-end-zone-on-first-play-of-game",
-      "title": "Cam Ward, Carnell Tate get Titans in end zone on first play of game",
-      "summary": "The Titans struck quickly on Sunday.",
-      "publishedAt": "2026-12-06T18:07:18Z",
-      "teamIds": [
-        "10"
-      ]
-    },
-    {
-      "id": "9d6c90b44c4958e6",
-      "source": "espn",
-      "url": "https://espn.com/fantasy/football/story/_/id/50644681/fantasy-football-superflex-rankings-2026-qb-rb-wr-te",
-      "title": "Fantasy football flex and superflex rankings for Week 13",
-      "summary": "Trying to decide between a couple of closely ranked players this week? Eric Karabell's ranks are here to help.",
-      "publishedAt": "2026-12-06T18:02:15Z",
-      "teamIds": []
-    },
-    {
-      "id": "0995f8c2ac401ce7",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/nfl-week-13-expert-picks-predictions-best-bets-spreads-teasers",
-      "title": "NFL Week 13 expert picks, best bets, odds: Can Bengals outlast Browns? Who takes Giants-49ers matchup?",
-      "summary": "Can Denver cover a two-touchdown spread? CBSSports.com and SportsLine break down every single NFL game in Week 13",
-      "publishedAt": "2026-12-06T18:01:32Z",
-      "teamIds": [
-        "4",
-        "5",
-        "19",
         "25"
       ]
     }
