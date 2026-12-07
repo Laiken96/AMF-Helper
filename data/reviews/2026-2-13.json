@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 13,
-  "updatedAt": "2026-12-06T21:47:25Z",
+  "updatedAt": "2026-12-07T00:47:27Z",
   "complete": false,
   "games": [
     {
@@ -90,9 +90,9 @@
       "gameId": "401873103",
       "pickTeamId": "7",
       "favoriteTeamId": "7",
-      "winnerTeamId": null,
-      "final": false,
-      "correct": null,
+      "winnerTeamId": "7",
+      "final": true,
+      "correct": true,
       "deviation": false,
       "deviationEffect": null
     },
@@ -100,9 +100,9 @@
       "gameId": "401873104",
       "pickTeamId": "21",
       "favoriteTeamId": "21",
-      "winnerTeamId": null,
-      "final": false,
-      "correct": null,
+      "winnerTeamId": "22",
+      "final": true,
+      "correct": false,
       "deviation": false,
       "deviationEffect": null
     },
@@ -110,9 +110,9 @@
       "gameId": "401873105",
       "pickTeamId": "2",
       "favoriteTeamId": "2",
-      "winnerTeamId": null,
-      "final": false,
-      "correct": null,
+      "winnerTeamId": "17",
+      "final": true,
+      "correct": false,
       "deviation": false,
       "deviationEffect": null
     },
@@ -120,9 +120,9 @@
       "gameId": "401873106",
       "pickTeamId": "16",
       "favoriteTeamId": "16",
-      "winnerTeamId": null,
-      "final": false,
-      "correct": null,
+      "winnerTeamId": "16",
+      "final": true,
+      "correct": true,
       "deviation": false,
       "deviationEffect": null
     },
@@ -147,7 +147,7 @@
       "deviationEffect": null
     }
   ],
-  "points": 5,
+  "points": 7,
   "tipped": 14,
   "deviationNet": 0,
   "tiebreakers": [
@@ -172,13 +172,13 @@
   ],
   "opinionCompare": {
     "opinions": 13,
-    "scored": 8,
-    "marketHits": 6,
-    "aiHits": 5,
-    "marketHitRate": 0.75,
-    "aiHitRate": 0.625,
-    "marketBrier": 0.2033,
-    "aiBrier": 0.2165,
+    "scored": 12,
+    "marketHits": 8,
+    "aiHits": 7,
+    "marketHitRate": 0.6667,
+    "aiHitRate": 0.5833,
+    "marketBrier": 0.2192,
+    "aiBrier": 0.2381,
     "disagreements": [
       {
         "gameId": "401873096",
