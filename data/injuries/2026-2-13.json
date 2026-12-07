@@ -1058,7 +1058,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-07T00:10:44Z",
+    "takenAt": "2026-12-07T01:30:49Z",
     "games": [
       {
         "gameId": "401873096",
@@ -2121,19 +2121,8 @@
         "kickoffUtc": "2026-12-07T01:20:00Z",
         "players": [
           {
-            "athleteId": "4258173",
-            "name": "Nico Collins",
-            "pos": "WR",
-            "teamId": "34",
-            "teamAbbr": "HOU",
-            "roles": [
-              "receiving"
-            ],
-            "status": null
-          },
-          {
-            "athleteId": "4429059",
-            "name": "Woody Marks",
+            "athleteId": "4035538",
+            "name": "David Montgomery",
             "pos": "RB",
             "teamId": "34",
             "teamAbbr": "HOU",
@@ -2155,25 +2144,25 @@
             "status": null
           },
           {
-            "athleteId": "8439",
-            "name": "Aaron Rodgers",
+            "athleteId": "4432708",
+            "name": "Marvin Harrison Jr.",
+            "pos": "WR",
+            "teamId": "34",
+            "teamAbbr": "HOU",
+            "roles": [
+              "receiving"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "3116407",
+            "name": "Mason Rudolph",
             "pos": "QB",
             "teamId": "23",
             "teamAbbr": "PIT",
             "roles": [
               "qb",
               "passing"
-            ],
-            "status": null
-          },
-          {
-            "athleteId": "4047650",
-            "name": "DK Metcalf",
-            "pos": "WR",
-            "teamId": "23",
-            "teamAbbr": "PIT",
-            "roles": [
-              "receiving"
             ],
             "status": null
           },
