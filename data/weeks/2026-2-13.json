@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 13,
-  "fetchedAt": "2026-12-07T00:47:22Z",
+  "fetchedAt": "2026-12-07T01:47:29Z",
   "source": "espn",
   "games": [
     {
@@ -278,10 +278,10 @@
       "kickoffUtc": "2026-12-07T01:20:00Z",
       "homeId": "23",
       "awayId": "34",
-      "status": "scheduled",
-      "statusDetail": "12/6 - 8:20 PM EST",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "in_progress",
+      "statusDetail": "5:08 - 1st",
+      "homeScore": 0,
+      "awayScore": 0,
       "venue": "Acrisure Stadium",
       "neutralSite": false,
       "venueInfo": {
