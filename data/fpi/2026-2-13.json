@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 13,
-  "updatedAt": "2026-12-06T21:30:53Z",
+  "updatedAt": "2026-12-07T01:20:34Z",
   "games": [
     {
       "gameId": "401873096",
@@ -133,7 +133,7 @@
       "pHome": 0.53,
       "pAway": 0.466,
       "fetchedAt": "2026-12-04T07:50:38Z",
-      "locked": false
+      "locked": true
     },
     {
       "gameId": "401873108",
