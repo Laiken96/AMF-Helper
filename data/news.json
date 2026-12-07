@@ -1,7 +1,29 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T06:47:26Z",
+  "updatedAt": "2026-12-07T07:47:27Z",
   "items": [
+    {
+      "id": "4fbb522a08f17af5",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50712092/texans-preach-accountability-late-game-defeat-steelers-sinks-playoff-hopes",
+      "title": "Texans preach accountability after loss to Steelers further sinks playoff hopes",
+      "summary": "Texans coach DeMeco Ryans said he doesn't regret having All-Pro defensive end Will Anderson drop into coverage on a pivotal third down in Houston's 13-10 loss to Pittsburgh on Sunday night -- a defeat that all but evaporated the Texans' playoff chances.",
+      "publishedAt": "2026-12-07T07:46:19Z",
+      "teamIds": [
+        "34"
+      ]
+    },
+    {
+      "id": "e4f8c087ad4dd358",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50711979/defense-fuels-steelers-win-vs-texans-afc-north-lead",
+      "title": "Dominant defense fuels Steelers to second straight win, AFC North lead",
+      "summary": "Behind a dominant effort from their defense, the Steelers gutted out a rainy, muddy 13-10 win against the Texans on Sunday night to reclaim the top spot in the AFC North.",
+      "publishedAt": "2026-12-07T07:34:59Z",
+      "teamIds": [
+        "23"
+      ]
+    },
     {
       "id": "57947c2338413abb",
       "source": "espn",
@@ -1674,26 +1696,6 @@
         "5",
         "13"
       ]
-    },
-    {
-      "id": "253f323cc1fa3391",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/billboards-new-orleans-call-firing-kellen-moore-gm-mickey-loomis",
-      "title": "Billboards pop up around New Orleans, call for the firing of Kellen Moore and GM Mickey Loomis",
-      "summary": "The signs follow an anonymous newspaper ad targeting the front office as the New Orleans Saints sit at 3-8",
-      "publishedAt": "2026-12-06T18:50:35Z",
-      "teamIds": [
-        "18"
-      ]
-    },
-    {
-      "id": "d204977591b496d0",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jamarr-chase-becomes-fourth-player-ever-to-have-1-000-receiving-yards-in-first-six-seasons",
-      "title": "Ja'Marr Chase becomes fourth player ever to have 1,000 receiving yards in first six seasons",
-      "summary": "Ja’Marr Chase has become just the fourth player in league history to have at least 1,000 yards in each of his first six seasons.",
-      "publishedAt": "2026-12-06T18:47:24Z",
-      "teamIds": []
     }
   ]
 }
