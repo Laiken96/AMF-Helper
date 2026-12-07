@@ -6,7 +6,7 @@
   "baselineFrom": "2026-12-10T05:00:00Z",
   "baseline": null,
   "current": {
-    "takenAt": "2026-12-07T16:47:26Z",
+    "takenAt": "2026-12-07T17:47:20Z",
     "games": [
       {
         "gameId": "401873109",
@@ -365,17 +365,6 @@
               "rushing"
             ],
             "status": "Questionable"
-          },
-          {
-            "athleteId": "4432722",
-            "name": "Athan Kaliakmanis",
-            "pos": "QB",
-            "teamId": "28",
-            "teamAbbr": "WSH",
-            "roles": [
-              "qb"
-            ],
-            "status": "Out"
           }
         ]
       },
@@ -450,17 +439,6 @@
               "receiving"
             ],
             "status": null
-          },
-          {
-            "athleteId": "4879250",
-            "name": "Cole Payton",
-            "pos": "QB",
-            "teamId": "21",
-            "teamAbbr": "PHI",
-            "roles": [
-              "qb"
-            ],
-            "status": "Out"
           }
         ]
       },
@@ -587,17 +565,6 @@
               "passing"
             ],
             "status": null
-          },
-          {
-            "athleteId": "3120590",
-            "name": "Easton Stick",
-            "pos": "QB",
-            "teamId": "27",
-            "teamAbbr": "TB",
-            "roles": [
-              "qb"
-            ],
-            "status": "Out"
           },
           {
             "athleteId": "4567750",
@@ -859,7 +826,7 @@
               "qb",
               "passing"
             ],
-            "status": "Questionable"
+            "status": null
           },
           {
             "athleteId": "4426515",
@@ -916,17 +883,6 @@
               "passing"
             ],
             "status": null
-          },
-          {
-            "athleteId": "4430431",
-            "name": "Kurtis Rourke",
-            "pos": "QB",
-            "teamId": "25",
-            "teamAbbr": "SF",
-            "roles": [
-              "qb"
-            ],
-            "status": "Out"
           }
         ]
       },
@@ -1160,17 +1116,6 @@
               "rushing"
             ],
             "status": null
-          },
-          {
-            "athleteId": "4714771",
-            "name": "Drew Allar",
-            "pos": "QB",
-            "teamId": "23",
-            "teamAbbr": "PIT",
-            "roles": [
-              "qb"
-            ],
-            "status": "Out"
           }
         ]
       }
