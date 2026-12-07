@@ -1,7 +1,128 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T15:47:35Z",
+  "updatedAt": "2026-12-07T16:47:28Z",
   "items": [
+    {
+      "id": "f4a752d2b5d4613a",
+      "source": "espn",
+      "url": "https://espn.com/fantasy/football/story/_/page/FFWaiverWirePickUp-50713346/fantasy-football-waivers-free-agent-pickups-nfl-week-14",
+      "title": "Fantasy football pickups: Get some RB insurance? Can you trust Sanders, Bryant?",
+      "summary": "Eric Karabell lists the top available players worth adding for the week ahead.",
+      "publishedAt": "2026-12-07T16:38:22Z",
+      "teamIds": []
+    },
+    {
+      "id": "b9ef2edce132f558",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-favored-by-17-5-over-dolphins-biggest-nfl-point-spread-in-two-years",
+      "title": "Bears favored by 17.5 over Dolphins, biggest NFL point spread in two years",
+      "summary": "This week's Bears-Dolphins point spread looks more like something out of college football than the NFL.",
+      "publishedAt": "2026-12-07T16:37:15Z",
+      "teamIds": [
+        "3",
+        "15"
+      ]
+    },
+    {
+      "id": "ef90895a410b58e7",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-ryan-coleman-williams-will-not-play-alabamas-bowl-game-will-train-for-nfl-draft",
+      "title": "Report: Ryan Coleman-Williams will not play Alabama's bowl game, will train for NFL draft",
+      "summary": "With rivalry games and conference championship games complete, it's now bowl season for college football.",
+      "publishedAt": "2026-12-07T16:30:50Z",
+      "teamIds": []
+    },
+    {
+      "id": "4b21446a9774885a",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50714648/why-michael-irvin-giving-justin-jefferson-all-credit-world",
+      "title": "Why Michael Irvin is giving Justin Jefferson 'all the credit in the world'",
+      "summary": null,
+      "publishedAt": "2026-12-07T16:30:44Z",
+      "teamIds": [
+        "16"
+      ]
+    },
+    {
+      "id": "28b68178586c2d5b",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50714612/agents-rb-jk-dobbins-signing-one-year-deal-jaguars",
+      "title": "RB J.K. Dobbins signing one-year deal with Jaguars, his agents say",
+      "summary": "The Jaguars are signing running back J.K. Dobbins to a one-year contract, his agents told ESPN's Adam Schefter and NFL Network's Ian Rapoport on Monday.",
+      "publishedAt": "2026-12-07T16:16:59Z",
+      "teamIds": [
+        "30"
+      ]
+    },
+    {
+      "id": "894cd2e3b6aa93f6",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/j-k-dobbins-agrees-to-sign-with-jaguars",
+      "title": "J.K. Dobbins agrees to sign with Jaguars",
+      "summary": "J.K.",
+      "publishedAt": "2026-12-07T16:02:24Z",
+      "teamIds": [
+        "30"
+      ]
+    },
+    {
+      "id": "e1148c696798d47b",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/seahawks-vs-cowboys-how-to-watch-odds-preview-prediction",
+      "title": "Seahawks vs. Cowboys: Predicting which NFC team will bounce back a week after bad losses",
+      "summary": "Plus, how to watch, a full preview and a prediction before the \"Monday Night Football\" matchup",
+      "publishedAt": "2026-12-07T16:01:46Z",
+      "teamIds": [
+        "6",
+        "26"
+      ]
+    },
+    {
+      "id": "57889da11ab43267",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/tony-pollards-37-carries-were-two-short-of-earl-campbells-franchise-record",
+      "title": "Tony Pollard's 37 carries were two short of Earl Campbell's franchise record",
+      "summary": "Last month, the Titans opted not to take a fourth-round pick plus a player in a trade for running back Tony Pollard, even though he's in the last year of his contract.",
+      "publishedAt": "2026-12-07T15:58:56Z",
+      "teamIds": [
+        "10"
+      ]
+    },
+    {
+      "id": "ba329dfa9698cff1",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50714542/dan-orlovsky-stunned-stephen-bills-take",
+      "title": "Dan Orlovsky stunned by Stephen A.'s Bills take",
+      "summary": null,
+      "publishedAt": "2026-12-07T15:58:05Z",
+      "teamIds": [
+        "2"
+      ]
+    },
+    {
+      "id": "7e4512e4590963f6",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/49545945/all-sack-list-tracker-myles-garrett-von-miller-aaron-donald",
+      "title": "How active NFL players continue to redefine all-time sack list",
+      "summary": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
+      "publishedAt": "2026-12-07T15:57:13Z",
+      "teamIds": []
+    },
+    {
+      "id": "f3317006cba1761a",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/draft/news/wilsons-2027-nfl-mock-draft-cj-carr-qb1-cards-trade-up-passer-eagles-offense",
+      "title": "Wilson's 2027 NFL mock draft: CJ Carr is QB1, Cards trade up for a passer, Eagles load up on offense",
+      "summary": "Jets, Titans, and Browns all have multiple first-round picks, while the Cardinals trades back into the first round to get their quarterback of the future amid historic turnover at the position.",
+      "publishedAt": "2026-12-07T15:56:53Z",
+      "teamIds": [
+        "22",
+        "5",
+        "20",
+        "21",
+        "10"
+      ]
+    },
     {
       "id": "a9cb7db5fcbaea3e",
       "source": "espn",
@@ -1482,8 +1603,8 @@
       "id": "9e9084f78093f22e",
       "source": "espn",
       "url": "https://espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
-      "title": "Fantasy football buzz: Leading scorers for Week 13 through SNF",
-      "summary": "A look at Week 13's leading fantasy scorers through \"Sunday Night Football.\"",
+      "title": "Fantasy football buzz: Who got the ball on Sunday?",
+      "summary": "Which players saw more opportunities in Week 13 and which running backs and receivers have momentum?",
       "publishedAt": "2026-12-06T21:53:48Z",
       "teamIds": []
     },
@@ -1562,137 +1683,6 @@
       "summary": null,
       "publishedAt": "2026-12-06T21:43:39Z",
       "teamIds": []
-    },
-    {
-      "id": "3fffbbf54369f00f",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/lions-jahmyr-gibbs-carted-off-ankle-injury-week-13-vs-falcons",
-      "title": "Lions' Jahmyr Gibbs addresses ankle injury suffered vs. Falcons after being carted off",
-      "summary": "The NFL's scrimmage yards leader got his leg trapped awkwardly in the fourth quarter",
-      "publishedAt": "2026-12-06T21:43:11Z",
-      "teamIds": [
-        "1",
-        "8"
-      ]
-    },
-    {
-      "id": "8aad6fadccf56fca",
-      "source": "espn",
-      "url": "https://espn.com/nfl/recap?gameId=401873097",
-      "title": "Shedeur Sanders throws 2 TD passes and Browns sack Joe Burrow 5 times in 27-10 win over Bengals",
-      "summary": "If the Cleveland Browns were hoping to cheer up Deshaun Watson with a get-well-soon gift, Sunday's 27-10 victory over the Cincinnati Bengals was a good start.",
-      "publishedAt": "2026-12-06T21:39:48Z",
-      "teamIds": [
-        "4",
-        "5"
-      ]
-    },
-    {
-      "id": "b9f8d2260242e21f",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50706982/game-highlights",
-      "title": "Cincinnati Bengals vs. Cleveland Browns: Game Highlights",
-      "summary": null,
-      "publishedAt": "2026-12-06T21:37:54Z",
-      "teamIds": [
-        "4",
-        "5"
-      ]
-    },
-    {
-      "id": "939b5a6d3c9b17d6",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jayden-daniels-left-stadium-in-boot-after-injuring-left-ankle-sunday",
-      "title": "Jayden Daniels left stadium in boot after injuring left ankle Sunday",
-      "summary": "Commanders quarterback Jayden Daniels picked up another injury early in Sunday's 27-20 loss to the Titans.",
-      "publishedAt": "2026-12-06T21:35:26Z",
-      "teamIds": [
-        "10",
-        "28"
-      ]
-    },
-    {
-      "id": "3e000e661b696974",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/browns-batter-joe-burrow-beat-bengals-27-10",
-      "title": "Browns batter Joe Burrow, beat Bengals 27-10",
-      "summary": "Cleveland sacked Burrow five times and finished the game with a whopping 18 QB hits.",
-      "publishedAt": "2026-12-06T21:34:37Z",
-      "teamIds": [
-        "4",
-        "5"
-      ]
-    },
-    {
-      "id": "ac6d23e96577ff6f",
-      "source": "espn",
-      "url": "https://espn.com/nfl/recap?gameId=401873100",
-      "title": "Caleb Williams passes for 3 TDs in rainy conditions as the Bears beat the Jaguars 27-9",
-      "summary": "Playing another division leader in the rain, Caleb Williams and Co. stuck to their usual winning formula.",
-      "publishedAt": "2026-12-06T21:34:34Z",
-      "teamIds": [
-        "3",
-        "30"
-      ]
-    },
-    {
-      "id": "8205fc4e46077bcd",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50706945/game-highlights",
-      "title": "Detroit Lions vs. Atlanta Falcons: Game Highlights",
-      "summary": null,
-      "publishedAt": "2026-12-06T21:33:02Z",
-      "teamIds": [
-        "1",
-        "8"
-      ]
-    },
-    {
-      "id": "f7b5be00ac390e27",
-      "source": "espn",
-      "url": "https://espn.com/nfl/recap?gameId=401873098",
-      "title": "Gibbs runs for touchdown and Lions defense dominates in 20-12 win over reeling Falcons",
-      "summary": "Jahmyr Gibbs couldn't do much to boost his hopes of remaining the NFL's rushing leader.",
-      "publishedAt": "2026-12-06T21:31:33Z",
-      "teamIds": [
-        "1",
-        "8"
-      ]
-    },
-    {
-      "id": "91938e8e2e497ed1",
-      "source": "espn",
-      "url": "https://espn.com/nfl/recap?gameId=401873101",
-      "title": "Baker Mayfield throws for a TD, runs for another to pace Buccaneers' 20-12 win over Chargers",
-      "summary": "The Tampa Bay Buccaneers didn't save their season on Sunday, but they were encouraged by the way they played in beating the sputtering Los Angeles Chargers.",
-      "publishedAt": "2026-12-06T21:26:33Z",
-      "teamIds": [
-        "24",
-        "27"
-      ]
-    },
-    {
-      "id": "3891f9c3b6c0ef0c",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50706420/browns-carson-schwesinger-ankle-carted-vs-bengals",
-      "title": "Browns LB Carson Schwesinger fractures tibia, fibula, will undergo surgery",
-      "summary": "Carson Schwesinger suffered tibia and fibula fractures and will have surgery Sunday night.",
-      "publishedAt": "2026-12-06T21:25:47Z",
-      "teamIds": [
-        "5"
-      ]
-    },
-    {
-      "id": "9879217038523c30",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50706778/game-highlights",
-      "title": "San Francisco Giants vs. New York Giants: Game Highlights",
-      "summary": null,
-      "publishedAt": "2026-12-06T21:23:37Z",
-      "teamIds": [
-        "19",
-        "25"
-      ]
     }
   ]
 }
