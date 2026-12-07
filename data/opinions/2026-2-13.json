@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 13,
-  "updatedAt": "2026-12-06T19:20:54Z",
+  "updatedAt": "2026-12-07T19:33:55Z",
   "model": "claude-haiku-5-5",
   "opinions": [
     {
@@ -350,6 +350,33 @@
         {
           "title": "Texans' Final Tank Dell, Marvin Harrison Jr. Week 13 injury updates - ClutchPoints",
           "url": "https://clutchpoints.com/nfl/nfl-stories/texans-news-final-tank-dell-marvin-harrison-jr-week-13-injury-updates-vs-steelers"
+        }
+      ]
+    },
+    {
+      "gameId": "401873108",
+      "createdAt": "2026-12-07T19:33:55Z",
+      "winnerTeamId": "26",
+      "pWinner": 0.68,
+      "marketPickTeamId": "26",
+      "marketProb": 0.6849,
+      "reasoning": "Seattle spielt zu Hause und bekommt mit Quenton Nelson einen wichtigen Offensive-Line-Starter zurück, während Dallas auf der Line Ausfälle wie T.J. Bass und Jake Ferguson verkraften muss und mit Mingo und Turpin beide Returner fehlen. Trotz Seattles eigener Verletzungsprobleme und dem Ausfall von Drew Lock spricht die Defensive und das Heimrecht eher für die Seahawks.",
+      "sources": [
+        {
+          "title": "Final Cowboys injury report: Tyler Booker, key rookie defender could return vs. Seahawks",
+          "url": "https://www.dallasnews.com/sports/cowboys/article/cowboys-seahawks-final-injury-report-tyler-booker-22566730.php"
+        },
+        {
+          "title": "Seahawks Injury Report: Latest on Quenton Nelson, Leonard Williams, More",
+          "url": "https://www.si.com/nfl/seahawks/onsi/seahawks-injury-report-latest-quenton-nelson-leonard-williams-more"
+        },
+        {
+          "title": "Seahawks Hit With 2 Injury Concerns Before Cowboys Game",
+          "url": "https://www.yardbarker.com/nfl/articles/seahawks_hit_with_2_injury_concerns_before_cowboys_game/s1_17810_44677754"
+        },
+        {
+          "title": "Cowboys vs. Seahawks preview: Monday Dec. 7, 8:15 p.m. ET",
+          "url": "https://ballexclusives.com/seattle-seahawks-host-dallas-cowboys-on-monday/"
         }
       ]
     }
