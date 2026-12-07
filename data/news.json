@@ -1,7 +1,21 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T09:47:25Z",
+  "updatedAt": "2026-12-07T10:47:26Z",
   "items": [
+    {
+      "id": "c4ed81cbe5ad2b23",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfc-north-teams-are-a-combined-28-6-against-the-rest-of-the-nfl",
+      "title": "NFC North teams are a combined 28-6 against the rest of the NFL",
+      "summary": "The Bears, Lions, Vikings and Packers all won on Sunday, as the NFC North continues to dominate the rest of the league.",
+      "publishedAt": "2026-12-07T09:47:58Z",
+      "teamIds": [
+        "3",
+        "8",
+        "9",
+        "16"
+      ]
+    },
     {
       "id": "d5a4a95ab95ea2a5",
       "source": "pft",
@@ -1687,15 +1701,6 @@
       "teamIds": [
         "2"
       ]
-    },
-    {
-      "id": "5d1ff6c14d56aeb1",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/michael-penix-jr-downgraded-to-out-with-shoulder-injury",
-      "title": "Michael Penix Jr. downgraded to out with shoulder injury",
-      "summary": "It's going to be Andy Dalton's show for the rest of the day in Atlanta.",
-      "publishedAt": "2026-12-06T18:55:41Z",
-      "teamIds": []
     }
   ]
 }
