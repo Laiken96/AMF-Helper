@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 14,
-  "updatedAt": "2026-12-07T02:47:20Z",
+  "updatedAt": "2026-12-07T04:47:20Z",
   "maxDeviations": 0,
   "tips": [
     {
@@ -112,8 +112,8 @@
       "odds": {
         "provider": "DraftKings",
         "spreadHome": 3.5,
-        "overUnder": 43.5,
-        "fetchedAt": "2026-12-06T22:47:19Z"
+        "overUnder": 44.5,
+        "fetchedAt": "2026-12-07T04:47:20Z"
       },
       "pHome": 0.3977,
       "pickTeamId": "34",
@@ -210,10 +210,10 @@
       "gameId": "401873117",
       "kickoffUtc": "2026-12-13T18:00:00Z",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spreadHome": -10,
-        "overUnder": 55.5,
-        "fetchedAt": "2026-12-07T02:47:20Z"
+        "overUnder": 54.5,
+        "fetchedAt": "2026-12-07T04:47:20Z"
       },
       "pHome": 0.7706,
       "pickTeamId": "8",
@@ -260,10 +260,10 @@
       "gameId": "401873118",
       "kickoffUtc": "2026-12-13T21:05:00Z",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spreadHome": -3.5,
-        "overUnder": 42.5,
-        "fetchedAt": "2026-12-07T00:47:22Z"
+        "overUnder": 43.5,
+        "fetchedAt": "2026-12-07T04:47:20Z"
       },
       "pHome": 0.6023,
       "pickTeamId": "13",
@@ -361,13 +361,13 @@
       "kickoffUtc": "2026-12-15T01:15:00Z",
       "odds": {
         "provider": "DraftKings",
-        "spreadHome": -6.5,
-        "overUnder": 41.5,
-        "fetchedAt": "2026-12-06T22:47:19Z"
+        "spreadHome": -6,
+        "overUnder": 40.5,
+        "fetchedAt": "2026-12-07T04:47:20Z"
       },
-      "pHome": 0.6849,
+      "pHome": 0.6716,
       "pickTeamId": "30",
-      "pickProb": 0.6849,
+      "pickProb": 0.6716,
       "level": "favorit",
       "deviation": false,
       "firstPickTeamId": "30",
@@ -393,8 +393,8 @@
     {
       "gameId": "401873123",
       "slot": "monday",
-      "homePoints": 24,
-      "awayPoints": 18,
+      "homePoints": 23,
+      "awayPoints": 17,
       "basis": "quote"
     }
   ]
