@@ -1,7 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T07:47:27Z",
+  "updatedAt": "2026-12-07T09:47:25Z",
   "items": [
+    {
+      "id": "d5a4a95ab95ea2a5",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-mccarthy-mason-rudolph-is-a-hell-of-a-quarterback-this-is-his-opportunity",
+      "title": "Mike McCarthy: Mason Rudolph is a hell of a quarterback, this is his opportunity",
+      "summary": "\"He's waited nine years for this, and I'm excited for what he was able to get done tonight,\" McCarthy said after the Steelers beat the Texans.",
+      "publishedAt": "2026-12-07T08:50:11Z",
+      "teamIds": [
+        "34",
+        "23"
+      ]
+    },
     {
       "id": "4fbb522a08f17af5",
       "source": "espn",
@@ -1684,18 +1696,6 @@
       "summary": "It's going to be Andy Dalton's show for the rest of the day in Atlanta.",
       "publishedAt": "2026-12-06T18:55:41Z",
       "teamIds": []
-    },
-    {
-      "id": "327b8b6aeb4e15d7",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/deshaun-watson-injury-update-browns-qb-future-in-doubt",
-      "title": "Deshaun Watson injury: Browns QB says he has 'so much left in me' but future is reportedly in doubt",
-      "summary": "Watson suffered a season-ending knee injury against the Raiders in Week 12",
-      "publishedAt": "2026-12-06T18:52:40Z",
-      "teamIds": [
-        "5",
-        "13"
-      ]
     }
   ]
 }
