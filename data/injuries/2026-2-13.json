@@ -1058,7 +1058,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-07T01:30:49Z",
+    "takenAt": "2026-12-07T01:40:34Z",
     "games": [
       {
         "gameId": "401873096",
@@ -2121,8 +2121,8 @@
         "kickoffUtc": "2026-12-07T01:20:00Z",
         "players": [
           {
-            "athleteId": "4035538",
-            "name": "David Montgomery",
+            "athleteId": "4429059",
+            "name": "Woody Marks",
             "pos": "RB",
             "teamId": "34",
             "teamAbbr": "HOU",
@@ -2163,6 +2163,17 @@
             "roles": [
               "qb",
               "passing"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4047650",
+            "name": "DK Metcalf",
+            "pos": "WR",
+            "teamId": "23",
+            "teamAbbr": "PIT",
+            "roles": [
+              "receiving"
             ],
             "status": null
           },
