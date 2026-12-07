@@ -1058,7 +1058,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-06T21:40:36Z",
+    "takenAt": "2026-12-07T00:10:44Z",
     "games": [
       {
         "gameId": "401873096",
@@ -2187,6 +2187,17 @@
               "rushing"
             ],
             "status": null
+          },
+          {
+            "athleteId": "4714771",
+            "name": "Drew Allar",
+            "pos": "QB",
+            "teamId": "23",
+            "teamAbbr": "PIT",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
           }
         ]
       },
@@ -2484,6 +2495,16 @@
       "name": "Haynes King",
       "pos": "QB",
       "teamAbbr": "CAR",
+      "kind": "neu",
+      "from": null,
+      "to": "Out"
+    },
+    {
+      "gameId": "401873107",
+      "athleteId": "4714771",
+      "name": "Drew Allar",
+      "pos": "QB",
+      "teamAbbr": "PIT",
       "kind": "neu",
       "from": null,
       "to": "Out"
