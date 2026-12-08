@@ -1,7 +1,63 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T11:47:24Z",
+  "updatedAt": "2026-12-08T12:47:35Z",
   "items": [
+    {
+      "id": "e154f2135760e0b9",
+      "source": "espn",
+      "url": "https://espn.com/fantasy/football/story/_/id/50714593/fantasy-football-waiver-wire-pickups-week-14",
+      "title": "Fantasy football: Live Week 14 free agent pickups advice with ESPN expert",
+      "summary": "ESPN fantasy football expert Eric Moody is here to answer your pressing questions live from noon to 1 p.m. ET.",
+      "publishedAt": "2026-12-08T12:14:40Z",
+      "teamIds": []
+    },
+    {
+      "id": "774b0ecd60f9ba27",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/zac-taylor-theres-no-fear-were-losing-our-grip-on-things",
+      "title": "Zac Taylor: There's no fear we're losing our grip on things",
+      "summary": "The Bengals lost for the second time in their last three games against the Browns in Week 13 and their one win in that span also caused some concern about the state of the offense in Cincinnati.",
+      "publishedAt": "2026-12-08T12:12:05Z",
+      "teamIds": [
+        "4",
+        "5"
+      ]
+    },
+    {
+      "id": "be80023b52272fef",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/49745176/2026-nfl-playoff-predictions-afc-nfc-odds-super-bowl",
+      "title": "2026 NFL playoff picture: Chances to make it, risers and fallers after Week 13",
+      "summary": "With Week 14 on deck, we're looking at how the 14-team playoff picture could line up en route to the Super Bowl. Which teams can still make the field?",
+      "publishedAt": "2026-12-08T12:00:34Z",
+      "teamIds": []
+    },
+    {
+      "id": "b0ae53c0449db437",
+      "source": "espn",
+      "url": "https://espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks",
+      "title": "2027 NFL draft order projections for Round 1, chances for top pick after Week 13",
+      "summary": "It's Dolphins vs. Chargers vs. Titans for the No. 1 pick. And ESPN's Football Power Index is projecting the full draft order for Round 1 through Week 13.",
+      "publishedAt": "2026-12-08T11:59:11Z",
+      "teamIds": [
+        "24",
+        "15",
+        "10"
+      ]
+    },
+    {
+      "id": "6658a064a25c8c73",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50716537/week-14-seven-things-solak-thinks-chargers-cowboys",
+      "title": "Seven things Solak thinks for NFL Week 14: Takes on Justin Herbert, Dak Prescott",
+      "summary": "Kick off Week 14 with takes on the Chargers' next steps after firing Mike McDaniel, just how bad things are getting in Dallas, a great Rams-49ers matchup and more.",
+      "publishedAt": "2026-12-08T11:48:00Z",
+      "teamIds": [
+        "24",
+        "14",
+        "25"
+      ]
+    },
     {
       "id": "32b1b3223ba80c58",
       "source": "pft",
@@ -1229,10 +1285,13 @@
       "id": "9e9084f78093f22e",
       "source": "espn",
       "url": "https://espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
-      "title": "Fantasy football buzz: Who got the ball on Sunday?",
-      "summary": "Which players saw more opportunities in Week 13 and which running backs and receivers have momentum?",
+      "title": "Fantasy football buzz: Seattle runs all over the downtrodden Dallas defense",
+      "summary": "Even without Jadarian Price, Seattle rushes for over 200 yards against the Cowboys on Monday night.",
       "publishedAt": "2026-12-07T16:45:58Z",
-      "teamIds": []
+      "teamIds": [
+        "6",
+        "26"
+      ]
     },
     {
       "id": "f4a752d2b5d4613a",
@@ -1621,66 +1680,6 @@
       "teamIds": [
         "34",
         "23"
-      ]
-    },
-    {
-      "id": "c55a324b919cf3a2",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/nfl-week-13-cover-32-commanders-jayden-daniels-game-balls-biggest-gaffes",
-      "title": "Cover 32: Commanders in awkward spot with Jayden Daniels, plus Week 13's game balls, biggest gaffes",
-      "summary": "Tyler Sullivan dives into all of the biggest items from Week 13 in the NFL, including monster outings from Justin Jefferson and Carnell Tate",
-      "publishedAt": "2026-12-07T13:30:33Z",
-      "teamIds": [
-        "28"
-      ]
-    },
-    {
-      "id": "b73a7c12b77e6511",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50704266/week-13-afc-top-seed-race-bills-bengals-jaguars-losses",
-      "title": "Week 13 losses for AFC 1-seed contenders: What now for Bills, Bengals, Jaguars?",
-      "summary": "Were flaws exposed for Jacksonville, Buffalo and Cincinnati in their Week 13 losses? What now for all three teams in a tight race for the AFC's top seed?",
-      "publishedAt": "2026-12-07T13:26:06Z",
-      "teamIds": [
-        "2",
-        "4",
-        "30"
-      ]
-    },
-    {
-      "id": "7cd5d7b579d114e8",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/2026-nfl-playoff-picture-standings-broncos-chiefs-nfc-afc-bills",
-      "title": "NFL playoff picture, standings: Seahawks gets huge win; Broncos, Chiefs inch closer to AFC's No. 1 seed",
-      "summary": "A comprehensive look at all seven seeds in the AFC and NFC and the teams on the outside looking in",
-      "publishedAt": "2026-12-07T12:45:58Z",
-      "teamIds": [
-        "7",
-        "12",
-        "26"
-      ]
-    },
-    {
-      "id": "4a3707ea3688955b",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/bo-nix-surprised-broncos-offensive-line-by-flying-their-favorite-youth-coaches-to-denver",
-      "title": "Bo Nix surprised Broncos' offensive line by flying their favorite youth coaches to Denver",
-      "summary": "The Broncos had some special guests in the stands for their win over the Dolphins on Sunday: The favorite youth football coach of every offensive lineman.",
-      "publishedAt": "2026-12-07T12:18:05Z",
-      "teamIds": [
-        "7",
-        "15"
-      ]
-    },
-    {
-      "id": "23ac9055d9aeb01e",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/has-being-nfls-highest-paid-kicker-changed-cowboys-brandon-aubrey",
-      "title": "Has being the NFL's highest-paid kicker changed Cowboys' Brandon Aubrey? Why Dallas doesn't think so",
-      "summary": "Aubrey's six missed field goals are one shy of his career high from 2024, but there's belief in Aubrey's mentality amid field goal team's struggles",
-      "publishedAt": "2026-12-07T12:17:08Z",
-      "teamIds": [
-        "6"
       ]
     }
   ]

@@ -6,7 +6,7 @@
   "baselineFrom": "2026-12-17T05:00:00Z",
   "baseline": null,
   "current": {
-    "takenAt": "2026-12-08T04:47:22Z",
+    "takenAt": "2026-12-08T12:47:32Z",
     "games": [
       {
         "gameId": "401873124",
@@ -121,17 +121,6 @@
             "status": null
           },
           {
-            "athleteId": "3059989",
-            "name": "Nick Mullens",
-            "pos": "QB",
-            "teamId": "26",
-            "teamAbbr": "SEA",
-            "roles": [
-              "qb"
-            ],
-            "status": "Out"
-          },
-          {
             "athleteId": "3912547",
             "name": "Sam Darnold",
             "pos": "QB",
@@ -142,6 +131,17 @@
               "passing"
             ],
             "status": null
+          },
+          {
+            "athleteId": "3924327",
+            "name": "Drew Lock",
+            "pos": "QB",
+            "teamId": "26",
+            "teamAbbr": "SEA",
+            "roles": [
+              "qb"
+            ],
+            "status": "Injured Reserve"
           },
           {
             "athleteId": "4430878",
@@ -523,7 +523,7 @@
             "roles": [
               "rushing"
             ],
-            "status": "Out"
+            "status": "Questionable"
           }
         ]
       },
@@ -660,7 +660,7 @@
             "roles": [
               "receiving"
             ],
-            "status": "Out"
+            "status": "Questionable"
           },
           {
             "athleteId": "4882093",
@@ -671,7 +671,7 @@
             "roles": [
               "rushing"
             ],
-            "status": "Out"
+            "status": "Questionable"
           }
         ]
       },
@@ -723,7 +723,7 @@
               "qb",
               "passing"
             ],
-            "status": "Injured Reserve"
+            "status": null
           },
           {
             "athleteId": "4711533",
@@ -734,7 +734,7 @@
             "roles": [
               "rushing"
             ],
-            "status": "Questionable"
+            "status": null
           },
           {
             "athleteId": "4869645",
@@ -1029,7 +1029,7 @@
             "roles": [
               "receiving"
             ],
-            "status": "Out"
+            "status": "Questionable"
           },
           {
             "athleteId": "4837248",
