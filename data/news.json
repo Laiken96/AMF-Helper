@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T12:47:35Z",
+  "updatedAt": "2026-12-08T13:47:27Z",
   "items": [
     {
       "id": "e154f2135760e0b9",
@@ -297,6 +297,19 @@
       "publishedAt": "2026-12-08T04:27:26Z",
       "teamIds": [
         "6",
+        "26"
+      ]
+    },
+    {
+      "id": "7cd5d7b579d114e8",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/2026-nfl-playoff-picture-standings-broncos-chiefs-nfc-afc-bills",
+      "title": "NFL playoff picture, standings: Seahawks gets huge win; Broncos, Chiefs inch closer to AFC's No. 1 seed",
+      "summary": "A comprehensive look at all seven seeds in the AFC and NFC and the teams on the outside looking in",
+      "publishedAt": "2026-12-08T04:20:03Z",
+      "teamIds": [
+        "7",
+        "12",
         "26"
       ]
     },
@@ -1161,6 +1174,17 @@
       ]
     },
     {
+      "id": "23ac9055d9aeb01e",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/has-being-nfls-highest-paid-kicker-changed-cowboys-brandon-aubrey",
+      "title": "Has being the NFL's highest-paid kicker changed Cowboys' Brandon Aubrey? Why Dallas doesn't think so",
+      "summary": "Aubrey's six missed field goals are one shy of his career high from 2024, but there's belief in Aubrey's mentality amid field goal team's struggles",
+      "publishedAt": "2026-12-07T17:46:17Z",
+      "teamIds": [
+        "6"
+      ]
+    },
+    {
       "id": "2b27506275475d3f",
       "source": "cbs",
       "url": "https://cbssports.com/nfl/news/pick-six-nfl-playoff-picture-week-13-grades-cowboys-seahawks-picks-monday-night",
@@ -1658,29 +1682,6 @@
       "summary": "Plus why Michigan is already in the market for a new coach",
       "publishedAt": "2026-12-07T14:03:06Z",
       "teamIds": []
-    },
-    {
-      "id": "b28b43d720bbc2d2",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50713699/can-mason-rudolph-lead-steelers-playoffs",
-      "title": "Can Mason Rudolph lead the Steelers to the playoffs?",
-      "summary": null,
-      "publishedAt": "2026-12-07T13:54:03Z",
-      "teamIds": [
-        "23"
-      ]
-    },
-    {
-      "id": "fc48b5211befcf72",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/demeco-ryans-no-regrets-about-dropping-will-anderson-in-coverage-on-key-third-down",
-      "title": "DeMeco Ryans: No regrets about dropping Will Anderson in coverage on key third down",
-      "summary": "Texans defensive end Will Anderson has been one of the league's top pass rushers for the last few years, but he wasn't used in that role on a key third down late in Sunday night's loss to the Steelers.",
-      "publishedAt": "2026-12-07T13:40:17Z",
-      "teamIds": [
-        "34",
-        "23"
-      ]
     }
   ]
 }
