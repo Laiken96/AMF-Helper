@@ -1,7 +1,41 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T19:47:26Z",
+  "updatedAt": "2026-12-08T20:47:26Z",
   "items": [
+    {
+      "id": "d48ff07cd8fe0d7b",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50724368/does-cam-heyward-think-mike-tomlin-take-cowboys-job",
+      "title": "Does Cam Heyward think Mike Tomlin would take the Cowboys job?",
+      "summary": null,
+      "publishedAt": "2026-12-08T20:24:48Z",
+      "teamIds": [
+        "6",
+        "23"
+      ]
+    },
+    {
+      "id": "304928f0a6389257",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/falcons-to-waive-lb-charles-snowden",
+      "title": "Falcons to waive LB Charles Snowden",
+      "summary": "The Falcons will be making a change to their linebacker corps.",
+      "publishedAt": "2026-12-08T20:05:42Z",
+      "teamIds": [
+        "1"
+      ]
+    },
+    {
+      "id": "9bce8897a440e310",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/browns-officially-place-carson-schwesinger-on-ir",
+      "title": "Browns officially place Carson Schwesinger on IR",
+      "summary": "The Browns have made an expected move, placing linebacker Carson Schwesinger on injured reserve.",
+      "publishedAt": "2026-12-08T19:59:00Z",
+      "teamIds": [
+        "5"
+      ]
+    },
     {
       "id": "28747fe37d1e7d3a",
       "source": "espn",
@@ -1584,40 +1618,6 @@
       "teamIds": [
         "6",
         "26"
-      ]
-    },
-    {
-      "id": "448ce0cdcce15d55",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/cowboys-activate-malachi-lawrence-ahead-of-monday-nights-game",
-      "title": "Cowboys activate Malachi Lawrence ahead of Monday night's game",
-      "summary": "The Cowboys have made a series of roster moves ahead of Monday night's game against the Seahawks.",
-      "publishedAt": "2026-12-07T20:27:21Z",
-      "teamIds": [
-        "6",
-        "26"
-      ]
-    },
-    {
-      "id": "cbc3fada8bf405a4",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/jayden-daniels-injury-update-commanders-titans",
-      "title": "Jayden Daniels injury: Commanders QB aims to play in Week 14 after tests reveal no ankle damage",
-      "summary": "Daniels got hurt on the Commanders' second play from scrimmage on Sunday",
-      "publishedAt": "2026-12-07T20:25:49Z",
-      "teamIds": [
-        "28"
-      ]
-    },
-    {
-      "id": "67969565b34c742e",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jayden-daniels-is-expected-to-practice-this-week",
-      "title": "Jayden Daniels is expected to practice this week",
-      "summary": "Commanders head coach Dan Quinn said an MRI of Daniels's ankle brought good news.",
-      "publishedAt": "2026-12-07T20:16:53Z",
-      "teamIds": [
-        "28"
       ]
     }
   ]
