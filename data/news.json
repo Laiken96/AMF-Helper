@@ -1,7 +1,45 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T04:47:26Z",
+  "updatedAt": "2026-12-08T05:09:30Z",
   "items": [
+    {
+      "id": "326d5ec9f389e9a1",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50646627/receiving-record-jaxon-smith-njigba-calvin-johnson",
+      "title": "Jaxon Smith-Njigba's pace to break NFL receiving record: First WR to 2,000 yards?",
+      "summary": "JSN has 1,377 receiving yards through 12 games. We are tracking how close he comes to breaking Calvin Johnson's record of 1,964 yards.",
+      "publishedAt": "2026-12-08T05:00:13Z",
+      "teamIds": [
+        "26"
+      ]
+    },
+    {
+      "id": "896c9cd23368b614",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/2027-nfl-draft-order-full-list-of-first-round-picks-chargers-hold-no-1-pick",
+      "title": "2027 NFL Draft order, full list of first-round picks: Cowboys loss gives Jets three picks in top 12",
+      "summary": "The Chargers and Dolphins are locked in a battle for the top overall pick, while the Jets hold three selections inside the top 12",
+      "publishedAt": "2026-12-08T04:55:23Z",
+      "teamIds": [
+        "6",
+        "24",
+        "15",
+        "20"
+      ]
+    },
+    {
+      "id": "695794f5c8f89d35",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/six-lessons-learned-nfl-week-13-brock-purdy-mvp-broncos-find-wr1",
+      "title": "Six lessons learned, NFL Week 13: Brock Purdy is MVP, Broncos find WR1, Bengals have glaring defensive problem",
+      "summary": "Plus, why Mason Rudolph might actually be a better fit for the Steelers than Aaron Rodgers",
+      "publishedAt": "2026-12-08T04:46:22Z",
+      "teamIds": [
+        "4",
+        "7",
+        "23"
+      ]
+    },
     {
       "id": "1fda81ccc1a14127",
       "source": "espn",
@@ -1647,39 +1685,6 @@
       "teamIds": [
         "23"
       ]
-    },
-    {
-      "id": "71079c724c92f50d",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50707547/nfl-week-13-trolls",
-      "title": "Seahawks poke fun at Cowboys after MNF win to headline NFL Week 13 trolls",
-      "summary": "NFL teams remained petty in Week 13, led by posts from the Seattle Seahawks aimed at the Dallas Cowboys.",
-      "publishedAt": "2026-12-07T05:10:43Z",
-      "teamIds": [
-        "6",
-        "26"
-      ]
-    },
-    {
-      "id": "57947c2338413abb",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50706690/steelers-beat-texans-fourth-quarter-afc-playoff-race",
-      "title": "Steelers now in first in AFC North after topping Texans, who suffer crucial loss",
-      "summary": "The Steelers were able to gut out a low-scoring win over the Texans, whose playoff hopes took a major hit.",
-      "publishedAt": "2026-12-07T04:45:42Z",
-      "teamIds": [
-        "34",
-        "23"
-      ]
-    },
-    {
-      "id": "2d3689451d8d5e5b",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50702100/week-13-highlights-sunday-best-plays-touchdowns-2026",
-      "title": "Week 13 NFL highlights: Best plays, moments, touchdowns, more",
-      "summary": "Check here for all of the top moments, TDs and analysis from Sunday's games.",
-      "publishedAt": "2026-12-07T04:34:01Z",
-      "teamIds": []
     }
   ]
 }
