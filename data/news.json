@@ -1,7 +1,34 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T16:47:28Z",
+  "updatedAt": "2026-12-08T16:52:10Z",
   "items": [
+    {
+      "id": "bc371110c4a6084e",
+      "source": "espn",
+      "url": "https://espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50718552/nfl-fantasy-football-rankings-2026-idp",
+      "title": "Fantasy football rankings for Week 14: IDP",
+      "summary": "Weekly fantasy football draft rankings for IDP leagues from Mike Clay, Tristan H. Cockcroft and Eric Moody.",
+      "publishedAt": "2026-12-08T16:47:48Z",
+      "teamIds": []
+    },
+    {
+      "id": "41c4014297da8a5e",
+      "source": "espn",
+      "url": "https://espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50712030/nfl-fantasy-football-rankings-2026-k-kicker",
+      "title": "Fantasy football rankings for Week 14: Kicker",
+      "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+      "publishedAt": "2026-12-08T16:47:14Z",
+      "teamIds": []
+    },
+    {
+      "id": "763eeedaa4748e9a",
+      "source": "espn",
+      "url": "https://espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50712074/nfl-fantasy-football-rankings-2026-dst-defense",
+      "title": "Fantasy football rankings for Week 14: D/ST",
+      "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+      "publishedAt": "2026-12-08T16:46:30Z",
+      "teamIds": []
+    },
     {
       "id": "9658e4ce4b977b55",
       "source": "pft",
@@ -272,6 +299,18 @@
       "summary": null,
       "publishedAt": "2026-12-08T14:26:16Z",
       "teamIds": [
+        "26"
+      ]
+    },
+    {
+      "id": "9e9084f78093f22e",
+      "source": "espn",
+      "url": "https://espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
+      "title": "Fantasy football buzz: Seattle runs all over the downtrodden Dallas defense",
+      "summary": "Even without Jadarian Price, Seattle rushes for over 200 yards against the Cowboys on Monday night.",
+      "publishedAt": "2026-12-08T14:21:39Z",
+      "teamIds": [
+        "6",
         "26"
       ]
     },
@@ -941,6 +980,18 @@
       ]
     },
     {
+      "id": "e1148c696798d47b",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/seahawks-vs-cowboys-how-to-watch-odds-preview-prediction",
+      "title": "Seahawks vs. Cowboys on 'MNF': Who will come out on top as Seattle, Dallas aim to bounce back",
+      "summary": "Plus, how to watch, a full preview and a prediction before the \"Monday Night Football\" matchup",
+      "publishedAt": "2026-12-07T23:25:02Z",
+      "teamIds": [
+        "6",
+        "26"
+      ]
+    },
+    {
       "id": "d4f7c822d29b98ce",
       "source": "pft",
       "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-to-be-without-malik-mustapha-cj-west-for-multiple-weeks",
@@ -1606,62 +1657,6 @@
       "title": "Shane Day is expected to serve as Chargers' interim offensive coordinator",
       "summary": "The Chargers fired Mike McDaniel as their offensive coordinator on Monday and another member of the team's offensive staff is expected to take over McDaniel's role for the final five games of the season.",
       "publishedAt": "2026-12-07T17:33:26Z",
-      "teamIds": [
-        "24"
-      ]
-    },
-    {
-      "id": "69e7c820f32fa837",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/sean-mcvay-davante-adams-will-not-return-to-practice-this-week",
-      "title": "Sean McVay: Davante Adams will not return to practice this week",
-      "summary": "The Rams need some help at receiver.",
-      "publishedAt": "2026-12-07T17:29:44Z",
-      "teamIds": [
-        "14"
-      ]
-    },
-    {
-      "id": "cc116dba68c719f2",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50714888/stephen-goes-michael-irvin-malik-nabers-take",
-      "title": "Stephen A. goes at Michael Irvin over his Malik Nabers take",
-      "summary": null,
-      "publishedAt": "2026-12-07T17:13:02Z",
-      "teamIds": [
-        "19"
-      ]
-    },
-    {
-      "id": "2f295bea8b81c4c2",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/key-play-in-texans-steelers-had-three-missed-fouls",
-      "title": "Key play in Texans-Steelers had three missed fouls",
-      "summary": "Late in Sunday night's game between the Texans and Steelers, a key play deep in the Houston end of the field included up to three fouls.",
-      "publishedAt": "2026-12-07T17:12:17Z",
-      "teamIds": [
-        "34",
-        "23"
-      ]
-    },
-    {
-      "id": "c210ded36506b992",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50711708/jacksonville-jaguars-playoffs-afc-south-lead-week-13",
-      "title": "Are the Jaguars crumbling? Why the next three weeks could be critical",
-      "summary": "Jacksonville still has a strong lead in the AFC South, but poor play and tough opponents ahead complicate things for the injured squad.",
-      "publishedAt": "2026-12-07T17:09:01Z",
-      "teamIds": [
-        "30"
-      ]
-    },
-    {
-      "id": "88eff3dfa7703a3b",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/chargers-fire-offensive-coordinator-mike-mcdaniel",
-      "title": "Chargers fire offensive coordinator Mike McDaniel",
-      "summary": "After being officially eliminated from postseason contention on Sunday, Los Angeles has made an inevitable move.",
-      "publishedAt": "2026-12-07T17:08:40Z",
       "teamIds": [
         "24"
       ]
