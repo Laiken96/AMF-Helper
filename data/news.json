@@ -1,7 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T06:47:24Z",
+  "updatedAt": "2026-12-08T09:47:23Z",
   "items": [
+    {
+      "id": "cfc6c5b73b665470",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jerry-jones-i-wont-make-a-coaching-change-i-dont-owe-you-an-answer-about-why",
+      "title": "Jerry Jones: I won't make a coaching change, I don't owe you an answer about why",
+      "summary": "Jones said Brian Schottenheimer will remain the Cowboys' head coach after Monday night's 36-10 loss.",
+      "publishedAt": "2026-12-08T09:35:48Z",
+      "teamIds": [
+        "6"
+      ]
+    },
     {
       "id": "b46537a02b5ac249",
       "source": "espn",
@@ -1671,20 +1682,6 @@
       "publishedAt": "2026-12-07T11:00:03Z",
       "teamIds": [
         "6"
-      ]
-    },
-    {
-      "id": "c4ed81cbe5ad2b23",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfc-north-teams-are-a-combined-28-6-against-the-rest-of-the-nfl",
-      "title": "NFC North teams are a combined 28-6 against the rest of the NFL",
-      "summary": "The Bears, Lions, Vikings and Packers all won on Sunday, as the NFC North continues to dominate the rest of the league.",
-      "publishedAt": "2026-12-07T09:47:58Z",
-      "teamIds": [
-        "3",
-        "8",
-        "9",
-        "16"
       ]
     }
   ]
