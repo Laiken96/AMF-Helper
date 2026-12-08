@@ -1,7 +1,92 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T10:47:31Z",
+  "updatedAt": "2026-12-08T11:47:24Z",
   "items": [
+    {
+      "id": "32b1b3223ba80c58",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-macdonald-everybody-felt-quenton-nelsons-presence-in-his-return-to-lineup",
+      "title": "Mike Macdonald: \"Everybody felt\" Quenton Nelson's presence in his return to lineup",
+      "summary": "The Seahawks got left guard Quenton Nelson back in the lineup on Monday night and his return coincided with the team's best rushing game of the season.",
+      "publishedAt": "2026-12-08T11:41:45Z",
+      "teamIds": [
+        "26"
+      ]
+    },
+    {
+      "id": "1a19c9b119d9d384",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jim-harbaugh-calls-firing-mike-mcdaniel-a-very-hard-thing-to-do",
+      "title": "Jim Harbaugh calls firing Mike McDaniel \"a very hard thing to do\"",
+      "summary": "Chargers head coach Jim Harbaugh did what some thought was an obviously necessary decision when he fired offensive coordinator Mike McDaniel on Monday, but Harbaugh said making that decision wasn't easy.",
+      "publishedAt": "2026-12-08T11:37:52Z",
+      "teamIds": [
+        "24"
+      ]
+    },
+    {
+      "id": "8fa03467b4e53e1e",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jerry-jones-on-troy-aikmans-future-he-will-be-a-commentator",
+      "title": "Jerry Jones on Troy Aikman's future: \"He will be a commentator\"",
+      "summary": "As it relates to the football future of Hall of Fame quarterback Troy Aikman, only one thing is known with any degree of certainty: He won't be working for ESPN after Super Bowl LXI.",
+      "publishedAt": "2026-12-08T11:36:02Z",
+      "teamIds": []
+    },
+    {
+      "id": "c9243ab9652b4ee6",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch",
+      "title": "NFL Power Rankings: Stacking 32 teams for Week 14, plus final stretch X factors",
+      "summary": "How does every NFL team stack up heading into Week 14? We made our 1-32 list and picked players who could impact how the rest of the season plays out.",
+      "publishedAt": "2026-12-08T11:27:00Z",
+      "teamIds": []
+    },
+    {
+      "id": "f455dd6af8478b72",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50716418/bills-josh-allen-struggles-december-production",
+      "title": "What's going on with Josh Allen? And can the Bills' QB return to MVP form?",
+      "summary": "The production of Buffalo's quarterback is down after a hot start to the season.",
+      "publishedAt": "2026-12-08T11:00:13Z",
+      "teamIds": [
+        "2"
+      ]
+    },
+    {
+      "id": "efc58387bd70342d",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/dak-prescott-opts-for-diplomacy-when-asked-about-impact-of-bad-defense-on-the-dallas-offense",
+      "title": "Dak Prescott opts for diplomacy when asked about impact of bad defense on the Dallas offense",
+      "summary": "After Monday night's 36-10 blowout loss to the Seahawks in Seattle, Cowboys quarterback Dak Prescott received a direct, simple, and pointed question.",
+      "publishedAt": "2026-12-08T11:00:10Z",
+      "teamIds": [
+        "6",
+        "26"
+      ]
+    },
+    {
+      "id": "e6953a5d0df296e3",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50679623/colts-anthony-richardson-last-stand",
+      "title": "How QB Richardson can parlay his (final?) shot with Colts",
+      "summary": "Richardson, who will be a free agent in 2027, can build on the momentum from his last outing.",
+      "publishedAt": "2026-12-08T11:00:03Z",
+      "teamIds": [
+        "11"
+      ]
+    },
+    {
+      "id": "6d73e2089d912d4d",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50716041/struggling-ravens-insist-focus-winning-week-14",
+      "title": "Tanking? Why struggling Ravens insist focus is on winning, not higher draft pick",
+      "summary": "The team argues they are not focused on Baltimore's draft standing with five games remaining.",
+      "publishedAt": "2026-12-08T11:00:01Z",
+      "teamIds": [
+        "33"
+      ]
+    },
     {
       "id": "85de588abd95eea0",
       "source": "pft",
@@ -12,6 +97,19 @@
       "teamIds": [
         "12",
         "14"
+      ]
+    },
+    {
+      "id": "a2f18c0779e2bc24",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/priscos-nfl-week-14-power-rankings-steelers-changing-narrative-bears-climb",
+      "title": "Prisco's NFL Week 14 Power Rankings: Steelers changing the narrative, Bears climb to No. 2",
+      "summary": "Pete Prisco shares his Week 14 Power Rankings for the 2026 NFL season, including the Bengals dropping four spots",
+      "publishedAt": "2026-12-08T09:59:24Z",
+      "teamIds": [
+        "3",
+        "4",
+        "23"
       ]
     },
     {
@@ -1583,109 +1681,6 @@
       "publishedAt": "2026-12-07T12:17:08Z",
       "teamIds": [
         "6"
-      ]
-    },
-    {
-      "id": "8aaa2d880095ce11",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/nfl-week-14-early-odds-packers-bills-chiefs-bengals-2026",
-      "title": "NFL Week 14 early odds: Packers home underdogs vs. Bills, Chiefs favored at Bengals",
-      "summary": "The Packers are getting points at Lambeau Field against the Bills in one of Week 14's marquee matchups",
-      "publishedAt": "2026-12-07T12:16:05Z",
-      "teamIds": [
-        "2",
-        "4",
-        "9",
-        "12"
-      ]
-    },
-    {
-      "id": "9608f496adb5d488",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/zach-allen-says-broncos-wanted-to-have-a-special-day-in-honor-of-jamar-cain",
-      "title": "Zach Allen says Broncos wanted to have a \"special day\" in honor of Jamar Cain",
-      "summary": "The Broncos took the field on Sunday for the first time since the sudden death of defensive line coach Jamar Cain and memorials to Cain were all around them in Denver.",
-      "publishedAt": "2026-12-07T12:04:09Z",
-      "teamIds": [
-        "7"
-      ]
-    },
-    {
-      "id": "da5c3588119f745d",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/steelers-knew-they-needed-to-be-the-best-defense-in-the-stadium-sunday-night",
-      "title": "Steelers knew they needed to be \"the best defense in the stadium\" Sunday night",
-      "summary": "Sunday night's game in Pittsburgh opened in rainy conditions and it remained a defensive struggle until Steelers kicker Chris Boswell's field goal sailed through the uprights for a 13-10 win at the final whistle.",
-      "publishedAt": "2026-12-07T11:49:27Z",
-      "teamIds": [
-        "23"
-      ]
-    },
-    {
-      "id": "a6c0cbe4a2fbaec6",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/shedeur-sanders-high-stepping-wasnt-predetermined-but-hope-it-made-my-dad-smile",
-      "title": "Shedeur Sanders: High stepping wasn't predetermined, but hope it made my Dad smile",
-      "summary": "Browns quarterback Shedeur Sanders did a lot of positive things during Sunday's 27-10 win over the Bengals, including a 27-yard scramble up the right sideline in the second quarter.",
-      "publishedAt": "2026-12-07T11:33:33Z",
-      "teamIds": [
-        "4",
-        "5"
-      ]
-    },
-    {
-      "id": "202e6e5895cc418d",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/justin-jefferson-breaks-randy-mosss-record-for-receiving-yards-before-age-28",
-      "title": "Justin Jefferson breaks Randy Moss's record for receiving yards before age 28",
-      "summary": "Vikings wide receiver Justin Jefferson gained 219 receiving yards on Sunday, and in doing so he broke an NFL record previously held by another Vikings wide receiver who dominated early in his career.",
-      "publishedAt": "2026-12-07T11:26:55Z",
-      "teamIds": [
-        "16"
-      ]
-    },
-    {
-      "id": "0c0968ffe48dab86",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50711260/patriots-bills-tommy-devito-qb-week-13-win-stats",
-      "title": "QB Tommy DeVito stepped up when the Patriots needed him most: Can it continue?",
-      "summary": "New England's playoff chances jumped after a win over Buffalo on Sunday. Can DeVito and the Patriots keep it rolling versus the Vikings on Thursday?",
-      "publishedAt": "2026-12-07T11:13:54Z",
-      "teamIds": [
-        "17"
-      ]
-    },
-    {
-      "id": "b2f0ac8b4ea08ae8",
-      "source": "espn",
-      "url": "https://espn.com/nfl/draft2027/story/_/id/50670168/2027-nfl-draft-questions-top-prospects-qb-risers-picks",
-      "title": "2027 NFL draft questions: What to know on top prospects, QBs, risers, early picks",
-      "summary": "Could Jeremiah Smith go No. 1? How many QBs will go on Day 1? Which NFL teams need defense? And who could rise at the combine? Let's answer big draft questions.",
-      "publishedAt": "2026-12-07T11:04:30Z",
-      "teamIds": []
-    },
-    {
-      "id": "b0ae53c0449db437",
-      "source": "espn",
-      "url": "https://espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks",
-      "title": "2027 NFL draft order projections for Round 1, chances for top pick after Week 13",
-      "summary": "It's Dolphins vs. Chargers vs. Titans for the No. 1 pick. And ESPN's Football Power Index is projecting the full draft order for Round 1 through Week 13.",
-      "publishedAt": "2026-12-07T11:00:13Z",
-      "teamIds": [
-        "24",
-        "15",
-        "10"
-      ]
-    },
-    {
-      "id": "b9b43617ebff8b54",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50695748/seattle-seahawks-makes-jaxon-smith-njigba-good",
-      "title": "What makes Seahawks star Jaxon Smith-Njigba the best receiver in the NFL?",
-      "summary": "JSN is on pace to break the NFL receiving yards record. His teammates, opponents and coaches told us what makes him so dominant.",
-      "publishedAt": "2026-12-07T11:00:11Z",
-      "teamIds": [
-        "26"
       ]
     }
   ]
