@@ -1,7 +1,30 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T05:47:30Z",
+  "updatedAt": "2026-12-08T06:47:24Z",
   "items": [
+    {
+      "id": "b46537a02b5ac249",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50720240/jones-adamant-cowboys-make-coaching-change-season",
+      "title": "After 36-10 loss, Jerry Jones adamant Cowboys won't make coaching change in season",
+      "summary": "Fresh off Monday's 36-10 loss to the Seattle Seahawks that dropped Brian Schottenheimer 's record to 12-18-1, Dallas Cowboys owner and general manager Jerry Jones defiantly told reporters that he would not make a coaching change with four games remaining.",
+      "publishedAt": "2026-12-08T06:39:11Z",
+      "teamIds": [
+        "6",
+        "26"
+      ]
+    },
+    {
+      "id": "f2751076adec760d",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50720120/svp-mccourty-rip-embarrassing-cowboys-blowout-loss-mnf",
+      "title": "SVP, McCourty rip 'embarrassing' Cowboys after blowout loss on MNF",
+      "summary": null,
+      "publishedAt": "2026-12-08T06:22:18Z",
+      "teamIds": [
+        "6"
+      ]
+    },
     {
       "id": "326d5ec9f389e9a1",
       "source": "espn",
@@ -1662,29 +1685,6 @@
         "8",
         "9",
         "16"
-      ]
-    },
-    {
-      "id": "d5a4a95ab95ea2a5",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-mccarthy-mason-rudolph-is-a-hell-of-a-quarterback-this-is-his-opportunity",
-      "title": "Mike McCarthy: Mason Rudolph is a hell of a quarterback, this is his opportunity",
-      "summary": "\"He's waited nine years for this, and I'm excited for what he was able to get done tonight,\" McCarthy said after the Steelers beat the Texans.",
-      "publishedAt": "2026-12-07T08:50:11Z",
-      "teamIds": [
-        "34",
-        "23"
-      ]
-    },
-    {
-      "id": "4fbb522a08f17af5",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50712092/texans-preach-accountability-late-game-defeat-steelers-sinks-playoff-hopes",
-      "title": "Texans preach accountability after loss to Steelers further sinks playoff hopes",
-      "summary": "Texans coach DeMeco Ryans said he doesn't regret having All-Pro defensive end Will Anderson drop into coverage on a pivotal third down in Houston's 13-10 loss to Pittsburgh on Sunday night -- a defeat that all but evaporated the Texans' playoff chances.",
-      "publishedAt": "2026-12-07T07:46:19Z",
-      "teamIds": [
-        "34"
       ]
     }
   ]
