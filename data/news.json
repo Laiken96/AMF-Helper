@@ -1,7 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T09:47:23Z",
+  "updatedAt": "2026-12-08T10:47:31Z",
   "items": [
+    {
+      "id": "85de588abd95eea0",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/18-52-million-watched-chiefs-rams-on-thursday-night",
+      "title": "18.52 million watched Chiefs-Rams on Thursday night",
+      "summary": "It's all about the matchups.",
+      "publishedAt": "2026-12-08T10:36:58Z",
+      "teamIds": [
+        "12",
+        "14"
+      ]
+    },
     {
       "id": "cfc6c5b73b665470",
       "source": "pft",
@@ -34,6 +46,18 @@
       "publishedAt": "2026-12-08T06:22:18Z",
       "teamIds": [
         "6"
+      ]
+    },
+    {
+      "id": "d0fe4f37577b86f3",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-13",
+      "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 13",
+      "summary": "Bills and 49ers are currently the No. 1 seeds.",
+      "publishedAt": "2026-12-08T06:00:00Z",
+      "teamIds": [
+        "2",
+        "25"
       ]
     },
     {
@@ -1662,26 +1686,6 @@
       "publishedAt": "2026-12-07T11:00:11Z",
       "teamIds": [
         "26"
-      ]
-    },
-    {
-      "id": "be80023b52272fef",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/49745176/2026-nfl-playoff-predictions-afc-nfc-odds-super-bowl",
-      "title": "2026 NFL playoff picture: Chances to make it, risers and fallers after Week 13",
-      "summary": "With one game left in Week 13, we're looking at how the 14-team playoff picture could line up en route to the Super Bowl. Which teams can still make the field?",
-      "publishedAt": "2026-12-07T11:00:07Z",
-      "teamIds": []
-    },
-    {
-      "id": "494db5b15795e3cf",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50702167/dallas-cowboys-ceedee-lamb-acupuncture-staying-healthy",
-      "title": "How Cowboys' CeeDee Lamb 'upped the ante' to stay healthy",
-      "summary": "Lamb doesn't like needles but has leaned into acupuncture as part of a weeklong process to be at his peak.",
-      "publishedAt": "2026-12-07T11:00:03Z",
-      "teamIds": [
-        "6"
       ]
     }
   ]
