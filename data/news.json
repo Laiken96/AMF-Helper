@@ -1,7 +1,49 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T22:47:26Z",
+  "updatedAt": "2026-12-08T23:47:28Z",
   "items": [
+    {
+      "id": "3fa6e129f4bfa4df",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50726223/cockcroft-standout-players-go-idp-leagues-week-14",
+      "title": "Cockcroft's standout players to go for in IDP leagues in Week 14",
+      "summary": null,
+      "publishedAt": "2026-12-08T23:45:26Z",
+      "teamIds": [
+        "3"
+      ]
+    },
+    {
+      "id": "5b1afdd8084cdcd7",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50726164/cockcroft-loves-bears-defense-fantasy-managers-week-14",
+      "title": "Cockcroft loves the Bears defense for fantasy managers in Week 14",
+      "summary": null,
+      "publishedAt": "2026-12-08T23:37:40Z",
+      "teamIds": [
+        "3"
+      ]
+    },
+    {
+      "id": "215589cd7db0cc9a",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50725879/ex-ravens-star-haloti-ngata-hailed-gentle-giant-funeral",
+      "title": "Ex-Ravens star Haloti Ngata remembered as gentle giant at funeral service",
+      "summary": "Ray Lewis and Bo Jackson were among the hundreds of family, friends, former teammates and coaches who gathered to pay tribute to Haloti Ngata, who died Nov. 30 at age 42.",
+      "publishedAt": "2026-12-08T23:21:15Z",
+      "teamIds": [
+        "33"
+      ]
+    },
+    {
+      "id": "9607ec41441368e1",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50726049/why-jonah-coleman-fantasy-rb1-week-14",
+      "title": "Why Jonah Coleman is a fantasy RB1 in Week 14",
+      "summary": null,
+      "publishedAt": "2026-12-08T23:19:52Z",
+      "teamIds": []
+    },
     {
       "id": "a49e5aa23963a8e4",
       "source": "espn",
@@ -9,6 +51,17 @@
       "title": "Bears cut ex-starting CB Tyrique Stevenson after recent decrease in playing time",
       "summary": "The Bears waived veteran cornerback Tyrique Stevenson on Tuesday.",
       "publishedAt": "2026-12-08T22:43:51Z",
+      "teamIds": [
+        "3"
+      ]
+    },
+    {
+      "id": "a9e0de609ddcbd8c",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/bears-release-former-second-round-pick-cornerback-tyrique-stevenson",
+      "title": "Bears release former second-round pick cornerback Tyrique Stevenson, per report",
+      "summary": "The move comes after Stevenson was benched in Sunday's win over Jacksonville",
+      "publishedAt": "2026-12-08T22:37:15Z",
       "teamIds": [
         "3"
       ]
@@ -1562,62 +1615,6 @@
       "publishedAt": "2026-12-07T22:59:48Z",
       "teamIds": [
         "18"
-      ]
-    },
-    {
-      "id": "c3efc0d7b6929ffa",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/ben-johnson-has-no-concerns-about-caleb-williamss-mallet-finger",
-      "title": "Ben Johnson has no concerns about Caleb Williams's \"mallet finger\"",
-      "summary": "Bears quarterback Caleb Williams appeared on last week's injury report with a finger issue.",
-      "publishedAt": "2026-12-07T22:54:59Z",
-      "teamIds": [
-        "3"
-      ]
-    },
-    {
-      "id": "ded50de0a234b54c",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50716959/agent-eagles-jalen-hurts-making-positive-progress-recovery",
-      "title": "Testing shows Eagles QB Jalen Hurts' blood clots have decreased, agent says",
-      "summary": "Eagles quarterback Jalen Hurts is making positive progress in his recovery from blood clots, his agent said Monday.",
-      "publishedAt": "2026-12-07T22:44:01Z",
-      "teamIds": [
-        "21"
-      ]
-    },
-    {
-      "id": "fdbe0587b5806aa4",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/will-joey-porter-jr-break-tendency-shadow-jaxon-smith-njigba-cowboys-playoff-hopes",
-      "title": "Cowboys' Joey Porter Jr. to shadow Seahawks' Jaxon Smith-Njigba on 'MNF?'",
-      "summary": "Porter Jr. hasn't chased down an individual wide receiver this season in Dallas, but the NFL's best wide receiver might demand it",
-      "publishedAt": "2026-12-07T22:39:27Z",
-      "teamIds": [
-        "6",
-        "26"
-      ]
-    },
-    {
-      "id": "0ccca987e523caab",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-are-exploring-multiple-locations-for-a-new-practice-facility",
-      "title": "49ers are exploring multiple locations for a new practice facility",
-      "summary": "You win, substation.",
-      "publishedAt": "2026-12-07T22:34:52Z",
-      "teamIds": [
-        "25"
-      ]
-    },
-    {
-      "id": "de86e96c106cd5ff",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50664996/ann-michael-maye-drake-maye-bakemas",
-      "title": "Tracking Ann Michael Maye's 'Bakemas' recipes -- and Drake Maye's grades",
-      "summary": "Here's every recipe Ann Michael Maye posted during her annual 'Bakemas' tradition.",
-      "publishedAt": "2026-12-07T22:32:10Z",
-      "teamIds": [
-        "17"
       ]
     }
   ]
