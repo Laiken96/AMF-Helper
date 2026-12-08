@@ -1,7 +1,95 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T17:47:36Z",
+  "updatedAt": "2026-12-08T18:47:22Z",
   "items": [
+    {
+      "id": "3a20ea72479bfc73",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50723623/get-ready-steelers-vs-jaguars-monday-night-football",
+      "title": "Get ready for Steelers vs. Jaguars on Monday Night Football",
+      "summary": null,
+      "publishedAt": "2026-12-08T18:28:48Z",
+      "teamIds": [
+        "30",
+        "23"
+      ]
+    },
+    {
+      "id": "48edad15fffb6d9c",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/25-players-advancing-pro-football-hall-of-fame-vote",
+      "title": "Eli Manning, Rob Gronkowski, Ben Roethlisberger among 25 players advancing in Pro Football Hall of Fame vote",
+      "summary": "The group will be reduced to 13 in the next step, the results of which will be announced in three weeks",
+      "publishedAt": "2026-12-08T18:26:01Z",
+      "teamIds": []
+    },
+    {
+      "id": "184e7552508edc33",
+      "source": "cbs",
+      "url": "https://cbssports.com/prediction/news/where-rams-playoff-chances-stand-entering-nfl-week-14-according-to-kalshi",
+      "title": "Where Rams playoff chances stand entering NFL Week 14, according to Kalshi",
+      "summary": "Kalshi's trading prices suggest the Los Angeles Rams' playoff chances are continuing to diminish",
+      "publishedAt": "2026-12-08T18:23:04Z",
+      "teamIds": [
+        "14"
+      ]
+    },
+    {
+      "id": "f6191bf8ee9dc8df",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50723423/who-steps-vikings-andrew-van-ginkel-absence",
+      "title": "Who steps up for the Vikings in Andrew Van Ginkel's absence?",
+      "summary": null,
+      "publishedAt": "2026-12-08T18:22:33Z",
+      "teamIds": [
+        "16"
+      ]
+    },
+    {
+      "id": "a909449b2cc72b3a",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/bill-belichick-nfl-north-carolina-bowl",
+      "title": "North Carolina's Bill Belichick stiff arms NFL speculation ahead of Tar Heels' Mayo Bowl date with Illinois",
+      "summary": "Several pro teams have reportedly shown interest in the future NFL Hall of Famer",
+      "publishedAt": "2026-12-08T17:54:27Z",
+      "teamIds": []
+    },
+    {
+      "id": "a87076e256e75b81",
+      "source": "espn",
+      "url": "https://espn.com/fantasy/football/story/_/id/49869463/2026-fantasy-football-expected-points-xfpa-position-qb-rb-wr-te",
+      "title": "2026 expected fantasy points against (xFPA) by position",
+      "summary": "Measuring the best defenses against specific positions by using expected points vs. actual fantasy production.",
+      "publishedAt": "2026-12-08T17:53:19Z",
+      "teamIds": []
+    },
+    {
+      "id": "af1eb0bdc5b525e0",
+      "source": "espn",
+      "url": "https://espn.com/fantasy/football/story/_/id/49869668/2026-fantasy-football-expected-fantasy-points-xfp-te",
+      "title": "Expected fantasy points (xFP): 2026 leaderboard for TEs",
+      "summary": "xFP focuses solely on opportunity. Here are the leaders for 2026.",
+      "publishedAt": "2026-12-08T17:50:17Z",
+      "teamIds": []
+    },
+    {
+      "id": "5d67837c042d9f80",
+      "source": "espn",
+      "url": "https://espn.com/fantasy/football/story/_/id/49869659/fantasy-football-2026-expected-fantasy-points-xfp-wr",
+      "title": "Expected fantasy points (xFP): 2026 leaderboard for WRs",
+      "summary": "xFP focuses solely on opportunity. Here are the leaders for 2026.",
+      "publishedAt": "2026-12-08T17:48:40Z",
+      "teamIds": []
+    },
+    {
+      "id": "33cf91fb12b5eb9b",
+      "source": "espn",
+      "url": "https://espn.com/fantasy/football/story/_/id/49869631/2026-fantasy-football-expected-fantasy-points-xfp-rb",
+      "title": "Expected fantasy points (xFP): 2026 leaderboard for RBs",
+      "summary": "xFP focuses solely on opportunity. Here are the leaders for 2026.",
+      "publishedAt": "2026-12-08T17:47:35Z",
+      "teamIds": []
+    },
     {
       "id": "200a5d920c3934d7",
       "source": "espn",
@@ -54,7 +142,7 @@
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50723014/pro-football-hall-fame-trims-2027-player-nominees-25",
       "title": "Roethlisberger, Peterson, Gronkowski, Brown, Sherman advance in HOF voting",
-      "summary": "Ben Roethlisberger, Adrian Peterson, Rob Gronkowski, Antonio Brown and Richard Sherman -- all first-time eligible former players -- were among 25 former players who advanced in the Pro Football Hall of Fame's revamped voting process.",
+      "summary": "Ben Roethlisberger, Adrian Peterson, Rob Gronkowski, Antonio Brown and Richard Sherman -- all first-time eligible players -- were among 25 former players who advanced in the Pro Football Hall of Fame's revamped voting process.",
       "publishedAt": "2026-12-08T17:23:44Z",
       "teamIds": []
     },
@@ -1540,97 +1628,6 @@
       "summary": null,
       "publishedAt": "2026-12-07T19:23:20Z",
       "teamIds": []
-    },
-    {
-      "id": "fb4baa89f2babfca",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50715747/is-shedeur-sanders-viable-fantasy-option-coming-weeks",
-      "title": "Is Shedeur Sanders a viable fantasy option in the coming weeks?",
-      "summary": null,
-      "publishedAt": "2026-12-07T19:20:03Z",
-      "teamIds": []
-    },
-    {
-      "id": "bdcd86febe5f772d",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-lt-penei-sewell-will-miss-at-least-six-weeks-with-mcl-sprain",
-      "title": "Lions LT Penei Sewell is expected to miss at least six weeks with MCL sprain",
-      "summary": "Sewell would potentially return in the postseason.",
-      "publishedAt": "2026-12-07T19:17:19Z",
-      "teamIds": [
-        "8"
-      ]
-    },
-    {
-      "id": "e0a85d525c79baae",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jets-open-21-day-window-for-lb-marcelino-mccrary-ball",
-      "title": "Jets open 21-day window for LB Marcelino McCrary-Ball",
-      "summary": "The Jets have designated linebacker Marcelino McCrary-Ball to return from injured reserve.",
-      "publishedAt": "2026-12-07T19:11:15Z",
-      "teamIds": [
-        "20"
-      ]
-    },
-    {
-      "id": "31722fb6ef19a9d2",
-      "source": "espn",
-      "url": "https://espn.com/espn/betting/story/_/id/39908218/a-line-sports-gambling-scandals-2018",
-      "title": "Suspensions, arrests and bans: Sports betting scandals since the repeal of PASPA",
-      "summary": "Tracking the latest and noteworthy scandals since the Supreme Court struck down the ban on sports betting.",
-      "publishedAt": "2026-12-07T19:00:25Z",
-      "teamIds": []
-    },
-    {
-      "id": "7914f72f3d8fb954",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/andy-reid-good-chance-justin-tucker-continues-to-kick-this-week",
-      "title": "Andy Reid: \"Good chance\" Justin Tucker continues to kick this week",
-      "summary": "The Chiefs are not planning to switch kickers again for Week 14.",
-      "publishedAt": "2026-12-07T18:55:22Z",
-      "teamIds": [
-        "12"
-      ]
-    },
-    {
-      "id": "5dc124400c427abd",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/brock-purdy-is-now-the-clear-mvp-favorite",
-      "title": "Brock Purdy is now the clear MVP favorite",
-      "summary": "In recent weeks, the MVP chase had become a two-man race.",
-      "publishedAt": "2026-12-07T18:52:35Z",
-      "teamIds": []
-    },
-    {
-      "id": "1eaa16878d0aeb34",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50715610/is-bill-belichick-returning-nfl-possibility",
-      "title": "Is Bill Belichick returning to the NFL a possibility?",
-      "summary": null,
-      "publishedAt": "2026-12-07T18:42:28Z",
-      "teamIds": []
-    },
-    {
-      "id": "41077ab98a91fbb8",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50715286/falcons-rule-michael-penix-jr-shoulder-week-14",
-      "title": "Falcons rule out Michael Penix Jr. (shoulder) for Week 14",
-      "summary": "Quarterback Michael Penix Jr. has been ruled out for the Falcons' Week 14 game at Cleveland because of an injury to his throwing shoulder.",
-      "publishedAt": "2026-12-07T18:36:34Z",
-      "teamIds": [
-        "1"
-      ]
-    },
-    {
-      "id": "f08d7ffa064fcffe",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/malik-nabers-j-j-mccarthy-sideline-outburst-giants-qb",
-      "title": "Giants' Malik Nabers explains sideline outburst directed at J.J. McCarthy, teammate downplays incident",
-      "summary": "The Giants' star receiver was captured demanding the ball during Sunday's loss, but McCarthy defended Nabers as an \"ultimate competitor\" whose intentions were pure",
-      "publishedAt": "2026-12-07T18:36:33Z",
-      "teamIds": [
-        "19"
-      ]
     }
   ]
 }
