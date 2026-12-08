@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T05:09:30Z",
+  "updatedAt": "2026-12-08T05:47:30Z",
   "items": [
     {
       "id": "326d5ec9f389e9a1",
@@ -25,6 +25,18 @@
         "24",
         "15",
         "20"
+      ]
+    },
+    {
+      "id": "71079c724c92f50d",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50707547/nfl-week-13-trolls",
+      "title": "Seahawks poke fun at Cowboys after MNF win to headline NFL Week 13 trolls",
+      "summary": "NFL teams remained petty in Week 13, led by posts from the Seattle Seahawks aimed at the Dallas Cowboys.",
+      "publishedAt": "2026-12-08T04:50:05Z",
+      "teamIds": [
+        "6",
+        "26"
       ]
     },
     {
@@ -1673,17 +1685,6 @@
       "publishedAt": "2026-12-07T07:46:19Z",
       "teamIds": [
         "34"
-      ]
-    },
-    {
-      "id": "e4f8c087ad4dd358",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50711979/defense-fuels-steelers-win-vs-texans-afc-north-lead",
-      "title": "Dominant defense fuels Steelers to second straight win, AFC North lead",
-      "summary": "Behind a dominant effort from their defense, the Steelers gutted out a rainy, muddy 13-10 win against the Texans on Sunday night to reclaim the top spot in the AFC North.",
-      "publishedAt": "2026-12-07T07:34:59Z",
-      "teamIds": [
-        "23"
       ]
     }
   ]
