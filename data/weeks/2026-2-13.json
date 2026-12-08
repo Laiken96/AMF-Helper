@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 13,
-  "fetchedAt": "2026-12-07T04:47:19Z",
+  "fetchedAt": "2026-12-08T01:47:18Z",
   "source": "espn",
   "games": [
     {
@@ -300,10 +300,10 @@
       "kickoffUtc": "2026-12-08T01:15:00Z",
       "homeId": "26",
       "awayId": "6",
-      "status": "scheduled",
-      "statusDetail": "12/7 - 8:15 PM EST",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "in_progress",
+      "statusDetail": "2:59 - 1st",
+      "homeScore": 7,
+      "awayScore": 10,
       "venue": "Lumen Field",
       "neutralSite": false,
       "venueInfo": {

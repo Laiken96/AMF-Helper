@@ -1,7 +1,40 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T00:47:33Z",
+  "updatedAt": "2026-12-08T01:47:23Z",
   "items": [
+    {
+      "id": "f15d09fb219ce491",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/zach-charbonnet-scores-first-td-of-the-season-as-seattle-ties-dallas-7-7",
+      "title": "Zach Charbonnet scores first TD of the season as Seattle ties Dallas 7-7",
+      "summary": "The Cowboys scored 1:28 into the game.",
+      "publishedAt": "2026-12-08T01:35:01Z",
+      "teamIds": [
+        "6"
+      ]
+    },
+    {
+      "id": "a2f7069a6d555e3b",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/ceedee-lamb-scores-on-third-play-from-scrimmage-for-7-0-dallas-lead",
+      "title": "CeeDee Lamb scores on third play from scrimmage for 7-0 Dallas lead",
+      "summary": "The Cowboys aren't going to roll over in Seattle tonight.",
+      "publishedAt": "2026-12-08T01:24:11Z",
+      "teamIds": [
+        "6"
+      ]
+    },
+    {
+      "id": "bfdb05a337b8d93c",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50717933/swagu-super-catch-sends-fan-super-bowl",
+      "title": "Swagu's 'Super Catch' sends fan to the Super Bowl",
+      "summary": null,
+      "publishedAt": "2026-12-08T01:14:59Z",
+      "teamIds": [
+        "26"
+      ]
+    },
     {
       "id": "7c084cb63627bd38",
       "source": "espn",
@@ -1172,6 +1205,19 @@
       ]
     },
     {
+      "id": "46536660f6d0401b",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/nfl-week-13-grades-for-all-32-teams-bengals-fail-49ers-bears-bills",
+      "title": "Week 13 grades for every team: Bengals get failing grade, 49ers and Bears both earn 'A-'",
+      "summary": "It was an ugly week for the Bengals",
+      "publishedAt": "2026-12-07T14:11:12Z",
+      "teamIds": [
+        "3",
+        "4",
+        "25"
+      ]
+    },
+    {
       "id": "aa4d1b0ace699d1d",
       "source": "pft",
       "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/brock-purdy-whirlwind-weekend-wasnt-easy-but-we-made-it-happen",
@@ -1638,49 +1684,6 @@
       "publishedAt": "2026-12-07T02:44:57Z",
       "teamIds": [
         "22"
-      ]
-    },
-    {
-      "id": "27e3bfdee3b4e61f",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50710552/bills-joe-brady-stands-late-decisions-patriots",
-      "title": "Bills' Joe Brady: No regrets not trying go-ahead field goal against Patriots",
-      "summary": "Joe Brady stood by his decision to try a fourth-and-goal sneak with Josh Allen rather than a field goal in the closing minutes Sunday with Buffalo down by just two points.",
-      "publishedAt": "2026-12-07T02:44:23Z",
-      "teamIds": [
-        "2",
-        "17"
-      ]
-    },
-    {
-      "id": "3af00ad371e4bd4e",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50710493/steelers-rb-rico-dowdle-ruled-concussion-vs-texans",
-      "title": "Steelers RB Rico Dowdle exits with concussion vs. Texans",
-      "summary": "Steelers RB Rico Dowdle exited because of a concussion after taking a hard hit from Texans defensive back Jalen Pitre in the first quarter of Sunday night's win.",
-      "publishedAt": "2026-12-07T02:37:37Z",
-      "teamIds": [
-        "23"
-      ]
-    },
-    {
-      "id": "2d3689451d8d5e5b",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50702100/week-13-highlights-sunday-best-plays-touchdowns-2026",
-      "title": "Week 13 NFL highlights: Best plays, moments, touchdowns, more",
-      "summary": "Check here for all of the top moments, TDs and analysis from Sunday's games.",
-      "publishedAt": "2026-12-07T02:30:06Z",
-      "teamIds": []
-    },
-    {
-      "id": "2f9c7d50e06b86a2",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/justin-jefferson-after-219-yard-game-i-feel-like-myself-again",
-      "title": "Justin Jefferson after 219-yard game: \"I feel like myself again\"",
-      "summary": "If Vikings receiver Justin Jefferson had lost a step, he's found it.",
-      "publishedAt": "2026-12-07T02:27:26Z",
-      "teamIds": [
-        "16"
       ]
     }
   ]
