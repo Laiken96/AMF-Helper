@@ -6,7 +6,7 @@
   "baselineFrom": "2026-12-10T05:00:00Z",
   "baseline": null,
   "current": {
-    "takenAt": "2026-12-07T22:47:24Z",
+    "takenAt": "2026-12-08T00:47:31Z",
     "games": [
       {
         "gameId": "401873109",
@@ -55,7 +55,7 @@
             "roles": [
               "receiving"
             ],
-            "status": null
+            "status": "Questionable"
           },
           {
             "athleteId": "4431452",
@@ -67,7 +67,7 @@
               "qb",
               "passing"
             ],
-            "status": "Out"
+            "status": null
           },
           {
             "athleteId": "4569173",
@@ -925,6 +925,17 @@
             "status": "Out"
           },
           {
+            "athleteId": "3059989",
+            "name": "Nick Mullens",
+            "pos": "QB",
+            "teamId": "26",
+            "teamAbbr": "SEA",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
+          },
+          {
             "athleteId": "3912547",
             "name": "Sam Darnold",
             "pos": "QB",
@@ -935,17 +946,6 @@
               "passing"
             ],
             "status": null
-          },
-          {
-            "athleteId": "3924327",
-            "name": "Drew Lock",
-            "pos": "QB",
-            "teamId": "26",
-            "teamAbbr": "SEA",
-            "roles": [
-              "qb"
-            ],
-            "status": "Injured Reserve"
           },
           {
             "athleteId": "4430878",
