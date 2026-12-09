@@ -1,7 +1,69 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T13:47:32Z",
+  "updatedAt": "2026-12-09T14:47:31Z",
   "items": [
+    {
+      "id": "6d4d94c978acbfed",
+      "source": "espn",
+      "url": "https://espn.com/fantasy/football/story/_/id/50731224/facts-feelings-fantasy-advice-week-14",
+      "title": "Facts vs. Feelings: Six players who can help you win this week and two that won't",
+      "summary": "Fernando Mendoza, Carnell Tate and Kyle Monangai are ascendent, Jonathan Taylor might be back, Bijan Robinson is a concern and nobody should be trusting Jaylen Waddle anymore.",
+      "publishedAt": "2026-12-09T14:29:11Z",
+      "teamIds": []
+    },
+    {
+      "id": "7731e954fb596037",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50731619/aj-barner-week-14-fantasy-preview",
+      "title": "AJ Barner's Week 14 fantasy preview",
+      "summary": null,
+      "publishedAt": "2026-12-09T14:17:04Z",
+      "teamIds": []
+    },
+    {
+      "id": "3a0bac52e2b3824a",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/nfl-week-14-upset-alert-patriots-jets-packers-2026",
+      "title": "NFL Week 14 upset alert: Patriots, Jets, Packers are three live home underdogs",
+      "summary": "Breaking down five potential NFL Week 14 upsets, including the Patriots against the Vikings and the Packers against the Bills",
+      "publishedAt": "2026-12-09T14:15:03Z",
+      "teamIds": [
+        "2",
+        "9",
+        "16",
+        "17",
+        "20"
+      ]
+    },
+    {
+      "id": "4587fea9a09a3136",
+      "source": "cbs",
+      "url": "https://cbssports.com/nba/news/celtics-spurs-advance-to-nba-cup-final-michigan-finds-new-focus-for-coaching-search",
+      "title": "Celtics, Spurs advance to NBA Cup final; Michigan finds new focus for coaching search",
+      "summary": "Plus Pete Prisco's Week 14 NFL Power Rankings",
+      "publishedAt": "2026-12-09T14:07:02Z",
+      "teamIds": []
+    },
+    {
+      "id": "9992487617424810",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50731560/belichick-only-way-dak-stay-cowboys",
+      "title": "Jordan Rodgers: Belichick the only way Dak should stay on Cowboys",
+      "summary": null,
+      "publishedAt": "2026-12-09T14:05:20Z",
+      "teamIds": [
+        "6"
+      ]
+    },
+    {
+      "id": "c6f12e139ca8e3e6",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50731559/jonathan-taylor-week-14-fantasy-preview",
+      "title": "Jonathan Taylor's Week 14 fantasy preview",
+      "summary": null,
+      "publishedAt": "2026-12-09T13:54:57Z",
+      "teamIds": []
+    },
     {
       "id": "2abbcd9a696936ae",
       "source": "espn",
@@ -22,6 +84,19 @@
       "publishedAt": "2026-12-09T13:28:03Z",
       "teamIds": [
         "3"
+      ]
+    },
+    {
+      "id": "76ca0e7e7518f172",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/nfl-week-14-picks-predictions-best-bets-packers-bills-jets-2026",
+      "title": "NFL Week 14 picks, predictions, best bets: Packers further Josh Allen's slump, Jets stun Broncos",
+      "summary": "Tyler Sullivan picks every game on the Week 14 schedule, including five locks against the spread",
+      "publishedAt": "2026-12-09T12:54:03Z",
+      "teamIds": [
+        "7",
+        "9",
+        "20"
       ]
     },
     {
@@ -1514,94 +1589,6 @@
       "summary": "JSN has 1,377 receiving yards through 12 games. We are tracking how close he comes to breaking Calvin Johnson's record of 1,964 yards.",
       "publishedAt": "2026-12-08T05:00:13Z",
       "teamIds": [
-        "26"
-      ]
-    },
-    {
-      "id": "896c9cd23368b614",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/2027-nfl-draft-order-full-list-of-first-round-picks-chargers-hold-no-1-pick",
-      "title": "2027 NFL Draft order, full list of first-round picks: Cowboys loss gives Jets three picks in top 12",
-      "summary": "The Chargers and Dolphins are locked in a battle for the top overall pick, while the Jets hold three selections inside the top 12",
-      "publishedAt": "2026-12-08T04:55:23Z",
-      "teamIds": [
-        "6",
-        "24",
-        "15",
-        "20"
-      ]
-    },
-    {
-      "id": "71079c724c92f50d",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50707547/nfl-week-13-trolls",
-      "title": "Seahawks poke fun at Cowboys after MNF win to headline NFL Week 13 trolls",
-      "summary": "NFL teams remained petty in Week 13, led by posts from the Seattle Seahawks aimed at the Dallas Cowboys.",
-      "publishedAt": "2026-12-08T04:50:05Z",
-      "teamIds": [
-        "6",
-        "26"
-      ]
-    },
-    {
-      "id": "695794f5c8f89d35",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/six-lessons-learned-nfl-week-13-brock-purdy-mvp-broncos-find-wr1",
-      "title": "Six lessons learned, NFL Week 13: Brock Purdy is MVP, Broncos find WR1, Bengals have glaring defensive problem",
-      "summary": "Plus, why Mason Rudolph might actually be a better fit for the Steelers than Aaron Rodgers",
-      "publishedAt": "2026-12-08T04:46:22Z",
-      "teamIds": [
-        "4",
-        "7",
-        "23"
-      ]
-    },
-    {
-      "id": "1fda81ccc1a14127",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50719173/cowboys-seahawks-mnf-week-13-sam-darnold-defense",
-      "title": "Sam Darnold, Seahawks' offense have impressive showing against Cowboys",
-      "summary": "Seattle's defense stifles Dak Prescott and Dallas' offense, and QB Sam Darnold steps up in a dominant win.",
-      "publishedAt": "2026-12-08T04:45:43Z",
-      "teamIds": [
-        "6",
-        "26"
-      ]
-    },
-    {
-      "id": "aad8930dfdb6ebff",
-      "source": "espn",
-      "url": "https://espn.com/nfl/recap?gameId=401873108",
-      "title": "Zach Charbonnet leads dominant Seahawks running game in 36-10 rout of Cowboys",
-      "summary": "Zach Charbonnet rushed for 111 yards and two touchdowns, and Seattle forced three turnovers by Dallas quarterback Dak Prescott as the Seahawks routed the Cowboys 36-10 on Monday night.",
-      "publishedAt": "2026-12-08T04:41:32Z",
-      "teamIds": [
-        "6",
-        "26"
-      ]
-    },
-    {
-      "id": "4c1e9a282f2d3bc6",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50719351/shaq-ritual-backfires-cowboys",
-      "title": "Shaq's ritual backfires on his Cowboys",
-      "summary": null,
-      "publishedAt": "2026-12-08T04:27:26Z",
-      "teamIds": [
-        "6",
-        "26"
-      ]
-    },
-    {
-      "id": "7cd5d7b579d114e8",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/2026-nfl-playoff-picture-standings-broncos-chiefs-nfc-afc-bills",
-      "title": "NFL playoff picture, standings: Seahawks gets huge win; Broncos, Chiefs inch closer to AFC's No. 1 seed",
-      "summary": "A comprehensive look at all seven seeds in the AFC and NFC and the teams on the outside looking in",
-      "publishedAt": "2026-12-08T04:20:03Z",
-      "teamIds": [
-        "7",
-        "12",
         "26"
       ]
     }
