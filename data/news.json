@@ -1,7 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T07:47:23Z",
+  "updatedAt": "2026-12-09T09:47:27Z",
   "items": [
+    {
+      "id": "c541e4a23f9cd05f",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/bobby-wagner-could-make-his-lions-debut-on-sunday",
+      "title": "Bobby Wagner could make his Lions debut on Sunday",
+      "summary": "Lions head coach Dan Campbell said the veteran linebacker might be ready to go as soon as this week.",
+      "publishedAt": "2026-12-09T09:08:11Z",
+      "teamIds": [
+        "8"
+      ]
+    },
     {
       "id": "1d4404a2ae6850bd",
       "source": "espn",
@@ -1591,17 +1602,6 @@
       "publishedAt": "2026-12-08T01:24:11Z",
       "teamIds": [
         "6"
-      ]
-    },
-    {
-      "id": "bfdb05a337b8d93c",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50717933/swagu-super-catch-sends-fan-super-bowl",
-      "title": "Swagu's 'Super Catch' sends fan to the Super Bowl",
-      "summary": null,
-      "publishedAt": "2026-12-08T01:14:59Z",
-      "teamIds": [
-        "26"
       ]
     }
   ]
