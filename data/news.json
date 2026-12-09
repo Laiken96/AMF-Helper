@@ -1,7 +1,57 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T12:47:32Z",
+  "updatedAt": "2026-12-09T13:47:32Z",
   "items": [
+    {
+      "id": "2abbcd9a696936ae",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50731341/cousins-absolutely-makes-vikings-legit-super-bowl-contender",
+      "title": "Rodgers: Cousins absolutely makes Vikings a legit Super Bowl contender",
+      "summary": null,
+      "publishedAt": "2026-12-09T13:40:19Z",
+      "teamIds": [
+        "16"
+      ]
+    },
+    {
+      "id": "f480443a4fb93262",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50731353/tyrique-stevenson-waived-bears",
+      "title": "Tyrique Stevenson waived by Bears",
+      "summary": null,
+      "publishedAt": "2026-12-09T13:28:03Z",
+      "teamIds": [
+        "3"
+      ]
+    },
+    {
+      "id": "0c44acb082cfba0b",
+      "source": "cbs",
+      "url": "https://cbssports.com/betting/news/nfl-odds-picks-predictions-best-bets-week-14-2026",
+      "title": "Week 14 NFL odds, picks, predictions: Computer model backs Panthers and Chargers",
+      "summary": "SportsLine's advanced model has simulated every game on the Week 14 NFL schedule 10,000 times and locked in its NFL best bets today",
+      "publishedAt": "2026-12-09T12:52:42Z",
+      "teamIds": [
+        "29",
+        "24"
+      ]
+    },
+    {
+      "id": "a193ce8b70cad3bc",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/pete-priscos-week-14-nfl-picks-packers-bills-jaguars-steelers",
+      "title": "Prisco's Week 14 NFL picks: Vikings handle Patriots on 'TNF,' Packers upset Bills, more",
+      "summary": "Pete Prisco reveals all of his Week 14 picks, including the Seahawks to roll over the Giants",
+      "publishedAt": "2026-12-09T12:50:46Z",
+      "teamIds": [
+        "2",
+        "9",
+        "16",
+        "17",
+        "19",
+        "26"
+      ]
+    },
     {
       "id": "b70b8a961f8e1e40",
       "source": "cbs",
@@ -257,9 +307,7 @@
       "title": "Cockcroft's standout players to go for in IDP leagues in Week 14",
       "summary": null,
       "publishedAt": "2026-12-08T23:45:26Z",
-      "teamIds": [
-        "3"
-      ]
+      "teamIds": []
     },
     {
       "id": "5b1afdd8084cdcd7",
@@ -1556,53 +1604,6 @@
         "12",
         "26"
       ]
-    },
-    {
-      "id": "0a000e1646f72056",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-seahawks-embarrass-cowboys-36-10",
-      "title": "Monday Night Football: Seahawks embarrass Cowboys 36-10",
-      "summary": "The Seahawks rushed for 208 yards and forced three Dak Prescott turnovers.",
-      "publishedAt": "2026-12-08T04:10:49Z",
-      "teamIds": [
-        "6",
-        "26"
-      ]
-    },
-    {
-      "id": "46536660f6d0401b",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/nfl-week-13-grades-for-all-32-teams-bengals-fail-49ers-bears-bills",
-      "title": "Week 13 grades for every team: Cowboys get failing Monday night grade, 49ers and Bears both earn 'A-'",
-      "summary": "It was an ugly week for the Bengals",
-      "publishedAt": "2026-12-08T04:10:20Z",
-      "teamIds": [
-        "3",
-        "4",
-        "6",
-        "25"
-      ]
-    },
-    {
-      "id": "55c3b3189e3acd82",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50719382/seahawks-run-rampant-blow-cowboys-36-10-mnf",
-      "title": "Seahawks run rampant, blow out Cowboys 36-10 on MNF",
-      "summary": null,
-      "publishedAt": "2026-12-08T04:08:44Z",
-      "teamIds": [
-        "6",
-        "26"
-      ]
-    },
-    {
-      "id": "57245d42a053a0ff",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50718972/super-bowl-lxi-adds-mariah-carey-john-legend-lainey-wilson",
-      "title": "Mariah Carey, John Legend, Lainey Wilson added to Super Bowl LXI lineup",
-      "summary": "Mariah Carey will return to sing the national anthem at the Super Bowl in February, with John Legend and Lainey Wilson rounding out the pregame lineup.",
-      "publishedAt": "2026-12-08T03:36:35Z",
-      "teamIds": []
     }
   ]
 }
