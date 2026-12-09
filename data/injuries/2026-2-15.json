@@ -6,7 +6,7 @@
   "baselineFrom": "2026-12-17T05:00:00Z",
   "baseline": null,
   "current": {
-    "takenAt": "2026-12-09T22:47:29Z",
+    "takenAt": "2026-12-09T23:47:23Z",
     "games": [
       {
         "gameId": "401873124",
@@ -67,6 +67,17 @@
               "rushing"
             ],
             "status": null
+          },
+          {
+            "athleteId": "4241464",
+            "name": "Mac Jones",
+            "pos": "QB",
+            "teamId": "25",
+            "teamAbbr": "SF",
+            "roles": [
+              "qb"
+            ],
+            "status": "Questionable"
           },
           {
             "athleteId": "4361741",
@@ -301,7 +312,7 @@
               "passing",
               "rushing"
             ],
-            "status": "Questionable"
+            "status": null
           }
         ]
       },
@@ -700,7 +711,7 @@
             "roles": [
               "receiving"
             ],
-            "status": "Questionable"
+            "status": null
           },
           {
             "athleteId": "4819231",
@@ -734,7 +745,7 @@
             "roles": [
               "rushing"
             ],
-            "status": "Questionable"
+            "status": null
           },
           {
             "athleteId": "4869645",
@@ -774,7 +785,7 @@
               "qb",
               "passing"
             ],
-            "status": "Out"
+            "status": null
           },
           {
             "athleteId": "4361370",
