@@ -1,7 +1,30 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T11:47:23Z",
+  "updatedAt": "2026-12-09T12:47:32Z",
   "items": [
+    {
+      "id": "b70b8a961f8e1e40",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/afc-playoff-picture-ranking-wild-card-contenders-patriots-texans-steelers",
+      "title": "AFC playoff picture: Ranking wild card contenders as Patriots earn statement win, Texans tumble",
+      "summary": "After Week 14, the postseason bubble is shrinking, and New England and Houston are moving in opposite directions",
+      "publishedAt": "2026-12-09T12:16:09Z",
+      "teamIds": [
+        "34",
+        "17"
+      ]
+    },
+    {
+      "id": "82048b21c3ce8de2",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-mccarthy-we-never-lost-faith-in-dk-metcalf",
+      "title": "Mike McCarthy: We never lost faith in DK Metcalf",
+      "summary": "The Steelers have won two straight games since Aaron Rodgers's departure and increased contributions from wide receiver DK Metcalf on offense.",
+      "publishedAt": "2026-12-09T12:08:59Z",
+      "teamIds": [
+        "23"
+      ]
+    },
     {
       "id": "b2d6af5a0a1bf572",
       "source": "pft",
@@ -1580,28 +1603,6 @@
       "summary": "Mariah Carey will return to sing the national anthem at the Super Bowl in February, with John Legend and Lainey Wilson rounding out the pregame lineup.",
       "publishedAt": "2026-12-08T03:36:35Z",
       "teamIds": []
-    },
-    {
-      "id": "2d759fdcb1c78767",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/kyle-shanahan-on-mike-mcdaniel-were-good-with-where-our-staffs-at-right-now",
-      "title": "Kyle Shanahan on Mike McDaniel: \"We're good with where our staff's at right now\"",
-      "summary": "When Kyle Shanahan became the head coach of the 49ers in 2017, one of the initial members of his coaching staff was Mike McDaniel.",
-      "publishedAt": "2026-12-08T03:25:09Z",
-      "teamIds": [
-        "25"
-      ]
-    },
-    {
-      "id": "d5ad7d17c40ca1cf",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50676285/eagles-jalen-hurts-faq-recovery-contract-nflpa-review",
-      "title": "Eagles QB Jalen Hurts FAQ: Recovery, contract, NFLPA review and more",
-      "summary": "What's next for Jalen Hurts, his blood clot recovery and the Eagles' timeline?",
-      "publishedAt": "2026-12-08T03:25:08Z",
-      "teamIds": [
-        "21"
-      ]
     }
   ]
 }
