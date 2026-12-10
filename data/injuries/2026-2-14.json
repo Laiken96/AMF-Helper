@@ -1121,7 +1121,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-10T18:20:41Z",
+    "takenAt": "2026-12-10T18:31:02Z",
     "games": [
       {
         "gameId": "401873109",
@@ -1267,7 +1267,7 @@
             "roles": [
               "receiving"
             ],
-            "status": null
+            "status": "Questionable"
           }
         ]
       },
@@ -2145,7 +2145,7 @@
             "roles": [
               "receiving"
             ],
-            "status": null
+            "status": "Questionable"
           },
           {
             "athleteId": "4819231",
@@ -2248,6 +2248,16 @@
       "to": "Questionable"
     },
     {
+      "gameId": "401873110",
+      "athleteId": "5083076",
+      "name": "Harold Fannin Jr.",
+      "pos": "TE",
+      "teamAbbr": "CLE",
+      "kind": "neu",
+      "from": null,
+      "to": "Questionable"
+    },
+    {
       "gameId": "401873111",
       "athleteId": "4711533",
       "name": "Ollie Gordon II",
@@ -2263,6 +2273,16 @@
       "name": "Jayden Daniels",
       "pos": "QB",
       "teamAbbr": "WSH",
+      "kind": "neu",
+      "from": null,
+      "to": "Questionable"
+    },
+    {
+      "gameId": "401873122",
+      "athleteId": "4248528",
+      "name": "Christian Watson",
+      "pos": "WR",
+      "teamAbbr": "GB",
       "kind": "neu",
       "from": null,
       "to": "Questionable"
