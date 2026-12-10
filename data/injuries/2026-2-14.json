@@ -1121,7 +1121,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-10T21:20:39Z",
+    "takenAt": "2026-12-10T21:30:55Z",
     "games": [
       {
         "gameId": "401873109",
@@ -1479,7 +1479,7 @@
               "passing",
               "rushing"
             ],
-            "status": "Questionable"
+            "status": null
           }
         ]
       },
@@ -2262,16 +2262,6 @@
       "name": "Ollie Gordon II",
       "pos": "RB",
       "teamAbbr": "MIA",
-      "kind": "neu",
-      "from": null,
-      "to": "Questionable"
-    },
-    {
-      "gameId": "401873113",
-      "athleteId": "4426348",
-      "name": "Jayden Daniels",
-      "pos": "QB",
-      "teamAbbr": "WSH",
       "kind": "neu",
       "from": null,
       "to": "Questionable"
