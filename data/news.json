@@ -1,7 +1,28 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T09:47:24Z",
+  "updatedAt": "2026-12-10T10:47:27Z",
   "items": [
+    {
+      "id": "636a5bc4687afa6b",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-14",
+      "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 14",
+      "summary": "The 49ers will clinch the NFC West if they beat the Rams.",
+      "publishedAt": "2026-12-10T10:33:13Z",
+      "teamIds": [
+        "14",
+        "25"
+      ]
+    },
+    {
+      "id": "67caf4dd703fe8e7",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-did-tyreek-hill-a-favor-by-suspending-him-while-unsigned",
+      "title": "NFL did Tyreek Hill a favor by suspending him while unsigned",
+      "summary": "Wednesday's news that free-agent receiver Tyreek Hill has been suspended for the rest of the season constitutes good news for Hill.",
+      "publishedAt": "2026-12-10T10:26:54Z",
+      "teamIds": []
+    },
     {
       "id": "05104adcca391b9c",
       "source": "pft",
@@ -1591,27 +1612,6 @@
       "publishedAt": "2026-12-08T23:21:15Z",
       "teamIds": [
         "33"
-      ]
-    },
-    {
-      "id": "9607ec41441368e1",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50726049/why-jonah-coleman-fantasy-rb1-week-14",
-      "title": "Why Jonah Coleman is a fantasy RB1 in Week 14",
-      "summary": null,
-      "publishedAt": "2026-12-08T23:19:52Z",
-      "teamIds": []
-    },
-    {
-      "id": "8093e4e022f3eba4",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/is-the-blueprint-out-on-buffalo-how-patriots-handed-bills-their-only-two-losses-of-the-season",
-      "title": "Is the blueprint out on Buffalo? How Patriots handed Bills their only two losses of the season",
-      "summary": "New England has put together a secret sauce to beating Buffalo that no one else in the NFL has been able to replicate",
-      "publishedAt": "2026-12-08T22:54:35Z",
-      "teamIds": [
-        "2",
-        "17"
       ]
     }
   ]
