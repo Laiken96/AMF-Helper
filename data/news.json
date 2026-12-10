@@ -1,13 +1,33 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T01:47:25Z",
+  "updatedAt": "2026-12-10T02:47:30Z",
   "items": [
+    {
+      "id": "a225cd2b88caea90",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-suspends-free-agent-perrion-winfrey-for-a-year",
+      "title": "NFL suspends free agent Perrion Winfrey for a year",
+      "summary": "The NFL has suspended free agent defensive tackle Perrion Winfrey for one year for undisclosed reasons.",
+      "publishedAt": "2026-12-10T02:06:10Z",
+      "teamIds": []
+    },
+    {
+      "id": "0383bf7f987fe4a1",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jalen-hurts-returns-to-eagles-facility-participates-in-meetings",
+      "title": "Jalen Hurts returns to Eagles' facility, participates in meetings",
+      "summary": "Hurts continues to recover from blood clots in his lungs.",
+      "publishedAt": "2026-12-10T01:56:19Z",
+      "teamIds": [
+        "21"
+      ]
+    },
     {
       "id": "c26a4c9c45b3d79f",
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50736737/giants-kayvon-thibodeaux-rant-boomer-esiason-critique",
       "title": "Giants' Kayvon Thibodeaux goes off after Boomer Esiason's critique",
-      "summary": "Kayvon Thibodeaux did not appreciate the criticism levied by former NFL quarterback and current WFAN morning show host Boomer Esiason.",
+      "summary": "Kayvon Thibodeaux did not appreciate the criticism levied by former NFL quarterback and current WFAN radio morning show host Boomer Esiason.",
       "publishedAt": "2026-12-10T01:25:49Z",
       "teamIds": [
         "19"
@@ -25,12 +45,30 @@
       ]
     },
     {
+      "id": "a714f91eb2dbd670",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/nfl-banishes-former-fourth-round-draft-pick-perrion-winfrey-for-one-year",
+      "title": "NFL banishes former fourth-round draft pick Perrion Winfrey for at least one year",
+      "summary": "The suspension occurred back in October",
+      "publishedAt": "2026-12-10T01:09:47Z",
+      "teamIds": []
+    },
+    {
       "id": "7920a25c47dbace5",
       "source": "pft",
       "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/brendan-sorsby-wishes-hed-taken-accountability-sooner",
       "title": "Brendan Sorsby wishes he'd taken accountability sooner",
       "summary": "Former Indiana, Cincinnati, and Texas Tech (sort of) quarterback Brendan Sorsby will enter the 2027 NFL draft, after not playing football anywhere in 2026.",
       "publishedAt": "2026-12-10T01:02:42Z",
+      "teamIds": []
+    },
+    {
+      "id": "66161ce066153424",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/nfl-week-14-injuries-update-on-jahmyr-gibbs-joe-burrow-cam-skattebo-more",
+      "title": "NFL Week 14 injuries: Updates on Jahmyr Gibbs, Joe Burrow, Cam Skattebo, Carnell Tate, more",
+      "summary": "A complete rundown of every team's current injury situation",
+      "publishedAt": "2026-12-10T00:43:20Z",
       "teamIds": []
     },
     {
@@ -1573,51 +1611,6 @@
       "teamIds": [
         "29",
         "24"
-      ]
-    },
-    {
-      "id": "ae130763f030c2bc",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/window-led-by-bills-patriots-averaged-25-695-million-viewers-for-cbs",
-      "title": "Window led by Bills-Patriots averaged 25.695 million viewers for CBS",
-      "summary": "Late-afternoon Sunday continues to be the biggest window of the NFL week.",
-      "publishedAt": "2026-12-08T22:02:59Z",
-      "teamIds": [
-        "2",
-        "17"
-      ]
-    },
-    {
-      "id": "0881cd9e000e648a",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-put-malik-mustapha-on-ir-sign-dl-mckinnley-jackson",
-      "title": "49ers put Malik Mustapha on IR, sign DL McKinnley Jackson",
-      "summary": "49ers safety Malik Mustapha is set to miss at least a month with a broken forearm and he'll spend his recovery time on the injured reserve list.",
-      "publishedAt": "2026-12-08T22:00:37Z",
-      "teamIds": [
-        "25"
-      ]
-    },
-    {
-      "id": "0c7896b1f096f8f3",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-releasing-cb-tyrique-stevenson",
-      "title": "Bears releasing CB Tyrique Stevenson",
-      "summary": "The Bears are moving on from one of their cornerbacks.",
-      "publishedAt": "2026-12-08T21:51:37Z",
-      "teamIds": [
-        "3"
-      ]
-    },
-    {
-      "id": "8cca41ca2ffee959",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-waive-db-nick-whiteside",
-      "title": "Lions waive DB Nick Whiteside",
-      "summary": "The Lions parted ways with a member of their defensive backfield on Tuesday.",
-      "publishedAt": "2026-12-08T21:47:50Z",
-      "teamIds": [
-        "8"
       ]
     }
   ]
