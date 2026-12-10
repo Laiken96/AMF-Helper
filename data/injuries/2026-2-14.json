@@ -1121,7 +1121,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-10T05:01:26Z",
+    "takenAt": "2026-12-10T16:30:59Z",
     "games": [
       {
         "gameId": "401873109",
@@ -1479,7 +1479,7 @@
               "passing",
               "rushing"
             ],
-            "status": null
+            "status": "Questionable"
           }
         ]
       },
@@ -2236,5 +2236,16 @@
       }
     ]
   },
-  "changes": []
+  "changes": [
+    {
+      "gameId": "401873113",
+      "athleteId": "4426348",
+      "name": "Jayden Daniels",
+      "pos": "QB",
+      "teamAbbr": "WSH",
+      "kind": "neu",
+      "from": null,
+      "to": "Questionable"
+    }
+  ]
 }
