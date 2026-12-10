@@ -1121,7 +1121,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-10T22:10:36Z",
+    "takenAt": "2026-12-10T22:40:44Z",
     "games": [
       {
         "gameId": "401873109",
@@ -1553,7 +1553,7 @@
             "roles": [
               "receiving"
             ],
-            "status": null
+            "status": "Questionable"
           }
         ]
       },
@@ -2262,6 +2262,16 @@
       "name": "Ollie Gordon II",
       "pos": "RB",
       "teamAbbr": "MIA",
+      "kind": "neu",
+      "from": null,
+      "to": "Questionable"
+    },
+    {
+      "gameId": "401873114",
+      "athleteId": "4241478",
+      "name": "DeVonta Smith",
+      "pos": "WR",
+      "teamAbbr": "PHI",
       "kind": "neu",
       "from": null,
       "to": "Questionable"
