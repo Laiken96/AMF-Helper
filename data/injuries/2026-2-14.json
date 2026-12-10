@@ -1121,7 +1121,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-10T21:30:55Z",
+    "takenAt": "2026-12-10T22:01:07Z",
     "games": [
       {
         "gameId": "401873109",
@@ -1793,7 +1793,7 @@
               "qb",
               "passing"
             ],
-            "status": "Questionable"
+            "status": null
           },
           {
             "athleteId": "4362238",
@@ -2265,6 +2265,16 @@
       "kind": "neu",
       "from": null,
       "to": "Questionable"
+    },
+    {
+      "gameId": "401873119",
+      "athleteId": "3915511",
+      "name": "Joe Burrow",
+      "pos": "QB",
+      "teamAbbr": "CIN",
+      "kind": "weg",
+      "from": "Questionable",
+      "to": null
     },
     {
       "gameId": "401873120",
