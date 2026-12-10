@@ -1,7 +1,98 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T22:47:30Z",
+  "updatedAt": "2026-12-10T23:47:25Z",
   "items": [
+    {
+      "id": "8bb8d9c8a645d0ba",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/cbs-kelee-ringo-jonathan-jones-tariq-woolen-remain-out-of-eagles-practice",
+      "title": "CBs Kelee Ringo, Jonathan Jones, Tariq Woolen remain out of Eagles' practice",
+      "summary": "The Eagles are banged up in the secondary.",
+      "publishedAt": "2026-12-10T23:33:48Z",
+      "teamIds": [
+        "21"
+      ]
+    },
+    {
+      "id": "d7d946d875e19088",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50745907/sources-cb-tyrique-stevenson-signing-dolphins",
+      "title": "Sources: Tyrique Stevenson signing with Dolphins after being released by Bears",
+      "summary": "Cornerback Tyrique Stevenson Sr. is signing with the Dolphins, sources told ESPN's Adam Schefter and NFL Network's Ian Rapoport on Thursday.",
+      "publishedAt": "2026-12-10T23:32:54Z",
+      "teamIds": [
+        "3",
+        "15"
+      ]
+    },
+    {
+      "id": "2c98b28fa86946ff",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50744553/week-14-nfl-fashion",
+      "title": "NFL Week 14 arrivals: Patriots WR Mack Hollins pays homage to Patriots legend",
+      "summary": "Rounding up all top pregame and tunnel arrivals from around the league in Week 14.",
+      "publishedAt": "2026-12-10T23:31:28Z",
+      "teamIds": [
+        "17"
+      ]
+    },
+    {
+      "id": "6ac801107dd8e324",
+      "source": "espn",
+      "url": "https://espn.com/nfl/preview?gameId=401873118",
+      "title": "Raiders cling to playoff hopes as 1-11 Chargers head to Las Vegas",
+      "summary": "When the 2026 season kicked off, the idea that Sunday's Chargers -- Raiders game would have potential playoff implications would not...",
+      "publishedAt": "2026-12-10T23:18:32Z",
+      "teamIds": [
+        "24",
+        "13"
+      ]
+    },
+    {
+      "id": "4068f745f68fc4ea",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/harold-fannin-mason-graham-return-to-practice-for-browns",
+      "title": "Harold Fannin, Mason Graham return to practice for Browns",
+      "summary": "The Browns had six players out of practice on Wednesday and five of them were able to get back on the field Thursday.",
+      "publishedAt": "2026-12-10T22:56:15Z",
+      "teamIds": [
+        "5"
+      ]
+    },
+    {
+      "id": "faf37fb1ea7e775e",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/wr-deebo-samuel-returns-to-practice-but-wr-mike-evans-remains-out",
+      "title": "WR Deebo Samuel returns to practice, but WR Mike Evans remains out",
+      "summary": "49ers wide receiver Mike Evans remained out of practice Thursday.",
+      "publishedAt": "2026-12-10T22:52:41Z",
+      "teamIds": [
+        "25"
+      ]
+    },
+    {
+      "id": "25820f9e4764dd7f",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/can-offensive-coordinator-save-justin-herbert-mike-mcdaniel-firing-qb-rebound",
+      "title": "Can a midseason change save Justin Herbert? Why Mike McDaniel's firing might fuel a QB rebound",
+      "summary": "The Chargers shook up their coaching staff, and Herbert might benefit down the stretch of the season",
+      "publishedAt": "2026-12-10T22:50:58Z",
+      "teamIds": [
+        "24"
+      ]
+    },
+    {
+      "id": "b50cb171e69df0d4",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/tyrique-stevenson-to-sign-with-dolphins",
+      "title": "Tyrique Stevenson to sign with Dolphins",
+      "summary": "Cornerback Tyrique Stevenson went unclaimed on waivers after being dropped by the Bears earlier this week, but he has reportedly found a new home as a free agent.",
+      "publishedAt": "2026-12-10T22:49:02Z",
+      "teamIds": [
+        "3",
+        "15"
+      ]
+    },
     {
       "id": "77deca3cc5e8d8dc",
       "source": "pft",
@@ -87,7 +178,7 @@
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50745368/giants-malik-nabers-denies-mocking-jj-mccarthy-sunday",
       "title": "Giants' Malik Nabers denies mocking or yelling at J.J. McCarthy on Sunday",
-      "summary": "Giants star wide receiver Malik Nabers on Wednesday denied mocking or yelling at quarterback J.J. McCarthy on the sideline during Sunday's loss to the 49ers.",
+      "summary": "Giants star wide receiver Malik Nabers on Thursday denied mocking or yelling at quarterback J.J. McCarthy on the sideline during Sunday's loss to the 49ers.",
       "publishedAt": "2026-12-10T22:11:41Z",
       "teamIds": [
         "19"
@@ -671,7 +762,7 @@
       "id": "94dc5b7df8e837f2",
       "source": "cbs",
       "url": "https://cbssports.com/nfl/news/patriots-vs-vikings-prediction-odds-spread-line-thursday-night-football-picks",
-      "title": "Patriots vs. Vikings prediction, odds, spread, line: Thursday Night Football picks",
+      "title": "Patriots vs. Vikings prediction: Can Tommy DeVito work his magic against Vikings' defense?",
       "summary": "Tommy DeVito and the Patriots pursue their third consecutive victory as Kirk Cousins and the Vikings visit Foxborough for a pivotal Thursday night matchup with major playoff implications",
       "publishedAt": "2026-12-10T16:09:37Z",
       "teamIds": [
@@ -1564,93 +1655,6 @@
       "publishedAt": "2026-12-09T21:34:15Z",
       "teamIds": [
         "28"
-      ]
-    },
-    {
-      "id": "e4c6b024eb2757f9",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/eagles-list-riq-woolen-dallas-goedert-as-out-of-practice",
-      "title": "Eagles list Riq Woolen, Dallas Goedert as out of practice",
-      "summary": "Eagles head coach Nick Sirianni defended cornerback Riq Woolen against critics of his effort by saying he suffered an injury after he was seen failing to chase after wide receiver Reggie Virgil on a 91-yard Cardinals touchdown last Sunday and Woolen is still dealing with that injury on Wednesday.",
-      "publishedAt": "2026-12-09T21:32:51Z",
-      "teamIds": [
-        "22",
-        "21"
-      ]
-    },
-    {
-      "id": "ce067aa707aff7b8",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50734282/geno-smith-cousin-jeremiah-smith-heisman",
-      "title": "Geno Smith reflects on his cousin, Jeremiah Smith ahead of Heisman ceremony",
-      "summary": "The New York Jets quarterback is related to the star Ohio State wide receiver, who will be in the Big Apple this weekend for the Heisman Trophy presentation ceremony.",
-      "publishedAt": "2026-12-09T21:32:25Z",
-      "teamIds": [
-        "20"
-      ]
-    },
-    {
-      "id": "dfd5aee5e255a39e",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/rb-cam-skattebo-did-not-practice-olb-abdul-carter-wr-malik-willis-limited",
-      "title": "RB Cam Skattebo did not practice, OLB Abdul Carter, WR Malik Nabers limited",
-      "summary": "The Giants practiced without running back Cam Skattebo on Wednesday as they began preparations for their game against the Seahawks.",
-      "publishedAt": "2026-12-09T21:31:53Z",
-      "teamIds": [
-        "19",
-        "26"
-      ]
-    },
-    {
-      "id": "551007352499a440",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-suspends-tyreek-hill-for-the-rest-of-the-2026-season",
-      "title": "NFL suspends Tyreek Hill for the rest of the 2026 season",
-      "summary": "Hill, who remains a free agent, was suspended under the Personal Conduct Policy.",
-      "publishedAt": "2026-12-09T21:20:23Z",
-      "teamIds": []
-    },
-    {
-      "id": "da9f112e0b20612e",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/malik-beasley-pleads-guilty-in-gambling-case",
-      "title": "Malik Beasley pleads guilty in gambling case",
-      "summary": "It's been a week of reckonings when it comes to sports gambling scandals.",
-      "publishedAt": "2026-12-09T21:17:28Z",
-      "teamIds": []
-    },
-    {
-      "id": "e01cccf3fd3bc651",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-promote-wr-brandin-cooks-from-the-practice-squad-place-dl-c-j-west-on-ir",
-      "title": "49ers promote WR Brandin Cooks from the practice squad, place DL C.J. West on IR",
-      "summary": "The 49ers promoted wide receiver Brandin Cooks to the active roster on Wednesday, the team announced.",
-      "publishedAt": "2026-12-09T21:11:46Z",
-      "teamIds": [
-        "25"
-      ]
-    },
-    {
-      "id": "171b63bf98d07714",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-list-lb-blake-cashman-as-questionable-for-thursday-vs-patriots",
-      "title": "Vikings list LB Blake Cashman as questionable for Thursday vs. Patriots",
-      "summary": "The Vikings may get one of their key defenders back for Thursday night’s game against the Patriots.",
-      "publishedAt": "2026-12-09T21:00:38Z",
-      "teamIds": [
-        "16",
-        "17"
-      ]
-    },
-    {
-      "id": "3827da9ff826041d",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50734003/browns-sanders-always-confident-says-monken-belief-helpful",
-      "title": "Browns' Shedeur Sanders, always confident, says Todd Monken's belief 'helpful'",
-      "summary": "Browns QB Shedeur Sanders, always confident, says coach Todd Monken's belief in him is \"definitely helpful.\"",
-      "publishedAt": "2026-12-09T20:46:29Z",
-      "teamIds": [
-        "5"
       ]
     }
   ]
