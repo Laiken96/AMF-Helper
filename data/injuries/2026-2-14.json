@@ -1121,12 +1121,23 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-10T22:40:44Z",
+    "takenAt": "2026-12-10T23:50:35Z",
     "games": [
       {
         "gameId": "401873109",
         "kickoffUtc": "2026-12-11T01:15:00Z",
         "players": [
+          {
+            "athleteId": "2573079",
+            "name": "Carson Wentz",
+            "pos": "QB",
+            "teamId": "16",
+            "teamAbbr": "MIN",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
+          },
           {
             "athleteId": "3042519",
             "name": "Aaron Jones Sr.",
@@ -2226,6 +2237,16 @@
     ]
   },
   "changes": [
+    {
+      "gameId": "401873109",
+      "athleteId": "2573079",
+      "name": "Carson Wentz",
+      "pos": "QB",
+      "teamAbbr": "MIN",
+      "kind": "neu",
+      "from": null,
+      "to": "Out"
+    },
     {
       "gameId": "401873110",
       "athleteId": "4360423",
