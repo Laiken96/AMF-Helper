@@ -1121,7 +1121,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-10T18:10:50Z",
+    "takenAt": "2026-12-10T18:20:41Z",
     "games": [
       {
         "gameId": "401873109",
@@ -1330,7 +1330,7 @@
             "roles": [
               "rushing"
             ],
-            "status": null
+            "status": "Questionable"
           },
           {
             "athleteId": "4869645",
@@ -2243,6 +2243,16 @@
       "name": "Quinshon Judkins",
       "pos": "RB",
       "teamAbbr": "CLE",
+      "kind": "neu",
+      "from": null,
+      "to": "Questionable"
+    },
+    {
+      "gameId": "401873111",
+      "athleteId": "4711533",
+      "name": "Ollie Gordon II",
+      "pos": "RB",
+      "teamAbbr": "MIA",
       "kind": "neu",
       "from": null,
       "to": "Questionable"
