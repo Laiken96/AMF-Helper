@@ -6,7 +6,7 @@
   "baselineFrom": "2026-12-17T05:00:00Z",
   "baseline": null,
   "current": {
-    "takenAt": "2026-12-11T01:47:21Z",
+    "takenAt": "2026-12-11T06:47:29Z",
     "games": [
       {
         "gameId": "401873124",
@@ -1084,6 +1084,18 @@
             "status": "Questionable"
           },
           {
+            "athleteId": "14880",
+            "name": "Kirk Cousins",
+            "pos": "QB",
+            "teamId": "16",
+            "teamAbbr": "MIN",
+            "roles": [
+              "qb",
+              "passing"
+            ],
+            "status": null
+          },
+          {
             "athleteId": "2573079",
             "name": "Carson Wentz",
             "pos": "QB",
@@ -1102,18 +1114,6 @@
             "teamAbbr": "MIN",
             "roles": [
               "rushing"
-            ],
-            "status": null
-          },
-          {
-            "athleteId": "3917315",
-            "name": "Kyler Murray",
-            "pos": "QB",
-            "teamId": "16",
-            "teamAbbr": "MIN",
-            "roles": [
-              "qb",
-              "passing"
             ],
             "status": null
           },
