@@ -1121,7 +1121,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-11T20:50:38Z",
+    "takenAt": "2026-12-11T21:01:09Z",
     "games": [
       {
         "gameId": "401873109",
@@ -1575,7 +1575,7 @@
             "roles": [
               "receiving"
             ],
-            "status": "Questionable"
+            "status": null
           }
         ]
       },
@@ -2156,7 +2156,7 @@
             "roles": [
               "receiving"
             ],
-            "status": "Questionable"
+            "status": null
           },
           {
             "athleteId": "4819231",
@@ -2289,16 +2289,6 @@
       "to": "Doubtful"
     },
     {
-      "gameId": "401873114",
-      "athleteId": "4241478",
-      "name": "DeVonta Smith",
-      "pos": "WR",
-      "teamAbbr": "PHI",
-      "kind": "neu",
-      "from": null,
-      "to": "Questionable"
-    },
-    {
       "gameId": "401873116",
       "athleteId": "3916387",
       "name": "Lamar Jackson",
@@ -2327,16 +2317,6 @@
       "kind": "weg",
       "from": "Questionable",
       "to": null
-    },
-    {
-      "gameId": "401873122",
-      "athleteId": "4248528",
-      "name": "Christian Watson",
-      "pos": "WR",
-      "teamAbbr": "GB",
-      "kind": "neu",
-      "from": null,
-      "to": "Questionable"
     }
   ]
 }
