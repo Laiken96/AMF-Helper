@@ -1,7 +1,29 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T16:31:34Z",
+  "updatedAt": "2026-12-11T16:47:26Z",
   "items": [
+    {
+      "id": "6cc1e6564857d2e6",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50752389/why-field-yates-expects-josh-jacobs-best-game-season-vs-bills",
+      "title": "Why Field Yates expects Josh Jacobs' best game of the season vs. Bills",
+      "summary": null,
+      "publishedAt": "2026-12-11T16:43:34Z",
+      "teamIds": [
+        "2"
+      ]
+    },
+    {
+      "id": "db8379b381574a41",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/falcons-jake-moody-agree-to-two-year-extension",
+      "title": "Falcons, Jake Moody agree to two-year extension",
+      "summary": "The Falcons have seen enough to know they want more Jake Moody.",
+      "publishedAt": "2026-12-11T16:34:16Z",
+      "teamIds": [
+        "1"
+      ]
+    },
     {
       "id": "65db47a3c0613556",
       "source": "espn",
@@ -928,6 +950,18 @@
       ]
     },
     {
+      "id": "94dc5b7df8e837f2",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/patriots-vs-vikings-prediction-odds-spread-line-thursday-night-football-picks",
+      "title": "Patriots vs. Vikings prediction: Can Tommy DeVito work his magic against Vikings' defense?",
+      "summary": "Tommy DeVito and the Patriots pursue their third consecutive victory as Kirk Cousins and the Vikings visit Foxborough for a pivotal Thursday night matchup with major playoff implications",
+      "publishedAt": "2026-12-10T23:17:58Z",
+      "teamIds": [
+        "16",
+        "17"
+      ]
+    },
+    {
       "id": "155de5427f18f29d",
       "source": "cbs",
       "url": "https://cbssports.com/betting/news/patriots-vs-vikings-odds-picks-prediction-nfl-week-14-best-bets-player-props-for-thursday-night-football",
@@ -1617,33 +1651,6 @@
       "title": "Mike Clay lays out his reservations for Luther Burden III",
       "summary": null,
       "publishedAt": "2026-12-10T16:41:17Z",
-      "teamIds": []
-    },
-    {
-      "id": "c487384654c0273b",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50742289/why-daniel-dopp-jayden-daniels-lineup-lock-week-14",
-      "title": "Why Daniel Dopp doesn't have Jayden Daniels as a lineup lock in Week 14",
-      "summary": null,
-      "publishedAt": "2026-12-10T16:34:34Z",
-      "teamIds": []
-    },
-    {
-      "id": "d8b65b827fd474bd",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50742450/why-dopp-clay-jared-goff-top-qb-week-14",
-      "title": "Why Dopp, Clay have Jared Goff as the top QB in Week 14",
-      "summary": null,
-      "publishedAt": "2026-12-10T16:33:42Z",
-      "teamIds": []
-    },
-    {
-      "id": "7d8426c3be5cb867",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50742263/why-dopp-trust-marks-even-montgomery-injury",
-      "title": "Why Dopp doesn't trust Marks even after Montgomery's injury",
-      "summary": null,
-      "publishedAt": "2026-12-10T16:22:20Z",
       "teamIds": []
     }
   ]
