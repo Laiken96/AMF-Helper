@@ -1,7 +1,122 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T19:47:21Z",
+  "updatedAt": "2026-12-11T20:47:25Z",
   "items": [
+    {
+      "id": "ed11255f5adc3a1e",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50754421/bears-list-dandre-swift-questionable-vs-dolphins",
+      "title": "Bears RB D'Andre Swift questionable, CB Kyler Gordon set to play vs. Dolphins",
+      "summary": "Bears running back D'Andre Swift is listed as questionable to play against the Dolphins after being a limited participant in practice all week. Nickel cornerback Kyler Gordon will make his return after missing the past three games.",
+      "publishedAt": "2026-12-11T20:35:51Z",
+      "teamIds": [
+        "3",
+        "15"
+      ]
+    },
+    {
+      "id": "c2058775ee05ee4b",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-burrow-tee-higgins-off-injury-report-set-to-play",
+      "title": "Joe Burrow, Tee Higgins off injury report, set to play",
+      "summary": "The Bengals are officially expecting all of their players on the 53-man roster to be available for Sunday’s game against the Chiefs.",
+      "publishedAt": "2026-12-11T20:35:35Z",
+      "teamIds": [
+        "4",
+        "12"
+      ]
+    },
+    {
+      "id": "d50d4630fe6f9c88",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/falcons-list-kyle-pitts-four-others-as-questionable-to-face-browns",
+      "title": "Falcons list Kyle Pitts, four others as questionable to face Browns",
+      "summary": "Tight end Kyle Pitts is one of five Falcons players with a questionable tag for Sunday's game in Cleveland.",
+      "publishedAt": "2026-12-11T20:33:06Z",
+      "teamIds": [
+        "1",
+        "5"
+      ]
+    },
+    {
+      "id": "ea996c1ad69b9196",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/bucs-wr-chris-godwin-is-questionable",
+      "title": "Bucs WR Chris Godwin is questionable",
+      "summary": "The Buccaneers list wide receiver Chris Godwin as questionable to play in Sunday's game against the Ravens.",
+      "publishedAt": "2026-12-11T20:32:50Z",
+      "teamIds": [
+        "33",
+        "27"
+      ]
+    },
+    {
+      "id": "71fc25fd83d334f6",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50754455/texans-blake-fisher-using-assault-accusation-learning-experience",
+      "title": "Texans' Blake Fisher using assault accusation as 'learning experience'",
+      "summary": "Texans OT Blake Fisher said he's using a situation where he's been accused of assault after walking into a group he had argued with as a \"learning experience.\"",
+      "publishedAt": "2026-12-11T20:32:24Z",
+      "teamIds": [
+        "34"
+      ]
+    },
+    {
+      "id": "6d684f0b0e523be6",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/commanders-rule-out-dl-charles-omenihu-two-others",
+      "title": "Commanders rule out DL Charles Omenihu, two others",
+      "summary": "The Commanders added defensive end Charles Omenihu to Thursday's injury report as a limited participant with a calf injury.",
+      "publishedAt": "2026-12-11T20:18:57Z",
+      "teamIds": [
+        "28"
+      ]
+    },
+    {
+      "id": "6eb0ebcbb7d496aa",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50752380/why-mike-clay-lot-concern-malik-nabers-week-14",
+      "title": "Why Mike Clay has a lot of concern about Malik Nabers in Week 14",
+      "summary": null,
+      "publishedAt": "2026-12-11T20:07:48Z",
+      "teamIds": []
+    },
+    {
+      "id": "e16e23370dfe0ea1",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/next-thursday-the-11-1-49ers-visit-the-1-11-chargers",
+      "title": "Next Thursday, the 11-1 49ers visit the 1-11 Chargers",
+      "summary": "During Thursday night's Vikings-Patriots game on Prime Video, a promo emerged for next Thursday's game.",
+      "publishedAt": "2026-12-11T20:07:07Z",
+      "teamIds": [
+        "24",
+        "16",
+        "17",
+        "25"
+      ]
+    },
+    {
+      "id": "627cc75144d8a571",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50752382/travis-etienne-jr-show-vs-panthers",
+      "title": "Mike Clay: Travis Etienne Jr. has to show something vs. Panthers",
+      "summary": null,
+      "publishedAt": "2026-12-11T20:06:34Z",
+      "teamIds": [
+        "29"
+      ]
+    },
+    {
+      "id": "6ff93a73579232a2",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaxson-dart-unlikely-to-return-to-the-giants-for-the-playoffs",
+      "title": "Jaxson Dart unlikely to return to the Giants for the playoffs",
+      "summary": "When Giants quarterback Jaxson Dart suffered a knee injury in Week 2, the team said he was unlikely to return in the regular season, but could play in the playoffs.",
+      "publishedAt": "2026-12-11T20:05:23Z",
+      "teamIds": [
+        "19"
+      ]
+    },
     {
       "id": "4a4853d27a56c5b6",
       "source": "pft",
@@ -73,7 +188,7 @@
       "source": "pft",
       "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/netflix-lands-2030-2034-world-cup-for-3-5-billion",
       "title": "Netflix lands 2030, 2034 World Cup for $3.5 billion",
-      "summary": "With most of the NFL's TV packages going to market in 2030 (Monday Night Football is up in 2031), the issue of rights fees for sports on TV continues to be highly relevant to pro football's not-too-distant future.",
+      "summary": "Netflix has secured the U.S. rights to the 2030 and 2034 World Cups for $3.5 billion, which Fox paid only $485 million for in 2026.",
       "publishedAt": "2026-12-11T19:10:52Z",
       "teamIds": []
     },
@@ -1454,7 +1569,7 @@
       "id": "8d8fe92a6b9852f7",
       "source": "pft",
       "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/injury-reports-full-participation-for-jayden-daniels-on-thursday",
-      "title": "Injury reports full participation for Jayden Daniels on Thursday",
+      "title": "Injury report shows full participation for Jayden Daniels on Thursday",
       "summary": "Commanders quarterback Jayden Daniels said Thursday that he will play in Sunday's game against the Texans with no limitations.",
       "publishedAt": "2026-12-10T21:43:59Z",
       "teamIds": [
@@ -1548,119 +1663,6 @@
       "publishedAt": "2026-12-10T20:59:54Z",
       "teamIds": [
         "23"
-      ]
-    },
-    {
-      "id": "be91edb31d53d76e",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/michigan-is-reportedly-finalizing-a-deal-to-hire-wake-forests-jake-dickert",
-      "title": "Michigan is reportedly finalizing a deal to hire Wake Forest's Jake Dickert",
-      "summary": "College football coaches demand loyalty to the team.",
-      "publishedAt": "2026-12-10T20:55:13Z",
-      "teamIds": []
-    },
-    {
-      "id": "60f8d2f97fd08645",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/tee-higgins-expects-to-play-on-sunday",
-      "title": "Tee Higgins expects to play on Sunday",
-      "summary": "Bengals wide receiver Tee Higgins has missed the last two games with a hamstring injury and he does not plan on making it three in a row.",
-      "publishedAt": "2026-12-10T20:52:47Z",
-      "teamIds": [
-        "4"
-      ]
-    },
-    {
-      "id": "801591dc73d87d67",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jayden-daniels-plans-to-play-sunday-vs-texans-with-no-limitations",
-      "title": "Jayden Daniels plans to play Sunday vs. Texans with no limitations",
-      "summary": "Though he missed the vast majority of last week's loss to the Titans, Commanders quarterback Jayden Daniels is planning to play Sunday's game against the Texans.",
-      "publishedAt": "2026-12-10T20:52:20Z",
-      "teamIds": [
-        "34",
-        "10",
-        "28"
-      ]
-    },
-    {
-      "id": "f0a8cd68cb320764",
-      "source": "espn",
-      "url": "https://espn.com/nfl/preview?gameId=401873117",
-      "title": "Lions riding streak they last accomplished in the 1930s as they prepare to face struggling Titans",
-      "summary": "The Detroit Lions have clinched a winning record for the fifth straight year, a feat the franchise had not accomplished since the Portsmouth Spartans started a nine-year run of success in Ohio...",
-      "publishedAt": "2026-12-10T20:37:33Z",
-      "teamIds": [
-        "8",
-        "10"
-      ]
-    },
-    {
-      "id": "73e6aef090cec358",
-      "source": "espn",
-      "url": "https://espn.com/nfl/preview?gameId=401873115",
-      "title": "Panthers look to get back to run game success in NFC South rematch against Saints",
-      "summary": "The Carolina Panthers know the formula to winning the NFC South and it's pretty simple: establish the run game.",
-      "publishedAt": "2026-12-10T20:36:33Z",
-      "teamIds": [
-        "29",
-        "18"
-      ]
-    },
-    {
-      "id": "4c722dfe405e06b8",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/devin-lloyd-added-to-panthers-injury-report-as-a-limited-practice-participant",
-      "title": "Devin Lloyd added to Panthers injury report as a limited practice participant",
-      "summary": "Linebacker Devin Lloyd popped up on the Panthers' injury report on Thursday.",
-      "publishedAt": "2026-12-10T20:34:53Z",
-      "teamIds": [
-        "29"
-      ]
-    },
-    {
-      "id": "8120c1769d3c81e5",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50744032/chiefs-qb-patrick-mahomes-sacks-pressure-legs-injury",
-      "title": "How Kansas City Chiefs QB Patrick Mahomes became the NFL's toughest to sack",
-      "summary": "Mahomes has been pressured on 35% of his dropbacks this season, yet has been sacked a league-low 14 times.",
-      "publishedAt": "2026-12-10T20:34:51Z",
-      "teamIds": [
-        "12"
-      ]
-    },
-    {
-      "id": "bc76cef60f596fc5",
-      "source": "cbs",
-      "url": "https://cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-patriots-vs-vikings-nfl-week-14-tnf-pistons-at-76ers-and-more",
-      "title": "Today's top games to watch, best bets, odds: Patriots vs. Vikings NFL Week 14 TNF, Pistons at 76ers and more",
-      "summary": "Find best bets and props for the biggest games in sports on Thursday from the SportsLine Projection Model and top CBS Sports experts",
-      "publishedAt": "2026-12-10T20:30:48Z",
-      "teamIds": [
-        "16",
-        "17"
-      ]
-    },
-    {
-      "id": "bc4ca8eca4d79589",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50743564/russell-wilson-ciara-house-tour",
-      "title": "Russell Wilson, Ciara tour their 18,000-square-foot home",
-      "summary": "Wilson and Ciara worked with designer Ryan Saghian, who they met through a mutual acquaintance with singer Kelly Rowland.",
-      "publishedAt": "2026-12-10T20:26:42Z",
-      "teamIds": [
-        "26"
-      ]
-    },
-    {
-      "id": "b868ad9b5beec759",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/chargers-interim-oc-shane-day-lets-get-justin-herbert-comfortable",
-      "title": "Chargers interim OC Shane Day: Let's get Justin Herbert comfortable",
-      "summary": "The Chargers came into the season with the hope that pairing quarterback Justin Herbert with offensive coordinator Mike McDaniel would lead to great success, but it turned out to be the exact opposite.",
-      "publishedAt": "2026-12-10T20:25:05Z",
-      "teamIds": [
-        "24"
       ]
     }
   ]
