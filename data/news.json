@@ -1,7 +1,64 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T03:47:28Z",
+  "updatedAt": "2026-12-11T04:47:22Z",
   "items": [
+    {
+      "id": "03c4ff9897e87709",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50748887/game-highlights",
+      "title": "Minnesota Vikings vs. New England Patriots: Game Highlights",
+      "summary": null,
+      "publishedAt": "2026-12-11T04:41:43Z",
+      "teamIds": [
+        "16",
+        "17"
+      ]
+    },
+    {
+      "id": "95d75c8896b3683c",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50742398/patriots-vikings-tommy-devito-kirk-cousins-tnf",
+      "title": "Vikings prevail over Patriots in tight defensive battle",
+      "summary": "There wasn't much in the way of offense Thursday night, but Minnesota got just enough to win.",
+      "publishedAt": "2026-12-11T04:39:25Z",
+      "teamIds": [
+        "16",
+        "17"
+      ]
+    },
+    {
+      "id": "ed35d78024e9b508",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/thursday-night-football-vikings-hold-on-for-10-9-win-over-patriots",
+      "title": "Thursday Night Football: Vikings hold on for 10-9 win over Patriots",
+      "summary": "The Vikings held the Patriots to 193 yards and totaled three sacks and two takeaways.",
+      "publishedAt": "2026-12-11T04:36:49Z",
+      "teamIds": [
+        "16",
+        "17"
+      ]
+    },
+    {
+      "id": "09e679af12a00fc6",
+      "source": "espn",
+      "url": "https://espn.com/nfl/recap?gameId=401873109",
+      "title": "Jordan Mason rushes for TD, Vikings survive 3 turnovers by Kirk Cousins to beat Patriots 10-9",
+      "summary": "Jordan Mason rushed for a touchdown and Jacob Thomas intercepted New England's Tommy DeVito in the final minute to help the Minnesota Vikings survive three turnovers by quarterback Kirk Cousins and hold on to beat the Patriots 10-9 on Thursday night.",
+      "publishedAt": "2026-12-11T04:32:32Z",
+      "teamIds": [
+        "16",
+        "17"
+      ]
+    },
+    {
+      "id": "210ef1fd448688bc",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/40994229/what-longest-field-goals-nfl-history",
+      "title": "What are the longest field goals in NFL history?",
+      "summary": "Timely field goals can change game trajectories in a dramatic fashion. Check out the longest field goals in NFL history now.",
+      "publishedAt": "2026-12-11T04:21:55Z",
+      "teamIds": []
+    },
     {
       "id": "ac74b7597d0a3c14",
       "source": "pft",
@@ -1610,61 +1667,6 @@
       "summary": "Five teams, four weeks, one winner: ESPN's newest game challenges you to survive four playoff eliminations.",
       "publishedAt": "2026-12-10T00:08:33Z",
       "teamIds": []
-    },
-    {
-      "id": "97d25d89fe3761d5",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/shedeur-sanders-calls-facing-kevin-stefanskis-falcons-just-another-game",
-      "title": "Shedeur Sanders calls facing Kevin Stefanski's Falcons \"just another game\"",
-      "summary": "As a rookie under Kevin Stefanski, Shedeur Sanders received no reps with the starters as the fourth-string quarterback.",
-      "publishedAt": "2026-12-10T00:06:46Z",
-      "teamIds": [
-        "1"
-      ]
-    },
-    {
-      "id": "6bc047568e62cfae",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50735695/raiders-brock-bowers-expected-play-vs-chargers-missing-games-ankle-injury",
-      "title": "Raiders' Brock Bowers (ankle) expected to play vs. Chargers, Klint Kubiak says",
-      "summary": "Raiders tight end Brock Bowers is expected to play Sunday against the Chargers despite being a limited participant in practice Wednesday because of an ankle injury.",
-      "publishedAt": "2026-12-09T23:46:09Z",
-      "teamIds": [
-        "13"
-      ]
-    },
-    {
-      "id": "54c81aea57be9a4b",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/dandre-swift-limited-in-bears-practice-wednesday",
-      "title": "D'Andre Swift limited in Bears practice Wednesday",
-      "summary": "Running back D'Andre Swift landed on the Bears' injury report on Wednesday.",
-      "publishedAt": "2026-12-09T23:36:30Z",
-      "teamIds": [
-        "3"
-      ]
-    },
-    {
-      "id": "a911a9d9caf9c7d7",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/matthew-golden-christian-watson-limited-in-packers-practice",
-      "title": "Matthew Golden, Christian Watson limited in Packers practice",
-      "summary": "The Packers' top two wide receivers were both limited participants in practice on Wednesday.",
-      "publishedAt": "2026-12-09T23:14:40Z",
-      "teamIds": [
-        "9"
-      ]
-    },
-    {
-      "id": "fc107f0a48a24e05",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/injury-report-confirms-jayden-daniels-limited-participation-in-wednesdays-practice",
-      "title": "Injury report confirms Jayden Daniels' limited participation in Wednesday's practice",
-      "summary": "Commanders coach Dan Quinn said before practice that quarterback Jayden Daniels would get limited work in Wednesday's session.",
-      "publishedAt": "2026-12-09T22:46:50Z",
-      "teamIds": [
-        "28"
-      ]
     }
   ]
 }
