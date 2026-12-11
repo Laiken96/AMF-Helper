@@ -1,7 +1,42 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T00:47:24Z",
+  "updatedAt": "2026-12-11T01:47:23Z",
   "items": [
+    {
+      "id": "33dd92efd454a15b",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/j-k-dobbins-denies-conduct-detrimental-to-team-broncos-suspension-release",
+      "title": "Jaguars' J.K. Dobbins breaks silence on Broncos suspension, release",
+      "summary": "Dobbins pushed back on the narrative surrounding his exit from Denver",
+      "publishedAt": "2026-12-11T01:20:46Z",
+      "teamIds": [
+        "7",
+        "30"
+      ]
+    },
+    {
+      "id": "5b6a6ab2210a97c5",
+      "source": "espn",
+      "url": "https://espn.com/nfl/preview?gameId=401873119",
+      "title": "Mahomes and Burrow could take a back seat as the Chiefs-Bengals matchup turns gritty",
+      "summary": "Patrick Mahomes and Joe Burrow are usually the focus any time the Kansas City Chiefs face the Cincinnati Bengals. But Sunday's matchup of 8-4 teams might come down to the defenses and the run games.",
+      "publishedAt": "2026-12-11T00:57:34Z",
+      "teamIds": [
+        "4",
+        "12"
+      ]
+    },
+    {
+      "id": "0dac9d9c198f0b27",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/rams-de-myles-garrett-did-not-practice-again-thursday",
+      "title": "Rams OLB Myles Garrett did not practice again Thursday",
+      "summary": "Rams outside linebacker Myles Garrett (hamstring/knee) remained out of practice Thursday.",
+      "publishedAt": "2026-12-11T00:49:26Z",
+      "teamIds": [
+        "14"
+      ]
+    },
     {
       "id": "1b1a4a2a926242fd",
       "source": "espn",
@@ -1632,38 +1667,6 @@
       "teamIds": [
         "14"
       ]
-    },
-    {
-      "id": "bae1936f7e8f8220",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50735333/commanders-lt-laremy-tunsil-remainder-regular-season",
-      "title": "Commanders LT Laremy Tunsil won't return in regular season, says Dan Quinn",
-      "summary": "Commanders left tackle Laremy Tunsil, who suffered a torn left triceps back in August, will not return during the regular season, coach Dan Quinn said Wednesday.",
-      "publishedAt": "2026-12-09T22:20:44Z",
-      "teamIds": [
-        "28"
-      ]
-    },
-    {
-      "id": "90a21b2f6831c92f",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/wr-omar-cooper-fully-participates-in-jets-practice",
-      "title": "WR Omar Cooper fully participates in Jets practice",
-      "summary": "Wide receiver Omar Cooper missed the Jets' final two games before their Week 13 bye, but it looks like he's on the path back to the lineup for Week 14's game against the Broncos.",
-      "publishedAt": "2026-12-09T22:10:24Z",
-      "teamIds": [
-        "7",
-        "20"
-      ]
-    },
-    {
-      "id": "34b687995999a983",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/tyrique-stevenson-clears-waivers-making-him-a-free-agent",
-      "title": "Tyrique Stevenson clears waivers, making him a free agent",
-      "summary": "Tyrique Stevenson is officially on the open market.",
-      "publishedAt": "2026-12-09T21:59:49Z",
-      "teamIds": []
     }
   ]
 }

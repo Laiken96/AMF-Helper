@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 14,
-  "fetchedAt": "2026-12-01T18:47:23Z",
+  "fetchedAt": "2026-12-11T01:47:19Z",
   "source": "espn",
   "games": [
     {
@@ -14,10 +14,10 @@
       "kickoffUtc": "2026-12-11T01:15:00Z",
       "homeId": "17",
       "awayId": "16",
-      "status": "scheduled",
-      "statusDetail": "12/10 - 8:15 PM EST",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "in_progress",
+      "statusDetail": "14:07 - 2nd",
+      "homeScore": 0,
+      "awayScore": 0,
       "venue": "Gillette Stadium",
       "neutralSite": false,
       "venueInfo": {
