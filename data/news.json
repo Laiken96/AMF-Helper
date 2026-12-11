@@ -1,7 +1,40 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T01:47:23Z",
+  "updatedAt": "2026-12-11T02:47:22Z",
   "items": [
+    {
+      "id": "a5e2c410e0719ca5",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/thursday-night-football-patriots-lead-vikings-3-0-at-halftime",
+      "title": "Thursday Night Football: Patriots lead Vikings 3-0 at halftime",
+      "summary": "Kirk Cousins has thrown two interceptions, and the Vikings turned it over on downs at the New England 13.",
+      "publishedAt": "2026-12-11T02:36:56Z",
+      "teamIds": [
+        "16",
+        "17"
+      ]
+    },
+    {
+      "id": "438da58bdebe689e",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50742425/nfl-thursday-night-football-vikings-patriots-devito-cousins",
+      "title": "Week 14 TNF Vikings at Patriots: Highlights, key plays",
+      "summary": "Check out the biggest touchdowns and highlights from the Vikings versus Patriots at Gillette Stadium.",
+      "publishedAt": "2026-12-11T02:21:42Z",
+      "teamIds": [
+        "16",
+        "17"
+      ]
+    },
+    {
+      "id": "52c58cc43d2194db",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/mark-sanchez-officially-settles-lawsuit-filed-by-victim-of-october-2025-assault",
+      "title": "Mark Sanchez officially settles lawsuit filed by victim of October 2025 assault",
+      "summary": "As expected, former NFL quarterback and former Fox broadcaster Mark Sanchez has settled the civil lawsuit filed against him by a truck driver Sanchez assaulted in October 2025.",
+      "publishedAt": "2026-12-11T01:48:37Z",
+      "teamIds": []
+    },
     {
       "id": "33dd92efd454a15b",
       "source": "cbs",
@@ -1631,41 +1664,6 @@
       "publishedAt": "2026-12-09T22:41:29Z",
       "teamIds": [
         "21"
-      ]
-    },
-    {
-      "id": "dc480a1d924ca0ca",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/tank-dell-danielle-hunter-kayshon-boutte-out-of-texans-practice",
-      "title": "Tank Dell, Danielle Hunter, Kayshon Boutte out of Texans' practice",
-      "summary": "The Texans practiced without six players on Wednesday as they began preparations for Sunday's game against the Commanders.",
-      "publishedAt": "2026-12-09T22:39:12Z",
-      "teamIds": [
-        "34",
-        "28"
-      ]
-    },
-    {
-      "id": "922bdaba9c86b3eb",
-      "source": "espn",
-      "url": "https://espn.com/nfl/preview?gameId=401873109",
-      "title": "Back with Minnesota, Kirk Cousins hoping 2nd time is the charm as Vikings visit Patriots",
-      "summary": "Kirk Cousins is about to experience déjà vu for the second time this season.",
-      "publishedAt": "2026-12-09T22:29:36Z",
-      "teamIds": [
-        "16",
-        "17"
-      ]
-    },
-    {
-      "id": "6aced4373d9b0825",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/myles-garrett-wont-practice-wednesday",
-      "title": "Myles Garrett won't practice Wednesday",
-      "summary": "Rams defensive end Myles Garrett (hamstring) will not practice Wednesday, coach Sean McVay said.",
-      "publishedAt": "2026-12-09T22:23:01Z",
-      "teamIds": [
-        "14"
       ]
     }
   ]
