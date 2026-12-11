@@ -1121,7 +1121,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-11T21:40:45Z",
+    "takenAt": "2026-12-11T22:01:09Z",
     "games": [
       {
         "gameId": "401873109",
@@ -2093,7 +2093,7 @@
             "roles": [
               "rushing"
             ],
-            "status": "Questionable"
+            "status": null
           }
         ]
       },
@@ -2334,6 +2334,16 @@
       "name": "Cam Skattebo",
       "pos": "RB",
       "teamAbbr": "NYG",
+      "kind": "weg",
+      "from": "Questionable",
+      "to": null
+    },
+    {
+      "gameId": "401873121",
+      "athleteId": "4887558",
+      "name": "Emanuel Wilson",
+      "pos": "RB",
+      "teamAbbr": "SEA",
       "kind": "weg",
       "from": "Questionable",
       "to": null
