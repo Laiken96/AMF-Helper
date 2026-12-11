@@ -1121,7 +1121,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-11T01:20:35Z",
+    "takenAt": "2026-12-11T01:30:57Z",
     "games": [
       {
         "gameId": "401873109",
@@ -1151,8 +1151,19 @@
             "status": "Out"
           },
           {
-            "athleteId": "4262921",
-            "name": "Justin Jefferson",
+            "athleteId": "4360569",
+            "name": "Jordan Mason",
+            "pos": "RB",
+            "teamId": "16",
+            "teamAbbr": "MIN",
+            "roles": [
+              "rushing"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4429205",
+            "name": "Jordan Addison",
             "pos": "WR",
             "teamId": "16",
             "teamAbbr": "MIN",
@@ -1162,13 +1173,25 @@
             "status": null
           },
           {
-            "athleteId": "4360569",
-            "name": "Jordan Mason",
-            "pos": "RB",
-            "teamId": "16",
-            "teamAbbr": "MIN",
+            "athleteId": "4240391",
+            "name": "Tommy DeVito",
+            "pos": "QB",
+            "teamId": "17",
+            "teamAbbr": "NE",
             "roles": [
-              "rushing"
+              "qb",
+              "passing"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4361432",
+            "name": "Romeo Doubs",
+            "pos": "WR",
+            "teamId": "17",
+            "teamAbbr": "NE",
+            "roles": [
+              "receiving"
             ],
             "status": null
           },
@@ -1182,6 +1205,17 @@
               "qb"
             ],
             "status": "Out"
+          },
+          {
+            "athleteId": "4569173",
+            "name": "Rhamondre Stevenson",
+            "pos": "RB",
+            "teamId": "17",
+            "teamAbbr": "NE",
+            "roles": [
+              "rushing"
+            ],
+            "status": null
           }
         ]
       },
