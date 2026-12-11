@@ -1121,7 +1121,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-11T22:01:09Z",
+    "takenAt": "2026-12-11T22:20:37Z",
     "games": [
       {
         "gameId": "401873109",
@@ -2051,6 +2051,17 @@
             "status": null
           },
           {
+            "athleteId": "4689114",
+            "name": "Jaxson Dart",
+            "pos": "QB",
+            "teamId": "19",
+            "teamAbbr": "NYG",
+            "roles": [
+              "qb"
+            ],
+            "status": "Injured Reserve"
+          },
+          {
             "athleteId": "4696981",
             "name": "Cam Skattebo",
             "pos": "RB",
@@ -2327,6 +2338,16 @@
       "kind": "weg",
       "from": "Questionable",
       "to": null
+    },
+    {
+      "gameId": "401873121",
+      "athleteId": "4689114",
+      "name": "Jaxson Dart",
+      "pos": "QB",
+      "teamAbbr": "NYG",
+      "kind": "neu",
+      "from": null,
+      "to": "Injured Reserve"
     },
     {
       "gameId": "401873121",
