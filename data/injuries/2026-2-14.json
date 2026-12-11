@@ -1121,7 +1121,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-11T17:10:40Z",
+    "takenAt": "2026-12-11T17:50:38Z",
     "games": [
       {
         "gameId": "401873109",
@@ -2048,7 +2048,7 @@
             "roles": [
               "receiving"
             ],
-            "status": null
+            "status": "Questionable"
           },
           {
             "athleteId": "4696981",
@@ -2059,7 +2059,7 @@
             "roles": [
               "rushing"
             ],
-            "status": "Questionable"
+            "status": null
           },
           {
             "athleteId": "3912547",
@@ -2340,9 +2340,9 @@
     },
     {
       "gameId": "401873121",
-      "athleteId": "4595348",
-      "name": "Malik Nabers",
-      "pos": "WR",
+      "athleteId": "4696981",
+      "name": "Cam Skattebo",
+      "pos": "RB",
       "teamAbbr": "NYG",
       "kind": "weg",
       "from": "Questionable",
