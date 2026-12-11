@@ -1,7 +1,31 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T00:20:34Z",
+  "updatedAt": "2026-12-11T00:47:24Z",
   "items": [
+    {
+      "id": "1b1a4a2a926242fd",
+      "source": "espn",
+      "url": "https://espn.com/nfl/preview?gameId=401873116",
+      "title": "The Ravens will try to shake their home woes against Bucky Irving and the Tampa Bay running game",
+      "summary": "After seven consecutive losses, the Baltimore Ravens will try to find some way to stay motivated toward the end of a season that fell apart in miserable fashion.",
+      "publishedAt": "2026-12-11T00:39:33Z",
+      "teamIds": [
+        "33",
+        "27"
+      ]
+    },
+    {
+      "id": "8d61328d07b1c15c",
+      "source": "espn",
+      "url": "https://espn.com/nfl/preview?gameId=401873123",
+      "title": "Jaguars looking for another bounce-back game at home against the surging Steelers on Monday night",
+      "summary": "The Jacksonville Jaguars seemingly have the ideal setup for another bounce-back performance: playing at home and facing the",
+      "publishedAt": "2026-12-11T00:22:34Z",
+      "teamIds": [
+        "30",
+        "23"
+      ]
+    },
     {
       "id": "5dbf3ec529fde46c",
       "source": "pft",
@@ -376,6 +400,15 @@
         "14",
         "25"
       ]
+    },
+    {
+      "id": "31722fb6ef19a9d2",
+      "source": "espn",
+      "url": "https://espn.com/espn/betting/story/_/id/39908218/a-line-sports-gambling-scandals-2018",
+      "title": "Suspensions, arrests and bans: Sports betting scandals since the repeal of PASPA",
+      "summary": "Tracking the latest and noteworthy scandals since the Supreme Court struck down the ban on sports betting.",
+      "publishedAt": "2026-12-10T21:08:20Z",
+      "teamIds": []
     },
     {
       "id": "5355762c80f9f9db",
@@ -1631,40 +1664,6 @@
       "summary": "Tyrique Stevenson is officially on the open market.",
       "publishedAt": "2026-12-09T21:59:49Z",
       "teamIds": []
-    },
-    {
-      "id": "0043f333b2930cc9",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-burrow-limited-in-wednesdays-practice-by-injuries-to-his-ankle-ribs",
-      "title": "Joe Burrow limited in Wednesday's practice by injuries to his ankle, ribs",
-      "summary": "Bengals coach Zac Taylor said before practice that Joe Burrow would fully participate in Wednesday's session.",
-      "publishedAt": "2026-12-09T21:53:06Z",
-      "teamIds": [
-        "4"
-      ]
-    },
-    {
-      "id": "5b0b8ebf6382d12c",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-havent-won-a-non-thanksgiving-thursday-road-game-since-1978",
-      "title": "Vikings haven't won a non-Thanksgiving Thursday road game since 1978",
-      "summary": "When the Vikings visit the Patriots on Thursday night, Minnesota will be attempting to end a couple of long streaks.",
-      "publishedAt": "2026-12-09T21:52:13Z",
-      "teamIds": [
-        "16",
-        "17"
-      ]
-    },
-    {
-      "id": "8f1ce13e2ccfd505",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaylon-moore-trey-smith-limited-at-chiefs-practice",
-      "title": "Jaylon Moore, Trey Smith limited at Chiefs practice",
-      "summary": "The Chiefs are getting healthier on the offensive line.",
-      "publishedAt": "2026-12-09T21:48:34Z",
-      "teamIds": [
-        "12"
-      ]
     }
   ]
 }
