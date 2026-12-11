@@ -1121,7 +1121,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-11T18:10:40Z",
+    "takenAt": "2026-12-11T18:30:56Z",
     "games": [
       {
         "gameId": "401873109",
@@ -1278,7 +1278,7 @@
             "roles": [
               "rushing"
             ],
-            "status": "Questionable"
+            "status": "Out"
           },
           {
             "athleteId": "5083076",
@@ -2276,7 +2276,7 @@
       "teamAbbr": "CLE",
       "kind": "neu",
       "from": null,
-      "to": "Questionable"
+      "to": "Out"
     },
     {
       "gameId": "401873110",
