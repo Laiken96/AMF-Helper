@@ -1121,7 +1121,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-11T21:01:09Z",
+    "takenAt": "2026-12-11T21:30:55Z",
     "games": [
       {
         "gameId": "401873109",
@@ -2048,7 +2048,7 @@
             "roles": [
               "receiving"
             ],
-            "status": "Questionable"
+            "status": null
           },
           {
             "athleteId": "4696981",
@@ -2314,6 +2314,16 @@
       "name": "Mac Jones",
       "pos": "QB",
       "teamAbbr": "SF",
+      "kind": "weg",
+      "from": "Questionable",
+      "to": null
+    },
+    {
+      "gameId": "401873121",
+      "athleteId": "4595348",
+      "name": "Malik Nabers",
+      "pos": "WR",
+      "teamAbbr": "NYG",
       "kind": "weg",
       "from": "Questionable",
       "to": null
