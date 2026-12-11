@@ -1,7 +1,29 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T04:47:22Z",
+  "updatedAt": "2026-12-11T05:47:24Z",
   "items": [
+    {
+      "id": "cf073dfbc42aa211",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-break-a-couple-of-long-streaks-with-win-at-new-england",
+      "title": "Vikings break a couple of long streaks with win at New England",
+      "summary": "It was ugly.",
+      "publishedAt": "2026-12-11T05:08:37Z",
+      "teamIds": [
+        "16"
+      ]
+    },
+    {
+      "id": "005423a2037610b7",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/malik-nabers-denies-mocking-j-j-mccarthy",
+      "title": "Malik Nabers denies mocking J.J. McCarthy",
+      "summary": "On Sunday, the Giants collectively downplayed a sideline interaction between receiver Malik Nabers and quarterback J.J.",
+      "publishedAt": "2026-12-11T04:51:37Z",
+      "teamIds": [
+        "19"
+      ]
+    },
     {
       "id": "03c4ff9897e87709",
       "source": "espn",
@@ -43,7 +65,7 @@
       "source": "espn",
       "url": "https://espn.com/nfl/recap?gameId=401873109",
       "title": "Jordan Mason rushes for TD, Vikings survive 3 turnovers by Kirk Cousins to beat Patriots 10-9",
-      "summary": "Jordan Mason rushed for a touchdown and Jacob Thomas intercepted New England's Tommy DeVito in the final minute to help the Minnesota Vikings survive three turnovers by quarterback Kirk Cousins and hold on to beat the Patriots 10-9 on Thursday night.",
+      "summary": "Kirk Cousins made the most of his second look at the Patriots this season.",
       "publishedAt": "2026-12-11T04:32:32Z",
       "teamIds": [
         "16",
@@ -131,7 +153,7 @@
       "source": "espn",
       "url": "https://espn.com/nfl/preview?gameId=401873119",
       "title": "Mahomes and Burrow could take a back seat as the Chiefs-Bengals matchup turns gritty",
-      "summary": "Patrick Mahomes and Joe Burrow are usually the focus any time the Kansas City Chiefs face the Cincinnati Bengals. But Sunday's matchup of 8-4 teams might come down to the defenses and the run games.",
+      "summary": "Patrick Mahomes and Joe Burrow are usually the focus any time the Kansas City Chiefs face the Cincinnati Bengals. But Sunday's matchup might come down to the defenses and the run games.",
       "publishedAt": "2026-12-11T00:57:34Z",
       "teamIds": [
         "4",
@@ -1312,14 +1334,14 @@
       "id": "a193ce8b70cad3bc",
       "source": "cbs",
       "url": "https://cbssports.com/nfl/news/pete-priscos-week-14-nfl-picks-packers-bills-jaguars-steelers",
-      "title": "Prisco's Week 14 NFL picks: Vikings handle Patriots on 'TNF,' Packers upset Bills, more",
+      "title": "Prisco's Week 14 NFL picks: Packers upset Bills, Chiefs over Bengals and more",
       "summary": "Pete Prisco reveals all of his Week 14 picks, including the Seahawks to roll over the Giants",
       "publishedAt": "2026-12-10T13:08:01Z",
       "teamIds": [
         "2",
+        "4",
         "9",
-        "16",
-        "17",
+        "12",
         "19",
         "26"
       ]
@@ -1646,27 +1668,6 @@
       "teamIds": [
         "18"
       ]
-    },
-    {
-      "id": "aee1468fa198580f",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/cowboys-seahawks-averaged-19-4-million-on-monday-night",
-      "title": "Cowboys-Seahawks averaged 19.4 million on Monday night",
-      "summary": "After two weeks of having nothing to say on the official ESPN P.R.",
-      "publishedAt": "2026-12-10T00:31:19Z",
-      "teamIds": [
-        "6",
-        "26"
-      ]
-    },
-    {
-      "id": "d802cc69089d238d",
-      "source": "espn",
-      "url": "https://espn.com/fantasy/football/story/_/id/50685612/nfl-playoffs-fantasy-lineup-picks-advice-how-play",
-      "title": "Five strategies to win your Fantasy Football Playoff league",
-      "summary": "Five teams, four weeks, one winner: ESPN's newest game challenges you to survive four playoff eliminations.",
-      "publishedAt": "2026-12-10T00:08:33Z",
-      "teamIds": []
     }
   ]
 }
