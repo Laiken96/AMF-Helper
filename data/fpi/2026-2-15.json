@@ -3,16 +3,16 @@
   "season": 2026,
   "seasonType": 2,
   "week": 15,
-  "updatedAt": "2026-12-10T07:47:20Z",
+  "updatedAt": "2026-12-11T07:47:24Z",
   "games": [
     {
       "gameId": "401873124",
       "kickoffUtc": "2026-12-18T01:15:00Z",
       "homeId": "24",
       "awayId": "25",
-      "pHome": 0.139,
-      "pAway": 0.86,
-      "fetchedAt": "2026-12-08T07:47:27Z",
+      "pHome": 0.135,
+      "pAway": 0.864,
+      "fetchedAt": "2026-12-11T07:47:24Z",
       "locked": false
     },
     {
@@ -20,9 +20,9 @@
       "kickoffUtc": "2026-12-19T22:00:00Z",
       "homeId": "21",
       "awayId": "26",
-      "pHome": 0.194,
-      "pAway": 0.804,
-      "fetchedAt": "2026-12-08T07:47:27Z",
+      "pHome": 0.192,
+      "pAway": 0.807,
+      "fetchedAt": "2026-12-11T07:47:24Z",
       "locked": false
     },
     {
@@ -30,9 +30,9 @@
       "kickoffUtc": "2026-12-20T01:20:00Z",
       "homeId": "2",
       "awayId": "3",
-      "pHome": 0.576,
-      "pAway": 0.42,
-      "fetchedAt": "2026-12-08T07:47:27Z",
+      "pHome": 0.579,
+      "pAway": 0.418,
+      "fetchedAt": "2026-12-11T07:47:24Z",
       "locked": false
     },
     {
@@ -40,9 +40,9 @@
       "kickoffUtc": "2026-12-20T18:00:00Z",
       "homeId": "28",
       "awayId": "1",
-      "pHome": 0.747,
-      "pAway": 0.251,
-      "fetchedAt": "2026-12-10T07:47:20Z",
+      "pHome": 0.745,
+      "pAway": 0.253,
+      "fetchedAt": "2026-12-11T07:47:24Z",
       "locked": false
     },
     {
@@ -50,9 +50,9 @@
       "kickoffUtc": "2026-12-20T18:00:00Z",
       "homeId": "23",
       "awayId": "33",
-      "pHome": 0.724,
-      "pAway": 0.274,
-      "fetchedAt": "2026-12-08T07:47:27Z",
+      "pHome": 0.726,
+      "pAway": 0.271,
+      "fetchedAt": "2026-12-11T07:47:24Z",
       "locked": false
     },
     {
@@ -60,9 +60,9 @@
       "kickoffUtc": "2026-12-20T18:00:00Z",
       "homeId": "29",
       "awayId": "4",
-      "pHome": 0.371,
-      "pAway": 0.626,
-      "fetchedAt": "2026-12-08T07:47:27Z",
+      "pHome": 0.37,
+      "pAway": 0.627,
+      "fetchedAt": "2026-12-11T07:47:24Z",
       "locked": false
     },
     {
@@ -70,9 +70,9 @@
       "kickoffUtc": "2026-12-20T18:00:00Z",
       "homeId": "19",
       "awayId": "5",
-      "pHome": 0.701,
-      "pAway": 0.297,
-      "fetchedAt": "2026-12-08T07:47:27Z",
+      "pHome": 0.7,
+      "pAway": 0.298,
+      "fetchedAt": "2026-12-11T07:47:24Z",
       "locked": false
     },
     {
@@ -80,9 +80,9 @@
       "kickoffUtc": "2026-12-20T18:00:00Z",
       "homeId": "10",
       "awayId": "11",
-      "pHome": 0.457,
-      "pAway": 0.539,
-      "fetchedAt": "2026-12-08T07:47:27Z",
+      "pHome": 0.456,
+      "pAway": 0.54,
+      "fetchedAt": "2026-12-11T07:47:24Z",
       "locked": false
     },
     {
@@ -91,8 +91,8 @@
       "homeId": "34",
       "awayId": "30",
       "pHome": 0.453,
-      "pAway": 0.543,
-      "fetchedAt": "2026-12-08T07:47:27Z",
+      "pAway": 0.544,
+      "fetchedAt": "2026-12-11T07:47:24Z",
       "locked": false
     },
     {
@@ -100,9 +100,9 @@
       "kickoffUtc": "2026-12-20T18:00:00Z",
       "homeId": "9",
       "awayId": "15",
-      "pHome": 0.88,
-      "pAway": 0.119,
-      "fetchedAt": "2026-12-08T07:47:27Z",
+      "pHome": 0.877,
+      "pAway": 0.122,
+      "fetchedAt": "2026-12-11T07:47:24Z",
       "locked": false
     },
     {
@@ -110,9 +110,9 @@
       "kickoffUtc": "2026-12-20T18:00:00Z",
       "homeId": "27",
       "awayId": "18",
-      "pHome": 0.779,
-      "pAway": 0.219,
-      "fetchedAt": "2026-12-08T07:47:27Z",
+      "pHome": 0.775,
+      "pAway": 0.223,
+      "fetchedAt": "2026-12-11T07:47:24Z",
       "locked": false
     },
     {
@@ -120,9 +120,9 @@
       "kickoffUtc": "2026-12-20T21:05:00Z",
       "homeId": "22",
       "awayId": "20",
-      "pHome": 0.392,
-      "pAway": 0.605,
-      "fetchedAt": "2026-12-08T07:47:27Z",
+      "pHome": 0.393,
+      "pAway": 0.603,
+      "fetchedAt": "2026-12-11T07:47:24Z",
       "locked": false
     },
     {
@@ -130,9 +130,9 @@
       "kickoffUtc": "2026-12-20T21:25:00Z",
       "homeId": "14",
       "awayId": "6",
-      "pHome": 0.704,
-      "pAway": 0.294,
-      "fetchedAt": "2026-12-08T07:47:27Z",
+      "pHome": 0.706,
+      "pAway": 0.292,
+      "fetchedAt": "2026-12-11T07:47:24Z",
       "locked": false
     },
     {
@@ -140,9 +140,9 @@
       "kickoffUtc": "2026-12-20T21:25:00Z",
       "homeId": "13",
       "awayId": "7",
-      "pHome": 0.178,
-      "pAway": 0.821,
-      "fetchedAt": "2026-12-08T07:47:27Z",
+      "pHome": 0.183,
+      "pAway": 0.816,
+      "fetchedAt": "2026-12-11T07:47:24Z",
       "locked": false
     },
     {
@@ -150,9 +150,9 @@
       "kickoffUtc": "2026-12-21T01:20:00Z",
       "homeId": "16",
       "awayId": "8",
-      "pHome": 0.504,
-      "pAway": 0.492,
-      "fetchedAt": "2026-12-08T07:47:27Z",
+      "pHome": 0.489,
+      "pAway": 0.507,
+      "fetchedAt": "2026-12-11T07:47:24Z",
       "locked": false
     },
     {
@@ -160,9 +160,9 @@
       "kickoffUtc": "2026-12-22T01:15:00Z",
       "homeId": "12",
       "awayId": "17",
-      "pHome": 0.858,
-      "pAway": 0.14,
-      "fetchedAt": "2026-12-08T07:47:27Z",
+      "pHome": 0.856,
+      "pAway": 0.143,
+      "fetchedAt": "2026-12-11T07:47:24Z",
       "locked": false
     }
   ]

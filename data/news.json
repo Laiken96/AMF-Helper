@@ -1,7 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T06:47:30Z",
+  "updatedAt": "2026-12-11T07:47:27Z",
   "items": [
+    {
+      "id": "ec97d784d16f99df",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50749665/vikings-overcome-cousins-3-turnovers-squeak-patriots",
+      "title": "Vikings overcome Cousins' 3 turnovers to squeak past Patriots",
+      "summary": "The Vikings were riding a streak of nine consecutive losses on the road on Thursday night and appeared to be in danger of another one.",
+      "publishedAt": "2026-12-11T07:35:07Z",
+      "teamIds": [
+        "16"
+      ]
+    },
     {
       "id": "6bed2a87674787e6",
       "source": "pft",
@@ -1657,18 +1668,6 @@
       "summary": "A complete rundown of every team's current injury situation",
       "publishedAt": "2026-12-10T00:43:20Z",
       "teamIds": []
-    },
-    {
-      "id": "939e60ce73dfbbe2",
-      "source": "cbs",
-      "url": "https://cbssports.com/betting/news/nfl-odds-lines-picks-predictions-best-bets-week-14-2026",
-      "title": "Week 14 NFL odds, picks, predictions: Computer model backs Panthers and Chargers",
-      "summary": "SportsLine's advanced model has simulated every game on the Week 14 NFL schedule 10,000 times and locked in its NFL best bets today",
-      "publishedAt": "2026-12-10T00:40:10Z",
-      "teamIds": [
-        "29",
-        "24"
-      ]
     }
   ]
 }
