@@ -1121,12 +1121,24 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-11T00:50:46Z",
+    "takenAt": "2026-12-11T01:20:35Z",
     "games": [
       {
         "gameId": "401873109",
         "kickoffUtc": "2026-12-11T01:15:00Z",
         "players": [
+          {
+            "athleteId": "14880",
+            "name": "Kirk Cousins",
+            "pos": "QB",
+            "teamId": "16",
+            "teamAbbr": "MIN",
+            "roles": [
+              "qb",
+              "passing"
+            ],
+            "status": null
+          },
           {
             "athleteId": "2573079",
             "name": "Carson Wentz",
@@ -1137,29 +1149,6 @@
               "qb"
             ],
             "status": "Out"
-          },
-          {
-            "athleteId": "3042519",
-            "name": "Aaron Jones Sr.",
-            "pos": "RB",
-            "teamId": "16",
-            "teamAbbr": "MIN",
-            "roles": [
-              "rushing"
-            ],
-            "status": null
-          },
-          {
-            "athleteId": "3917315",
-            "name": "Kyler Murray",
-            "pos": "QB",
-            "teamId": "16",
-            "teamAbbr": "MIN",
-            "roles": [
-              "qb",
-              "passing"
-            ],
-            "status": null
           },
           {
             "athleteId": "4262921",
@@ -1173,13 +1162,13 @@
             "status": null
           },
           {
-            "athleteId": "4427095",
-            "name": "DeMario Douglas",
-            "pos": "WR",
-            "teamId": "17",
-            "teamAbbr": "NE",
+            "athleteId": "4360569",
+            "name": "Jordan Mason",
+            "pos": "RB",
+            "teamId": "16",
+            "teamAbbr": "MIN",
             "roles": [
-              "receiving"
+              "rushing"
             ],
             "status": null
           },
@@ -1190,21 +1179,9 @@
             "teamId": "17",
             "teamAbbr": "NE",
             "roles": [
-              "qb",
-              "passing"
+              "qb"
             ],
             "status": "Out"
-          },
-          {
-            "athleteId": "4569173",
-            "name": "Rhamondre Stevenson",
-            "pos": "RB",
-            "teamId": "17",
-            "teamAbbr": "NE",
-            "roles": [
-              "rushing"
-            ],
-            "status": null
           }
         ]
       },
