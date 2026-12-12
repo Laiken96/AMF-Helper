@@ -1121,7 +1121,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-11T23:50:34Z",
+    "takenAt": "2026-12-12T01:50:34Z",
     "games": [
       {
         "gameId": "401873109",
@@ -1678,7 +1678,7 @@
               "qb",
               "passing"
             ],
-            "status": "Injured Reserve"
+            "status": null
           },
           {
             "athleteId": "4429615",
@@ -2298,16 +2298,6 @@
       "kind": "neu",
       "from": null,
       "to": "Doubtful"
-    },
-    {
-      "gameId": "401873116",
-      "athleteId": "3916387",
-      "name": "Lamar Jackson",
-      "pos": "QB",
-      "teamAbbr": "BAL",
-      "kind": "neu",
-      "from": null,
-      "to": "Injured Reserve"
     },
     {
       "gameId": "401873117",
