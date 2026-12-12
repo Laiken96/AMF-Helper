@@ -1,7 +1,30 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T01:47:22Z",
+  "updatedAt": "2026-12-12T02:47:23Z",
   "items": [
+    {
+      "id": "d16b080cc28b397c",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-te-gavin-bartholomew-has-an-mcl-injury",
+      "title": "Vikings TE Gavin Bartholomew has an MCL injury",
+      "summary": "The Vikings have lost another backup tight end, for an undetermined period of time.",
+      "publishedAt": "2026-12-12T02:09:29Z",
+      "teamIds": [
+        "16"
+      ]
+    },
+    {
+      "id": "7640a37e894a6415",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/nfl-week-14-injury-report-lions-jahmyr-gibbs-rams-myles-garrett",
+      "title": "NFL Week 14 injury report: Lions' Jahmyr Gibbs, Rams' Myles Garrett both questionable",
+      "summary": "The Lions will be without Penei Sewell and could also be missing Jahmyr Gibbs, while Myles Garrett, Josh Jacobs and other NFL stars enter Week 14 with uncertain availability",
+      "publishedAt": "2026-12-12T01:36:31Z",
+      "teamIds": [
+        "8",
+        "14"
+      ]
+    },
     {
       "id": "3228af2f624ebb34",
       "source": "pft",
@@ -1636,29 +1659,6 @@
       "teamIds": [
         "3",
         "15"
-      ]
-    },
-    {
-      "id": "2c98b28fa86946ff",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50744553/week-14-nfl-fashion",
-      "title": "NFL Week 14 arrivals: Patriots WR Mack Hollins pays homage to Patriots legend",
-      "summary": "Rounding up all top pregame and tunnel arrivals from around the league in Week 14.",
-      "publishedAt": "2026-12-10T23:31:28Z",
-      "teamIds": [
-        "17"
-      ]
-    },
-    {
-      "id": "acdfaba21059badd",
-      "source": "cbs",
-      "url": "https://cbssports.com/betting/news/week-14-nfl-betting-promos-get-nearly-4000-in-bonuses-from-betting-apps-sportsbooks-for-patriots-vikings",
-      "title": "Week 14 NFL betting promos: Get nearly $4,000 in bonuses from betting apps, sportsbooks for Patriots-Vikings",
-      "summary": "Top Week 14 NFL betting apps include DraftKings, FanDuel, BetMGM, bet365, Caesars, Fanatics Sportsbook and Hard Rock Bet",
-      "publishedAt": "2026-12-10T23:26:17Z",
-      "teamIds": [
-        "16",
-        "17"
       ]
     }
   ]
