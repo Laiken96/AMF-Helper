@@ -1,7 +1,40 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T15:47:24Z",
+  "updatedAt": "2026-12-12T16:47:24Z",
   "items": [
+    {
+      "id": "c1b7beabda37276b",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50760711/brandon-aiyuk-activated-vs-texans-sources-say",
+      "title": "Brandon Aiyuk won't be activated vs. Texans, sources say",
+      "summary": "Wide receiver Brandon Aiyuk will not be called up from the Commanders' practice squad for Sunday's game against the Texans, sources told ESPN, delaying his debut with Washington by at least another week.",
+      "publishedAt": "2026-12-12T16:22:07Z",
+      "teamIds": [
+        "28"
+      ]
+    },
+    {
+      "id": "c279b58fe873f459",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/j-k-dobbins-will-be-active-for-the-jaguars-on-monday-night",
+      "title": "J.K. Dobbins will be active for the Jaguars on Monday night",
+      "summary": "Veteran running back J.K.",
+      "publishedAt": "2026-12-12T15:57:40Z",
+      "teamIds": [
+        "30"
+      ]
+    },
+    {
+      "id": "3e13990f0b4f593d",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/commanders-will-not-elevate-brandon-aiyuk-for-sundays-game",
+      "title": "Commanders will not elevate Brandon Aiyuk for Sunday's game",
+      "summary": "Wide receiver Brandon Aiyuk's Commanders debut will not come on Sunday.",
+      "publishedAt": "2026-12-12T15:43:01Z",
+      "teamIds": [
+        "28"
+      ]
+    },
     {
       "id": "e360b4762856f1ff",
       "source": "pft",
@@ -1619,40 +1652,6 @@
         "12",
         "19",
         "26"
-      ]
-    },
-    {
-      "id": "cf073dfbc42aa211",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-break-a-couple-of-long-streaks-with-win-at-new-england",
-      "title": "Vikings break a couple of long streaks with win at New England",
-      "summary": "It was ugly.",
-      "publishedAt": "2026-12-11T05:08:37Z",
-      "teamIds": [
-        "16"
-      ]
-    },
-    {
-      "id": "005423a2037610b7",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/malik-nabers-denies-mocking-j-j-mccarthy",
-      "title": "Malik Nabers denies mocking J.J. McCarthy",
-      "summary": "On Sunday, the Giants collectively downplayed a sideline interaction between receiver Malik Nabers and quarterback J.J.",
-      "publishedAt": "2026-12-11T04:51:37Z",
-      "teamIds": [
-        "19"
-      ]
-    },
-    {
-      "id": "03c4ff9897e87709",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50748887/game-highlights",
-      "title": "Minnesota Vikings vs. New England Patriots: Game Highlights",
-      "summary": null,
-      "publishedAt": "2026-12-11T04:41:43Z",
-      "teamIds": [
-        "16",
-        "17"
       ]
     }
   ]
