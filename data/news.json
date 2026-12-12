@@ -1,7 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T21:47:23Z",
+  "updatedAt": "2026-12-12T22:47:23Z",
   "items": [
+    {
+      "id": "59d747af872eec62",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/dolphins-name-kyle-mccord-starter-vs-bears-malik-willis",
+      "title": "Dolphins vs. Bears: Miami names starting QB against Chicago as Malik Willis eyes his return from IR",
+      "summary": "Willis returned to the practice field this week after spending the last four weeks on IR",
+      "publishedAt": "2026-12-12T21:39:31Z",
+      "teamIds": [
+        "3",
+        "15"
+      ]
+    },
     {
       "id": "d88dfd652c69f90b",
       "source": "pft",
@@ -1640,19 +1652,6 @@
         "2",
         "14",
         "25"
-      ]
-    },
-    {
-      "id": "b0ae53c0449db437",
-      "source": "espn",
-      "url": "https://espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks",
-      "title": "2027 NFL draft order projections for Round 1, chances for top pick in Week 14",
-      "summary": "It's Dolphins vs. Chargers vs. Titans for the No. 1 pick. And ESPN's Football Power Index is projecting the full draft order for Round 1 entering Week 14.",
-      "publishedAt": "2026-12-11T11:49:30Z",
-      "teamIds": [
-        "24",
-        "15",
-        "10"
       ]
     }
   ]
