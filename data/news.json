@@ -1,7 +1,37 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T11:47:29Z",
+  "updatedAt": "2026-12-12T12:47:22Z",
   "items": [
+    {
+      "id": "5e4df50c762a52c5",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50744251/super-bowl-losses-vikings-bengals-bills-falcons-panthers",
+      "title": "ESPN survey: How fans handle multiple Super Bowl losses through heartbreak, humor",
+      "summary": "Fans of the Falcons, Vikings, Bills, Bengals and Panthers share their hard-luck tales of disappointing Super Bowl losses.",
+      "publishedAt": "2026-12-12T12:06:50Z",
+      "teamIds": [
+        "1",
+        "2",
+        "29",
+        "4",
+        "16"
+      ]
+    },
+    {
+      "id": "1b8e1ce78c67bd14",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50753798/how-fans-handle-super-bowl-losses",
+      "title": "How fans handle Super Bowl losses",
+      "summary": "Here's how fans from the Bengals, Vikings, Panthers, Bills and Falcons handle rooting for a franchise without a Super Bowl win.",
+      "publishedAt": "2026-12-12T11:52:10Z",
+      "teamIds": [
+        "1",
+        "2",
+        "29",
+        "4",
+        "16"
+      ]
+    },
     {
       "id": "dba0b1dff079a672",
       "source": "espn",
@@ -1633,27 +1663,6 @@
         "16",
         "17"
       ]
-    },
-    {
-      "id": "438da58bdebe689e",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50742425/nfl-thursday-night-football-vikings-patriots-devito-cousins",
-      "title": "Week 14 TNF Vikings at Patriots: Highlights, key plays",
-      "summary": "Check out the biggest touchdowns and highlights from the Vikings versus Patriots at Gillette Stadium.",
-      "publishedAt": "2026-12-11T02:21:42Z",
-      "teamIds": [
-        "16",
-        "17"
-      ]
-    },
-    {
-      "id": "52c58cc43d2194db",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/mark-sanchez-officially-settles-lawsuit-filed-by-victim-of-october-2025-assault",
-      "title": "Mark Sanchez officially settles lawsuit filed by victim of October 2025 assault",
-      "summary": "As expected, former NFL quarterback and former Fox broadcaster Mark Sanchez has settled the civil lawsuit filed against him by a truck driver Sanchez assaulted in October 2025.",
-      "publishedAt": "2026-12-11T01:48:37Z",
-      "teamIds": []
     }
   ]
 }
