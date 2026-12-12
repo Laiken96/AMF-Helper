@@ -1121,7 +1121,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-12T15:20:36Z",
+    "takenAt": "2026-12-12T21:01:05Z",
     "games": [
       {
         "gameId": "401873109",
@@ -2207,7 +2207,7 @@
             "roles": [
               "receiving"
             ],
-            "status": "Questionable"
+            "status": "Out"
           },
           {
             "athleteId": "4882093",
@@ -2378,6 +2378,16 @@
       "kind": "weg",
       "from": "Questionable",
       "to": null
+    },
+    {
+      "gameId": "401873123",
+      "athleteId": "4432620",
+      "name": "Parker Washington",
+      "pos": "WR",
+      "teamAbbr": "JAX",
+      "kind": "wechsel",
+      "from": "Questionable",
+      "to": "Out"
     }
   ]
 }
