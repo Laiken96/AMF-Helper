@@ -1,7 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T17:47:26Z",
+  "updatedAt": "2026-12-12T18:47:26Z",
   "items": [
+    {
+      "id": "802b12198794e087",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/eagles-to-waive-lb-a-j-epenesa",
+      "title": "Eagles to waive LB A.J. Epenesa",
+      "summary": "The Eagles are parting ways with a veteran member of their defense.",
+      "publishedAt": "2026-12-12T18:02:35Z",
+      "teamIds": [
+        "21"
+      ]
+    },
     {
       "id": "44bc12b48eaa963f",
       "source": "cbs",
@@ -1635,18 +1646,6 @@
       "teamIds": [
         "16",
         "17"
-      ]
-    },
-    {
-      "id": "636a5bc4687afa6b",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-14",
-      "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 14",
-      "summary": "The 49ers will clinch the NFC West if they beat the Rams.",
-      "publishedAt": "2026-12-11T08:33:00Z",
-      "teamIds": [
-        "14",
-        "25"
       ]
     }
   ]
