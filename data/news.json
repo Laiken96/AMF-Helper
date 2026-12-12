@@ -1,7 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T09:47:24Z",
+  "updatedAt": "2026-12-12T10:47:35Z",
   "items": [
+    {
+      "id": "592b9e46f2a20a0f",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/dolphins-practicing-with-crowd-noise-and-silent-counts-with-bears-fans-invading-miami",
+      "title": "Dolphins practicing with crowd noise and silent counts with Bears fans invading Miami",
+      "summary": "Sunday's Bears-Dolphins game may have more Bears fans in the stands than Dolphins fans.",
+      "publishedAt": "2026-12-12T10:06:53Z",
+      "teamIds": [
+        "3",
+        "15"
+      ]
+    },
     {
       "id": "62c8155cfbd2707c",
       "source": "pft",
@@ -1647,18 +1659,6 @@
       "publishedAt": "2026-12-10T23:56:32Z",
       "teamIds": [
         "20"
-      ]
-    },
-    {
-      "id": "3d29bf3dfbb65341",
-      "source": "espn",
-      "url": "https://espn.com/nfl/preview?gameId=401873113",
-      "title": "Washington still looking to find offensive identity as Texans and Commanders cling to playoff hopes",
-      "summary": "With five games left in the season, the Washington Commanders and Houston Texans are both clinging to playoff hopes by a thread that's thinning each week.",
-      "publishedAt": "2026-12-10T23:48:33Z",
-      "teamIds": [
-        "34",
-        "28"
       ]
     }
   ]
