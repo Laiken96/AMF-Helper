@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 14,
-  "updatedAt": "2026-12-10T19:20:57Z",
+  "updatedAt": "2026-12-13T12:01:46Z",
   "model": "claude-haiku-5-5",
   "opinions": [
     {
@@ -30,6 +30,114 @@
         {
           "title": "Week 14 Injury Report: Patriots vs. Vikings",
           "url": "https://www.patriots.com/news/week-14-injury-report-patriots-vs-vikings"
+        }
+      ]
+    },
+    {
+      "gameId": "401873110",
+      "createdAt": "2026-12-13T12:01:20Z",
+      "winnerTeamId": "5",
+      "pWinner": 0.62,
+      "marketPickTeamId": "5",
+      "marketProb": 0.5879,
+      "reasoning": "Die Browns spielen zu Hause und fehlen mit Deshaun Watson sowie RB Quinshon Judkins, die Falcons kommen mit einer längeren Negativserie. Das Wetter mit starkem Regen und Wind dürfte Passspiel und Kicking erschweren und eher einem heimstarken, laufbetonten Team helfen, daher sehe ich die Browns leicht vorne.",
+      "sources": [
+        {
+          "title": "Atlanta Falcons vs. Cleveland Browns: How to watch, TV schedule, history, betting odds and more",
+          "url": "https://www.dawgsbynature.com/cleveland-browns-game-information/140555/atlanta-falcons-vs-cleveland-browns-how-to-watch-tv-schedule-history-betting-odds-and-more"
+        },
+        {
+          "title": "Browns Look to Capitalize on Momentum Against Struggling Falcons",
+          "url": "https://sportscalendar.io/article/153990"
+        },
+        {
+          "title": "Falcons vs Browns Weather Forecast, Sunday, December 13",
+          "url": "https://mysportsweather.com/nfl/2026-12-13/atl-cle"
+        }
+      ]
+    },
+    {
+      "gameId": "401873111",
+      "createdAt": "2026-12-13T12:01:29Z",
+      "winnerTeamId": "3",
+      "pWinner": 0.8,
+      "marketPickTeamId": "3",
+      "marketProb": 0.8892,
+      "reasoning": "Die Bears (10-2, sieben Siege in Folge) sind klar stärker besetzt. Die Dolphins (1-11) spielen ohne den verletzten Malik Willis, der auf der Injured Reserve steht, und starten mit Kyle McCord, der zuletzt vier Spiele in Serie verloren hat. Zudem fehlen Ollie Gordon II (Doubtful) und Jared Wayne, während Kyler Gordon bei den Bears wieder voll mitmacht und nur D'Andre Swift fraglich ist; Wetterdaten konnte ich nicht prüfen.",
+      "sources": [
+        {
+          "title": "Here's everything you need to know about Sunday's Dolphins-Bears game - Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/everything-know-sunday-dolphins-bears-205144933.html"
+        },
+        {
+          "title": "Dolphins to Start McCord Against Bears as Willis Remains on Injured Reserve",
+          "url": "https://tldrdailynews.com/news/sports/sports/dolphins-to-start-mccord-against-bears-as-willis-remains-on-injured-reserve-vjrfwhmbdr"
+        },
+        {
+          "title": "Injury Report: Week 14 Dolphins vs Bears",
+          "url": "https://www.miamidolphins.com/news/injury-report-week-14-dolphins-vs-bears"
+        },
+        {
+          "title": "Bears vs Dolphins Injury Report: D'Andre Swift is Questionable",
+          "url": "https://www.windycitygridiron.com/chicago-bears-injuries/129565/bears-vs-dolphins-injury-report-dandre-swift-is-questionable-kyler-gordon"
+        }
+      ]
+    },
+    {
+      "gameId": "401873112",
+      "createdAt": "2026-12-13T12:01:38Z",
+      "winnerTeamId": "7",
+      "pWinner": 0.62,
+      "marketPickTeamId": "7",
+      "marketProb": 0.5879,
+      "reasoning": "Die Broncos reisen als 9-3-Team mit nahezu voller Besetzung an, nachdem Uwazurike und Adkins laut Berichten einsatzbereit sind, während bei den Jets mit Freeland ein Starter fehlt und Moore sowie Sherwood fraglich sind. Die Jets haben zudem die schwächste Laufverteidigung der Liga, was Denvers Laufspiel entgegenkommt, und die Broncos haben sieben der letzten acht Spiele gewonnen. Gegen die Broncos spricht vor allem ihre schwache Auswärtsbilanz und die Gefahr eines Fehlstarts bei einem Heimteam mit Aufwind.",
+      "sources": [
+        {
+          "title": "Broncos release final injury report ahead of Sunday's game vs. Jets - Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/broncos-release-final-injury-report-212507225.html"
+        },
+        {
+          "title": "Denver Broncos Injury Report",
+          "url": "https://www.denverbroncos.com/team/injury-report/"
+        },
+        {
+          "title": "Broncos vs. Jets (Dec 13, 2026) Live Score - ESPN",
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873112/broncos-jets"
+        },
+        {
+          "title": "Broncos vs. Jets (Dec 13, 2026) Pregame - ESPN",
+          "url": "https://www.espn.com/nfl/preview/_/gameId/401873112"
+        },
+        {
+          "title": "Jets' final injury report gives Broncos' secondary another problem to solve",
+          "url": "https://predominantlyorange.com/jets-final-injury-report-gives-broncos-secondary-another-problem-to-solve-01m9kkm82cw2"
+        }
+      ]
+    },
+    {
+      "gameId": "401873113",
+      "createdAt": "2026-12-13T12:01:46Z",
+      "winnerTeamId": "28",
+      "pWinner": 0.6,
+      "marketPickTeamId": "34",
+      "marketProb": 0.5879,
+      "reasoning": "Washington spielt zu Hause und hat Jayden Daniels nach Knöchel-, Hand- und Ellbogenproblemen wieder voll im Training, während Robertson ohne Designation ist. Houston ist 5-7, hat mit Montgomery einen Running Back auf IR, und mit Ersery sowie Trent Brown fehlen zwei Tackles, was die Offensive Line schwächt; Hunters Rückkehr gibt der Defensive aber Auftrieb, daher bleibt der Vorsprung für die Commanders moderat.",
+      "sources": [
+        {
+          "title": "Commanders vs. Texans Week 14 injury report",
+          "url": "https://www.commanders.com/news/commanders-vs-texans-week-14-injury-report"
+        },
+        {
+          "title": "Week 14 Injury Report | Texans at Commanders",
+          "url": "https://www.houstontexans.com/news/week-14-injury-report-texans-at-commanders"
+        },
+        {
+          "title": "NFL Week 14 injury report: Player statuses for all 15 games",
+          "url": "https://www.nfl.com/news/nfl-week-14-injury-report-2026-season"
+        },
+        {
+          "title": "Commanders-Texans Final Injury Report Leaves a Gap One Player Can't Fill",
+          "url": "https://www.si.com/nfl/commanders/onsi/commanders-texans-final-injury-report-week-14"
         }
       ]
     }
