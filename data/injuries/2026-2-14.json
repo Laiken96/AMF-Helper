@@ -1121,7 +1121,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-13T18:20:45Z",
+    "takenAt": "2026-12-13T18:31:04Z",
     "games": [
       {
         "gameId": "401873109",
@@ -1293,9 +1293,9 @@
             "status": null
           },
           {
-            "athleteId": "5081397",
-            "name": "Dylan Sampson",
-            "pos": "RB",
+            "athleteId": "4870653",
+            "name": "KC Concepcion",
+            "pos": "WR",
             "teamId": "5",
             "teamAbbr": "CLE",
             "roles": [
@@ -1503,17 +1503,6 @@
             "status": null
           },
           {
-            "athleteId": "4360635",
-            "name": "Chig Okonkwo",
-            "pos": "TE",
-            "teamId": "28",
-            "teamAbbr": "WSH",
-            "roles": [
-              "receiving"
-            ],
-            "status": null
-          },
-          {
             "athleteId": "4426348",
             "name": "Jayden Daniels",
             "pos": "QB",
@@ -1521,7 +1510,8 @@
             "teamAbbr": "WSH",
             "roles": [
               "qb",
-              "passing"
+              "passing",
+              "rushing"
             ],
             "status": null
           },
@@ -1543,7 +1533,7 @@
             "teamId": "28",
             "teamAbbr": "WSH",
             "roles": [
-              "rushing"
+              "receiving"
             ],
             "status": null
           }
@@ -1553,6 +1543,17 @@
         "gameId": "401873114",
         "kickoffUtc": "2026-12-13T18:00:00Z",
         "players": [
+          {
+            "athleteId": "3051889",
+            "name": "Laquon Treadwell",
+            "pos": "WR",
+            "teamId": "11",
+            "teamAbbr": "IND",
+            "roles": [
+              "receiving"
+            ],
+            "status": null
+          },
           {
             "athleteId": "4039034",
             "name": "Shane Buechele",
@@ -1588,28 +1589,6 @@
             "status": null
           },
           {
-            "athleteId": "4431459",
-            "name": "Tyler Warren",
-            "pos": "TE",
-            "teamId": "11",
-            "teamAbbr": "IND",
-            "roles": [
-              "receiving"
-            ],
-            "status": null
-          },
-          {
-            "athleteId": "3052096",
-            "name": "Johnny Mundt",
-            "pos": "TE",
-            "teamId": "21",
-            "teamAbbr": "PHI",
-            "roles": [
-              "receiving"
-            ],
-            "status": null
-          },
-          {
             "athleteId": "3929630",
             "name": "Saquon Barkley",
             "pos": "RB",
@@ -1629,6 +1608,17 @@
             "roles": [
               "qb",
               "passing"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4870795",
+            "name": "Makai Lemon",
+            "pos": "WR",
+            "teamId": "21",
+            "teamAbbr": "PHI",
+            "roles": [
+              "receiving"
             ],
             "status": null
           }
@@ -1684,6 +1674,17 @@
             "status": null
           },
           {
+            "athleteId": "3929645",
+            "name": "Juwan Johnson",
+            "pos": "TE",
+            "teamId": "18",
+            "teamAbbr": "NO",
+            "roles": [
+              "receiving"
+            ],
+            "status": null
+          },
+          {
             "athleteId": "4360689",
             "name": "Tyler Shough",
             "pos": "QB",
@@ -1702,29 +1703,8 @@
             "teamAbbr": "NO",
             "roles": [
               "qb",
-              "passing"
-            ],
-            "status": null
-          },
-          {
-            "athleteId": "4569682",
-            "name": "Audric Estime",
-            "pos": "RB",
-            "teamId": "18",
-            "teamAbbr": "NO",
-            "roles": [
+              "passing",
               "rushing"
-            ],
-            "status": null
-          },
-          {
-            "athleteId": "4880281",
-            "name": "Jordyn Tyson",
-            "pos": "WR",
-            "teamId": "18",
-            "teamAbbr": "NO",
-            "roles": [
-              "receiving"
             ],
             "status": null
           }
@@ -1792,6 +1772,17 @@
             "status": "Out"
           },
           {
+            "athleteId": "4243331",
+            "name": "Cade Otton",
+            "pos": "TE",
+            "teamId": "27",
+            "teamAbbr": "TB",
+            "roles": [
+              "receiving"
+            ],
+            "status": null
+          },
+          {
             "athleteId": "4596448",
             "name": "Bucky Irving",
             "pos": "RB",
@@ -1799,17 +1790,6 @@
             "teamAbbr": "TB",
             "roles": [
               "rushing"
-            ],
-            "status": null
-          },
-          {
-            "athleteId": "4608810",
-            "name": "Tez Johnson",
-            "pos": "WR",
-            "teamId": "27",
-            "teamAbbr": "TB",
-            "roles": [
-              "receiving"
             ],
             "status": null
           }
@@ -1832,8 +1812,8 @@
             "status": null
           },
           {
-            "athleteId": "4374302",
-            "name": "Amon-Ra St. Brown",
+            "athleteId": "4426388",
+            "name": "Jameson Williams",
             "pos": "WR",
             "teamId": "8",
             "teamAbbr": "DET",
@@ -1896,17 +1876,6 @@
             "status": null
           },
           {
-            "athleteId": "4239993",
-            "name": "Tee Higgins",
-            "pos": "WR",
-            "teamId": "4",
-            "teamAbbr": "CIN",
-            "roles": [
-              "receiving"
-            ],
-            "status": null
-          },
-          {
             "athleteId": "4362238",
             "name": "Chase Brown",
             "pos": "RB",
@@ -1914,6 +1883,17 @@
             "teamAbbr": "CIN",
             "roles": [
               "rushing"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4362628",
+            "name": "Ja'Marr Chase",
+            "pos": "WR",
+            "teamId": "4",
+            "teamAbbr": "CIN",
+            "roles": [
+              "receiving"
             ],
             "status": null
           },
