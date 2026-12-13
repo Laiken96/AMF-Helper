@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 14,
-  "updatedAt": "2026-12-13T12:01:46Z",
+  "updatedAt": "2026-12-13T12:11:22Z",
   "model": "claude-haiku-5-5",
   "opinions": [
     {
@@ -138,6 +138,106 @@
         {
           "title": "Commanders-Texans Final Injury Report Leaves a Gap One Player Can't Fill",
           "url": "https://www.si.com/nfl/commanders/onsi/commanders-texans-final-injury-report-week-14"
+        }
+      ]
+    },
+    {
+      "gameId": "401873114",
+      "createdAt": "2026-12-13T12:10:50Z",
+      "winnerTeamId": "21",
+      "pWinner": 0.6,
+      "marketPickTeamId": "21",
+      "marketProb": 0.5735,
+      "reasoning": "Die Eagles spielen zuhause, sind aber mit 4-8 in die Woche gegangen und fehlen in der Secondary mit Riq Woolen, Jonathan Jones und Kelee Ringo sowie Linebacker Jeremiah Trotter und TE Dallas Goedert. Die Colts haben mit Mallory und Key ebenfalls wichtige Ausfälle, Anthony Richardson ist aber als QB1 bestätigt und die Lage bei den Verletzten ist für Indianapolis etwas besser. Der Hinweis von ESPN, dass keine Ausfälle bekannt sind, passt nicht zu den Berichten, daher stütze ich mich auf die konkreten Meldungen.",
+      "sources": [
+        {
+          "title": "Riq Woolen, Dallas Goedert ruled out for Eagles - NBC Sports",
+          "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/riq-woolen-dallas-goedert-ruled-out-for-eagles"
+        },
+        {
+          "title": "Colts Injury Report: Arden Key, Will Mallory Ruled Out Ahead of Eagles Matchup - SI",
+          "url": "https://www.si.com/nfl/colts/onsi/colts-injury-report-arden-key-will-mallory-ruled-out-ahead-of-eagles-matchup"
+        },
+        {
+          "title": "Colts appear ready to roll with Anthony Richardson as QB1 - Stampede Blue",
+          "url": "https://www.stampedeblue.com/indianapolis-colts-news/130791/colts-appear-ready-to-roll-with-anthony-richardson-as-qb1-for-rest-of-2026-campaign"
+        },
+        {
+          "title": "Eagles vs Colts: Kickoff time, TV broadcast, and roster changes for Sunday - Time News",
+          "url": "https://time.news/eagles-vs-colts-kickoff-time-tv-broadcast-and-roster-changes-for-sunday/"
+        }
+      ]
+    },
+    {
+      "gameId": "401873115",
+      "createdAt": "2026-12-13T12:11:05Z",
+      "winnerTeamId": "29",
+      "pWinner": 0.68,
+      "marketPickTeamId": "29",
+      "marketProb": 0.6581,
+      "reasoning": "Die Panthers gewannen das Hinspiel am 15. November 2026 mit 20:17 und spielen nun zu Hause in Charlotte. Die Saints lassen laut den Quellen im Schnitt rund 26 Punkte pro Spiel zu und kommen mit einer schwachen Bilanz in die Partie. Aktuelle Verletzungsmeldungen habe ich nur für die Vorsaison 2025 gefunden, deshalb ist die Einschätzung mit Unsicherheit behaftet.",
+      "sources": [
+        {
+          "title": "Panthers–Saints rivalry (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Panthers%E2%80%93Saints_rivalry"
+        },
+        {
+          "title": "Saints vs Panthers Prediction, Pick & Odds (Bang the Book)",
+          "url": "https://bangthebook.com/new-orleans-saints-vs-carolina-panthers-prediction-2026-12-13/"
+        },
+        {
+          "title": "New Orleans Saints at Carolina Panthers: 2026 Week 14 Preview (HawkBlogger)",
+          "url": "https://hawkblogger.com/game/2026-week-14-saints-at-panthers"
+        }
+      ]
+    },
+    {
+      "gameId": "401873116",
+      "createdAt": "2026-12-13T12:11:15Z",
+      "winnerTeamId": "27",
+      "pWinner": 0.6,
+      "marketPickTeamId": "33",
+      "marketProb": 0.5735,
+      "reasoning": "Die Ravens stehen laut Berichten bei 4-8 nach sieben Niederlagen in Folge, Lamar Jackson ist auf der Verletzungsliste und Jacoby Brissett soll starten, zudem fehlen Trey Hendrickson und wohl Rashod Bateman. Tampa Bay verliert mit Antoine Winfield Jr. und Justin Skule ebenfalls wichtige Spieler, hat aber zuletzt gewonnen und Godwin sowie Mauch sind spielfähig, daher sehe ich die Bucs knapp vorne.",
+      "sources": [
+        {
+          "title": "Buccaneers-Ravens Injury Report Dec.11: Winfield Jr. and Skule Ruled Out",
+          "url": "https://www.buccaneers.com/news/buccaneers-ravens-injury-report-dec-11-winfield-jr-and-skule-ruled-out"
+        },
+        {
+          "title": "Buccaneers Ravens Week 14 Injury Report: Winfield, Skule Out - BVM Sports",
+          "url": "https://bvmsports.com/2026/12/11/buccaneers-ravens-week-14-injury-report-winfield-skule-out/"
+        },
+        {
+          "title": "Lamar Jackson Return Update: Heisman 10 Years Later",
+          "url": "https://baltimorechronicle.com/sport/lamar-jackson-heisman-10-years-thumb-injury-return/"
+        },
+        {
+          "title": "Buccaneers vs Ravens Injury Report Week 14 - Statz NFL",
+          "url": "https://statz.ai/nfl/games/1057/buccaneers-at-ravens/injuries"
+        }
+      ]
+    },
+    {
+      "gameId": "401873117",
+      "createdAt": "2026-12-13T12:11:22Z",
+      "winnerTeamId": "8",
+      "pWinner": 0.8,
+      "marketPickTeamId": "8",
+      "marketProb": 0.7592,
+      "reasoning": "Die Lions sind 9-3 und spielen gegen die 2-10 Titans, die unter anderem ihren Left Tackle Dan Moore Jr. und den Edge Truman Jones verlieren. Bei Jahmyr Gibbs ist unklar, ob er spielt: ESPN-Quellen sehen ihn eher draussen, andere Berichte sehen ihn wieder im Training, daher bleibt ein Risiko für die Lions-Offense, die auf ihn stark angewiesen ist.",
+      "sources": [
+        {
+          "title": "ESPN: Sources: Lions RB Gibbs unlikely to play vs. Titans due to ankle injury",
+          "url": "https://www.espn.com.au/nfl/story/_/id/50768632/lions-rb-jahmyr-gibbs-ankle-unlikely-play-sources-say"
+        },
+        {
+          "title": "CBS Sports: NFL Week 14 injury report: Lions' Jahmyr Gibbs, Rams' Myles Garrett both questionable",
+          "url": "https://www.cbssports.com/nfl/news/nfl-week-14-injury-report-lions-jahmyr-gibbs-rams-myles-garrett/"
+        },
+        {
+          "title": "NFL.com: NFL Week 14 injury report: Player statuses for all 15 games",
+          "url": "https://www.nfl.com/news/nfl-week-14-injury-report-2026-season"
         }
       ]
     }
