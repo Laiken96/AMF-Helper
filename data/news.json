@@ -1,7 +1,23 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T09:47:20Z",
+  "updatedAt": "2026-12-13T10:47:27Z",
   "items": [
+    {
+      "id": "a193ce8b70cad3bc",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/pete-priscos-week-14-nfl-picks-packers-bills-jaguars-steelers",
+      "title": "Prisco's Week 14 NFL picks: Packers upset Bills, Chiefs over Bengals and more",
+      "summary": "Pete Prisco reveals all of his Week 14 picks, including the Seahawks to roll over the Giants",
+      "publishedAt": "2026-12-13T10:00:49Z",
+      "teamIds": [
+        "2",
+        "4",
+        "9",
+        "12",
+        "19",
+        "26"
+      ]
+    },
     {
       "id": "489c34204a2cf89b",
       "source": "pft",
@@ -1632,15 +1648,6 @@
         "16",
         "17"
       ]
-    },
-    {
-      "id": "ca958c6da210b066",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/awards-invite-more-scrutiny-as-an-all-big-ten-voter-reportedly-snubbed-jeremiah-smith",
-      "title": "Awards invite more scrutiny as an All-Big Ten voter reportedly snubbed Jeremiah Smith",
-      "summary": "Ohio State wide receiver Jeremiah Smith is the overwhelming favorite to win the Heisman Trophy on Saturday.",
-      "publishedAt": "2026-12-11T13:20:19Z",
-      "teamIds": []
     }
   ]
 }
