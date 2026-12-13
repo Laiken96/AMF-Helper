@@ -1121,7 +1121,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-13T16:50:41Z",
+    "takenAt": "2026-12-13T17:01:12Z",
     "games": [
       {
         "gameId": "401873109",
@@ -1258,17 +1258,6 @@
             "status": null
           },
           {
-            "athleteId": "5344782",
-            "name": "Jack Strand",
-            "pos": "QB",
-            "teamId": "1",
-            "teamAbbr": "ATL",
-            "roles": [
-              "qb"
-            ],
-            "status": "Out"
-          },
-          {
             "athleteId": "3122840",
             "name": "Deshaun Watson",
             "pos": "QB",
@@ -1339,7 +1328,7 @@
             "roles": [
               "rushing"
             ],
-            "status": "Questionable"
+            "status": "Out"
           },
           {
             "athleteId": "4431299",
@@ -1404,6 +1393,17 @@
         "gameId": "401873112",
         "kickoffUtc": "2026-12-13T18:00:00Z",
         "players": [
+          {
+            "athleteId": "4241820",
+            "name": "Sam Ehlinger",
+            "pos": "QB",
+            "teamId": "7",
+            "teamAbbr": "DEN",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
+          },
           {
             "athleteId": "4372016",
             "name": "Jaylen Waddle",
@@ -1639,6 +1639,17 @@
             "status": null
           },
           {
+            "athleteId": "4428993",
+            "name": "Haynes King",
+            "pos": "QB",
+            "teamId": "29",
+            "teamAbbr": "CAR",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
+          },
+          {
             "athleteId": "4685472",
             "name": "Tetairoa McMillan",
             "pos": "WR",
@@ -1682,7 +1693,7 @@
               "qb",
               "passing"
             ],
-            "status": null
+            "status": "Out"
           },
           {
             "athleteId": "4361370",
@@ -1818,7 +1829,7 @@
             "roles": [
               "rushing"
             ],
-            "status": "Out"
+            "status": null
           },
           {
             "athleteId": "3916148",
@@ -1927,6 +1938,17 @@
               "rushing"
             ],
             "status": null
+          },
+          {
+            "athleteId": "4567747",
+            "name": "Garrett Nussmeier",
+            "pos": "QB",
+            "teamId": "12",
+            "teamAbbr": "KC",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
           }
         ]
       },
@@ -2326,16 +2348,6 @@
     },
     {
       "gameId": "401873110",
-      "athleteId": "5344782",
-      "name": "Jack Strand",
-      "pos": "QB",
-      "teamAbbr": "ATL",
-      "kind": "neu",
-      "from": null,
-      "to": "Out"
-    },
-    {
-      "gameId": "401873110",
       "athleteId": "4431325",
       "name": "Taylen Green",
       "pos": "QB",
@@ -2385,11 +2397,51 @@
       "to": "Out"
     },
     {
+      "gameId": "401873111",
+      "athleteId": "4259545",
+      "name": "D'Andre Swift",
+      "pos": "RB",
+      "teamAbbr": "CHI",
+      "kind": "wechsel",
+      "from": "Questionable",
+      "to": "Out"
+    },
+    {
+      "gameId": "401873112",
+      "athleteId": "4241820",
+      "name": "Sam Ehlinger",
+      "pos": "QB",
+      "teamAbbr": "DEN",
+      "kind": "neu",
+      "from": null,
+      "to": "Out"
+    },
+    {
       "gameId": "401873113",
       "athleteId": "4432722",
       "name": "Athan Kaliakmanis",
       "pos": "QB",
       "teamAbbr": "WSH",
+      "kind": "neu",
+      "from": null,
+      "to": "Out"
+    },
+    {
+      "gameId": "401873115",
+      "athleteId": "4360689",
+      "name": "Tyler Shough",
+      "pos": "QB",
+      "teamAbbr": "NO",
+      "kind": "neu",
+      "from": null,
+      "to": "Out"
+    },
+    {
+      "gameId": "401873115",
+      "athleteId": "4428993",
+      "name": "Haynes King",
+      "pos": "QB",
+      "teamAbbr": "CAR",
       "kind": "neu",
       "from": null,
       "to": "Out"
@@ -2410,8 +2462,18 @@
       "name": "Jahmyr Gibbs",
       "pos": "RB",
       "teamAbbr": "DET",
-      "kind": "wechsel",
+      "kind": "weg",
       "from": "Questionable",
+      "to": null
+    },
+    {
+      "gameId": "401873119",
+      "athleteId": "4567747",
+      "name": "Garrett Nussmeier",
+      "pos": "QB",
+      "teamAbbr": "KC",
+      "kind": "neu",
+      "from": null,
       "to": "Out"
     },
     {
