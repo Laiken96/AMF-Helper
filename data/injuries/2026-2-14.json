@@ -1121,7 +1121,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-13T11:50:36Z",
+    "takenAt": "2026-12-13T16:40:42Z",
     "games": [
       {
         "gameId": "401873109",
@@ -1341,7 +1341,7 @@
               "qb",
               "passing"
             ],
-            "status": "Injured Reserve"
+            "status": null
           },
           {
             "athleteId": "4711533",
@@ -1352,7 +1352,7 @@
             "roles": [
               "rushing"
             ],
-            "status": "Doubtful"
+            "status": "Out"
           },
           {
             "athleteId": "4869645",
@@ -1763,7 +1763,7 @@
             "roles": [
               "rushing"
             ],
-            "status": "Questionable"
+            "status": "Out"
           },
           {
             "athleteId": "3916148",
@@ -2291,13 +2291,23 @@
     },
     {
       "gameId": "401873111",
+      "athleteId": "4242512",
+      "name": "Malik Willis",
+      "pos": "QB",
+      "teamAbbr": "MIA",
+      "kind": "weg",
+      "from": "Injured Reserve",
+      "to": null
+    },
+    {
+      "gameId": "401873111",
       "athleteId": "4711533",
       "name": "Ollie Gordon II",
       "pos": "RB",
       "teamAbbr": "MIA",
       "kind": "neu",
       "from": null,
-      "to": "Doubtful"
+      "to": "Out"
     },
     {
       "gameId": "401873116",
@@ -2308,6 +2318,16 @@
       "kind": "neu",
       "from": null,
       "to": "Injured Reserve"
+    },
+    {
+      "gameId": "401873117",
+      "athleteId": "4429795",
+      "name": "Jahmyr Gibbs",
+      "pos": "RB",
+      "teamAbbr": "DET",
+      "kind": "wechsel",
+      "from": "Questionable",
+      "to": "Out"
     },
     {
       "gameId": "401873119",
