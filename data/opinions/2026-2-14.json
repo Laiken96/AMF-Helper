@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 14,
-  "updatedAt": "2026-12-13T15:11:04Z",
+  "updatedAt": "2026-12-13T15:31:14Z",
   "model": "claude-haiku-5-5",
   "opinions": [
     {
@@ -292,6 +292,60 @@
         {
           "title": "Los Angeles Chargers vs Las Vegas Raiders Preview & Start Time — December 13, 2026",
           "url": "https://www.si.com/nfl/scoreboard/chargers-vs-raiders-12-13-2026-586"
+        }
+      ]
+    },
+    {
+      "gameId": "401873120",
+      "createdAt": "2026-12-13T15:31:05Z",
+      "winnerTeamId": "25",
+      "pWinner": 0.72,
+      "marketPickTeamId": "25",
+      "marketProb": 0.6581,
+      "reasoning": "Die 49ers sind mit 11:1 Siegen in dieser Saison stark, daheim ungeschlagen und stellen die punktstärkste Offensive der Liga. Bei den Rams berichten die Quellen von Ausfällen der Passempfänger Puka Nacua und Davante Adams sowie einem fraglichen Einsatz von Myles Garrett, was ESPNs Meldung \"keine bekannten Ausfälle\" widerspricht und vor dem Anpfiff geprüft werden sollte.",
+      "sources": [
+        {
+          "title": "Rams vs 49ers Prediction & Preview (ats.io)",
+          "url": "https://ats.io/nfl/rams-vs-49ers-prediction-preview-expert-analysis-12-13-2026/"
+        },
+        {
+          "title": "Rams vs 49ers Prediction, Pick & Odds (bangthebook.com)",
+          "url": "https://bangthebook.com/los-angeles-rams-vs-san-francisco-49ers-prediction-2026-12-13/"
+        },
+        {
+          "title": "Rams vs 49ers Picks, Best Bets & Odds: NFL Week 14 (covers.com)",
+          "url": "https://www.covers.com/nfl/rams-vs-49ers-picks-odds-dec-13-2026"
+        },
+        {
+          "title": "Week 14 Rams vs 49ers Preview (TheSpread.com)",
+          "url": "https://www.thespread.com/nfl-articles/rams-vs-49ers-prediction-december-13-2026/"
+        }
+      ]
+    },
+    {
+      "gameId": "401873121",
+      "createdAt": "2026-12-13T15:31:14Z",
+      "winnerTeamId": "19",
+      "pWinner": 0.55,
+      "marketPickTeamId": "26",
+      "marketProb": 0.7592,
+      "reasoning": "Die Giants (7-4-1) sind laut Berichten nahezu komplett gesund, und Cam Skattebo sowie Abdul Carter kehren zurück, obwohl Jaxson Dart auf IR steht. Seattle fehlen die Starter Abraham Lucas (rechter Tackle) und Nehemiah Pritchett, Jarran Reed ist doubtful und Quenton Nelson nur fraglich, dafür spielen die Seahawks zuhause im Lumen Field, weshalb ich nur leicht zugunsten der Giants tendiere.",
+      "sources": [
+        {
+          "title": "Seahawks-Giants injury designations: Quenton Nelson to play, Nehemiah Pritchett out",
+          "url": "https://www.newsbeep.com/us/947390/"
+        },
+        {
+          "title": "Week 14 Injury Report: Giants at Seahawks",
+          "url": "https://www.seahawks.com/news/week-14-injury-report-giants-at-seahawks"
+        },
+        {
+          "title": "Giants vs. Seahawks (13 Dec, 2026) Live Score - ESPN (UK)",
+          "url": "https://www.espn.co.uk/nfl/game/_/gameId/401873121/giants-seahawks"
+        },
+        {
+          "title": "Giants Confirm Jaxson Dart on Injured Reserve; Jameis Winston Named Starter",
+          "url": "https://worldofsports.io/a/nfl/giants-confirm-jaxson-dart-on-injured-reserve-jameis-winston-named-starter-1790329173225"
         }
       ]
     }
