@@ -1,7 +1,55 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T13:47:22Z",
+  "updatedAt": "2026-12-13T14:47:38Z",
   "items": [
+    {
+      "id": "b7a7695e1291e371",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/ranking-falcons-browns-storylines-shedeur-sanders-kevin-stefanski-draft-prank-call",
+      "title": "Ranking Browns-Falcons storylines: Shedeur Sanders vs. Kevin Stefanski, the 'prank call,' and more",
+      "summary": "Kevin Stefanski heads back to Cleveland to face a quarterback he reportedly doubted, while the Browns try to protect their postseason hopes behind Shedeur Sanders",
+      "publishedAt": "2026-12-13T14:32:14Z",
+      "teamIds": [
+        "1",
+        "5"
+      ]
+    },
+    {
+      "id": "1b64a5718d1ffff2",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/teams-that-reach-out-to-mike-tomlin-could-be-risking-a-tampering-charge",
+      "title": "Teams that reach out to Mike Tomlin could be risking a tampering charge",
+      "summary": "The instant success of former Ravens coach John Harbaugh with the Giants should make any team in need of an organizational reset interested in trying to hire former Steelers coach Mike Tomlin.",
+      "publishedAt": "2026-12-13T14:13:15Z",
+      "teamIds": [
+        "33",
+        "19",
+        "23"
+      ]
+    },
+    {
+      "id": "9f4fd9fa316c071d",
+      "source": "cbs",
+      "url": "https://cbssports.com/betting/news/nfl-odds-betting-lines-spread-picks-game-predictions-week-14-2026",
+      "title": "Week 14 NFL odds, picks, predictions: Computer model backs Panthers and Chargers",
+      "summary": "SportsLine's advanced model has simulated every game on the Week 14 NFL schedule 10,000 times and locked in its NFL best bets today",
+      "publishedAt": "2026-12-13T14:02:14Z",
+      "teamIds": [
+        "29",
+        "24"
+      ]
+    },
+    {
+      "id": "a787b76c4a5acecb",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/rams-matthew-stafford-serious-elbow-injury-offseason-surgery",
+      "title": "Rams' Matthew Stafford playing through serious elbow injury that could require offseason surgery, per report",
+      "summary": "Stafford hasn't missed a snap despite the injury",
+      "publishedAt": "2026-12-13T13:43:09Z",
+      "teamIds": [
+        "14"
+      ]
+    },
     {
       "id": "885d132fd24eb239",
       "source": "espn",
@@ -215,6 +263,18 @@
       "summary": "St. Brown had at least 90 catches in each of his first five seasons, and he now has 83 catches in Year 6.",
       "publishedAt": "2026-12-13T09:35:30Z",
       "teamIds": []
+    },
+    {
+      "id": "636a5bc4687afa6b",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-14",
+      "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 14",
+      "summary": "The 49ers will clinch the NFC West if they beat the Rams.",
+      "publishedAt": "2026-12-13T08:33:00Z",
+      "teamIds": [
+        "14",
+        "25"
+      ]
     },
     {
       "id": "3ef2cd66ca5fbe08",
@@ -456,6 +516,60 @@
       "teamIds": [
         "6"
       ]
+    },
+    {
+      "id": "777ae10e76b5f64a",
+      "source": "espn",
+      "url": "https://espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50711916/nfl-fantasy-football-rankings-2026-wr-wide-receiver",
+      "title": "Fantasy football rankings for Week 14: Wide receiver",
+      "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+      "publishedAt": "2026-12-12T18:25:08Z",
+      "teamIds": []
+    },
+    {
+      "id": "763eeedaa4748e9a",
+      "source": "espn",
+      "url": "https://espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50712074/nfl-fantasy-football-rankings-2026-dst-defense",
+      "title": "Fantasy football rankings for Week 14: D/ST",
+      "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+      "publishedAt": "2026-12-12T18:24:33Z",
+      "teamIds": []
+    },
+    {
+      "id": "3d11cb909802c10d",
+      "source": "espn",
+      "url": "https://espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50711811/nfl-fantasy-football-rankings-2026-qb-quarterback",
+      "title": "Fantasy football rankings for Week 14: Quarterback",
+      "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+      "publishedAt": "2026-12-12T18:23:41Z",
+      "teamIds": []
+    },
+    {
+      "id": "5e5e6e29318fd276",
+      "source": "espn",
+      "url": "https://espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50711961/nfl-fantasy-football-rankings-2026-te-tight-end",
+      "title": "Fantasy football rankings for Week 14: Tight end",
+      "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+      "publishedAt": "2026-12-12T18:23:07Z",
+      "teamIds": []
+    },
+    {
+      "id": "41c4014297da8a5e",
+      "source": "espn",
+      "url": "https://espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50712030/nfl-fantasy-football-rankings-2026-k-kicker",
+      "title": "Fantasy football rankings for Week 14: Kicker",
+      "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+      "publishedAt": "2026-12-12T18:22:14Z",
+      "teamIds": []
+    },
+    {
+      "id": "bc371110c4a6084e",
+      "source": "espn",
+      "url": "https://espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50718552/nfl-fantasy-football-rankings-2026-idp",
+      "title": "Fantasy football rankings for Week 14: IDP",
+      "summary": "Weekly fantasy football draft rankings for IDP leagues from Mike Clay, Tristan H. Cockcroft and Eric Moody.",
+      "publishedAt": "2026-12-12T18:21:42Z",
+      "teamIds": []
     },
     {
       "id": "802b12198794e087",
@@ -1548,119 +1662,6 @@
       "teamIds": [
         "5"
       ]
-    },
-    {
-      "id": "e44221b223f13546",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50752239/source-lions-sign-lb-bobby-wagner-active-roster",
-      "title": "LB Bobby Wagner joins Lions' active roster, to play vs. Titans",
-      "summary": "Veteran linebacker Bobby Wagner has been added to the Lions' active roster and will play in Sunday's game against the Titans.",
-      "publishedAt": "2026-12-11T16:11:48Z",
-      "teamIds": [
-        "8"
-      ]
-    },
-    {
-      "id": "1ca24dd543cfb68c",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/andy-reid-goes-for-first-career-win-in-cincinnati-the-only-team-he-hasnt-beaten-on-the-road",
-      "title": "Andy Reid goes for first career win in Cincinnati, the only team he hasn't beaten on the road",
-      "summary": "Andy Reid has coached in the NFL since 1999, with no break.",
-      "publishedAt": "2026-12-11T15:55:51Z",
-      "teamIds": []
-    },
-    {
-      "id": "6abbb92f1caeacd7",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-win-improves-nfc-norths-record-against-the-rest-of-the-nfl-to-29-6",
-      "title": "Vikings' win improves NFC North's record against the rest of the NFL to 29-6",
-      "summary": "The Vikings' win over the Patriots on Thursday Night Football drew the NFC North a step closer to being the best division in NFL history.",
-      "publishedAt": "2026-12-11T15:51:45Z",
-      "teamIds": [
-        "16",
-        "17"
-      ]
-    },
-    {
-      "id": "4f9de3beefe96908",
-      "source": "cbs",
-      "url": "https://cbssports.com/betting/news/nfl-odds-picks-predictions-chiefs-rams-packers-featured-in-week-14-parlays-for-favorites-underdogs",
-      "title": "NFL odds, picks, predictions: Chiefs, Rams, Packers featured in Week 14 parlays for favorites, underdogs",
-      "summary": "SportsLine football expert Mike Tierney breaks down his top parlays for Week 14 NFL games",
-      "publishedAt": "2026-12-11T15:46:00Z",
-      "teamIds": [
-        "9",
-        "12",
-        "14"
-      ]
-    },
-    {
-      "id": "12873d48f21fd8e7",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/matt-patricia-resigns-as-ohio-states-defensive-coordinator",
-      "title": "Matt Patricia resigns as Ohio State's defensive coordinator",
-      "summary": "At least one of the former NFL head coaches on Ohio State's staff will not return for 2027.",
-      "publishedAt": "2026-12-11T15:39:08Z",
-      "teamIds": []
-    },
-    {
-      "id": "e8a7f30f4c49f2f8",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50752235/believe-caleb-williams-anybody",
-      "title": "Stephen A.: 'I believe in Caleb Williams against anybody'",
-      "summary": null,
-      "publishedAt": "2026-12-11T15:38:29Z",
-      "teamIds": [
-        "3"
-      ]
-    },
-    {
-      "id": "d77e3b764b5ecab7",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-players-detected-a-run-pass-tell-in-the-vikings-offense",
-      "title": "Patriots players detected a run-pass tell in the Vikings' offense",
-      "summary": "After playing two games between Sunday and Thursday, the Vikings have a mini-bye.",
-      "publishedAt": "2026-12-11T15:35:04Z",
-      "teamIds": [
-        "16",
-        "17"
-      ]
-    },
-    {
-      "id": "898390a28d8da131",
-      "source": "cbs",
-      "url": "https://cbssports.com/betting/news/nfl-odds-picks-brinsons-nfl-week-14-best-bets-player-props-anytime-td-scorers-for-sundays-matchups",
-      "title": "NFL odds, picks: Brinson's NFL Week 14 best bets, player props, anytime TD scorers for Sunday's matchups",
-      "summary": "CBS Sports NFL expert Will Brinson shares his top picks and props for Sunday's games in NFL Week 14",
-      "publishedAt": "2026-12-11T15:32:55Z",
-      "teamIds": []
-    },
-    {
-      "id": "aa6fb5976223a646",
-      "source": "espn",
-      "url": "https://espn.com/fantasy/football/story/_/id/50723950/fantasy-football-superflex-rankings-2026-qb-rb-wr-te",
-      "title": "Fantasy football flex and superflex rankings for Week 14",
-      "summary": "Trying to decide between a couple of closely ranked players this week? Eric Karabell's ranks are here to help.",
-      "publishedAt": "2026-12-11T15:29:50Z",
-      "teamIds": []
-    },
-    {
-      "id": "2ab0e89861ddf0d2",
-      "source": "espn",
-      "url": "https://espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26main-49797082/fantasy-football-rankings-2026-qb-rb-wr-te-dst",
-      "title": "Fantasy football rankings Week 14: PPR and superflex",
-      "summary": "Weekly composite ranks for each position in PPR and IDP formats, as well as Eric Karabell's superflex ranks.",
-      "publishedAt": "2026-12-11T15:27:39Z",
-      "teamIds": []
-    },
-    {
-      "id": "4f58ea2a58b0bbdb",
-      "source": "espn",
-      "url": "https://espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50711881/nfl-fantasy-football-rankings-2026-rb-running-back",
-      "title": "Fantasy football rankings for Week 14: Running back",
-      "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-      "publishedAt": "2026-12-11T15:24:58Z",
-      "teamIds": []
     }
   ]
 }
