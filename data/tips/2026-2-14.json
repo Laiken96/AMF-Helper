@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 14,
-  "updatedAt": "2026-12-13T16:47:20Z",
+  "updatedAt": "2026-12-13T17:47:27Z",
   "maxDeviations": 0,
   "tips": [
     {
@@ -35,15 +35,15 @@
       "gameId": "401873110",
       "kickoffUtc": "2026-12-13T18:00:00Z",
       "odds": {
-        "provider": "DraftKings",
-        "spreadHome": -3,
+        "provider": "Draft Kings",
+        "spreadHome": -3.5,
         "overUnder": 37.5,
-        "fetchedAt": "2026-12-13T13:47:18Z"
+        "fetchedAt": "2026-12-13T17:47:27Z"
       },
-      "pHome": 0.5879,
+      "pHome": 0.6023,
       "pickTeamId": "5",
-      "pickProb": 0.5879,
-      "level": "unklar",
+      "pickProb": 0.6023,
+      "level": "favorit",
       "deviation": false,
       "firstPickTeamId": "1",
       "firstOdds": {
@@ -110,10 +110,10 @@
       "gameId": "401873113",
       "kickoffUtc": "2026-12-13T18:00:00Z",
       "odds": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "spreadHome": 3,
-        "overUnder": 45.5,
-        "fetchedAt": "2026-12-11T17:47:23Z"
+        "overUnder": 44.5,
+        "fetchedAt": "2026-12-13T17:47:27Z"
       },
       "pHome": 0.4121,
       "pickTeamId": "34",
@@ -161,13 +161,13 @@
       "kickoffUtc": "2026-12-13T18:00:00Z",
       "odds": {
         "provider": "Draft Kings",
-        "spreadHome": -5.5,
+        "spreadHome": -6,
         "overUnder": 45.5,
-        "fetchedAt": "2026-12-13T14:47:32Z"
+        "fetchedAt": "2026-12-13T17:47:27Z"
       },
-      "pHome": 0.6581,
+      "pHome": 0.6716,
       "pickTeamId": "29",
-      "pickProb": 0.6581,
+      "pickProb": 0.6716,
       "level": "favorit",
       "deviation": false,
       "firstPickTeamId": "29",
@@ -311,14 +311,14 @@
       "kickoffUtc": "2026-12-13T21:25:00Z",
       "odds": {
         "provider": "Draft Kings",
-        "spreadHome": -8.5,
+        "spreadHome": -9.5,
         "overUnder": 39.5,
-        "fetchedAt": "2026-12-13T16:47:20Z"
+        "fetchedAt": "2026-12-13T17:47:27Z"
       },
-      "pHome": 0.7355,
+      "pHome": 0.7592,
       "pickTeamId": "26",
-      "pickProb": 0.7355,
-      "level": "favorit",
+      "pickProb": 0.7592,
+      "level": "klar",
       "deviation": false,
       "firstPickTeamId": "26",
       "firstOdds": {
