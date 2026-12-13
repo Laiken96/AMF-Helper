@@ -1,7 +1,291 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T20:47:32Z",
+  "updatedAt": "2026-12-13T21:47:27Z",
   "items": [
+    {
+      "id": "32323f5ef59e7c59",
+      "source": "espn",
+      "url": "https://espn.com/nfl/recap?gameId=401873115",
+      "title": "Bryce Young, Chuba Hubbard combine for 7 TDs as Panthers defeat Saints 52-35",
+      "summary": "Bryce Young threw for 312 yards and a career-high four touchdowns, Chuba Hubbard ran for 174 yards and three scores, and the Carolina Panthers tied their single-game scoring record with a 52-35 victory over the New Orleans Saints on Sunday.",
+      "publishedAt": "2026-12-13T21:45:34Z",
+      "teamIds": [
+        "29",
+        "18"
+      ]
+    },
+    {
+      "id": "2702c6a12a4be37d",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50770979/week-14-sunday-games-takeaways-questions-2026",
+      "title": "NFL Week 14: Big takeaways, questions and fantasy spin from Sunday's games",
+      "summary": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each Sunday game. Here's what we learned from Week 14.",
+      "publishedAt": "2026-12-13T21:45:30Z",
+      "teamIds": []
+    },
+    {
+      "id": "9e9084f78093f22e",
+      "source": "espn",
+      "url": "https://espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
+      "title": "Fantasy football buzz: Leading scorers for Week 14 through Sunday's early games",
+      "summary": "Here are the leading fantasy scorers through Week 14.",
+      "publishedAt": "2026-12-13T21:44:59Z",
+      "teamIds": [
+        "6",
+        "16",
+        "17",
+        "26"
+      ]
+    },
+    {
+      "id": "e994a447db44c212",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-block-punt-take-7-0-lead-on-giants",
+      "title": "Seahawks block punt, take 7-0 lead on Giants",
+      "summary": "The Seahawks special teams came up with a big play early in Sunday's home game against the Giants.",
+      "publishedAt": "2026-12-13T21:43:15Z",
+      "teamIds": [
+        "19",
+        "26"
+      ]
+    },
+    {
+      "id": "d6642a773f4a2cfa",
+      "source": "espn",
+      "url": "https://espn.com/nfl/recap?gameId=401873113",
+      "title": "Jayden Daniels leads Commanders' winning drive in OT for 22-19 victory over Texans",
+      "summary": "Jayden Daniels broke off a 29-yard rush in overtime to set up a game-ending 35-yard field goal by Drew Stevens, and the Washington Commanders beat the Houston Texans 22-19 on Sunday.",
+      "publishedAt": "2026-12-13T21:37:33Z",
+      "teamIds": [
+        "34",
+        "28"
+      ]
+    },
+    {
+      "id": "11c1659356cc33cf",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50773130/game-highlights",
+      "title": "Atlanta Falcons vs. Cleveland Browns: Game Highlights",
+      "summary": null,
+      "publishedAt": "2026-12-13T21:37:01Z",
+      "teamIds": [
+        "1",
+        "5"
+      ]
+    },
+    {
+      "id": "ecd0385ff689fa2b",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/broncos-pull-out-another-fourth-quarter-comeback-beat-jets-24-22",
+      "title": "Broncos pull off another fourth quarter comeback, beat Jets 24-22",
+      "summary": "Bo Nix came through in the final minutes once again.",
+      "publishedAt": "2026-12-13T21:36:39Z",
+      "teamIds": [
+        "7",
+        "20"
+      ]
+    },
+    {
+      "id": "edf210d4de7b0649",
+      "source": "espn",
+      "url": "https://espn.com/nfl/recap?gameId=401873119",
+      "title": "Burrow, Bengals hold off Mahomes, Chiefs 30-20",
+      "summary": "Joe Burrow passed for 217 yards and had a rushing score, Bryan Cook had a game-saving interception in the end zone off Patrick Mahomes and the Cincinnati Bengals defeated the Kansas City Chiefs 30-20 Sunday in a pivotal AFC matchup.",
+      "publishedAt": "2026-12-13T21:36:32Z",
+      "teamIds": [
+        "4",
+        "12"
+      ]
+    },
+    {
+      "id": "afc29d23021912ec",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50773097/game-highlights",
+      "title": "New Orleans Saints vs. Carolina Panthers: Game Highlights",
+      "summary": null,
+      "publishedAt": "2026-12-13T21:35:47Z",
+      "teamIds": [
+        "29",
+        "18"
+      ]
+    },
+    {
+      "id": "bb299ac95583467d",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50773053/game-highlights",
+      "title": "Tennessee Titans vs. Detroit Lions: Game Highlights",
+      "summary": null,
+      "publishedAt": "2026-12-13T21:32:31Z",
+      "teamIds": [
+        "8",
+        "10"
+      ]
+    },
+    {
+      "id": "01b5afca605f669c",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/panthers-blast-past-saints-52-35",
+      "title": "Panthers blast past Saints 52-35",
+      "summary": "Chuba Hubbard had 195 total yards and three rushing touchdowns and Bryce Young threw four touchdowns as the Panthers blasted past the Saints 52-35.",
+      "publishedAt": "2026-12-13T21:31:55Z",
+      "teamIds": [
+        "29",
+        "18"
+      ]
+    },
+    {
+      "id": "3376e6a3ef484a92",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/ravens-blow-another-lead-baker-mayfield-leads-buccaneers-to-last-second-win-in-baltimore",
+      "title": "Ravens blow another lead, Baker Mayfield leads Buccaneers to last-second win in Baltimore",
+      "summary": "Buccaneers quarterback Baker Mayfield threw four touchdown passes, including one on the last play of the game.",
+      "publishedAt": "2026-12-13T21:27:18Z",
+      "teamIds": [
+        "33",
+        "27"
+      ]
+    },
+    {
+      "id": "f9df1411c786a39c",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50773006/bengals-pick-huge-win-chiefs-home",
+      "title": "Bengals pick up huge win over the Chiefs at home",
+      "summary": null,
+      "publishedAt": "2026-12-13T21:25:20Z",
+      "teamIds": [
+        "4",
+        "12"
+      ]
+    },
+    {
+      "id": "9d4e863c7acf4ced",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/commanders-rally-for-22-19-overtime-win-over-texans",
+      "title": "Commanders rally for 22-19 overtime win over Texans",
+      "summary": "The Texans and Commanders entered Sunday's game with slim playoff hopes.",
+      "publishedAt": "2026-12-13T21:23:52Z",
+      "teamIds": [
+        "34",
+        "28"
+      ]
+    },
+    {
+      "id": "a0a78232bf9a5182",
+      "source": "espn",
+      "url": "https://espn.com/nfl/recap?gameId=401873110",
+      "title": "Shedeur Sanders shines as Browns spoil Stefanski's return to Cleveland with 27-13 win over Falcons",
+      "summary": "Shedeur Sanders set a franchise record by completing his first 16 passes, and the Cleveland Browns drilled the reeling Atlanta Falcons 27-13 on Sunday.",
+      "publishedAt": "2026-12-13T21:21:32Z",
+      "teamIds": [
+        "1",
+        "5"
+      ]
+    },
+    {
+      "id": "64e18b90f0ffdfc6",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-improve-to-10-3-beat-titans-31-24",
+      "title": "Lions improve to 10-3, beat Titans 31-24",
+      "summary": "Tennessee gave Detroit a little trouble, but the Lions were still able to come away with a 31-24 victory.",
+      "publishedAt": "2026-12-13T21:18:43Z",
+      "teamIds": [
+        "8",
+        "10"
+      ]
+    },
+    {
+      "id": "11fb2cdbf62d23c4",
+      "source": "espn",
+      "url": "https://espn.com/nfl/recap?gameId=401873111",
+      "title": "Williams' highlight-reel TD pass helps Bears hold off Dolphins, 29-23 and extend win streak to 8",
+      "summary": "Caleb Williams threw two touchdown passes, including what became a deflected 58-yard heave to Luther Burden III while evading what looked like a certain...",
+      "publishedAt": "2026-12-13T21:18:33Z",
+      "teamIds": [
+        "3",
+        "15"
+      ]
+    },
+    {
+      "id": "3b21b4fadec463da",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/bengals-survive-the-rain-beat-the-chiefs-30-20",
+      "title": "Bengals survive the rain, beat the Chiefs 30-20",
+      "summary": "The Bengals ground out a win that moves them to 9-4 on the season.",
+      "publishedAt": "2026-12-13T21:18:12Z",
+      "teamIds": [
+        "4",
+        "12"
+      ]
+    },
+    {
+      "id": "8a32acf6de56081e",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-win-in-miami-to-improve-to-11-2-dolphins-fall-to-1-12",
+      "title": "Bears win in Miami to improve to 11-2, Dolphins fall to 1-12",
+      "summary": "The Dolphins were competitive, but the Bears did just enough to escape with a 29-23 win.",
+      "publishedAt": "2026-12-13T21:13:06Z",
+      "teamIds": [
+        "3",
+        "15"
+      ]
+    },
+    {
+      "id": "5e0354fa57a7b0a1",
+      "source": "espn",
+      "url": "https://espn.com/nfl/recap?gameId=401873117",
+      "title": "Lions top Titans 31-24, pull into 2nd-place tie with Vikings before next week's matchup in Minnesota",
+      "summary": "Jared Goff threw two touchdown passes and ran for a score, receiver Jameson Williams had a touchdown catch and run, and the Detroit Lions beat the Tennessee Titans 31-24 on Sunday.",
+      "publishedAt": "2026-12-13T21:12:32Z",
+      "teamIds": [
+        "8",
+        "10"
+      ]
+    },
+    {
+      "id": "215d4d97f8bce75a",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/shedeur-sanders-browns-roll-to-27-13-victory-over-falcons",
+      "title": "Shedeur Sanders, Browns roll to 27-13 victory over Falcons",
+      "summary": "Sanders completed each of his first 16 passes in the win.",
+      "publishedAt": "2026-12-13T21:06:47Z",
+      "teamIds": [
+        "1",
+        "5"
+      ]
+    },
+    {
+      "id": "5879762017ff8daf",
+      "source": "espn",
+      "url": "https://espn.com/nfl/recap?gameId=401873114",
+      "title": "Anthony Richardson throws 3 TD passes and Colts hand Eagles their first shutout in 9 years, 27-0",
+      "summary": "Anthony Richardson threw for 210 yards and three touchdowns and Jonathan Taylor rushed for 107 yards to lead the Indianapolis Colts to a 27-0 win over the Philadelphia Eagles on Sunday.",
+      "publishedAt": "2026-12-13T21:06:35Z",
+      "teamIds": [
+        "11",
+        "21"
+      ]
+    },
+    {
+      "id": "5360cea53bf9f887",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/anthony-richardson-leads-colts-to-blowout-win-over-eagles",
+      "title": "Anthony Richardson leads Colts to blowout win over Eagles",
+      "summary": "Richardson had one of the best games of his career, while Joe Milton struggled in Philadelphia.",
+      "publishedAt": "2026-12-13T20:52:47Z",
+      "teamIds": [
+        "11",
+        "21"
+      ]
+    },
+    {
+      "id": "e637c3aab9dada53",
+      "source": "espn",
+      "url": "https://espn.com/fantasy/football/story/_/page/FFSundayInactives-50742461/fantasy-football-injuries-nfl-week-14-inactive-active",
+      "title": "Fantasy football Week 14 inactives: Who's in and who's out?",
+      "summary": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
+      "publishedAt": "2026-12-13T20:51:08Z",
+      "teamIds": []
+    },
     {
       "id": "2ae4777576ce1423",
       "source": "espn",
@@ -490,6 +774,18 @@
       ]
     },
     {
+      "id": "7640a37e894a6415",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/nfl-week-14-injury-report-lions-jahmyr-gibbs-rams-myles-garrett",
+      "title": "NFL Week 14 injury report: Lions' Jahmyr Gibbs, Rams' Myles Garrett both questionable",
+      "summary": "The Lions will be without Penei Sewell and could also be missing Jahmyr Gibbs, while Myles Garrett, Josh Jacobs and other NFL stars enter Week 14 with uncertain availability",
+      "publishedAt": "2026-12-13T17:00:18Z",
+      "teamIds": [
+        "8",
+        "14"
+      ]
+    },
+    {
       "id": "de86e96c106cd5ff",
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50664996/ann-michael-maye-drake-maye-bakemas",
@@ -663,7 +959,7 @@
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50769294/week-14-sunday-highlights-best-plays-touchdowns-2026",
       "title": "Week 14 NFL highlights: Best plays, moments, touchdowns, more",
-      "summary": "Check here for Sunday's top moments and TDs as Patrick Mahomes, Joe Burrow and Caleb Williams take the field.",
+      "summary": "Check here for Sunday's top moments and TDs as Brock Purdy, Matthew Stafford and Fernando Mendoza take the field.",
       "publishedAt": "2026-12-13T15:44:45Z",
       "teamIds": []
     },
@@ -1391,283 +1687,6 @@
       "summary": "Bijan Robinson offers rare value, and Josh Allen is primed for goal-line redemption",
       "publishedAt": "2026-12-12T16:44:23Z",
       "teamIds": []
-    },
-    {
-      "id": "c1b7beabda37276b",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50760711/brandon-aiyuk-activated-vs-texans-sources-say",
-      "title": "Commanders WR Brandon Aiyuk not activated ahead of Texans game",
-      "summary": "Wide receiver Brandon Aiyuk will not be called up from the Commanders' practice squad for Sunday's game against the Texans, delaying his debut with Washington by at least another week.",
-      "publishedAt": "2026-12-12T16:22:07Z",
-      "teamIds": [
-        "28"
-      ]
-    },
-    {
-      "id": "b80664fef8605b4d",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/nfl-week-14-last-minute-picks-predictions-best-bets-jets-broncos-jaguars",
-      "title": "NFL Week 14 last-minute picks, predictions, best bets: Jets stun Broncos at home, Jaguars roll in primetime",
-      "summary": "Need some last-minute advice on how to bet the Week 14 slate? Allow us to be of assistance",
-      "publishedAt": "2026-12-12T16:18:19Z",
-      "teamIds": [
-        "7",
-        "30",
-        "20"
-      ]
-    },
-    {
-      "id": "c279b58fe873f459",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/j-k-dobbins-will-be-active-for-the-jaguars-on-monday-night",
-      "title": "J.K. Dobbins will be active for the Jaguars on Monday night",
-      "summary": "Veteran running back J.K.",
-      "publishedAt": "2026-12-12T15:57:40Z",
-      "teamIds": [
-        "30"
-      ]
-    },
-    {
-      "id": "aa6fb5976223a646",
-      "source": "espn",
-      "url": "https://espn.com/fantasy/football/story/_/id/50723950/fantasy-football-superflex-rankings-2026-qb-rb-wr-te",
-      "title": "Fantasy football flex and superflex rankings for Week 14",
-      "summary": "Trying to decide between a couple of closely ranked players this week? Eric Karabell's ranks are here to help.",
-      "publishedAt": "2026-12-12T15:44:16Z",
-      "teamIds": []
-    },
-    {
-      "id": "3e13990f0b4f593d",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/commanders-will-not-elevate-brandon-aiyuk-for-sundays-game",
-      "title": "Commanders will not elevate Brandon Aiyuk for Sunday's game",
-      "summary": "Wide receiver Brandon Aiyuk's Commanders debut will not come on Sunday.",
-      "publishedAt": "2026-12-12T15:43:01Z",
-      "teamIds": [
-        "28"
-      ]
-    },
-    {
-      "id": "e360b4762856f1ff",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/oklahoma-state-qb-drew-mestemaker-is-entering-the-draft",
-      "title": "Oklahoma State QB Drew Mestemaker is entering the draft",
-      "summary": "Mestemaker is expected to be a top pick in April.",
-      "publishedAt": "2026-12-12T15:32:38Z",
-      "teamIds": []
-    },
-    {
-      "id": "778d152bbb3d42b8",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/art-rooney-ii-has-no-plan-to-retire-in-the-near-future",
-      "title": "Art Rooney II has no plan to retire \"in the near future\"",
-      "summary": "Dan Rooney Jr. is the next in line, but it's unknown when he'll take over.",
-      "publishedAt": "2026-12-12T15:31:49Z",
-      "teamIds": []
-    },
-    {
-      "id": "6f3d625e6b53fe77",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/with-the-running-game-becoming-an-afterthought-it-will-be-harder-for-the-bengals-to-win-in-the-elements",
-      "title": "With the running game becoming an afterthought, it will be harder for the Bengals to win in the elements",
-      "summary": "Quarterback Joe Burrow said before the season that he senses 2019 LSU vibes in the 2026 Bengals.",
-      "publishedAt": "2026-12-12T14:33:03Z",
-      "teamIds": [
-        "4"
-      ]
-    },
-    {
-      "id": "813335e99dd8da56",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50759288/oklahoma-state-mestemaker-projected-qb1-entering-nfl-draft",
-      "title": "Oklahoma State's Drew Mestemaker, projected QB1, declaring for NFL draft",
-      "summary": "Oklahoma State quarterback Drew Mestemaker is declaring for the 2027 NFL draft, he told ESPN, and he will loom as the favorite to be the top QB taken.",
-      "publishedAt": "2026-12-12T13:46:19Z",
-      "teamIds": []
-    },
-    {
-      "id": "da5e866bbac77b14",
-      "source": "cbs",
-      "url": "https://cbssports.com/betting/news/nfl-odds-betting-lines-spreads-picks-predictions-week-14-2026",
-      "title": "Week 14 NFL odds, picks, predictions: Computer model backs Panthers and Chargers",
-      "summary": "SportsLine's advanced model has simulated every game on the Week 14 NFL schedule 10,000 times and locked in its NFL best bets today",
-      "publishedAt": "2026-12-12T13:42:23Z",
-      "teamIds": [
-        "29",
-        "24"
-      ]
-    },
-    {
-      "id": "7e8c6e9962c5dfb8",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/aaron-rodgers-has-indeed-disappeared-for-now",
-      "title": "Aaron Rodgers has indeed disappeared, for now",
-      "summary": "Aaron Rodgers has vowed to be Keyser Söze when his playing career ends.",
-      "publishedAt": "2026-12-12T13:28:52Z",
-      "teamIds": []
-    },
-    {
-      "id": "1668abebc8566f87",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jeff-hafley-thinks-the-dolphins-will-set-an-nfl-record-for-snaps-played-by-rookies",
-      "title": "Jeff Hafley thinks the Dolphins will set an NFL record for snaps played by rookies",
-      "summary": "No team in the NFL is relying on rookies like the Dolphins are.",
-      "publishedAt": "2026-12-12T13:19:15Z",
-      "teamIds": [
-        "15"
-      ]
-    },
-    {
-      "id": "5e4df50c762a52c5",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50744251/super-bowl-losses-vikings-bengals-bills-falcons-panthers",
-      "title": "ESPN survey: How fans handle multiple Super Bowl losses through heartbreak, humor",
-      "summary": "In an ESPN survey, fans of the Falcons, Vikings, Bills, Bengals and Panthers share their hard-luck tales of Super Bowl disappointment.",
-      "publishedAt": "2026-12-12T12:06:50Z",
-      "teamIds": [
-        "1",
-        "2",
-        "29",
-        "4",
-        "16"
-      ]
-    },
-    {
-      "id": "1b8e1ce78c67bd14",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50753798/how-fans-handle-super-bowl-losses",
-      "title": "How fans handle Super Bowl losses",
-      "summary": "Here's how fans from the Bengals, Vikings, Panthers, Bills and Falcons handle rooting for a franchise without a Super Bowl win.",
-      "publishedAt": "2026-12-12T11:52:10Z",
-      "teamIds": [
-        "1",
-        "2",
-        "29",
-        "4",
-        "16"
-      ]
-    },
-    {
-      "id": "dba0b1dff079a672",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50745197/chiefs-defense-nfl-best-vikings-seahawks",
-      "title": "How Chiefs defense has overtaken Vikings Seahawks as NFL's best",
-      "summary": "Kansas City entered Week 14 with the league's best defense in several categories.",
-      "publishedAt": "2026-12-12T11:41:59Z",
-      "teamIds": [
-        "12",
-        "16",
-        "26"
-      ]
-    },
-    {
-      "id": "c519fee26e77ca43",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50742447/week-14-predictions-upsets-fantasy-sleepers-stats-2026",
-      "title": "NFL Week 14 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more",
-      "summary": "Packers upset win over the Bills? Rushing touchdown for Anthony Richardson? 100 receiving yards for Josh Downs? Let's predict 15 things.",
-      "publishedAt": "2026-12-12T11:40:38Z",
-      "teamIds": [
-        "2",
-        "9"
-      ]
-    },
-    {
-      "id": "5cc3cc927832ec8d",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50734997/cornerback-scores-new-coverage-metrics-stats-positioning",
-      "title": "ESPN's NFL cornerback scores: What to know for the new coverage metrics, stats",
-      "summary": "ESPN's cornerback scores grade positioning before the throw, ability to deter targets and what happens when the ball comes in a CB's direction.",
-      "publishedAt": "2026-12-12T11:37:45Z",
-      "teamIds": []
-    },
-    {
-      "id": "ea74148751a4f699",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50754946/rome-odunze-caleb-williams-bears-go-wr",
-      "title": "How Rome Odunze's rise unlocked a new ceiling for Caleb Williams, Bears offense",
-      "summary": "The 24-year-old's surge in production marks the arrival of what Chicago had always hoped for -- a QB-WR duo defenses must fear.",
-      "publishedAt": "2026-12-12T11:36:40Z",
-      "teamIds": [
-        "3"
-      ]
-    },
-    {
-      "id": "cf4f71d9eb3557c7",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50741962/despite-contention-nfl-draft-no-1-pick-titans-back-qb-cam-ward",
-      "title": "Despite contention for No. 1 pick, Titans backing Cam Ward",
-      "summary": "Titans' GM Mike Borgonzi doubled down on his commitment to Ward claiming he is their guy going forward.",
-      "publishedAt": "2026-12-12T11:30:16Z",
-      "teamIds": [
-        "10"
-      ]
-    },
-    {
-      "id": "dbb76b307f8dde8e",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50741921/aaron-donald-return-meeting-expectations-week-14",
-      "title": "Is Aaron Donald's return meeting his expectations?",
-      "summary": "\"It wasn't what I expected, but I'm enjoying it,\" says the Rams pass rusher after playing in 10 games so far this season.",
-      "publishedAt": "2026-12-12T11:28:30Z",
-      "teamIds": [
-        "14"
-      ]
-    },
-    {
-      "id": "e03470bf681f5301",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50747122/las-vegas-raiders-ashton-jeanty-rushing-receiving-2026",
-      "title": "Where Raiders RB Ashton Jeanty has excelled -- and struggled -- in 2026",
-      "summary": "The Las Vegas running back has had an impressive season as a receiver. But can he improve on the ground?",
-      "publishedAt": "2026-12-12T11:25:24Z",
-      "teamIds": [
-        "13"
-      ]
-    },
-    {
-      "id": "b73e09c1ec92f3fe",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/charlie-weis-jr-leaves-lsu-to-become-alabamas-offensive-coordinator",
-      "title": "Charlie Weis Jr. leaves LSU to become Alabama's offensive coordinator",
-      "summary": "Alabama has hired offensive coordinator Charlie Weis Jr. away from LSU.",
-      "publishedAt": "2026-12-12T11:19:18Z",
-      "teamIds": []
-    },
-    {
-      "id": "592b9e46f2a20a0f",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/dolphins-practicing-with-crowd-noise-and-silent-counts-with-bears-fans-invading-miami",
-      "title": "Dolphins practicing with crowd noise and silent counts with Bears fans invading Miami",
-      "summary": "Sunday's Bears-Dolphins game may have more Bears fans in the stands than Dolphins fans.",
-      "publishedAt": "2026-12-12T10:06:53Z",
-      "teamIds": [
-        "3",
-        "15"
-      ]
-    },
-    {
-      "id": "62c8155cfbd2707c",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/rams-downgrade-starting-cornerback-josh-wallace-to-doubtful-vs-49ers",
-      "title": "Rams downgrade starting cornerback Josh Wallace to doubtful vs. 49ers",
-      "summary": "The Rams are preparing to be without a big part of their secondary on Sunday against the 49ers.",
-      "publishedAt": "2026-12-12T09:02:00Z",
-      "teamIds": [
-        "14",
-        "25"
-      ]
-    },
-    {
-      "id": "5262fc08b2436596",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-ot-blake-fisher-calls-assault-allegation-a-learning-experience",
-      "title": "Texans OT Blake Fisher calls assault allegation a \"learning experience\"",
-      "summary": "Texans tackle Blake Fisher faces an allegation of assault.",
-      "publishedAt": "2026-12-12T04:08:26Z",
-      "teamIds": [
-        "34"
-      ]
     }
   ]
 }

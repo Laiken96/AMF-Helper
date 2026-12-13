@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 14,
-  "updatedAt": "2026-12-13T18:47:21Z",
+  "updatedAt": "2026-12-13T21:47:24Z",
   "maxDeviations": 0,
   "tips": [
     {
@@ -278,8 +278,8 @@
         "fetchedAt": "2026-12-01T20:47:30Z"
       },
       "changedSinceFirst": false,
-      "locked": false,
-      "lockedAt": null
+      "locked": true,
+      "lockedAt": "2026-12-13T21:47:24Z"
     },
     {
       "gameId": "401873120",
@@ -303,8 +303,8 @@
         "fetchedAt": "2026-12-01T21:47:21Z"
       },
       "changedSinceFirst": false,
-      "locked": false,
-      "lockedAt": null
+      "locked": true,
+      "lockedAt": "2026-12-13T21:47:24Z"
     },
     {
       "gameId": "401873121",
@@ -328,8 +328,8 @@
         "fetchedAt": "2026-12-01T21:47:21Z"
       },
       "changedSinceFirst": false,
-      "locked": false,
-      "lockedAt": null
+      "locked": true,
+      "lockedAt": "2026-12-13T21:47:24Z"
     },
     {
       "gameId": "401873122",
