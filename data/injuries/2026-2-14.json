@@ -1121,7 +1121,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-13T21:30:59Z",
+    "takenAt": "2026-12-13T21:40:34Z",
     "games": [
       {
         "gameId": "401873109",
@@ -2035,6 +2035,18 @@
         "kickoffUtc": "2026-12-13T21:25:00Z",
         "players": [
           {
+            "athleteId": "12483",
+            "name": "Matthew Stafford",
+            "pos": "QB",
+            "teamId": "14",
+            "teamAbbr": "LAR",
+            "roles": [
+              "qb",
+              "passing"
+            ],
+            "status": null
+          },
+          {
             "athleteId": "4429096",
             "name": "Blake Corum",
             "pos": "RB",
@@ -2057,6 +2069,28 @@
             "status": "Out"
           },
           {
+            "athleteId": "4833029",
+            "name": "Max Klare",
+            "pos": "TE",
+            "teamId": "14",
+            "teamAbbr": "LAR",
+            "roles": [
+              "receiving"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "16002",
+            "name": "Kyle Juszczyk",
+            "pos": "FB",
+            "teamId": "25",
+            "teamAbbr": "SF",
+            "roles": [
+              "receiving"
+            ],
+            "status": null
+          },
+          {
             "athleteId": "3117251",
             "name": "Christian McCaffrey",
             "pos": "RB",
@@ -2064,6 +2098,18 @@
             "teamAbbr": "SF",
             "roles": [
               "rushing"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4361741",
+            "name": "Brock Purdy",
+            "pos": "QB",
+            "teamId": "25",
+            "teamAbbr": "SF",
+            "roles": [
+              "qb",
+              "passing"
             ],
             "status": null
           },
@@ -2128,6 +2174,40 @@
               "qb"
             ],
             "status": "Out"
+          },
+          {
+            "athleteId": "3912547",
+            "name": "Sam Darnold",
+            "pos": "QB",
+            "teamId": "26",
+            "teamAbbr": "SEA",
+            "roles": [
+              "qb",
+              "passing"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4426385",
+            "name": "Zach Charbonnet",
+            "pos": "RB",
+            "teamId": "26",
+            "teamAbbr": "SEA",
+            "roles": [
+              "rushing"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4576297",
+            "name": "AJ Barner",
+            "pos": "TE",
+            "teamId": "26",
+            "teamAbbr": "SEA",
+            "roles": [
+              "receiving"
+            ],
+            "status": null
           }
         ]
       },
