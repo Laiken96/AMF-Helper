@@ -1121,7 +1121,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-13T16:40:42Z",
+    "takenAt": "2026-12-13T16:50:41Z",
     "games": [
       {
         "gameId": "401873109",
@@ -1258,6 +1258,17 @@
             "status": null
           },
           {
+            "athleteId": "5344782",
+            "name": "Jack Strand",
+            "pos": "QB",
+            "teamId": "1",
+            "teamAbbr": "ATL",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
+          },
+          {
             "athleteId": "3122840",
             "name": "Deshaun Watson",
             "pos": "QB",
@@ -1267,7 +1278,18 @@
               "qb",
               "passing"
             ],
-            "status": "Injured Reserve"
+            "status": null
+          },
+          {
+            "athleteId": "4431325",
+            "name": "Taylen Green",
+            "pos": "QB",
+            "teamId": "5",
+            "teamAbbr": "CLE",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
           },
           {
             "athleteId": "4685702",
@@ -1297,6 +1319,17 @@
         "gameId": "401873111",
         "kickoffUtc": "2026-12-13T18:00:00Z",
         "players": [
+          {
+            "athleteId": "15168",
+            "name": "Case Keenum",
+            "pos": "QB",
+            "teamId": "3",
+            "teamAbbr": "CHI",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
+          },
           {
             "athleteId": "4259545",
             "name": "D'Andre Swift",
@@ -1502,6 +1535,17 @@
               "rushing"
             ],
             "status": null
+          },
+          {
+            "athleteId": "4432722",
+            "name": "Athan Kaliakmanis",
+            "pos": "QB",
+            "teamId": "28",
+            "teamAbbr": "WSH",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
           }
         ]
       },
@@ -1678,7 +1722,7 @@
               "qb",
               "passing"
             ],
-            "status": "Injured Reserve"
+            "status": null
           },
           {
             "athleteId": "4429615",
@@ -1702,6 +1746,17 @@
               "passing"
             ],
             "status": null
+          },
+          {
+            "athleteId": "3120590",
+            "name": "Easton Stick",
+            "pos": "QB",
+            "teamId": "27",
+            "teamAbbr": "TB",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
           },
           {
             "athleteId": "4567750",
@@ -2271,13 +2326,23 @@
     },
     {
       "gameId": "401873110",
-      "athleteId": "3122840",
-      "name": "Deshaun Watson",
+      "athleteId": "5344782",
+      "name": "Jack Strand",
+      "pos": "QB",
+      "teamAbbr": "ATL",
+      "kind": "neu",
+      "from": null,
+      "to": "Out"
+    },
+    {
+      "gameId": "401873110",
+      "athleteId": "4431325",
+      "name": "Taylen Green",
       "pos": "QB",
       "teamAbbr": "CLE",
       "kind": "neu",
       "from": null,
-      "to": "Injured Reserve"
+      "to": "Out"
     },
     {
       "gameId": "401873110",
@@ -2310,14 +2375,34 @@
       "to": "Out"
     },
     {
-      "gameId": "401873116",
-      "athleteId": "3916387",
-      "name": "Lamar Jackson",
+      "gameId": "401873111",
+      "athleteId": "15168",
+      "name": "Case Keenum",
       "pos": "QB",
-      "teamAbbr": "BAL",
+      "teamAbbr": "CHI",
       "kind": "neu",
       "from": null,
-      "to": "Injured Reserve"
+      "to": "Out"
+    },
+    {
+      "gameId": "401873113",
+      "athleteId": "4432722",
+      "name": "Athan Kaliakmanis",
+      "pos": "QB",
+      "teamAbbr": "WSH",
+      "kind": "neu",
+      "from": null,
+      "to": "Out"
+    },
+    {
+      "gameId": "401873116",
+      "athleteId": "3120590",
+      "name": "Easton Stick",
+      "pos": "QB",
+      "teamAbbr": "TB",
+      "kind": "neu",
+      "from": null,
+      "to": "Out"
     },
     {
       "gameId": "401873117",
