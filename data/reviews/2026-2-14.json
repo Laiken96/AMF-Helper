@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 14,
-  "updatedAt": "2026-12-13T12:47:22Z",
+  "updatedAt": "2026-12-13T15:47:29Z",
   "complete": false,
   "games": [
     {
@@ -181,7 +181,7 @@
     }
   ],
   "opinionCompare": {
-    "opinions": 10,
+    "opinions": 13,
     "scored": 1,
     "marketHits": 1,
     "aiHits": 1,
@@ -200,6 +200,12 @@
         "gameId": "401873116",
         "marketPickTeamId": "33",
         "aiPickTeamId": "27",
+        "winnerTeamId": null
+      },
+      {
+        "gameId": "401873121",
+        "marketPickTeamId": "26",
+        "aiPickTeamId": "19",
         "winnerTeamId": null
       }
     ]
