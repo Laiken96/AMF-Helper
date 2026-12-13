@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 14,
-  "updatedAt": "2026-12-13T12:20:51Z",
+  "updatedAt": "2026-12-13T15:11:04Z",
   "model": "claude-haiku-5-5",
   "opinions": [
     {
@@ -265,6 +265,33 @@
         {
           "title": "The Chiefs (9-3) visit the Bengals (8-4) at Paycor Stadium on Sunday at 1 p.m. ET - News Usa Today",
           "url": "https://news-usa.today/the-chiefs-9-3-visit-the-bengals-8-4-at-paycor-stadium-on-sunday-at-1-p-m-et/"
+        }
+      ]
+    },
+    {
+      "gameId": "401873118",
+      "createdAt": "2026-12-13T15:11:04Z",
+      "winnerTeamId": "13",
+      "pWinner": 0.75,
+      "marketPickTeamId": "13",
+      "marketProb": 0.5879,
+      "reasoning": "Die Raiders (5-7) empfangen die Chargers (1-11) zu Hause, und bei LAC fehlen Daiyan Henley und Kimani Vidal, während Travis Burke, Tre' Harris und Theo Wease nur fraglich sind. Brock Bowers ist zwar questionable, sein Trainer erwartet aber sein Comeback, und die Raiders müssen nur Luter und Pegues ersetzen. Trotz eines Rookie-QBs auf Seiten der Raiders spricht die Gesamtlage klar für Las Vegas.",
+      "sources": [
+        {
+          "title": "Raiders Week 14 injury report vs. Chargers: Brock Bowers targeting return from nagging ankle issue",
+          "url": "https://clutchpoints.com/nfl/las-vegas-raiders/raiders-week-14-injury-report-vs-chargers-brock-bowers-targeting-return-from-nagging-ankle-issue"
+        },
+        {
+          "title": "Raiders' Brock Bowers (ankle) expected to play vs. Chargers, Klint Kubiak says",
+          "url": "https://www.espn.com/nfl/story/_/id/50735695/raiders-brock-bowers-expected-play-vs-chargers-missing-games-ankle-injury"
+        },
+        {
+          "title": "Chargers Injury Report: Daiyan Henley OUT vs. Raiders",
+          "url": "https://www.boltsfromtheblue.com/los-angeles-chargers-injuries/67775/chargers-injury-report-daiyan-henley-out-vs-raiders"
+        },
+        {
+          "title": "Los Angeles Chargers vs Las Vegas Raiders Preview & Start Time — December 13, 2026",
+          "url": "https://www.si.com/nfl/scoreboard/chargers-vs-raiders-12-13-2026-586"
         }
       ]
     }
