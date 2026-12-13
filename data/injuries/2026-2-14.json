@@ -1121,7 +1121,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-13T17:10:46Z",
+    "takenAt": "2026-12-13T17:50:36Z",
     "games": [
       {
         "gameId": "401873109",
@@ -1554,6 +1554,17 @@
         "kickoffUtc": "2026-12-13T18:00:00Z",
         "players": [
           {
+            "athleteId": "4039034",
+            "name": "Shane Buechele",
+            "pos": "QB",
+            "teamId": "11",
+            "teamAbbr": "IND",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
+          },
+          {
             "athleteId": "4242335",
             "name": "Jonathan Taylor",
             "pos": "RB",
@@ -1829,7 +1840,7 @@
             "roles": [
               "rushing"
             ],
-            "status": "Out"
+            "status": null
           },
           {
             "athleteId": "3916148",
@@ -2427,6 +2438,16 @@
       "to": "Out"
     },
     {
+      "gameId": "401873114",
+      "athleteId": "4039034",
+      "name": "Shane Buechele",
+      "pos": "QB",
+      "teamAbbr": "IND",
+      "kind": "neu",
+      "from": null,
+      "to": "Out"
+    },
+    {
       "gameId": "401873115",
       "athleteId": "4360689",
       "name": "Tyler Shough",
@@ -2462,9 +2483,9 @@
       "name": "Jahmyr Gibbs",
       "pos": "RB",
       "teamAbbr": "DET",
-      "kind": "wechsel",
+      "kind": "weg",
       "from": "Questionable",
-      "to": "Out"
+      "to": null
     },
     {
       "gameId": "401873119",
