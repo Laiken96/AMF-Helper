@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 14,
-  "updatedAt": "2026-12-13T15:31:14Z",
+  "updatedAt": "2026-12-13T19:20:53Z",
   "model": "claude-haiku-5-5",
   "opinions": [
     {
@@ -346,6 +346,33 @@
         {
           "title": "Giants Confirm Jaxson Dart on Injured Reserve; Jameis Winston Named Starter",
           "url": "https://worldofsports.io/a/nfl/giants-confirm-jaxson-dart-on-injured-reserve-jameis-winston-named-starter-1790329173225"
+        }
+      ]
+    },
+    {
+      "gameId": "401873122",
+      "createdAt": "2026-12-13T19:20:53Z",
+      "winnerTeamId": "9",
+      "pWinner": 0.55,
+      "marketPickTeamId": "2",
+      "marketProb": 0.5735,
+      "reasoning": "Knapper Vorteil für die Packers mit Heimrecht in Lambeau, da Bills-Toppass-Rusher Greg Rousseau laut Berichten fehlt. Bei den Packers fehlen Skyy Moore und Collin Oliver, Lukas Van Ness spielt wohl trotz Einschränkung, und die Offensivline ist durch viele Wechsel instabil. Das Wetter ist kalt, aber trocken und windarm, was Josh Allen eher entgegenkommt.",
+      "sources": [
+        {
+          "title": "Packers-Bills Injury Report Dec. 10, 2026",
+          "url": "https://www.packers.com/news/packers-bills-injury-report-dec-10-2026"
+        },
+        {
+          "title": "Packers list five questionable, rule out two vs. Bills",
+          "url": "https://www.packers.com/news/packers-list-five-questionable-rule-out-two-vs-bills-week-14-injury-report"
+        },
+        {
+          "title": "Bills news: What to know ahead of Week 14 vs. Packers",
+          "url": "https://sports.yahoo.com/nfl/articles/bills-news-know-ahead-week-141235551.html"
+        },
+        {
+          "title": "Bills vs. Packers weather: How cold will it be at Lambeau Field tonight?",
+          "url": "https://sports.yahoo.com/nfl/articles/bills-vs-packers-weather-cold-103330775.html"
         }
       ]
     }
