@@ -1121,7 +1121,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-13T21:10:39Z",
+    "takenAt": "2026-12-13T21:20:38Z",
     "games": [
       {
         "gameId": "401873109",
@@ -1973,8 +1973,8 @@
             "status": null
           },
           {
-            "athleteId": "4362477",
-            "name": "Derius Davis",
+            "athleteId": "4612826",
+            "name": "Ladd McConkey",
             "pos": "WR",
             "teamId": "24",
             "teamAbbr": "LAC",
@@ -1990,6 +1990,30 @@
             "teamId": "24",
             "teamAbbr": "LAC",
             "roles": [
+              "rushing"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4603186",
+            "name": "Jack Bech",
+            "pos": "WR",
+            "teamId": "13",
+            "teamAbbr": "LV",
+            "roles": [
+              "receiving"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4837248",
+            "name": "Fernando Mendoza",
+            "pos": "QB",
+            "teamId": "13",
+            "teamAbbr": "LV",
+            "roles": [
+              "qb",
+              "passing",
               "rushing"
             ],
             "status": null
