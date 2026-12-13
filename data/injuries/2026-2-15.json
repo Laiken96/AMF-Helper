@@ -6,7 +6,7 @@
   "baselineFrom": "2026-12-17T05:00:00Z",
   "baseline": null,
   "current": {
-    "takenAt": "2026-12-13T21:47:25Z",
+    "takenAt": "2026-12-13T22:47:24Z",
     "games": [
       {
         "gameId": "401873124",
@@ -862,7 +862,7 @@
               "qb",
               "passing"
             ],
-            "status": null
+            "status": "Out"
           },
           {
             "athleteId": "4361370",
@@ -1213,7 +1213,7 @@
             "roles": [
               "rushing"
             ],
-            "status": null
+            "status": "Out"
           },
           {
             "athleteId": "14880",
@@ -1287,7 +1287,7 @@
               "qb",
               "passing"
             ],
-            "status": null
+            "status": "Questionable"
           },
           {
             "athleteId": "4567048",

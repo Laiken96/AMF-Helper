@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 14,
-  "fetchedAt": "2026-12-13T21:47:23Z",
+  "fetchedAt": "2026-12-13T22:47:22Z",
   "source": "espn",
   "games": [
     {
@@ -235,9 +235,9 @@
       "homeId": "13",
       "awayId": "24",
       "status": "in_progress",
-      "statusDetail": "13:14 - 2nd",
-      "homeScore": 3,
-      "awayScore": 14,
+      "statusDetail": "13:35 - 3rd",
+      "homeScore": 6,
+      "awayScore": 21,
       "venue": "Allegiant Stadium",
       "neutralSite": false,
       "venueInfo": {
@@ -257,9 +257,9 @@
       "homeId": "25",
       "awayId": "14",
       "status": "in_progress",
-      "statusDetail": "6:45 - 1st",
-      "homeScore": 0,
-      "awayScore": 3,
+      "statusDetail": "Halftime",
+      "homeScore": 17,
+      "awayScore": 6,
       "venue": "Levi's Stadium",
       "neutralSite": false,
       "venueInfo": {
@@ -279,9 +279,9 @@
       "homeId": "26",
       "awayId": "19",
       "status": "in_progress",
-      "statusDetail": "5:20 - 1st",
-      "homeScore": 7,
-      "awayScore": 0,
+      "statusDetail": "0:55 - 2nd",
+      "homeScore": 17,
+      "awayScore": 7,
       "venue": "Lumen Field",
       "neutralSite": false,
       "venueInfo": {
