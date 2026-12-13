@@ -6,7 +6,7 @@
   "baselineFrom": "2026-12-17T05:00:00Z",
   "baseline": null,
   "current": {
-    "takenAt": "2026-12-13T17:47:28Z",
+    "takenAt": "2026-12-13T18:47:22Z",
     "games": [
       {
         "gameId": "401873124",
@@ -278,6 +278,17 @@
               "rushing"
             ],
             "status": null
+          },
+          {
+            "athleteId": "5344782",
+            "name": "Jack Strand",
+            "pos": "QB",
+            "teamId": "1",
+            "teamAbbr": "ATL",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
           },
           {
             "athleteId": "2976212",
@@ -575,6 +586,17 @@
         "gameId": "401873131",
         "kickoffUtc": "2026-12-20T18:00:00Z",
         "players": [
+          {
+            "athleteId": "4039034",
+            "name": "Shane Buechele",
+            "pos": "QB",
+            "teamId": "11",
+            "teamAbbr": "IND",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
+          },
           {
             "athleteId": "4242335",
             "name": "Jonathan Taylor",
@@ -1158,7 +1180,7 @@
             "roles": [
               "rushing"
             ],
-            "status": "Out"
+            "status": null
           },
           {
             "athleteId": "14880",
