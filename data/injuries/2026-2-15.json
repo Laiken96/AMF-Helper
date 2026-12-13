@@ -6,12 +6,23 @@
   "baselineFrom": "2026-12-17T05:00:00Z",
   "baseline": null,
   "current": {
-    "takenAt": "2026-12-13T18:47:22Z",
+    "takenAt": "2026-12-13T20:47:29Z",
     "games": [
       {
         "gameId": "401873124",
         "kickoffUtc": "2026-12-18T01:15:00Z",
         "players": [
+          {
+            "athleteId": "3886812",
+            "name": "Jake Browning",
+            "pos": "QB",
+            "teamId": "24",
+            "teamAbbr": "LAC",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
+          },
           {
             "athleteId": "4038941",
             "name": "Justin Herbert",
@@ -79,6 +90,17 @@
               "passing"
             ],
             "status": null
+          },
+          {
+            "athleteId": "4430431",
+            "name": "Kurtis Rourke",
+            "pos": "QB",
+            "teamId": "25",
+            "teamAbbr": "SF",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
           }
         ]
       },
@@ -119,6 +141,17 @@
               "receiving"
             ],
             "status": null
+          },
+          {
+            "athleteId": "3059989",
+            "name": "Nick Mullens",
+            "pos": "QB",
+            "teamId": "26",
+            "teamAbbr": "SEA",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
           },
           {
             "athleteId": "3912547",
@@ -559,17 +592,6 @@
             "status": null
           },
           {
-            "athleteId": "4689114",
-            "name": "Jaxson Dart",
-            "pos": "QB",
-            "teamId": "19",
-            "teamAbbr": "NYG",
-            "roles": [
-              "qb"
-            ],
-            "status": "Injured Reserve"
-          },
-          {
             "athleteId": "4696981",
             "name": "Cam Skattebo",
             "pos": "RB",
@@ -811,7 +833,7 @@
             "roles": [
               "receiving"
             ],
-            "status": null
+            "status": "Questionable"
           }
         ]
       },
@@ -1056,6 +1078,17 @@
               "rushing"
             ],
             "status": null
+          },
+          {
+            "athleteId": "4685522",
+            "name": "Ty Simpson",
+            "pos": "QB",
+            "teamId": "14",
+            "teamAbbr": "LAR",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
           }
         ]
       },
@@ -1117,7 +1150,7 @@
             "roles": [
               "receiving"
             ],
-            "status": "Questionable"
+            "status": null
           },
           {
             "athleteId": "4837248",
