@@ -1121,7 +1121,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-13T18:31:04Z",
+    "takenAt": "2026-12-13T18:40:40Z",
     "games": [
       {
         "gameId": "401873109",
@@ -1242,7 +1242,17 @@
             "teamId": "1",
             "teamAbbr": "ATL",
             "roles": [
-              "rushing",
+              "rushing"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4870612",
+            "name": "Zachariah Branch",
+            "pos": "WR",
+            "teamId": "1",
+            "teamAbbr": "ATL",
+            "roles": [
               "receiving"
             ],
             "status": null
@@ -1293,9 +1303,9 @@
             "status": null
           },
           {
-            "athleteId": "4870653",
-            "name": "KC Concepcion",
-            "pos": "WR",
+            "athleteId": "5081397",
+            "name": "Dylan Sampson",
+            "pos": "RB",
             "teamId": "5",
             "teamAbbr": "CLE",
             "roles": [
@@ -1339,17 +1349,7 @@
             "teamAbbr": "CHI",
             "roles": [
               "qb",
-              "passing"
-            ],
-            "status": null
-          },
-          {
-            "athleteId": "4608686",
-            "name": "Kyle Monangai",
-            "pos": "RB",
-            "teamId": "3",
-            "teamAbbr": "CHI",
-            "roles": [
+              "passing",
               "rushing"
             ],
             "status": null
@@ -1406,6 +1406,17 @@
             "status": "Out"
           },
           {
+            "athleteId": "4372016",
+            "name": "Jaylen Waddle",
+            "pos": "WR",
+            "teamId": "7",
+            "teamAbbr": "DEN",
+            "roles": [
+              "receiving"
+            ],
+            "status": null
+          },
+          {
             "athleteId": "4426338",
             "name": "Bo Nix",
             "pos": "QB",
@@ -1414,17 +1425,6 @@
             "roles": [
               "qb",
               "passing"
-            ],
-            "status": null
-          },
-          {
-            "athleteId": "4568490",
-            "name": "RJ Harvey",
-            "pos": "RB",
-            "teamId": "7",
-            "teamAbbr": "DEN",
-            "roles": [
-              "receiving"
             ],
             "status": null
           },
@@ -1459,6 +1459,17 @@
             "teamAbbr": "NYJ",
             "roles": [
               "rushing"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4569618",
+            "name": "Garrett Wilson",
+            "pos": "WR",
+            "teamId": "20",
+            "teamAbbr": "NYJ",
+            "roles": [
+              "receiving"
             ],
             "status": null
           }
@@ -1566,17 +1577,6 @@
             "status": "Out"
           },
           {
-            "athleteId": "4242335",
-            "name": "Jonathan Taylor",
-            "pos": "RB",
-            "teamId": "11",
-            "teamAbbr": "IND",
-            "roles": [
-              "rushing"
-            ],
-            "status": null
-          },
-          {
             "athleteId": "4429084",
             "name": "Anthony Richardson Sr.",
             "pos": "QB",
@@ -1584,7 +1584,8 @@
             "teamAbbr": "IND",
             "roles": [
               "qb",
-              "passing"
+              "passing",
+              "rushing"
             ],
             "status": null
           },
@@ -1640,17 +1641,6 @@
             "status": null
           },
           {
-            "athleteId": "4372780",
-            "name": "Tommy Tremble",
-            "pos": "TE",
-            "teamId": "29",
-            "teamAbbr": "CAR",
-            "roles": [
-              "receiving"
-            ],
-            "status": null
-          },
-          {
             "athleteId": "4428993",
             "name": "Haynes King",
             "pos": "QB",
@@ -1660,6 +1650,17 @@
               "qb"
             ],
             "status": "Out"
+          },
+          {
+            "athleteId": "4685472",
+            "name": "Tetairoa McMillan",
+            "pos": "WR",
+            "teamId": "29",
+            "teamAbbr": "CAR",
+            "roles": [
+              "receiving"
+            ],
+            "status": null
           },
           {
             "athleteId": "4685720",
