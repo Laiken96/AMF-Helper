@@ -1121,7 +1121,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-13T20:01:09Z",
+    "takenAt": "2026-12-13T20:10:37Z",
     "games": [
       {
         "gameId": "401873109",
@@ -2069,6 +2069,17 @@
             "status": null
           },
           {
+            "athleteId": "4685522",
+            "name": "Ty Simpson",
+            "pos": "QB",
+            "teamId": "14",
+            "teamAbbr": "LAR",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
+          },
+          {
             "athleteId": "3040151",
             "name": "George Kittle",
             "pos": "TE",
@@ -2132,17 +2143,6 @@
             "status": null
           },
           {
-            "athleteId": "4689114",
-            "name": "Jaxson Dart",
-            "pos": "QB",
-            "teamId": "19",
-            "teamAbbr": "NYG",
-            "roles": [
-              "qb"
-            ],
-            "status": "Injured Reserve"
-          },
-          {
             "athleteId": "4696981",
             "name": "Cam Skattebo",
             "pos": "RB",
@@ -2152,6 +2152,17 @@
               "rushing"
             ],
             "status": null
+          },
+          {
+            "athleteId": "3059989",
+            "name": "Nick Mullens",
+            "pos": "QB",
+            "teamId": "26",
+            "teamAbbr": "SEA",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
           },
           {
             "athleteId": "3912547",
@@ -2512,6 +2523,16 @@
     },
     {
       "gameId": "401873120",
+      "athleteId": "4685522",
+      "name": "Ty Simpson",
+      "pos": "QB",
+      "teamAbbr": "LAR",
+      "kind": "neu",
+      "from": null,
+      "to": "Out"
+    },
+    {
+      "gameId": "401873120",
       "athleteId": "4241464",
       "name": "Mac Jones",
       "pos": "QB",
@@ -2532,16 +2553,6 @@
     },
     {
       "gameId": "401873121",
-      "athleteId": "4689114",
-      "name": "Jaxson Dart",
-      "pos": "QB",
-      "teamAbbr": "NYG",
-      "kind": "neu",
-      "from": null,
-      "to": "Injured Reserve"
-    },
-    {
-      "gameId": "401873121",
       "athleteId": "4696981",
       "name": "Cam Skattebo",
       "pos": "RB",
@@ -2549,6 +2560,16 @@
       "kind": "weg",
       "from": "Questionable",
       "to": null
+    },
+    {
+      "gameId": "401873121",
+      "athleteId": "3059989",
+      "name": "Nick Mullens",
+      "pos": "QB",
+      "teamAbbr": "SEA",
+      "kind": "neu",
+      "from": null,
+      "to": "Out"
     },
     {
       "gameId": "401873121",
