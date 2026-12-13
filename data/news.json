@@ -1,7 +1,86 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T10:47:27Z",
+  "updatedAt": "2026-12-13T11:47:25Z",
   "items": [
+    {
+      "id": "97e4c5a7206159c3",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/nfl-week-14-expert-picks-odds-best-bets-teasers-survivor-picks",
+      "title": "NFL Week 14 expert picks, best bets, odds: Who has edge in Chiefs-Bengals? Will the Seahawks rout the Giants?",
+      "summary": "CBSSports.com and SportsLine break down every single NFL game in Week 14",
+      "publishedAt": "2026-12-13T11:00:52Z",
+      "teamIds": [
+        "4",
+        "12",
+        "19",
+        "26"
+      ]
+    },
+    {
+      "id": "d6ff566c469b1253",
+      "source": "cbs",
+      "url": "https://cbssports.com/betting/news/broncos-vs-jets-odds-week-14-nfl-picks-prediction-spread-betting-preview-best-bets-for-sunday",
+      "title": "Broncos vs. Jets odds, Week 14 NFL picks, prediction, spread: Betting preview, best bets for Sunday",
+      "summary": "Here's everything bettors need to know for Broncos vs. Jets in NFL Week 14",
+      "publishedAt": "2026-12-13T11:00:45Z",
+      "teamIds": [
+        "7",
+        "20"
+      ]
+    },
+    {
+      "id": "b16adef477cb01cb",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50768633/bears-rb-dandre-swift-likely-vs-dolphins-sources-say",
+      "title": "Sources: Bears RB D'Andre Swift likely out vs. Dolphins",
+      "summary": "Bears running back D'Andre Swift is expected to miss Sunday's game with a knee injury, sources told NFL Networks' Ian Rapoport and ESPN's Adam Schefter.",
+      "publishedAt": "2026-12-13T11:00:30Z",
+      "teamIds": [
+        "3"
+      ]
+    },
+    {
+      "id": "45d86fc40434a4b5",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50768632/lions-rb-jahmyr-gibbs-ankle-unlikely-play-sources-say",
+      "title": "Sources: Lions RB Jahmyr Gibbs (ankle) unlikely to play vs. Titans",
+      "summary": "NFL rushing leader Jahmyr Gibbs is likely out for the Lions' game Sunday with an ankle sprain, sources told NFL Network's Ian Rapoport and ESPN's Adam Schefter.",
+      "publishedAt": "2026-12-13T11:00:16Z",
+      "teamIds": [
+        "8"
+      ]
+    },
+    {
+      "id": "8f08149468836935",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50753466/jets-struggling-breece-hall-rb1-braelon-allen",
+      "title": "How long will Breece Hall remain Jets' RB1 with Braelon Allen's production?",
+      "summary": "Hall has had a down year playing through injuries after getting a three-year, $43.5 million contract in the offseason.",
+      "publishedAt": "2026-12-13T11:00:10Z",
+      "teamIds": [
+        "20"
+      ]
+    },
+    {
+      "id": "4e36eea6e5d77d38",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50705161/top-10-super-bowl-catches-history",
+      "title": "Ranking the top 10 catches in Super Bowl history: David Tyree, Isaac Bruce, more",
+      "summary": "Ahead of Super Bowl LXI, we ranked the most iconic catches in the big game -- from David Tyree's helmet catch to Santonio Holmes' toe-tapper.",
+      "publishedAt": "2026-12-13T11:00:01Z",
+      "teamIds": []
+    },
+    {
+      "id": "ddd1e680405495df",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50756564/new-england-patriots-notebook-playoff-spot",
+      "title": "Patriots notebook: With Chiefs next, it's an uphill battle to secure playoff spot",
+      "summary": "The Patriots face two teams in contention for the AFC No. 1 seed over the last four weeks, all while fighting for a wild-card berth.",
+      "publishedAt": "2026-12-13T11:00:01Z",
+      "teamIds": [
+        "17"
+      ]
+    },
     {
       "id": "a193ce8b70cad3bc",
       "source": "cbs",
@@ -421,7 +500,7 @@
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50744251/super-bowl-losses-vikings-bengals-bills-falcons-panthers",
       "title": "ESPN survey: How fans handle multiple Super Bowl losses through heartbreak, humor",
-      "summary": "Fans of the Falcons, Vikings, Bills, Bengals and Panthers share their hard-luck tales of championship disappointment.",
+      "summary": "In an ESPN survey, fans of the Falcons, Vikings, Bills, Bengals and Panthers share their hard-luck tales of Super Bowl disappointment.",
       "publishedAt": "2026-12-12T12:06:50Z",
       "teamIds": [
         "1",
@@ -1565,88 +1644,6 @@
       "publishedAt": "2026-12-11T14:54:01Z",
       "teamIds": [
         "16"
-      ]
-    },
-    {
-      "id": "7b02b8b2cd4fdd69",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/bobby-wagner-to-sign-to-lions-53-man-roster-play-against-titans",
-      "title": "Bobby Wagner to join Lions 53-man roster, play against Titans",
-      "summary": "Veteran linebacker Bobby Wagner is set to make his Lions debut this weekend.",
-      "publishedAt": "2026-12-11T14:42:10Z",
-      "teamIds": [
-        "8",
-        "10"
-      ]
-    },
-    {
-      "id": "3700951a95d8554d",
-      "source": "espn",
-      "url": "https://espn.com/fantasy/football/story/_/id/49309401/fantasy-football-knockout-rankings-top-200",
-      "title": "Fantasy football Knockout league: 4-team rankings for leagues starting Week 15",
-      "summary": "Rankings for knockout leagues, where the lowest-scoring team is eliminated and the last team standing wins.",
-      "publishedAt": "2026-12-11T14:11:47Z",
-      "teamIds": []
-    },
-    {
-      "id": "17f82850b9126a8b",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50751522/orlovsky-expect-patriots-make-playoffs-stagnant-offense",
-      "title": "Orlovsky doesn't expect Patriots to make playoffs with 'stagnant' offense",
-      "summary": null,
-      "publishedAt": "2026-12-11T14:09:13Z",
-      "teamIds": [
-        "17"
-      ]
-    },
-    {
-      "id": "c16cd4d0aeb6c9b5",
-      "source": "espn",
-      "url": "https://espn.com/espn/betting/story/_/id/50709288/2026-nfl-week-14-schedule-odds-point-spreads-totals",
-      "title": "NFL Week 14 odds for every game: Bills, Chiefs slight favorites in tough matchups",
-      "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 14.",
-      "publishedAt": "2026-12-11T14:05:46Z",
-      "teamIds": [
-        "2",
-        "12"
-      ]
-    },
-    {
-      "id": "63ffd64f7bde662a",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/commanders-to-decide-if-brandon-aiyuk-plays-this-week-on-saturday",
-      "title": "Commanders to decide if Brandon Aiyuk plays this week on Saturday",
-      "summary": "Wide receiver Brandon Aiyuk is in his third week with the Commanders and the team has not decided yet if that has given him enough time to prepare for a spot in the offense against the Texans on Sunday.",
-      "publishedAt": "2026-12-11T13:42:02Z",
-      "teamIds": [
-        "34",
-        "28"
-      ]
-    },
-    {
-      "id": "9e9084f78093f22e",
-      "source": "espn",
-      "url": "https://espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
-      "title": "Fantasy football buzz: Reason for concern as Vikings do just enough to win?",
-      "summary": "Minnesota's offense does just enough to win on Thursday night. Should fantasy managers be concerned?",
-      "publishedAt": "2026-12-11T13:32:06Z",
-      "teamIds": [
-        "6",
-        "16",
-        "17",
-        "26"
-      ]
-    },
-    {
-      "id": "05aa0fa5d58bc199",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/vikings-patriots-tnf-nfl-michigan-coach-dickert-mlb-free-agent-lockout",
-      "title": "Vikings edge Patriots on TNF; Michigan hires Jake Dickert; MLB free agent landing spots after lockout",
-      "summary": "Plus, NBA Power Rankings ahead of the in-season tournament final",
-      "publishedAt": "2026-12-11T13:29:21Z",
-      "teamIds": [
-        "16",
-        "17"
       ]
     }
   ]
