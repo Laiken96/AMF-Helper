@@ -1121,7 +1121,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-13T18:40:40Z",
+    "takenAt": "2026-12-13T19:50:33Z",
     "games": [
       {
         "gameId": "401873109",
@@ -1992,7 +1992,7 @@
             "roles": [
               "receiving"
             ],
-            "status": "Questionable"
+            "status": null
           },
           {
             "athleteId": "4837248",
@@ -2475,6 +2475,16 @@
       "name": "Joe Burrow",
       "pos": "QB",
       "teamAbbr": "CIN",
+      "kind": "weg",
+      "from": "Questionable",
+      "to": null
+    },
+    {
+      "gameId": "401873118",
+      "athleteId": "4432665",
+      "name": "Brock Bowers",
+      "pos": "TE",
+      "teamAbbr": "LV",
       "kind": "weg",
       "from": "Questionable",
       "to": null
