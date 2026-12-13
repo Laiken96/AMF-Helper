@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 14,
-  "updatedAt": "2026-12-13T12:11:22Z",
+  "updatedAt": "2026-12-13T12:20:51Z",
   "model": "claude-haiku-5-5",
   "opinions": [
     {
@@ -238,6 +238,33 @@
         {
           "title": "NFL.com: NFL Week 14 injury report: Player statuses for all 15 games",
           "url": "https://www.nfl.com/news/nfl-week-14-injury-report-2026-season"
+        }
+      ]
+    },
+    {
+      "gameId": "401873119",
+      "createdAt": "2026-12-13T12:20:51Z",
+      "winnerTeamId": "12",
+      "pWinner": 0.56,
+      "marketPickTeamId": "12",
+      "marketProb": 0.5735,
+      "reasoning": "Die Bengals gehen weitgehend gesund in die Partie: Die Teams melden keine Designationen für Cincinnati, Tee Higgins und Demetrius Knight kehren zurück und Joe Burrow ist fit. Die Chiefs (9-3) fehlen mit Cornerback L'Jarius Sneed und Defensive Tackle Omarr Norman-Lott, bekommen aber Offensive Linemen zurück, und ihre Defense hat zuletzt in fünf Spielen in Serie höchstens 13 Punkte zugelassen, weshalb ich sie knapp vorne sehe.",
+      "sources": [
+        {
+          "title": "Bengals, Chiefs release final injury reports ahead of Sunday's contest - WLWT",
+          "url": "https://www.wlwt.com/article/cincinnati-bengals-kansas-city-chiefs-injury-higgins-knight/74680362"
+        },
+        {
+          "title": "Five Things to Watch on Sunday | Chiefs vs. Bengals - Chiefs.com",
+          "url": "https://www.chiefs.com/news/five-things-to-watch-on-sunday-chiefs-vs-bengals-"
+        },
+        {
+          "title": "Bengals vs. Chiefs Injury Report: Joe Burrow and Tee Higgins are good to go - Cincy Jungle",
+          "url": "https://www.cincyjungle.com/cincinnati-bengals-injuries/208199/bengals-vs-chiefs-injury-report-joe-burrow-tee-higgins"
+        },
+        {
+          "title": "The Chiefs (9-3) visit the Bengals (8-4) at Paycor Stadium on Sunday at 1 p.m. ET - News Usa Today",
+          "url": "https://news-usa.today/the-chiefs-9-3-visit-the-bengals-8-4-at-paycor-stadium-on-sunday-at-1-p-m-et/"
         }
       ]
     }
