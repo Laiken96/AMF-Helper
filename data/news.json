@@ -1,7 +1,48 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T11:47:25Z",
+  "updatedAt": "2026-12-13T12:47:23Z",
   "items": [
+    {
+      "id": "975d509d7375e77a",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-matthew-stafford-is-playing-through-a-ucl-sprain-may-need-surgery-after-season",
+      "title": "Report: Matthew Stafford is playing through a UCL sprain, may need surgery after season",
+      "summary": "Stafford has been listed on the injury report with a right elbow injury but has not missed any time.",
+      "publishedAt": "2026-12-13T12:31:22Z",
+      "teamIds": []
+    },
+    {
+      "id": "62144ce79787d630",
+      "source": "cbs",
+      "url": "https://cbssports.com/betting/news/chiefs-vs-bengals-odds-week-14-nfl-picks-prediction-spread-betting-preview-best-bets-for-sunday",
+      "title": "Chiefs vs. Bengals odds, Week 14 NFL picks, prediction, spread: Betting preview, best bets for Sunday",
+      "summary": "Here's everything bettors need to know for Chiefs vs. Bengals in NFL Week 14",
+      "publishedAt": "2026-12-13T12:15:36Z",
+      "teamIds": [
+        "4",
+        "12"
+      ]
+    },
+    {
+      "id": "078c685e7b564240",
+      "source": "cbs",
+      "url": "https://cbssports.com/betting/news/nfl-picks-against-the-spread-week-14-2026-expert-ats-picks-predictions-best-bets-player-props-for-dec-13",
+      "title": "NFL picks against the spread, Week 14 2026: Expert ATS picks, predictions, best bets, player props for Dec. 13",
+      "summary": "The SportsLine experts have locked in their top Week 14 picks from this week's NFL schedule. See who they are backing and fading here",
+      "publishedAt": "2026-12-13T12:07:26Z",
+      "teamIds": []
+    },
+    {
+      "id": "baa45a6111093477",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50768782/rams-matthew-stafford-dealing-ucl-sprain-sources-say",
+      "title": "Sources: Rams QB Matthew Stafford dealing with UCL sprain",
+      "summary": "Rams quarterback and reigning NFL MVP Matthew Stafford is playing through a UCL sprain in his throwing elbow, sources told NFL Network's Ian Rapoport.",
+      "publishedAt": "2026-12-13T12:00:24Z",
+      "teamIds": [
+        "14"
+      ]
+    },
     {
       "id": "97e4c5a7206159c3",
       "source": "cbs",
@@ -44,7 +85,7 @@
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50768632/lions-rb-jahmyr-gibbs-ankle-unlikely-play-sources-say",
       "title": "Sources: Lions RB Jahmyr Gibbs (ankle) unlikely to play vs. Titans",
-      "summary": "NFL rushing leader Jahmyr Gibbs is likely out for the Lions' game Sunday with an ankle sprain, sources told NFL Network's Ian Rapoport and ESPN's Adam Schefter.",
+      "summary": "NFL rushing leader Jahmyr Gibbs is likely out for the Lions against the Titans due to an ankle sprain, sources told NFL Network's Ian Rapoport and ESPN's Adam Schefter.",
       "publishedAt": "2026-12-13T11:00:16Z",
       "teamIds": [
         "8"
@@ -1605,46 +1646,6 @@
       "summary": "Weekly fantasy football draft rankings for IDP leagues from Mike Clay, Tristan H. Cockcroft and Eric Moody.",
       "publishedAt": "2026-12-11T15:18:24Z",
       "teamIds": []
-    },
-    {
-      "id": "5fa169ec7f5b9f2e",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/nfl-week-14-underrated-games-steelers-jaguars-panthers-browns",
-      "title": "Week 14 underrated games: Why these three NFL games are must watch this week",
-      "summary": "We're pinpointing a divisional matchup, plus a battle of two AFC contenders",
-      "publishedAt": "2026-12-11T15:03:50Z",
-      "teamIds": []
-    },
-    {
-      "id": "fd3f3f7d326aefaa",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/liam-coen-j-k-dobbins-has-a-fresh-start-new-opportunity",
-      "title": "Liam Coen: J.K. Dobbins has a fresh start, new opportunity",
-      "summary": "New Jaguars running back J.K.",
-      "publishedAt": "2026-12-11T15:03:13Z",
-      "teamIds": [
-        "30"
-      ]
-    },
-    {
-      "id": "328c35b4e5589894",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/immaturity-doomed-j-j-mccarthy-in-minnesota",
-      "title": "Immaturity doomed J.J. McCarthy in Minnesota",
-      "summary": "As the saying goes, success has 1,000 fathers and failure is an orphan.",
-      "publishedAt": "2026-12-11T15:03:12Z",
-      "teamIds": []
-    },
-    {
-      "id": "f4f7a10dfc2caa82",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50751887/why-whitner-says-vikings-super-bowl-threat-kirk-cousins",
-      "title": "Why Whitner says Vikings aren't a Super Bowl threat with Kirk Cousins",
-      "summary": null,
-      "publishedAt": "2026-12-11T14:54:01Z",
-      "teamIds": [
-        "16"
-      ]
     }
   ]
 }
