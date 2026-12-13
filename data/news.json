@@ -1,7 +1,28 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T15:47:29Z",
+  "updatedAt": "2026-12-13T16:11:01Z",
   "items": [
+    {
+      "id": "34d89275380a4dc2",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50769883/nfl-needs-bill-belichick",
+      "title": "Bruschi: 'The NFL needs Bill Belichick'",
+      "summary": null,
+      "publishedAt": "2026-12-13T16:06:56Z",
+      "teamIds": []
+    },
+    {
+      "id": "c052bfc0d3c96e97",
+      "source": "cbs",
+      "url": "https://cbssports.com/betting/news/broncos-vs-jets-odds-week-14-nfl-picks-prediction-spread-betting-preview-best-bets",
+      "title": "Broncos vs. Jets odds, Week 14 NFL picks, prediction, spread: Betting preview, best bets for Sunday",
+      "summary": "Here's everything bettors need to know for Broncos vs. Jets in NFL Week 14",
+      "publishedAt": "2026-12-13T15:48:03Z",
+      "teamIds": [
+        "7",
+        "20"
+      ]
+    },
     {
       "id": "b6529fecb748bead",
       "source": "cbs",
@@ -173,7 +194,7 @@
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50768834/sources-mike-tomlin-contract-sought-nfl-teams",
       "title": "Sources: Mike Tomlin's contract a deterrent as he, Belichick could draw interest",
-      "summary": "Mike Tomlin has expressed no interest in returning to coaching, but NFL teams that want to pursue him this offseason may have to wait out the expiration of his Steelers contract, sources told ESPN.",
+      "summary": "Mike Tomlin has expressed no interest in returning to coaching, but should an NFL team want to pursue him this offseason, it may have to wait out the expiration of his Steelers contract, sources told ESPN.",
       "publishedAt": "2026-12-13T13:40:01Z",
       "teamIds": [
         "17",
@@ -1642,28 +1663,6 @@
       "teamIds": [
         "1",
         "5"
-      ]
-    },
-    {
-      "id": "de71f209dd1135bc",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/dan-quinn-on-brandon-aiyuk-ive-been-very-impressed-by-what-ive-seen-so-far",
-      "title": "Dan Quinn on Brandon Aiyuk: I’ve been very impressed by what I’ve seen so far",
-      "summary": "Brandon Aiyuk is getting closer to making his Commanders debut.",
-      "publishedAt": "2026-12-11T18:22:35Z",
-      "teamIds": [
-        "28"
-      ]
-    },
-    {
-      "id": "39c21acb09edd142",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-rule-out-greg-rousseau-for-sunday-night",
-      "title": "Bills rule out Greg Rousseau for Sunday night",
-      "summary": "Rousseau leads the team with 12 sacks, but won't be available in Green Bay.",
-      "publishedAt": "2026-12-11T18:20:59Z",
-      "teamIds": [
-        "2"
       ]
     }
   ]
