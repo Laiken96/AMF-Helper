@@ -1,7 +1,87 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T14:47:32Z",
+  "updatedAt": "2026-12-14T15:47:20Z",
   "items": [
+    {
+      "id": "9ab90624e36f573e",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50780719/sources-nfl-investigating-leaguewide-coach-headset-outage",
+      "title": "Sources: NFL investigating leaguewide coaches' headset outage from Sunday slate",
+      "summary": "The NFL is investigating a leaguewide outage of coaches' headsets during Sunday's games, sources told NFL Network.",
+      "publishedAt": "2026-12-14T15:43:00Z",
+      "teamIds": []
+    },
+    {
+      "id": "250c40ca7d1c06a9",
+      "source": "espn",
+      "url": "https://espn.com/espn/betting/story/_/id/50780332/nfl-week-15-betting-odds-props-early-picks-predictions",
+      "title": "Early bets for Week 15: Two dogs, two favorites to take before the lines move",
+      "summary": "Lines move fast in the NFL. We've got four picks we like right now in four matchups with playoff implications in Week 15.",
+      "publishedAt": "2026-12-14T15:40:24Z",
+      "teamIds": [
+        "29",
+        "5",
+        "16",
+        "28"
+      ]
+    },
+    {
+      "id": "68da1d34065e2509",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/clock-error-bought-packers-more-time-on-sunday-night",
+      "title": "Clock error bought Packers more time on Sunday night",
+      "summary": "After intentional offside foul, clock didn't start until the next snap.",
+      "publishedAt": "2026-12-14T15:18:52Z",
+      "teamIds": [
+        "9"
+      ]
+    },
+    {
+      "id": "d4a939c10c674801",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50780440/is-sirianni-hot-seat-eagles-loss-colts",
+      "title": "Is Sirianni on the hot seat after Eagles loss to Colts?",
+      "summary": null,
+      "publishedAt": "2026-12-14T15:11:28Z",
+      "teamIds": [
+        "21"
+      ]
+    },
+    {
+      "id": "930a6a7f003d442c",
+      "source": "cbs",
+      "url": "https://cbssports.com/betting/news/steelers-vs-jaguars-odds-picks-player-props-experts-nfl-week-14-best-bets-for-monday-night-football",
+      "title": "Steelers vs. Jaguars odds, picks, player props: Expert's NFL Week 14 best bets for Monday Night Football",
+      "summary": "CBS Sports NFL expert Will Brinson shares his top picks and props for Monday Night Football in NFL Week 14",
+      "publishedAt": "2026-12-14T15:06:19Z",
+      "teamIds": [
+        "30",
+        "23"
+      ]
+    },
+    {
+      "id": "c59e70cc63c0fb4e",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/packers-matt-lafleur-regrets-pivotal-decision-field-goal-bills",
+      "title": "Packers' Matt LaFleur regrets pivotal decision in loss to Bills after Buffalo stages late comeback",
+      "summary": "The momentum-swinging call played a role in the Packers surrendering a 17-point lead",
+      "publishedAt": "2026-12-14T14:57:31Z",
+      "teamIds": [
+        "2",
+        "9"
+      ]
+    },
+    {
+      "id": "25aceb8ae88985c9",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/nfl-playoff-picture-standings-49ers-nfc-west-afc-nfc-wild-card-race",
+      "title": "NFL playoff picture, standings: 49ers clinch NFC West, clarity arrives in AFC wild card race",
+      "summary": "A comprehensive look at all seven seeds in the AFC and NFC and the teams on the outside looking in",
+      "publishedAt": "2026-12-14T14:52:11Z",
+      "teamIds": [
+        "25"
+      ]
+    },
     {
       "id": "f4ecf5117d0866d3",
       "source": "pft",
@@ -1629,87 +1709,6 @@
       "teamIds": [
         "4",
         "12"
-      ]
-    },
-    {
-      "id": "8a32acf6de56081e",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-win-in-miami-to-improve-to-11-2-dolphins-fall-to-1-12",
-      "title": "Bears win in Miami to improve to 11-2, Dolphins fall to 1-12",
-      "summary": "The Dolphins were competitive, but the Bears did just enough to escape with a 29-23 win.",
-      "publishedAt": "2026-12-13T21:13:06Z",
-      "teamIds": [
-        "3",
-        "15"
-      ]
-    },
-    {
-      "id": "5e0354fa57a7b0a1",
-      "source": "espn",
-      "url": "https://espn.com/nfl/recap?gameId=401873117",
-      "title": "Lions top Titans 31-24, pull into 2nd-place tie with Vikings before next week's matchup in Minnesota",
-      "summary": "Jameson Williams dropped a perfect pass, which Jared Goff lofted in the air for 50-plus yards, to raise more concerns about his unreliable hands.",
-      "publishedAt": "2026-12-13T21:12:32Z",
-      "teamIds": [
-        "8",
-        "10"
-      ]
-    },
-    {
-      "id": "215d4d97f8bce75a",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/shedeur-sanders-browns-roll-to-27-13-victory-over-falcons",
-      "title": "Shedeur Sanders, Browns roll to 27-13 victory over Falcons",
-      "summary": "Sanders completed each of his first 16 passes in the win.",
-      "publishedAt": "2026-12-13T21:06:47Z",
-      "teamIds": [
-        "1",
-        "5"
-      ]
-    },
-    {
-      "id": "5879762017ff8daf",
-      "source": "espn",
-      "url": "https://espn.com/nfl/recap?gameId=401873114",
-      "title": "Anthony Richardson throws 3 TD passes and Colts hand Eagles their first shutout in 9 years, 27-0",
-      "summary": "Anthony Richardson sat on the bench and could not hold back tears as clock approached zero in his first win as a starter since 2024. Richardson stood up and draped a towel over his head...",
-      "publishedAt": "2026-12-13T21:06:35Z",
-      "teamIds": [
-        "11",
-        "21"
-      ]
-    },
-    {
-      "id": "5360cea53bf9f887",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/anthony-richardson-leads-colts-to-blowout-win-over-eagles",
-      "title": "Anthony Richardson leads Colts to blowout win over Eagles",
-      "summary": "Richardson had one of the best games of his career, while Joe Milton struggled in Philadelphia.",
-      "publishedAt": "2026-12-13T20:52:47Z",
-      "teamIds": [
-        "11",
-        "21"
-      ]
-    },
-    {
-      "id": "e637c3aab9dada53",
-      "source": "espn",
-      "url": "https://espn.com/fantasy/football/story/_/page/FFSundayInactives-50742461/fantasy-football-injuries-nfl-week-14-inactive-active",
-      "title": "Fantasy football Week 14 inactives: Who's in and who's out?",
-      "summary": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
-      "publishedAt": "2026-12-13T20:51:08Z",
-      "teamIds": []
-    },
-    {
-      "id": "2ae4777576ce1423",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50771663/lions-safety-clark-ejected-throwing-punches",
-      "title": "Lions safety Chuck Clark ejected after throwing punches, then flips birds, chair",
-      "summary": "Lions safety Chuck Clark was ejected Sunday after throwing punches at Titans tackle JC Latham.",
-      "publishedAt": "2026-12-13T20:46:29Z",
-      "teamIds": [
-        "8",
-        "10"
       ]
     }
   ]
