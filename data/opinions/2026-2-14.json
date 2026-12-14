@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 14,
-  "updatedAt": "2026-12-13T19:20:53Z",
+  "updatedAt": "2026-12-14T19:21:08Z",
   "model": "claude-haiku-5-5",
   "opinions": [
     {
@@ -373,6 +373,33 @@
         {
           "title": "Bills vs. Packers weather: How cold will it be at Lambeau Field tonight?",
           "url": "https://sports.yahoo.com/nfl/articles/bills-vs-packers-weather-cold-103330775.html"
+        }
+      ]
+    },
+    {
+      "gameId": "401873123",
+      "createdAt": "2026-12-14T19:21:08Z",
+      "winnerTeamId": "30",
+      "pWinner": 0.62,
+      "marketPickTeamId": "30",
+      "marketProb": 0.6716,
+      "reasoning": "Die Jaguars spielen zu Hause, wo sie 5-1 stehen, und Parker Washington fehlt als führender Receiver, während Bhayshul Tuten nur fraglich ist. Die Steelers haben mit Mason Rudolph als Starter zuletzt zwei Siege geholt, sind aber auswärts erst 2-4 und müssen bei Regen und schwierigen Platzverhältnissen antreten, was ihrer defensiven Stärke entgegenkommen könnte. Insgesamt sehe ich die Jaguars leicht vorn, aber das Spiel bleibt eng.",
+      "sources": [
+        {
+          "title": "ESPN: Steelers vs. Jaguars Live Score und Verletzungsliste",
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873123/steelers-jaguars"
+        },
+        {
+          "title": "Yardbarker: Steelers' Mike McCarthy reveals key to beating Jaguars in stormy Monday night weather",
+          "url": "https://www.yardbarker.com/nfl/articles/steelers_mike_mccarthy_reveals_key_to_beating_jaguars_in_stormy_monday_night_weather/s1_17101_44708009"
+        },
+        {
+          "title": "4for4: Parker Washington out, Bhayshul Tuten questionable for Monday night",
+          "url": "https://www.4for4.com/news/parker-washington-out-bhayshul-tuten-questionable-monday-night"
+        },
+        {
+          "title": "Digital Sports Desk: NFL Monday Night Game Preview",
+          "url": "https://digitalsportsdesk.com/nfl-monday-night-football-game-preview/"
         }
       ]
     }
