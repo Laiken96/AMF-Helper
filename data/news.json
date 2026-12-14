@@ -1,7 +1,103 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T16:47:29Z",
+  "updatedAt": "2026-12-14T17:47:25Z",
   "items": [
+    {
+      "id": "cab6ce561cead2e2",
+      "source": "espn",
+      "url": "https://espn.com/espn/betting/story/_/id/50673125/nfl-week-14-odds-cowboys-seahawks-betting-preview-props",
+      "title": "Steelers-Jaguars betting preview: Tips, analysis and our top prop plays",
+      "summary": "Seth Walder has two defensive props he likes for Monday night's Steelers-Jaguars game.",
+      "publishedAt": "2026-12-14T17:45:30Z",
+      "teamIds": [
+        "30",
+        "23"
+      ]
+    },
+    {
+      "id": "4fc5bf74ee6acb0d",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50781705/is-mnf-matchup-vs-jaguars-make-break-game-steelers",
+      "title": "Is MNF matchup vs. Jaguars a make-or-break game for Steelers?",
+      "summary": null,
+      "publishedAt": "2026-12-14T17:37:36Z",
+      "teamIds": [
+        "30",
+        "23"
+      ]
+    },
+    {
+      "id": "a2c81fa1ad2ada86",
+      "source": "espn",
+      "url": "https://espn.com/fantasy/football/story/_/page/FFWaiverWirePickUp-50779013/fantasy-football-waivers-free-agent-pickups-nfl-week-15",
+      "title": "Fantasy football pickups: Take some chances on Tampa Bay's top trio",
+      "summary": "Eric Karabell lists the top available players worth adding for the week ahead.",
+      "publishedAt": "2026-12-14T17:35:28Z",
+      "teamIds": []
+    },
+    {
+      "id": "79c888d8f57bbb57",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-te-stephen-carlson-tore-his-acl-sunday",
+      "title": "Bears TE Stephen Carlson tore his ACL Sunday",
+      "summary": "The Bears have lost another tight end to a knee injury.",
+      "publishedAt": "2026-12-14T17:34:05Z",
+      "teamIds": [
+        "3"
+      ]
+    },
+    {
+      "id": "9e9084f78093f22e",
+      "source": "espn",
+      "url": "https://espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
+      "title": "Fantasy football buzz: Who got the ball in Week 14?",
+      "summary": "Which players saw more opportunities in Week 14, and which running backs and receivers have momentum?",
+      "publishedAt": "2026-12-14T17:30:53Z",
+      "teamIds": []
+    },
+    {
+      "id": "583327b060ddb78c",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-brandon-cisse-suffered-high-ankle-sprain-on-sunday",
+      "title": "Report: Brandon Cisse suffered high ankle sprain on Sunday",
+      "summary": "It sounds like the Packers will be without one of their key defensive players for some time.",
+      "publishedAt": "2026-12-14T17:14:39Z",
+      "teamIds": [
+        "9"
+      ]
+    },
+    {
+      "id": "352cd2db78d575d8",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50781407/stephen-calls-mcvay-rams-disappointing-season",
+      "title": "Stephen A. calls out McVay and Rams for disappointing season",
+      "summary": null,
+      "publishedAt": "2026-12-14T16:59:56Z",
+      "teamIds": [
+        "14"
+      ]
+    },
+    {
+      "id": "a0d88ad89a4024df",
+      "source": "espn",
+      "url": "https://espn.com/espn/betting/story/_/id/50780613/2026-nfl-week-15-schedule-odds-point-spreads-totals",
+      "title": "NFL odds for every game: Vikings, Bills are small home favorites in big matchups",
+      "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 15.",
+      "publishedAt": "2026-12-14T16:58:29Z",
+      "teamIds": [
+        "2",
+        "16"
+      ]
+    },
+    {
+      "id": "f799dfd728b2249d",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50781286/is-chuba-hubbard-fantasy-football-mvp",
+      "title": "Is Chuba Hubbard fantasy football's MVP?",
+      "summary": null,
+      "publishedAt": "2026-12-14T16:47:58Z",
+      "teamIds": []
+    },
     {
       "id": "8339ef720bf2e637",
       "source": "espn",
@@ -42,6 +138,15 @@
         "14",
         "25"
       ]
+    },
+    {
+      "id": "46dfd5d9a1be6df8",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/nfl-investigating-outage-coaches-headsets-week-14-report",
+      "title": "NFL investigating league-wide outage to coaches' headsets during early slate of Week 14 games, per report",
+      "summary": "The outage lasted three to five minutes and the belief is that is was a one-time incident",
+      "publishedAt": "2026-12-14T16:34:52Z",
+      "teamIds": []
     },
     {
       "id": "55abcd3a6e50eb3d",
@@ -382,6 +487,15 @@
       "teamIds": [
         "26"
       ]
+    },
+    {
+      "id": "2702c6a12a4be37d",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50770979/week-14-sunday-games-takeaways-questions-2026",
+      "title": "NFL Week 14: Big takeaways, questions and fantasy spin from Sunday's games",
+      "summary": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each Sunday game. Here's what we learned from Week 14.",
+      "publishedAt": "2026-12-14T13:28:06Z",
+      "teamIds": []
     },
     {
       "id": "db1dc0ed64636cce",
@@ -1557,135 +1671,6 @@
       "teamIds": [
         "8",
         "10"
-      ]
-    },
-    {
-      "id": "7ab887de9e21a693",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-lb-devin-bush-on-crutches-after-sundays-win-s-cam-lewis-in-a-boot",
-      "title": "Bears LB Devin Bush on crutches after Sunday's win, S Cam Lewis in a boot",
-      "summary": "The Bears got a win on Sunday, but they have a couple of injuries to defensive starters to monitor as they head into Week 15.",
-      "publishedAt": "2026-12-13T22:18:00Z",
-      "teamIds": [
-        "3"
-      ]
-    },
-    {
-      "id": "bedc170b7333502c",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50773686/indianapolis-colts-vs-philadelphia-eagles-game-highlights",
-      "title": "Indianapolis Colts vs. Philadelphia Eagles - Game Highlights",
-      "summary": null,
-      "publishedAt": "2026-12-13T22:14:29Z",
-      "teamIds": [
-        "11",
-        "21"
-      ]
-    },
-    {
-      "id": "147bdc8a705ffa6f",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50773590/game-highlight",
-      "title": "Houston Texans vs. Washington Commanders: Game Highlight",
-      "summary": null,
-      "publishedAt": "2026-12-13T22:09:39Z",
-      "teamIds": [
-        "34",
-        "28"
-      ]
-    },
-    {
-      "id": "21265160d9580569",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50258881/cincinnati-bengals-boye-mafe-sign-language",
-      "title": "A sack, a sign and the amazing story of one Bengals star",
-      "summary": "Bengals DE Boye Mafe uses sign language to say \"I love you\" to his mother, Bola, who died of pancreatic cancer in 2018.",
-      "publishedAt": "2026-12-13T22:09:14Z",
-      "teamIds": [
-        "4"
-      ]
-    },
-    {
-      "id": "f15fa05a665f66c8",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50773390/game-highlight",
-      "title": "Chicago Bears vs. Miami Dolphins: Game Highlight",
-      "summary": null,
-      "publishedAt": "2026-12-13T21:56:32Z",
-      "teamIds": [
-        "3",
-        "15"
-      ]
-    },
-    {
-      "id": "f28e3a531713f82c",
-      "source": "espn",
-      "url": "https://espn.com/nfl/recap?gameId=401873112",
-      "title": "Bo Nix sparks a frantic late rally as Broncos stun Jets 24-22 on last-second kick by Wil Lutz",
-      "summary": "Bo Nix and the Denver Broncos have been in this position plenty of times, comeback kids who thrive in one-score contests.",
-      "publishedAt": "2026-12-13T21:55:32Z",
-      "teamIds": [
-        "7",
-        "20"
-      ]
-    },
-    {
-      "id": "571267f1805c3f09",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/deebo-samuel-52-yard-catch-leads-to-george-kittle-13-yard-touchdown-49ers-lead-7-3",
-      "title": "Deebo Samuel 52-yard catch leads to George Kittle 13-yard touchdown, 49ers lead 7-3",
-      "summary": "Deebo Samuel has already made an impact in his return to play.",
-      "publishedAt": "2026-12-13T21:54:37Z",
-      "teamIds": [
-        "25"
-      ]
-    },
-    {
-      "id": "b4611141446c4f26",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50773364/buccaneers-send-ravens-their-8th-straight-loss-thrilling-win",
-      "title": "Buccaneers send Ravens to their 8th-straight loss with thrilling win",
-      "summary": null,
-      "publishedAt": "2026-12-13T21:52:22Z",
-      "teamIds": [
-        "33",
-        "27"
-      ]
-    },
-    {
-      "id": "151b54612f9de4ea",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50773382/game-highlights",
-      "title": "Denver Broncos vs. New York Jets: Game Highlights",
-      "summary": null,
-      "publishedAt": "2026-12-13T21:52:03Z",
-      "teamIds": [
-        "7",
-        "20"
-      ]
-    },
-    {
-      "id": "e027f300acd08881",
-      "source": "espn",
-      "url": "https://espn.com/nfl/recap?gameId=401873116",
-      "title": "Mayfield's TD pass to Otton on final play gives Bucs 33-32 win, hands Ravens 8th straight loss",
-      "summary": "In the chaotic aftermath of Cade Otton's game-winning touchdown, Tampa Bay coach Todd Bowles mistakenly thought someone else had made that diving snag.",
-      "publishedAt": "2026-12-13T21:50:36Z",
-      "teamIds": [
-        "33",
-        "27"
-      ]
-    },
-    {
-      "id": "32323f5ef59e7c59",
-      "source": "espn",
-      "url": "https://espn.com/nfl/recap?gameId=401873115",
-      "title": "Bryce Young and Chuba Hubbard combine for 7 TDs as Panthers defeat Saints 52-35",
-      "summary": "Bryce Young admitted that sometimes after he hands the ball off to Chuba Hubbard, he'll just stand there and watch the running back do his thing.",
-      "publishedAt": "2026-12-13T21:45:34Z",
-      "teamIds": [
-        "29",
-        "18"
       ]
     }
   ]

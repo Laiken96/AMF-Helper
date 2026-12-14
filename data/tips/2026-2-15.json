@@ -3,21 +3,21 @@
   "season": 2026,
   "seasonType": 2,
   "week": 15,
-  "updatedAt": "2026-12-14T16:47:26Z",
+  "updatedAt": "2026-12-14T17:47:22Z",
   "maxDeviations": 0,
   "tips": [
     {
       "gameId": "401873124",
       "kickoffUtc": "2026-12-18T01:15:00Z",
       "odds": {
-        "provider": "Draft Kings",
-        "spreadHome": 11.5,
+        "provider": "DraftKings",
+        "spreadHome": 12.5,
         "overUnder": 49.5,
-        "fetchedAt": "2026-12-14T16:47:26Z"
+        "fetchedAt": "2026-12-14T17:47:22Z"
       },
-      "pHome": 0.1971,
+      "pHome": 0.1772,
       "pickTeamId": "25",
-      "pickProb": 0.8029,
+      "pickProb": 0.8228,
       "level": "klar",
       "deviation": false,
       "firstPickTeamId": "25",
@@ -86,13 +86,13 @@
       "kickoffUtc": "2026-12-20T18:00:00Z",
       "odds": {
         "provider": "DraftKings",
-        "spreadHome": -6,
+        "spreadHome": -5.5,
         "overUnder": 40.5,
-        "fetchedAt": "2026-12-14T00:47:18Z"
+        "fetchedAt": "2026-12-14T17:47:22Z"
       },
-      "pHome": 0.6716,
+      "pHome": 0.6581,
       "pickTeamId": "28",
-      "pickProb": 0.6716,
+      "pickProb": 0.6581,
       "level": "favorit",
       "deviation": false,
       "firstPickTeamId": "28",
@@ -160,14 +160,14 @@
       "gameId": "401873130",
       "kickoffUtc": "2026-12-20T18:00:00Z",
       "odds": {
-        "provider": "Draft Kings",
-        "spreadHome": -2.5,
+        "provider": "DraftKings",
+        "spreadHome": -3,
         "overUnder": 39.5,
-        "fetchedAt": "2026-12-14T13:47:23Z"
+        "fetchedAt": "2026-12-14T17:47:22Z"
       },
-      "pHome": 0.5735,
+      "pHome": 0.5879,
       "pickTeamId": "19",
-      "pickProb": 0.5735,
+      "pickProb": 0.5879,
       "level": "unklar",
       "deviation": false,
       "firstPickTeamId": "19",
@@ -360,10 +360,10 @@
       "gameId": "401873138",
       "kickoffUtc": "2026-12-21T01:20:00Z",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spreadHome": -3.5,
-        "overUnder": 46.5,
-        "fetchedAt": "2026-12-14T03:47:35Z"
+        "overUnder": 45.5,
+        "fetchedAt": "2026-12-14T17:47:22Z"
       },
       "pHome": 0.6023,
       "pickTeamId": "16",
