@@ -1,7 +1,85 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T13:47:26Z",
+  "updatedAt": "2026-12-14T14:47:32Z",
   "items": [
+    {
+      "id": "f4ecf5117d0866d3",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-have-the-current-betting-favorites-for-mvp-dpoy-coach-of-the-year",
+      "title": "49ers have the current betting favorites for MVP, DPOY, coach of the year",
+      "summary": "To the victor go the spoils.",
+      "publishedAt": "2026-12-14T14:37:17Z",
+      "teamIds": [
+        "25"
+      ]
+    },
+    {
+      "id": "365dbbd6cbd3c9ad",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50779959/get-crew-full-praise-shedeur-sanders-win-falcons",
+      "title": "'Get Up' crew full of praise for Shedeur Sanders after win over Falcons",
+      "summary": null,
+      "publishedAt": "2026-12-14T14:20:12Z",
+      "teamIds": [
+        "5"
+      ]
+    },
+    {
+      "id": "42dcfddbb2ab5838",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50779767/sources-bears-lb-devin-bush-feared-mcl-sprain",
+      "title": "Sources: Bears' Devin Bush feared to have MCL sprain, expected to miss games",
+      "summary": "Chicago Bears linebacker Devin Bush is feared to have suffered an MCL sprain, and there also is some concern about an ACL injury, sources told NFL Network.",
+      "publishedAt": "2026-12-14T14:20:04Z",
+      "teamIds": [
+        "3"
+      ]
+    },
+    {
+      "id": "f36ae12fd492d9a7",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50779921/domonique-foxworth-upset-officiating-bengals-chiefs",
+      "title": "Domonique Foxworth upset with officiating in Bengals-Chiefs",
+      "summary": null,
+      "publishedAt": "2026-12-14T14:12:24Z",
+      "teamIds": [
+        "4",
+        "12"
+      ]
+    },
+    {
+      "id": "d0541a27d72ba25a",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/packers-tucker-kraft-knee-injury-update-bills-week-14",
+      "title": "Packers don't believe Tucker Kraft's injury is serious, but it reportedly could still end his season",
+      "summary": "Kraft was carted off in the first quarter of Sunday's Week 14 loss to the Bills",
+      "publishedAt": "2026-12-14T14:05:58Z",
+      "teamIds": [
+        "2",
+        "9"
+      ]
+    },
+    {
+      "id": "7d798161adfc226f",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/nfl-cover-32-time-shedeur-sanders-anthony-richardson-week-14-game-balls-gaffes",
+      "title": "Cover 32: Time to buy Shedeur Sanders, Anthony Richardson hype? Plus Week 14 game balls, biggest gaffes",
+      "summary": "Tyler Sullivan dives into all of the biggest items from Week 14 in the NFL, including Baker Mayfield's comeback win and Jaxon Smith-Njigba's continued dominance",
+      "publishedAt": "2026-12-14T13:58:57Z",
+      "teamIds": []
+    },
+    {
+      "id": "18e54bfc718289d1",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-to-talk-about-kicking-options-after-dominic-zvadas-eighth-missed-field-goal",
+      "title": "Giants to talk about kicking options after Dominic Zvada's eighth missed field goal",
+      "summary": "Giants head coach John Harbaugh has shown support for rookie kicker Dominic Zvada throughout the season, but he was less steadfast after Sunday's 38-10 loss to the Seahawks.",
+      "publishedAt": "2026-12-14T13:58:22Z",
+      "teamIds": [
+        "19",
+        "26"
+      ]
+    },
     {
       "id": "b3f4cddd3df7515a",
       "source": "espn",
@@ -24,6 +102,15 @@
         "14",
         "25"
       ]
+    },
+    {
+      "id": "419e7ae10df820e6",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/wild-finishes-reshape-nfl-playoff-race-inside-latest-cfb-coaching-carousel-drama",
+      "title": "Wild finishes reshape NFL playoff race; inside latest CFB coaching carousel drama",
+      "summary": "Plus early Women's World Cup predictions",
+      "publishedAt": "2026-12-14T13:39:09Z",
+      "teamIds": []
     },
     {
       "id": "e30ae2644e411d83",
@@ -1143,6 +1230,17 @@
       ]
     },
     {
+      "id": "a61e587f17a79854",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/chuck-clark-loses-mind-lions-safety-ejected-throwing-punch-jc-latham-ejection",
+      "title": "Chuck Clark loses his mind: Lions safety ejected for throwing punch at JC Latham, rushes field after ejection",
+      "summary": "Chuck Clark lost his absolute mind during a timeout in the second quarter",
+      "publishedAt": "2026-12-13T22:45:27Z",
+      "teamIds": [
+        "8"
+      ]
+    },
+    {
       "id": "6bd6e3681b02758b",
       "source": "pft",
       "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-in-control-lead-rams-17-6-at-halftime",
@@ -1612,107 +1710,6 @@
       "teamIds": [
         "8",
         "10"
-      ]
-    },
-    {
-      "id": "00d63994a4955deb",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50771895/bears-lb-devin-bush-carted-field-knee-injury",
-      "title": "Bears LB Devin Bush carted off field against Dolphins with knee injury",
-      "summary": "Bears linebacker Devin Bush was ruled out because of an injury to his right knee, one of several key injuries Chicago suffered Sunday.",
-      "publishedAt": "2026-12-13T20:38:27Z",
-      "teamIds": [
-        "3"
-      ]
-    },
-    {
-      "id": "71dcb8e3117aad08",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/watch-bears-score-wild-touchdown-caleb-williams-luther-burden-iii-steals-interception",
-      "title": "WATCH: Bears score wild touchdown after Caleb Williams avoids sack, Luther Burden III steals away interception",
-      "summary": "One of the wackiest plays you'll see this season!",
-      "publishedAt": "2026-12-13T20:37:26Z",
-      "teamIds": [
-        "3"
-      ]
-    },
-    {
-      "id": "98aac263c59fa469",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/fernando-mendoza-has-been-sacked-at-least-five-times-in-each-of-his-three-starts",
-      "title": "Fernando Mendoza has been sacked at least five times in each of his three starts",
-      "summary": "After getting clowned by teammate Maxx Crosby for wearing a suit that didn't quite fit him, Raiders rookie quarterback Fernando Mendoza visited a tailor during the bye week.",
-      "publishedAt": "2026-12-13T20:36:43Z",
-      "teamIds": [
-        "13"
-      ]
-    },
-    {
-      "id": "77b90d61102e421f",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/deebo-samuel-mike-evans-myles-garrett-all-active-for-49ers-rams",
-      "title": "Deebo Samuel, Mike Evans, Myles Garrett all active for 49ers-Rams",
-      "summary": "Both the 49ers and Rams will have key players for Sunday's matchup.",
-      "publishedAt": "2026-12-13T20:22:31Z",
-      "teamIds": [
-        "14",
-        "25"
-      ]
-    },
-    {
-      "id": "c02f21ff7962f701",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50771582/browns-denzel-boston-concussion-ruled-vs-falcons",
-      "title": "Browns WR Denzel Boston (concussion) ruled out vs. Falcons",
-      "summary": "Denzel Boston caught two passes for 12 yards before exiting the game in the second quarter with a concussion.",
-      "publishedAt": "2026-12-13T20:17:47Z",
-      "teamIds": [
-        "5"
-      ]
-    },
-    {
-      "id": "6e6885a96702bc5e",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-rb-sione-vaki-questionable-to-return-with-ribs-neck-injuries",
-      "title": "Lions RB Sione Vaki questionable to return with ribs, neck injuries",
-      "summary": "Already without Jahmyr Gibbs, the Lions have another injury concern at running back.",
-      "publishedAt": "2026-12-13T20:12:08Z",
-      "teamIds": [
-        "8"
-      ]
-    },
-    {
-      "id": "fe995e57e1aa365d",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/panthers-lb-devin-lloyd-ruled-out-with-groin-injury",
-      "title": "Panthers LB Devin Lloyd ruled out with groin injury",
-      "summary": "The Panthers have ruled out inside linebacker Devin Lloyd with a groin injury.",
-      "publishedAt": "2026-12-13T20:10:20Z",
-      "teamIds": [
-        "29"
-      ]
-    },
-    {
-      "id": "2179a440c93bfc18",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/quenton-nelson-is-active-for-the-seahawks",
-      "title": "Quenton Nelson is active for the Seahawks",
-      "summary": "Seahawks left guard Quenton Nelson didn't practice on Thursday or Friday, but head coach Mike Macdonald said he expected Nelson to play against the Giants on Sunday and Macdonald's prediction was the correct one.",
-      "publishedAt": "2026-12-13T20:09:05Z",
-      "teamIds": [
-        "19",
-        "26"
-      ]
-    },
-    {
-      "id": "415a5617c827ae76",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/caleb-williams-evades-sack-throws-impossible-td-pass-to-luther-burden",
-      "title": "Caleb Williams evades sack, throws impossible TD pass to Luther Burden",
-      "summary": "Bears quarterback Caleb Williams connected with wide receiver Luther Burden for what may have been the play of the year in Miami today.",
-      "publishedAt": "2026-12-13T20:05:45Z",
-      "teamIds": [
-        "3"
       ]
     }
   ]
