@@ -1,7 +1,90 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T20:47:27Z",
+  "updatedAt": "2026-12-14T21:47:31Z",
   "items": [
+    {
+      "id": "c81da858a637b9b2",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50783029/source-eagles-chief-medical-officer-takes-personal-leave",
+      "title": "Source: Eagles' chief medical officer takes leave amid Hurts investigation",
+      "summary": "The Eagles' chief medical officer and head team physician, Dr. Arsh Dhanota, has taken a personal leave from the team, a source confirmed to ESPN.",
+      "publishedAt": "2026-12-14T21:41:10Z",
+      "teamIds": [
+        "21"
+      ]
+    },
+    {
+      "id": "441a18e77da57cae",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50783198/commanders-encouraged-wr-brandon-aiyuk-progress",
+      "title": "Commanders encouraged by WR Brandon Aiyuk's progress; he 'on the cusp'",
+      "summary": "Commanders coach Dan Quinn said WR Brandon Aiyuk's \"right on the cusp\" of returning but stopped short of saying when he'll be on the active roster.",
+      "publishedAt": "2026-12-14T21:40:24Z",
+      "teamIds": [
+        "28"
+      ]
+    },
+    {
+      "id": "880bb492919aa877",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50782913/nfl-suspends-lions-safety-clark-one-game",
+      "title": "NFL suspends Lions safety Chuck Clark one game without pay",
+      "summary": "The NFL is suspending Lions safety Chuck Clark for one game without pay for unsportsmanlike conduct during Sunday's victory over the Titans.",
+      "publishedAt": "2026-12-14T21:32:21Z",
+      "teamIds": [
+        "8",
+        "10"
+      ]
+    },
+    {
+      "id": "4072fd0cfa1c2b6d",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-announces-commanders-vikings-colts-bengals-will-be-played-on-saturday-in-week-16",
+      "title": "NFL announces Commanders-Vikings, Colts-Bengals will be played on Saturday in Week 16",
+      "summary": "The NFL has announced the finalized schedule for Week 16, including the two games that will be played on Saturday.",
+      "publishedAt": "2026-12-14T21:32:00Z",
+      "teamIds": [
+        "4",
+        "11",
+        "16",
+        "28"
+      ]
+    },
+    {
+      "id": "157e95cbc78f0f0d",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/dolphins-sign-tyrique-stevenson-to-practice-squad-put-ot-chukwuebuka-godrick-on-ir",
+      "title": "Dolphins sign Tyrique Stevenson to practice squad, put OT Chukwuebuka Godrick on IR",
+      "summary": "Word came late last week that the Dolphins would sign cornerback Tyrique Stevenson and the move became official on Monday.",
+      "publishedAt": "2026-12-14T21:22:01Z",
+      "teamIds": [
+        "15"
+      ]
+    },
+    {
+      "id": "dee2251d28b50365",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-s-ty-okada-to-miss-time-with-knee-injury-but-could-return-this-season",
+      "title": "Seahawks S Ty Okada to miss time with knee injury, but could return this season",
+      "summary": "Seahawks safety Ty Okada was quickly ruled out of Sunday's win over the Giants after hurting his knee, but the team is not ruling out a return to the field at some point this season.",
+      "publishedAt": "2026-12-14T21:03:45Z",
+      "teamIds": [
+        "19",
+        "26"
+      ]
+    },
+    {
+      "id": "a61e587f17a79854",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/chuck-clark-loses-mind-lions-safety-ejected-throwing-punch-jc-latham-ejection",
+      "title": "NFL suspends Lions' Chuck Clark for throwing punch, rushing field after ejection vs. Titans",
+      "summary": "Clark lost his mind during a timeout in the second quarter, and he will now pay for it",
+      "publishedAt": "2026-12-14T20:56:38Z",
+      "teamIds": [
+        "8",
+        "10"
+      ]
+    },
     {
       "id": "138b2b1fac95a30a",
       "source": "pft",
@@ -12,6 +95,18 @@
       "teamIds": [
         "8",
         "10"
+      ]
+    },
+    {
+      "id": "7963758ce8f5030d",
+      "source": "cbs",
+      "url": "https://cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-steelers-vs-jaguars-on-mnf-nets-vs-pistons-and-more",
+      "title": "Today's top games to watch, best bets, odds: Steelers vs. Jaguars on MNF, Nets vs. Pistons and more",
+      "summary": "Find best bets and props for the biggest games in sports on Monday from the SportsLine Projection Model and top CBS Sports experts",
+      "publishedAt": "2026-12-14T20:30:47Z",
+      "teamIds": [
+        "30",
+        "23"
       ]
     },
     {
@@ -190,7 +285,7 @@
       "source": "cbs",
       "url": "https://cbssports.com/nfl/draft/news/renners-2027-nfl-mock-draft-new-no-1-pick-four-top-10-qbs-dolphins-move-top-spot",
       "title": "Renner's 2027 NFL mock draft: A new No. 1 overall pick, four top-10 QBs as Dolphins move to top spot",
-      "summary": "Six different quarterbacks come off the board, and Heisman-winner Jeremiah Smith falls out of the top spot in Mike Renner's latest mock draft.",
+      "summary": "Six different quarterbacks come off the board, and Heisman winner Jeremiah Smith falls out of the top spot in Mike Renner's latest mock draft",
       "publishedAt": "2026-12-14T18:56:58Z",
       "teamIds": [
         "15"
@@ -211,8 +306,8 @@
       "id": "283e1d8c5bf3994d",
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50782139/sources-patriots-release-starting-dt-christian-barmore",
-      "title": "Sources: Patriots, DT Christian Barmore reach mutual decision on his release",
-      "summary": "The Patriots and defensive tackle Christian Barmore have mutually agreed on his release, sources tell NFL Network's Ian Rapoport.",
+      "title": "Patriots release 6th-year defensive tackle Christian Barmore",
+      "summary": "The Patriots released defensive tackle Christian Barmore on Monday and signed practice squad defensive tackle Eric Gregory to their 53-man roster.",
       "publishedAt": "2026-12-14T18:45:51Z",
       "teamIds": [
         "17"
@@ -373,6 +468,15 @@
       "teamIds": [
         "3"
       ]
+    },
+    {
+      "id": "52cb9972e150ec08",
+      "source": "espn",
+      "url": "https://espn.com/fantasy/football/story/_/page/FFSundayHighLows-50774344/nfl-week-14-fantasy-football-winners-losers-injuries-rankings-more",
+      "title": "Fantasy winners and losers: JSN, Hubbard come up big; Walker III, Smith flop",
+      "summary": "Jaxon Smith-Njigba, Chuba Hubbard and Josh Allen propelled fantasy teams in Week 14, while Kenneth Walker III and DeVonta Smith were among the biggest disappointments.",
+      "publishedAt": "2026-12-14T17:31:25Z",
+      "teamIds": []
     },
     {
       "id": "9e9084f78093f22e",
@@ -554,7 +658,7 @@
       "id": "33ddc6172c2026b9",
       "source": "cbs",
       "url": "https://cbssports.com/nfl/news/jaguars-vs-steelers-prediction-how-to-watch-mnf",
-      "title": "Jaguars vs. Steelers prediction: Will Pittsburgh win third straight? Can Jacksonville rebound from loss?",
+      "title": "Steelers vs. Jaguars prediction: Will Pittsburgh win third straight? Can Jacksonville rebound from loss?",
       "summary": "Two 8-4 AFC contenders meet on 'Monday Night Football' as Pittsburgh chases the AFC North lead and Jacksonville tries to snap out of a recent turnover slump",
       "publishedAt": "2026-12-14T16:05:25Z",
       "teamIds": [
@@ -1062,6 +1166,19 @@
       ]
     },
     {
+      "id": "99cdd908d4241b6c",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/nfl-week-14-grades-every-team-browns-colts-new-life-eagles-f-early-slate",
+      "title": "NFL Week 14 grades for every team: Giants fail in showdown with Seahawks, Browns earn 'A-' for big win",
+      "summary": "Based on the early slate's grades, the Cleveland Browns look like they have new life as a frisky wild-card threat.",
+      "publishedAt": "2026-12-14T05:09:06Z",
+      "teamIds": [
+        "5",
+        "19",
+        "26"
+      ]
+    },
+    {
       "id": "3e6eef9c9f2ee422",
       "source": "espn",
       "url": "https://espn.com/nfl/recap?gameId=401873122",
@@ -1548,119 +1665,6 @@
       "teamIds": [
         "33",
         "27"
-      ]
-    },
-    {
-      "id": "96925674dd2ba360",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50775063/joe-burrow-win-vs-chiefs-big-bengals-already-contenders",
-      "title": "Joe Burrow: Win vs. K.C. 'big,' but Bengals already considered selves contenders",
-      "summary": "The notion that Sunday's 30-20 victory over the Chiefs was required to instill self-confidence with the Bengals felt like \"hyperbole\" to quarterback Joe Burrow.",
-      "publishedAt": "2026-12-14T00:41:24Z",
-      "teamIds": [
-        "4"
-      ]
-    },
-    {
-      "id": "8fcd91f7c33d6719",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaxon-smith-ngiba-scores-three-times-as-seahawks-rout-giants",
-      "title": "Jaxon Smith-Njigba scores three times as Seahawks rout Giants",
-      "summary": "The 38-10 win moves Seattle to 8-5 on the season.",
-      "publishedAt": "2026-12-14T00:39:31Z",
-      "teamIds": [
-        "19",
-        "26"
-      ]
-    },
-    {
-      "id": "326d5ec9f389e9a1",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50646627/receiving-record-jaxon-smith-njigba-calvin-johnson",
-      "title": "Jaxon Smith-Njigba's pace to break NFL receiving record: First WR to 2,000 yards?",
-      "summary": "JSN has 1,548 receiving yards through 13 games. We are tracking how close he comes to breaking Calvin Johnson's record of 1,964 yards.",
-      "publishedAt": "2026-12-14T00:39:16Z",
-      "teamIds": [
-        "26"
-      ]
-    },
-    {
-      "id": "2c98b28fa86946ff",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50744553/week-14-nfl-fashion",
-      "title": "NFL Week 14 arrivals: Christian Watson arrives to Bills-Packers in style",
-      "summary": "Rounding up all top pregame and tunnel arrivals from around the league in Week 14.",
-      "publishedAt": "2026-12-14T00:35:54Z",
-      "teamIds": [
-        "2",
-        "9"
-      ]
-    },
-    {
-      "id": "8fc35ba352c3eb24",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/at-least-four-sunday-games-had-headset-outages",
-      "title": "At least four Sunday games had headset outages",
-      "summary": "At a time when digital failures have become the national norm, the National Football League had several of them on Sunday.",
-      "publishedAt": "2026-12-14T00:32:59Z",
-      "teamIds": []
-    },
-    {
-      "id": "366cd06e8dd39fa7",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50775549/game-highlights",
-      "title": "New York Giants vs. Seattle Seahawks: Game Highlights",
-      "summary": null,
-      "publishedAt": "2026-12-14T00:32:35Z",
-      "teamIds": [
-        "19",
-        "26"
-      ]
-    },
-    {
-      "id": "3855a355b1beeca4",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50775470/game-highlights",
-      "title": "Los Angeles Chargers vs. Las Vegas Raiders: Game Highlights",
-      "summary": null,
-      "publishedAt": "2026-12-14T00:28:57Z",
-      "teamIds": [
-        "24",
-        "13"
-      ]
-    },
-    {
-      "id": "afe938eaa7b9447f",
-      "source": "espn",
-      "url": "https://espn.com/nfl/recap?gameId=401873120",
-      "title": "The 49ers clinch the NFC West with a 27-12 victory over the Rams",
-      "summary": "The San Francisco 49ers knocked off their first goals for the season with plenty of time to spare, clinching the NFC West with four weeks remaining. Next up is wrapping up the No. 1 seed and...",
-      "publishedAt": "2026-12-14T00:26:32Z",
-      "teamIds": [
-        "14",
-        "25"
-      ]
-    },
-    {
-      "id": "b9c3905427da47ea",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50775234/panthers-fans-celebrate-jonathon-brooks-first-career-touchdown-long-journey-back",
-      "title": "Panthers, fans celebrate Jonathon Brooks' 1st career TD after long journey back",
-      "summary": "Jonathon Brooks' first career touchdown was a long time coming as the Panthers running back had been sidelined for 40 of 47 regular-season games over his three-year tenure in Carolina.",
-      "publishedAt": "2026-12-14T00:24:09Z",
-      "teamIds": [
-        "29"
-      ]
-    },
-    {
-      "id": "01e70f717c6bcef5",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/panthers-chuba-hubbard-declares-bryce-young-get-paid-career-day-what-qb-sign",
-      "title": "Panthers' Chuba Hubbard declares Bryce Young is 'going to get paid' after career day. What could QB sign for?",
-      "summary": "Young threw a career-high four passing touchdowns, and he is having the best season of his career prior to contract year in 2027",
-      "publishedAt": "2026-12-14T00:23:38Z",
-      "teamIds": [
-        "29"
       ]
     }
   ]
