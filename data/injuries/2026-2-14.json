@@ -1121,7 +1121,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-14T01:30:54Z",
+    "takenAt": "2026-12-14T01:40:38Z",
     "games": [
       {
         "gameId": "401873109",
@@ -2219,6 +2219,29 @@
             "athleteId": "3915416",
             "name": "DJ Moore",
             "pos": "WR",
+            "teamId": "2",
+            "teamAbbr": "BUF",
+            "roles": [
+              "receiving"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "3918298",
+            "name": "Josh Allen",
+            "pos": "QB",
+            "teamId": "2",
+            "teamAbbr": "BUF",
+            "roles": [
+              "qb",
+              "passing"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4379399",
+            "name": "James Cook III",
+            "pos": "RB",
             "teamId": "2",
             "teamAbbr": "BUF",
             "roles": [
