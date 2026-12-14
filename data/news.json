@@ -1,7 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T09:47:28Z",
+  "updatedAt": "2026-12-14T10:47:25Z",
   "items": [
+    {
+      "id": "1c7de91b8e886fcf",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-are-3-0-against-the-nfc-north-the-rest-of-the-nfl-is-4-31-against-the-nfc-north",
+      "title": "Bills are 3-0 against the NFC North. The rest of the NFL is 4-31 against the NFC North.",
+      "summary": "Saturday's Bears-Bills game in Buffalo is a big one, between the NFC North leader and the team that has owned the NFC North.",
+      "publishedAt": "2026-12-14T09:55:08Z",
+      "teamIds": [
+        "2",
+        "3"
+      ]
+    },
     {
       "id": "0a6bc745bab78318",
       "source": "pft",
@@ -1700,19 +1712,6 @@
       "publishedAt": "2026-12-13T19:12:58Z",
       "teamIds": [
         "8",
-        "10"
-      ]
-    },
-    {
-      "id": "b0ae53c0449db437",
-      "source": "espn",
-      "url": "https://espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks",
-      "title": "2027 NFL draft order projections for Round 1, chances for top pick in Week 14",
-      "summary": "It's Dolphins vs. Chargers vs. Titans for the No. 1 pick. And ESPN's Football Power Index is projecting the full draft order for Round 1 throughout Week 14.",
-      "publishedAt": "2026-12-13T19:11:38Z",
-      "teamIds": [
-        "24",
-        "15",
         "10"
       ]
     }
