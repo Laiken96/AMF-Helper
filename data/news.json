@@ -1,7 +1,67 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T04:47:39Z",
+  "updatedAt": "2026-12-14T05:47:38Z",
   "items": [
+    {
+      "id": "f5686998f97ca810",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50736856/bills-beat-packers-sunday-night-football-josh-allen-jordan-love",
+      "title": "Bills overcome 17-point deficit to shock Packers at Lambeau, maintain AFC lead",
+      "summary": "The Bills came back from the brink, using five consecutive touchdown drives to erase a three-score deficit in Green Bay.",
+      "publishedAt": "2026-12-14T05:41:33Z",
+      "teamIds": [
+        "2",
+        "9"
+      ]
+    },
+    {
+      "id": "c808e8bef52a9868",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/matt-lafleur-i-wish-we-would-have-punted-the-football",
+      "title": "Matt LaFleur: \"I wish we would have punted the football\"",
+      "summary": "Of all the decisions for which Packers coach Matt LaFleur can be criticized after a 40-37 loss to the Bills that included a blown 17-point lead, his decision to ask kicker Trey Smack to try a 59-yard field goal with 3:20 left in the third quarter will draw the most scrutiny.",
+      "publishedAt": "2026-12-14T05:18:34Z",
+      "teamIds": [
+        "2",
+        "9"
+      ]
+    },
+    {
+      "id": "3e6eef9c9f2ee422",
+      "source": "espn",
+      "url": "https://espn.com/nfl/recap?gameId=401873122",
+      "title": "Josh Allen rallies Bills from 17-point deficit for 40-37 win over Packers",
+      "summary": "Josh Allen scored on a 1-yard sneak with 21 seconds left to cap a record-setting evening as the Buffalo Bills rallied from a 17-point, second-half deficit to beat the Green Bay Packers 40-37...",
+      "publishedAt": "2026-12-14T05:00:41Z",
+      "teamIds": [
+        "2",
+        "9"
+      ]
+    },
+    {
+      "id": "cb603c860ec7f3a2",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/sunday-night-football-bills-storm-back-to-defeat-packers-40-37",
+      "title": "Sunday Night Football: Bills storm back to defeat Packers, 40-37",
+      "summary": "The Bills scored touchdowns on each of their final five possessions to defeat the Packers and keep hold of the AFC's No. 1 seed.",
+      "publishedAt": "2026-12-14T04:57:39Z",
+      "teamIds": [
+        "2",
+        "9"
+      ]
+    },
+    {
+      "id": "18475fe9bc15bfd4",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50777511/josh-allen-bills-erase-17-point-deficit-stun-packers",
+      "title": "Josh Allen, Bills erase 17-point deficit to stun Packers",
+      "summary": null,
+      "publishedAt": "2026-12-14T04:57:23Z",
+      "teamIds": [
+        "2",
+        "9"
+      ]
+    },
     {
       "id": "d3b6294a73440d04",
       "source": "espn",
@@ -35,6 +95,17 @@
       "teamIds": [
         "2",
         "9"
+      ]
+    },
+    {
+      "id": "1ab54ca22f1fd93c",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/mike-tomlins-coaching-future-possible-roadblock-could-prevent-teams-from-hiring",
+      "title": "Mike Tomlin's coaching future: NFL teams looking to hire former Steelers coach face possible roadblock",
+      "summary": "Tomlin's contract with the Steelers makes things complicated",
+      "publishedAt": "2026-12-14T03:52:14Z",
+      "teamIds": [
+        "23"
       ]
     },
     {
@@ -585,7 +656,7 @@
       "source": "espn",
       "url": "https://espn.com/fantasy/football/story/_/page/FFSundayHighLows-50774344/nfl-week-14-fantasy-football-winners-losers-injuries-rankings-more",
       "title": "Fantasy winners and losers: JSN, Hubbard come up big; Walker III, Smith flop",
-      "summary": "Chuba Hubbard, Jameson Williams and Baker Mayfield propelled fantasy teams in Week 14, while Kenneth Walker III and DeVonta Smith were among the biggest disappointments.",
+      "summary": "Jaxon Smith-Njigba, Chuba Hubbard and Josh Allen propelled fantasy teams in Week 14, while Kenneth Walker III and DeVonta Smith were among the biggest disappointments.",
       "publishedAt": "2026-12-14T00:21:59Z",
       "teamIds": []
     },
@@ -790,10 +861,11 @@
       "id": "f891955c5f7d699d",
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50773100/week-14-nfl-trolls",
-      "title": "NFL Week 14 trolls: Colts take aim at Eagles with Philly-themed posts",
+      "title": "From Philly to Lambeau: Colts and Bills lead NFL Week 14's best trolls",
       "summary": "The Colts went full Philly on the Eagles, and the Panthers went into the archives after scoring 52 points.",
       "publishedAt": "2026-12-13T23:12:05Z",
       "teamIds": [
+        "2",
         "29",
         "11",
         "21"
@@ -1059,8 +1131,8 @@
       "id": "9e9084f78093f22e",
       "source": "espn",
       "url": "https://espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
-      "title": "Fantasy football buzz: Week 14's leading scorers through Sunday's 4 p.m. ET games",
-      "summary": "Here are Week 14's leading fantasy scorers through Sunday's 4 p.m. ET games.",
+      "title": "Fantasy football buzz: Week 14's leading scorers through \"Sunday Night Football\"",
+      "summary": "Here are Week 14's leading fantasy scorers through \"Sunday Night Football.\"",
       "publishedAt": "2026-12-13T21:44:59Z",
       "teamIds": [
         "6",
@@ -1641,71 +1713,6 @@
       "teamIds": [
         "4",
         "12"
-      ]
-    },
-    {
-      "id": "d1109cc84481d846",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/commanders-wr-dyami-brown-og-sam-cosmi-are-questionable-to-return",
-      "title": "Commanders WR Dyami Brown, OG Sam Cosmi are questionable to return",
-      "summary": "The Commanders trail the Texans 10-3 and had three injuries in their first possession.",
-      "publishedAt": "2026-12-13T18:51:41Z",
-      "teamIds": [
-        "34",
-        "28"
-      ]
-    },
-    {
-      "id": "be80023b52272fef",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/49745176/2026-nfl-playoff-predictions-afc-nfc-odds-super-bowl",
-      "title": "2026 NFL playoff picture: Chances to make it, risers and fallers in Week 14",
-      "summary": "With Week 14 underway, we're looking at how the 14-team playoff picture could line up en route to the Super Bowl. Which teams can still make the field?",
-      "publishedAt": "2026-12-13T18:51:26Z",
-      "teamIds": []
-    },
-    {
-      "id": "e6cd2ea09fc18ed8",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/myles-garrett-has-vowed-to-play-on-sunday-despite-being-questionable",
-      "title": "Myles Garrett has vowed to play on Sunday, despite being questionable",
-      "summary": "Garrett injured both hamstrings in Week 13 loss to Chiefs.",
-      "publishedAt": "2026-12-13T18:48:00Z",
-      "teamIds": [
-        "12"
-      ]
-    },
-    {
-      "id": "519f876be9fb2701",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/bo-nix-pat-bryant-put-broncos-up-7-3",
-      "title": "Bo Nix, Pat Bryant put Broncos up 7-3",
-      "summary": "Broncos quarterback Bo Nix hooked up with wide receiver Pat Bryant for a pair of touchdowns last Sunday and they kept things rolling in the first quarter against the Jets.",
-      "publishedAt": "2026-12-13T18:40:54Z",
-      "teamIds": [
-        "7",
-        "20"
-      ]
-    },
-    {
-      "id": "1a481f31d877530f",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/after-bad-drop-jameson-williams-catches-deep-pass-to-set-up-1-yard-td",
-      "title": "After bad drop, Jameson Williams catches deep pass to set up 1-yard TD",
-      "summary": "Jameson Williams could've had a walk-in touchdown.",
-      "publishedAt": "2026-12-13T18:36:57Z",
-      "teamIds": []
-    },
-    {
-      "id": "5c021f71115025bd",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/panthers-lead-saints-14-7",
-      "title": "Panthers lead Saints 14-7",
-      "summary": "The Panthers took a 14-0 lead on the Saints only 7:06 into Sunday's game, but the Saints responded.",
-      "publishedAt": "2026-12-13T18:34:27Z",
-      "teamIds": [
-        "29",
-        "18"
       ]
     }
   ]

@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 15,
-  "updatedAt": "2026-12-14T04:47:36Z",
+  "updatedAt": "2026-12-14T05:47:35Z",
   "source": "espn-pickem",
   "games": [
     {
@@ -43,22 +43,22 @@
       "gameId": "401873127",
       "homeId": "28",
       "awayId": "1",
-      "homeShare": 0.807,
-      "awayShare": 0.193,
-      "total": 62897,
+      "homeShare": 0.815,
+      "awayShare": 0.185,
+      "total": 65762,
       "scoringFormatId": 1,
-      "fetchedAt": "2026-12-14T03:47:36Z",
+      "fetchedAt": "2026-12-14T05:47:35Z",
       "locked": false
     },
     {
       "gameId": "401873128",
       "homeId": "23",
       "awayId": "33",
-      "homeShare": 0.663,
-      "awayShare": 0.337,
-      "total": 64279,
+      "homeShare": 0.67,
+      "awayShare": 0.33,
+      "total": 65969,
       "scoringFormatId": 1,
-      "fetchedAt": "2026-12-14T04:47:36Z",
+      "fetchedAt": "2026-12-14T05:47:35Z",
       "locked": false
     },
     {
@@ -76,11 +76,11 @@
       "gameId": "401873130",
       "homeId": "19",
       "awayId": "5",
-      "homeShare": 0.719,
-      "awayShare": 0.281,
-      "total": 64363,
+      "homeShare": 0.712,
+      "awayShare": 0.288,
+      "total": 66057,
       "scoringFormatId": 1,
-      "fetchedAt": "2026-12-14T04:47:36Z",
+      "fetchedAt": "2026-12-14T05:47:35Z",
       "locked": false
     },
     {
@@ -98,11 +98,11 @@
       "gameId": "401873132",
       "homeId": "34",
       "awayId": "30",
-      "homeShare": 0.342,
-      "awayShare": 0.658,
-      "total": 62695,
+      "homeShare": 0.332,
+      "awayShare": 0.668,
+      "total": 65520,
       "scoringFormatId": 1,
-      "fetchedAt": "2026-12-14T03:47:36Z",
+      "fetchedAt": "2026-12-14T05:47:35Z",
       "locked": false
     },
     {
@@ -131,11 +131,11 @@
       "gameId": "401873135",
       "homeId": "22",
       "awayId": "20",
-      "homeShare": 0.664,
-      "awayShare": 0.336,
-      "total": 62456,
+      "homeShare": 0.654,
+      "awayShare": 0.346,
+      "total": 65263,
       "scoringFormatId": 1,
-      "fetchedAt": "2026-12-14T03:47:36Z",
+      "fetchedAt": "2026-12-14T05:47:35Z",
       "locked": false
     },
     {
