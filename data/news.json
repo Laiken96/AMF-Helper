@@ -1,7 +1,42 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T03:47:39Z",
+  "updatedAt": "2026-12-14T04:47:39Z",
   "items": [
+    {
+      "id": "d3b6294a73440d04",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50777334/seahawks-sam-darnold-breaks-5-tds-vs-giants",
+      "title": "Sam Darnold breaks out with 5 TDs as Seahawks tout 'remarkable' display by QB",
+      "summary": "After injuries and interceptions defined Sam Darnold's first three months, his teammates were happy to revel in his five-touchdown performance Sunday.",
+      "publishedAt": "2026-12-14T04:45:12Z",
+      "teamIds": [
+        "26"
+      ]
+    },
+    {
+      "id": "9461fb7763c48de4",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jordan-love-throws-third-td-pass-packers-lead-bills-37-27",
+      "title": "Jordan Love throws third TD pass, Packers lead Bills 37-27",
+      "summary": "Matthew Golden caught his second touchdown of the game to put Green Bay up by 10 in the fourth quarter.",
+      "publishedAt": "2026-12-14T04:08:51Z",
+      "teamIds": [
+        "2",
+        "9"
+      ]
+    },
+    {
+      "id": "5a579e5b108e7ed5",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/james-cook-ties-nfl-record-with-rushing-td-bills-down-30-27-at-start-of-fourth-quarter",
+      "title": "James Cook ties NFL record with rushing TD, Bills down 30-27 at start of fourth quarter",
+      "summary": "Don’t look now, Packers fans.",
+      "publishedAt": "2026-12-14T03:55:02Z",
+      "teamIds": [
+        "2",
+        "9"
+      ]
+    },
     {
       "id": "92737f832f38b62b",
       "source": "espn",
@@ -14,6 +49,18 @@
       ]
     },
     {
+      "id": "64bf39b61d7a65d0",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/eagles-players-express-support-for-nick-sirianni",
+      "title": "Eagles players express support for Nick Sirianni",
+      "summary": "The Eagles failed to show up for Sunday's game against the Colts, resulting in a 27-0 shutout loss at home to a team that entered the game with a 3-9 record.",
+      "publishedAt": "2026-12-14T03:44:41Z",
+      "teamIds": [
+        "11",
+        "21"
+      ]
+    },
+    {
       "id": "da6fe1738cc02774",
       "source": "pft",
       "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jordan-love-td-pass-gives-packers-30-13-lead-in-third-quarter",
@@ -22,6 +69,17 @@
       "publishedAt": "2026-12-14T03:28:42Z",
       "teamIds": [
         "9"
+      ]
+    },
+    {
+      "id": "163d18cbbdfdd90d",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/justin-herbert-resurgence-chargers-oc-jim-harbaugh",
+      "title": "Justin Herbert's resurgence raises questions about delayed OC change for Chargers",
+      "summary": "Justin Herbert delivered his best performance in months with a new play-caller, offering a glimpse of his old self while raising questions about why the Chargers waited so long to make a change",
+      "publishedAt": "2026-12-14T03:17:27Z",
+      "teamIds": [
+        "24"
       ]
     },
     {
@@ -1648,66 +1706,6 @@
       "teamIds": [
         "29",
         "18"
-      ]
-    },
-    {
-      "id": "1ab54ca22f1fd93c",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/mike-tomlins-coaching-future-possible-roadblock-could-prevent-teams-from-hiring",
-      "title": "Mike Tomlin's coaching future: NFL teams looking to hire former Steelers coach face possible roadblock",
-      "summary": "Tomlin's contract with the Steelers makes things complicated",
-      "publishedAt": "2026-12-13T18:27:21Z",
-      "teamIds": [
-        "23"
-      ]
-    },
-    {
-      "id": "fdcfc48ba7c9d9c9",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-take-early-7-0-lead-on-commanders",
-      "title": "Texans take early 7-0 lead on Commanders",
-      "summary": "Nico Collins is having a day for the Texans, and it's only 6:20 into the game.",
-      "publishedAt": "2026-12-13T18:18:13Z",
-      "teamIds": [
-        "34",
-        "28"
-      ]
-    },
-    {
-      "id": "1bbb158789519a62",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/raheim-sanders-33-yard-touchdown-gives-browns-7-0-lead",
-      "title": "Raheim Sanders 33-yard touchdown gives Browns 7-0 lead",
-      "summary": "For the second week in a row, the usually slow-starting Browns have scored a touchdown on their opening possession.",
-      "publishedAt": "2026-12-13T18:15:41Z",
-      "teamIds": [
-        "5"
-      ]
-    },
-    {
-      "id": "b5fb42679163b044",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50718091/nfl-week-14-uniforms",
-      "title": "NFL Week 14 uniforms: Packers throw it back to 1923, 49ers rock 'Rivalries'",
-      "summary": "Here's a look at what each NFL team is wearing in Week 14, led by a throwback look from the Green Bay Packers.",
-      "publishedAt": "2026-12-13T18:03:44Z",
-      "teamIds": [
-        "9",
-        "25"
-      ]
-    },
-    {
-      "id": "97e4c5a7206159c3",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/nfl-week-14-expert-picks-odds-best-bets-teasers-survivor-picks",
-      "title": "NFL Week 14 expert picks, best bets, odds: Will the Seahawks rout the Giants? Who wins Rams or 49ers?",
-      "summary": "CBSSports.com and SportsLine break down every single NFL game in Week 14",
-      "publishedAt": "2026-12-13T18:01:27Z",
-      "teamIds": [
-        "14",
-        "19",
-        "26",
-        "25"
       ]
     }
   ]

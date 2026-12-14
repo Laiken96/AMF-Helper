@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 14,
-  "fetchedAt": "2026-12-14T03:47:34Z",
+  "fetchedAt": "2026-12-14T04:47:34Z",
   "source": "espn",
   "games": [
     {
@@ -300,10 +300,10 @@
       "kickoffUtc": "2026-12-14T01:20:00Z",
       "homeId": "9",
       "awayId": "2",
-      "status": "in_progress",
-      "statusDetail": "2:10 - 3rd",
-      "homeScore": 30,
-      "awayScore": 20,
+      "status": "final",
+      "statusDetail": "Final",
+      "homeScore": 37,
+      "awayScore": 40,
       "venue": "Lambeau Field",
       "neutralSite": false,
       "venueInfo": {
