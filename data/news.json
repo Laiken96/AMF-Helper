@@ -1,7 +1,81 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T22:47:20Z",
+  "updatedAt": "2026-12-15T23:47:18Z",
   "items": [
+    {
+      "id": "7f3ce4bb36cbb96e",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50792891/steelers-mike-mccarthy-backs-dk-metcalf-spat-mason-rudolph",
+      "title": "Steelers' Mike McCarthy backs DK Metcalf after sideline spat with Mason Rudolph",
+      "summary": "Steelers coach Mike McCarthy downplayed DK Metcalf's confrontations with Mason Rudolph and Travis Hunter, saying the receiver was competing.",
+      "publishedAt": "2026-12-15T23:30:04Z",
+      "teamIds": [
+        "23"
+      ]
+    },
+    {
+      "id": "bbc1207dde7e5f19",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-cb-deommodore-lenoir-has-sprained-knee-not-ruled-out-for-sunday",
+      "title": "49ers CB Deommodore Lenoir has sprained knee, not ruled out for Thursday",
+      "summary": "49ers cornerback Deommodore Lenoir sprained his knee in Sunday's victory over the Rams, coach Kyle Shanahan said Tuesday.",
+      "publishedAt": "2026-12-15T23:15:39Z",
+      "teamIds": [
+        "14",
+        "25"
+      ]
+    },
+    {
+      "id": "71672e794a44c960",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jets-place-ot-blake-freeland-on-ir",
+      "title": "Jets place OT Blake Freeland on IR",
+      "summary": "The Jets placed offensive tackle Blake Freeland on injured reserve Tuesday, the team announced.",
+      "publishedAt": "2026-12-15T23:02:40Z",
+      "teamIds": [
+        "20"
+      ]
+    },
+    {
+      "id": "8bd7ba8c38c6065e",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/deion-sanders-shedeur-sanders-nfl-cleveland-browns-2026",
+      "title": "Deion Sanders gets emotional about Shedeur's NFL success, recalls painful criticism before draft",
+      "summary": "As Shedeur Sanders blossoms into a potential franchise quarterback in Cleveland, his father hasn't forgotten the criticism that preceded his son's NFL arrival",
+      "publishedAt": "2026-12-15T22:59:49Z",
+      "teamIds": []
+    },
+    {
+      "id": "5326db8a640ea87b",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50792345/cincinnati-bengals-creed-locker-room-anthem",
+      "title": "How Creed is taking over the Cincinnati Bengals' locker room",
+      "summary": "Before and after Cincinnati's big Week 14 win over Kansas City, hit songs from the band who rose to prominence in the mid 2000s served as the Bengals' soundtrack.",
+      "publishedAt": "2026-12-15T22:57:03Z",
+      "teamIds": [
+        "4"
+      ]
+    },
+    {
+      "id": "43f7b10108c22010",
+      "source": "espn",
+      "url": "https://espn.com/fantasy/football/story/_/id/50117108/fantasy-football-2026-strength-schedule-rest-season",
+      "title": "Strength of schedule (SOS): Every team's year-to-date and rest-of-season ratings",
+      "summary": "Ranking each team's remaining schedule and how it might impact every position's fantasy performance.",
+      "publishedAt": "2026-12-15T22:48:36Z",
+      "teamIds": []
+    },
+    {
+      "id": "1d205ad4c7816f76",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-worked-out-darius-slayton",
+      "title": "Vikings worked out Darius Slayton",
+      "summary": "Veteran wide receiver Darius Slayton got a look from the Vikings today.",
+      "publishedAt": "2026-12-15T22:48:21Z",
+      "teamIds": [
+        "16"
+      ]
+    },
     {
       "id": "b4e6a9b35584aee3",
       "source": "espn",
@@ -300,7 +374,7 @@
       "id": "34b212cc5bda1596",
       "source": "espn",
       "url": "https://espn.com/fantasy/football/story/_/id/50790731/fantasy-football-knockout-league-pickups-week-15-nfl",
-      "title": "Week 15's Knockout league pickups: Go all-in on Jefferson, Irving",
+      "title": "Knockout league pickups: Go all-in on Jefferson, Irving, caution with Gibbs",
       "summary": "Breaking down the most common players on eliminated teams and advising on which free agents to pursue.",
       "publishedAt": "2026-12-15T20:53:33Z",
       "teamIds": []
@@ -1266,6 +1340,20 @@
       ]
     },
     {
+      "id": "62385c52a1c600c4",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/2027-nfl-draft-order-first-round-picks-dolphins-jeremiah-smith-sweepstakes",
+      "title": "2027 NFL Draft order, full list of first-round picks: Dolphins take lead in Jeremiah Smith sweepstakes",
+      "summary": "Miami, the Titans and the Chargers headline the battle for the No. 1 overall pick, while the Jets hold three selections inside the top 12",
+      "publishedAt": "2026-12-15T04:45:59Z",
+      "teamIds": [
+        "24",
+        "15",
+        "20",
+        "10"
+      ]
+    },
+    {
       "id": "df7edf2fbfab83cf",
       "source": "espn",
       "url": "https://espn.com/video/clip/_/id/50785706/james-harrison-trolls-peyton-manning-form-weight-room",
@@ -1524,98 +1612,6 @@
       "publishedAt": "2026-12-14T23:41:52Z",
       "teamIds": [
         "16"
-      ]
-    },
-    {
-      "id": "33ddc6172c2026b9",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/jaguars-vs-steelers-prediction-how-to-watch-mnf",
-      "title": "Steelers vs. Jaguars prediction: Will Pittsburgh win third straight? Can Jacksonville rebound from loss?",
-      "summary": "Two 8-4 AFC contenders meet on 'Monday Night Football' as Pittsburgh chases the AFC North lead and Jacksonville tries to snap out of a recent turnover slump",
-      "publishedAt": "2026-12-14T23:39:26Z",
-      "teamIds": [
-        "30",
-        "23"
-      ]
-    },
-    {
-      "id": "959ea20db01168f8",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/usc-ot-elijah-paige-declares-for-nfl-draft",
-      "title": "USC OT Elijah Paige declares for NFL draft",
-      "summary": "USC offensive tackle Elijah Paige has declared for the 2027 NFL draft.",
-      "publishedAt": "2026-12-14T23:18:40Z",
-      "teamIds": []
-    },
-    {
-      "id": "ba16f9dec3082947",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/matt-lafleur-59-yard-field-goal-try-was-a-dumbass-decision",
-      "title": "Matt LaFleur: 59-yard field-goal try was a \"dumbass decision\"",
-      "summary": "Packers coach Matt LaFleur met with reporters on Monday, the day after a 40-37 loss to the Bills.",
-      "publishedAt": "2026-12-14T23:09:44Z",
-      "teamIds": [
-        "2",
-        "9"
-      ]
-    },
-    {
-      "id": "91ef382a1b69f933",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/chargers-list-derwin-james-as-limited-in-return-to-practice",
-      "title": "Chargers list Derwin James as limited in return to practice",
-      "summary": "The Chargers only held a walkthrough on Monday, but they had a notable addition to their first practice report ahead of Thursday night's home game against the 49ers.",
-      "publishedAt": "2026-12-14T23:02:46Z",
-      "teamIds": [
-        "24",
-        "25"
-      ]
-    },
-    {
-      "id": "ff7ea0a0a2befd94",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-estimate-mike-evans-as-non-participant-monday-deebo-samuel-limited",
-      "title": "49ers estimate Mike Evans as non-participant Monday, Deebo Samuel limited",
-      "summary": "The 49ers saw the return of wide receiver Deebo Samuel on Sunday.",
-      "publishedAt": "2026-12-14T22:55:45Z",
-      "teamIds": [
-        "25"
-      ]
-    },
-    {
-      "id": "f4b992961ae62678",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/nfl-week-16-schedule-revealed-colts-bengals-vikings-commanders",
-      "title": "NFL Week 16 schedule revealed: Colts-Bengals and Vikings-Commanders scheduled for day after Christmas",
-      "summary": "Week 16 features at least one game every day from Thursday-Monday",
-      "publishedAt": "2026-12-14T22:43:58Z",
-      "teamIds": [
-        "4",
-        "11",
-        "16",
-        "28"
-      ]
-    },
-    {
-      "id": "411ddfeb73ecc874",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/chargers-claim-rb-gregory-desrosiers-off-waivers-place-lb-denzel-perryman-on-ir",
-      "title": "Chargers claim RB Gregory Desrosiers off waivers, place LB Denzel Perryman on IR",
-      "summary": "The Chargers claimed running back Gregory Desrosiers off waivers, the team announced Monday.",
-      "publishedAt": "2026-12-14T22:39:55Z",
-      "teamIds": [
-        "24"
-      ]
-    },
-    {
-      "id": "6eedb4a919e4549e",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50783443/sources-colts-cb-gardner-neck-injury-end-season",
-      "title": "Sources: Colts CB Sauce Gardner's neck injury to end his season",
-      "summary": "Colts cornerback Sauce Gardner's season is over following the neck injury that he suffered on Sunday, sources told NFL Network's Ian Rapoport.",
-      "publishedAt": "2026-12-14T22:37:51Z",
-      "teamIds": [
-        "11"
       ]
     }
   ]
