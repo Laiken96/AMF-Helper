@@ -1121,7 +1121,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-15T00:10:38Z",
+    "takenAt": "2026-12-15T01:20:38Z",
     "games": [
       {
         "gameId": "401873109",
@@ -2302,17 +2302,6 @@
             "status": null
           },
           {
-            "athleteId": "4432620",
-            "name": "Parker Washington",
-            "pos": "WR",
-            "teamId": "30",
-            "teamAbbr": "JAX",
-            "roles": [
-              "receiving"
-            ],
-            "status": "Out"
-          },
-          {
             "athleteId": "4882093",
             "name": "Bhayshul Tuten",
             "pos": "RB",
@@ -2320,29 +2309,6 @@
             "teamAbbr": "JAX",
             "roles": [
               "rushing"
-            ],
-            "status": null
-          },
-          {
-            "athleteId": "8439",
-            "name": "Aaron Rodgers",
-            "pos": "QB",
-            "teamId": "23",
-            "teamAbbr": "PIT",
-            "roles": [
-              "qb",
-              "passing"
-            ],
-            "status": null
-          },
-          {
-            "athleteId": "4047650",
-            "name": "DK Metcalf",
-            "pos": "WR",
-            "teamId": "23",
-            "teamAbbr": "PIT",
-            "roles": [
-              "receiving"
             ],
             "status": null
           },
@@ -2629,9 +2595,9 @@
       "name": "Parker Washington",
       "pos": "WR",
       "teamAbbr": "JAX",
-      "kind": "wechsel",
+      "kind": "weg",
       "from": "Questionable",
-      "to": "Out"
+      "to": null
     },
     {
       "gameId": "401873123",
