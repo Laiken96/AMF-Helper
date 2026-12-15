@@ -1,7 +1,42 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T04:47:24Z",
+  "updatedAt": "2026-12-15T05:47:35Z",
   "items": [
+    {
+      "id": "79399d94df81c15d",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50786598/jaguars-place-qb-lawrence-concussion-protocol-win",
+      "title": "Jaguars place Trevor Lawrence in concussion protocol after win",
+      "summary": "Jaguars QB Trevor Lawrence suffered a concussion in Monday night's win over the Steelers, and he has been placed in the concussion protocol.",
+      "publishedAt": "2026-12-15T05:39:35Z",
+      "teamIds": [
+        "30"
+      ]
+    },
+    {
+      "id": "f069eee8b2aa285e",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-mccarthy-after-27-9-loss-to-jaguars-we-need-to-clean-our-own-house",
+      "title": "Mike McCarthy after 27-9 loss to Jaguars: We need to \"clean our own house\"",
+      "summary": "The Steelers had won two games in a row since the very public implosion of quarterback Aaron Rodgers's relationship with the team.",
+      "publishedAt": "2026-12-15T05:38:30Z",
+      "teamIds": [
+        "30",
+        "23"
+      ]
+    },
+    {
+      "id": "eeaff1c50b807cb5",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50786518/travis-hunter-addresses-field-exchange-dk-metcalf",
+      "title": "Travis Hunter addresses on-field exchange with DK Metcalf",
+      "summary": null,
+      "publishedAt": "2026-12-15T05:20:56Z",
+      "teamIds": [
+        "30",
+        "23"
+      ]
+    },
     {
       "id": "df7edf2fbfab83cf",
       "source": "espn",
@@ -28,7 +63,7 @@
       "source": "espn",
       "url": "https://espn.com/nfl/recap?gameId=401873123",
       "title": "Jaguars lean on ground game and defense to beat Steelers 27-9 in a steady rain",
-      "summary": "Bhayshul Tuten scored in his return from a two-game absence, J.K. Dobbins found the end zone in his Jacksonville...",
+      "summary": "Between cranes, scaffolding and temporary lights positioned in a tarped-off upper deck, Jacksonville's stadium hardly looked ready for primetime.",
       "publishedAt": "2026-12-15T04:27:33Z",
       "teamIds": [
         "30",
@@ -1644,41 +1679,6 @@
       "teamIds": [
         "2",
         "9"
-      ]
-    },
-    {
-      "id": "cb603c860ec7f3a2",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/sunday-night-football-bills-storm-back-to-defeat-packers-40-37",
-      "title": "Sunday Night Football: Bills storm back to defeat Packers, 40-37",
-      "summary": "The Bills scored touchdowns on each of their final five possessions to defeat the Packers and keep hold of the AFC's No. 1 seed.",
-      "publishedAt": "2026-12-14T04:57:39Z",
-      "teamIds": [
-        "2",
-        "9"
-      ]
-    },
-    {
-      "id": "18475fe9bc15bfd4",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50777511/josh-allen-bills-erase-17-point-deficit-stun-packers",
-      "title": "Josh Allen, Bills erase 17-point deficit to stun Packers",
-      "summary": null,
-      "publishedAt": "2026-12-14T04:57:23Z",
-      "teamIds": [
-        "2",
-        "9"
-      ]
-    },
-    {
-      "id": "d3b6294a73440d04",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50777334/seahawks-sam-darnold-breaks-5-tds-vs-giants",
-      "title": "Sam Darnold breaks out with 5 TDs as Seahawks tout 'remarkable' display by QB",
-      "summary": "After injuries and interceptions defined Sam Darnold's first three months, his teammates were happy to revel in his five-touchdown performance Sunday.",
-      "publishedAt": "2026-12-14T04:45:12Z",
-      "teamIds": [
-        "26"
       ]
     }
   ]
