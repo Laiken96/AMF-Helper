@@ -1,7 +1,64 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T19:47:27Z",
+  "updatedAt": "2026-12-15T20:47:24Z",
   "items": [
+    {
+      "id": "5393cdf5c5c6e740",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50791619/two-chilean-men-plead-guilty-burglary-burrow-morant-homes",
+      "title": "Two Chilean men plead guilty to burglary of Burrow, Morant homes",
+      "summary": "Two Chilean men have pleaded guilty to the 2024 home burglaries of Bengals QB Joe Burrow and ex-Grizzlies guard Ja Morant.",
+      "publishedAt": "2026-12-15T20:44:20Z",
+      "teamIds": [
+        "4"
+      ]
+    },
+    {
+      "id": "82d032eb42e8dd3a",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-designate-treveyon-henderson-to-return-from-ir-ending-a-j-browns-regular-season",
+      "title": "Patriots designate TreVeyon Henderson to return from IR, ending A.J. Brown's regular season",
+      "summary": "Hours after Patriots coach Mike Vrabel said TreVeyon Henderson wouldn't return Tuesday, the running back walked onto the practice field dressed for practice.",
+      "publishedAt": "2026-12-15T20:42:02Z",
+      "teamIds": [
+        "17"
+      ]
+    },
+    {
+      "id": "8d57f7d9eb671527",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50791389/source-jets-release-ex-starting-db-jarvis-brownlee",
+      "title": "Source: Jets release DB Jarvis Brownlee, a healthy scratch last 4 games",
+      "summary": "Jarvis Brownlee Jr., who began the season as a starting nickel but was a healthy scratch in the last four games, was released by the Jets, a source told ESPN.",
+      "publishedAt": "2026-12-15T20:10:54Z",
+      "teamIds": [
+        "20"
+      ]
+    },
+    {
+      "id": "455a0cc31d47f5e1",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/greg-rousseau-will-take-part-in-bills-walkthrough-tuesday",
+      "title": "Greg Rousseau will take part in Bills walkthrough Tuesday",
+      "summary": "The Bills rallied to beat the Packers on Sunday night without the help of linebacker Greg Rousseau, but it looks like they could have him back in the lineup for this Saturday's game against the Bears.",
+      "publishedAt": "2026-12-15T20:10:38Z",
+      "teamIds": [
+        "2",
+        "3",
+        "9"
+      ]
+    },
+    {
+      "id": "b6626477e0a9381d",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/colston-loveland-is-not-expected-to-practice-in-week-15",
+      "title": "Colston Loveland is not expected to practice in Week 15",
+      "summary": "The Bears have been dealing with a wave of injuries at tight end throughout the season.",
+      "publishedAt": "2026-12-15T19:50:47Z",
+      "teamIds": [
+        "3"
+      ]
+    },
     {
       "id": "114836b875a6eb0f",
       "source": "espn",
@@ -55,6 +112,17 @@
       "summary": null,
       "publishedAt": "2026-12-15T19:12:46Z",
       "teamIds": []
+    },
+    {
+      "id": "f4b527bf7ea2d200",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/sean-mcvay-retirement-rumors-speculation-rams-coach-might-call-it-quits",
+      "title": "Sean McVay retirement rumors: Why there's speculation that Rams coach might call it quits after 2026 season",
+      "summary": "A looming roster rebuild, Matthew Stafford's uncertain future and potential interest from TV networks could push the 40-year-old away from the sideline",
+      "publishedAt": "2026-12-15T19:07:46Z",
+      "teamIds": [
+        "14"
+      ]
     },
     {
       "id": "ad635319b0c03c0b",
@@ -1424,6 +1492,17 @@
       ]
     },
     {
+      "id": "eb62d79dbfb0546d",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/draft/news/renners-2027-nfl-mock-draft-new-no-1-pick-four-top-10-qbs-dolphins-move-top-spot",
+      "title": "Renner's 2027 NFL mock draft: A new No. 1 overall pick, four top-10 QBs as Dolphins move to top spot",
+      "summary": "Six different quarterbacks come off the board, and Heisman winner Jeremiah Smith falls out of the top spot in Mike Renner's latest mock draft",
+      "publishedAt": "2026-12-14T21:04:32Z",
+      "teamIds": [
+        "15"
+      ]
+    },
+    {
       "id": "dee2251d28b50365",
       "source": "pft",
       "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-s-ty-okada-to-miss-time-with-knee-injury-but-could-return-this-season",
@@ -1558,78 +1637,6 @@
       "teamIds": [
         "8"
       ]
-    },
-    {
-      "id": "43c348ae825fd09e",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/college-coaches-object-to-buyout-limits-in-revised-pcsa",
-      "title": "College coaches object to buyout limits in revised PCSA",
-      "summary": "This one was expected.",
-      "publishedAt": "2026-12-14T19:40:19Z",
-      "teamIds": []
-    },
-    {
-      "id": "39c00599c86f6961",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50782310/panthers-rule-top-lb-devin-lloyd-groin-sunday",
-      "title": "Panthers rule out top LB Devin Lloyd (groin) for Sunday's game vs. Bengals",
-      "summary": "The Panthers will be without top linebacker Devin Lloyd against MVP candidate quarterback Joe Burrow and the Bengals in Week 15.",
-      "publishedAt": "2026-12-14T19:36:52Z",
-      "teamIds": [
-        "29"
-      ]
-    },
-    {
-      "id": "38bd6b62464cdbed",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/patriots-releasing-starting-dt-christian-barmore-landing-spots",
-      "title": "Christian Barmore projected landing spots after release from Patriots: Giants among possible destinations",
-      "summary": "Barmore will now be subject to waivers",
-      "publishedAt": "2026-12-14T19:35:07Z",
-      "teamIds": [
-        "17",
-        "19"
-      ]
-    },
-    {
-      "id": "612d84fa078d0573",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50782339/seahawks-ty-okada-bone-not-ligament-injury-knee",
-      "title": "Seahawks' Ty Okada gets 'really great news' on knee, could return this season",
-      "summary": "Seahawks safety Ty Okada has a bone, not ligament, knee injury, coach Mike Macdonald said Monday. Okada will miss some time but could return this season.",
-      "publishedAt": "2026-12-14T19:27:11Z",
-      "teamIds": [
-        "26"
-      ]
-    },
-    {
-      "id": "4b44a24441bff87e",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50782230/source-eagles-pass-rusher-jalyx-hunt-broken-hand",
-      "title": "Source: Eagles' Jalyx Hunt has broken hand, putting status in question",
-      "summary": "Eagles edge rusher Jalyx Hunt broke his right hand Sunday against the Indianapolis Colts, a source told NFL Network's Ian Rapoport and Mike Garafolo.",
-      "publishedAt": "2026-12-14T19:26:41Z",
-      "teamIds": [
-        "21"
-      ]
-    },
-    {
-      "id": "5a0317f9c1f4be66",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50782322/play-fantasy-nfl-playoffs-last-team-standing",
-      "title": "Play fantasy in the NFL playoffs. Be the last team standing.",
-      "summary": "Play fantasy football in the NFL playoffs with our knockout-style game. Can you last long enough to be the last team standing?",
-      "publishedAt": "2026-12-14T19:20:55Z",
-      "teamIds": []
-    },
-    {
-      "id": "735888fe4844fe7e",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/lanorris-sellers-will-not-declare-for-2027-draft-agrees-to-return-to-south-carolina",
-      "title": "LaNorris Sellers will not declare for 2027 draft, agrees to return to South Carolina",
-      "summary": "One of the potential QB prospects in the 2027 draft is electing to stay at the collegiate level for 2027.",
-      "publishedAt": "2026-12-14T18:59:06Z",
-      "teamIds": []
     }
   ]
 }
