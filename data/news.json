@@ -1,7 +1,16 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T05:47:35Z",
+  "updatedAt": "2026-12-15T06:47:24Z",
   "items": [
+    {
+      "id": "d34a22dc32e27a12",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/trevor-lawrence-enters-the-concussion-protocol-after-monday-nights-win",
+      "title": "Trevor Lawrence enters the concussion protocol after Monday night's win",
+      "summary": "Team announced the development following the game.",
+      "publishedAt": "2026-12-15T05:49:11Z",
+      "teamIds": []
+    },
     {
       "id": "79399d94df81c15d",
       "source": "espn",
@@ -1667,18 +1676,6 @@
       "teamIds": [
         "5",
         "23"
-      ]
-    },
-    {
-      "id": "3e6eef9c9f2ee422",
-      "source": "espn",
-      "url": "https://espn.com/nfl/recap?gameId=401873122",
-      "title": "Josh Allen, Bills overcome 17-point deficit to beat Packers 40-37",
-      "summary": "Josh Allen made sure he didn't get stopped just shy of the goal line with the game on the line for a second straight week.",
-      "publishedAt": "2026-12-14T05:00:41Z",
-      "teamIds": [
-        "2",
-        "9"
       ]
     }
   ]
