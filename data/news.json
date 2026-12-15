@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T07:47:22Z",
+  "updatedAt": "2026-12-15T08:47:23Z",
   "items": [
     {
       "id": "a581aa5306131eac",
@@ -88,6 +88,18 @@
       "publishedAt": "2026-12-15T04:27:33Z",
       "teamIds": [
         "30",
+        "23"
+      ]
+    },
+    {
+      "id": "99cdd908d4241b6c",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/nfl-week-14-grades-every-team-browns-colts-new-life-eagles-f-early-slate",
+      "title": "NFL Week 14 grades for every team: Steelers get 'D' in blowout Monday night loss, Browns earn 'A-' for big win",
+      "summary": "Based on the early slate's grades, the Cleveland Browns look like they have new life as a frisky wild-card threat.",
+      "publishedAt": "2026-12-15T04:20:17Z",
+      "teamIds": [
+        "5",
         "23"
       ]
     },
@@ -1664,18 +1676,6 @@
         "29",
         "11",
         "21"
-      ]
-    },
-    {
-      "id": "c808e8bef52a9868",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/matt-lafleur-i-wish-we-would-have-punted-the-football",
-      "title": "Matt LaFleur: \"I wish we would have punted the football\"",
-      "summary": "Of all the decisions for which Packers coach Matt LaFleur can be criticized after a 40-37 loss to the Bills that included a blown 17-point lead, his decision to ask kicker Trey Smack to try a 59-yard field goal with 3:20 left in the third quarter will draw the most scrutiny.",
-      "publishedAt": "2026-12-14T05:18:34Z",
-      "teamIds": [
-        "2",
-        "9"
       ]
     }
   ]
