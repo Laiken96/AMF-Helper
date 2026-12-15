@@ -1121,7 +1121,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-15T01:30:57Z",
+    "takenAt": "2026-12-15T01:40:37Z",
     "games": [
       {
         "gameId": "401873109",
@@ -2320,6 +2320,29 @@
             "teamAbbr": "JAX",
             "roles": [
               "rushing"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "3116407",
+            "name": "Mason Rudolph",
+            "pos": "QB",
+            "teamId": "23",
+            "teamAbbr": "PIT",
+            "roles": [
+              "qb",
+              "passing"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4431492",
+            "name": "Roman Wilson",
+            "pos": "WR",
+            "teamId": "23",
+            "teamAbbr": "PIT",
+            "roles": [
+              "receiving"
             ],
             "status": null
           },
