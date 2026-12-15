@@ -1121,7 +1121,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-15T01:20:38Z",
+    "takenAt": "2026-12-15T01:30:57Z",
     "games": [
       {
         "gameId": "401873109",
@@ -2289,6 +2289,17 @@
         "gameId": "401873123",
         "kickoffUtc": "2026-12-15T01:15:00Z",
         "players": [
+          {
+            "athleteId": "3916433",
+            "name": "Jakobi Meyers",
+            "pos": "WR",
+            "teamId": "30",
+            "teamAbbr": "JAX",
+            "roles": [
+              "receiving"
+            ],
+            "status": null
+          },
           {
             "athleteId": "4360310",
             "name": "Trevor Lawrence",
