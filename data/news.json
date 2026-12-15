@@ -1,7 +1,39 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T12:47:22Z",
+  "updatedAt": "2026-12-15T13:47:20Z",
   "items": [
+    {
+      "id": "7acf7ec7adda1061",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50788949/are-steelers-worse-aaron-rodgers",
+      "title": "Are the Steelers worse without Aaron Rodgers?",
+      "summary": null,
+      "publishedAt": "2026-12-15T13:34:57Z",
+      "teamIds": [
+        "23"
+      ]
+    },
+    {
+      "id": "636b2dfaf27cfe44",
+      "source": "espn",
+      "url": "https://espn.com/espn/story/_/id/50788882/jsn-chuba-hubbard-record-triple-touchdowns-huge-offensive-week-nfl-stars-africa-links",
+      "title": "JSN, Chuba Hubbard both record triple touchdowns in huge offensive week for NFL stars with Africa links",
+      "summary": "While there have been many notable performances by NFL stars of proud African heritage over decades in the league, week 14 saw two of the best in recent memory.",
+      "publishedAt": "2026-12-15T13:19:55Z",
+      "teamIds": [
+        "29",
+        "26"
+      ]
+    },
+    {
+      "id": "627bdb810259c433",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/kirk-cousins-von-miller-josh-downs-andre-cisco-on-track-to-play-18-games-this-season",
+      "title": "Kirk Cousins, Von Miller, Josh Downs, Andre Cisco on track to play 18 games this season",
+      "summary": "Bye weeks are over in the NFL, which means that all 32 teams have played 13 games.",
+      "publishedAt": "2026-12-15T12:44:13Z",
+      "teamIds": []
+    },
     {
       "id": "9f0d3f1598383f01",
       "source": "pft",
@@ -11,6 +43,19 @@
       "publishedAt": "2026-12-15T12:06:39Z",
       "teamIds": [
         "7"
+      ]
+    },
+    {
+      "id": "b0ae53c0449db437",
+      "source": "espn",
+      "url": "https://espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks",
+      "title": "2027 NFL draft order projections for Round 1, chances for top pick after Week 14",
+      "summary": "It's Dolphins vs. Chargers vs. Titans for the No. 1 pick. And ESPN's Football Power Index is projecting the full draft order for Round 1 ahead of Week 15.",
+      "publishedAt": "2026-12-15T12:00:48Z",
+      "teamIds": [
+        "24",
+        "15",
+        "10"
       ]
     },
     {
@@ -50,7 +95,7 @@
       "id": "16548afe7a874b9b",
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50783370/nfl-power-rankings-week-15-most-shocking-rankings-stats",
-      "title": "NFL Power Rankings: Stacking 32 teams for Week 15, plus most shocking rankings",
+      "title": "NFL Power Rankings: Stacking 32 teams for Week 15, plus most shocking stats",
       "summary": "How does every NFL team stack up heading into Week 15? We made our 1-32 list and picked the most surprising statistical rankings for each squad.",
       "publishedAt": "2026-12-15T11:27:10Z",
       "teamIds": []
@@ -1620,52 +1665,6 @@
         "17",
         "20"
       ]
-    },
-    {
-      "id": "71f4be4cf81cd28e",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/packers-are-11-4-when-up-by-10-in-final-seven-minutes-the-last-two-seasons-rest-of-nfl-is-289-6",
-      "title": "Packers are 11-4 when up by 10 in final seven minutes the last two seasons, rest of NFL is 289-6",
-      "summary": "Matthew Golden's second touchdown catch on Sunday night put the Packers up 10 points with 10 minutes left to play against the Bills and win probability charts would tell you that they were highly likely to end the game with a victory.",
-      "publishedAt": "2026-12-14T12:25:44Z",
-      "teamIds": [
-        "2",
-        "9"
-      ]
-    },
-    {
-      "id": "9363ead902a3685e",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/ed-oliver-dont-wake-josh-allen-up-if-youre-not-ready-to-deal-with-him",
-      "title": "Ed Oliver: Don't wake Josh Allen up if you're not ready to deal with him",
-      "summary": "After Bills quarterback Josh Allen was stopped on a pair of sneaks near the end zone at the end of Buffalo's Week 13 loss to the Patriots, he told reporters that he hasn't \"been myself\" and needs to change that in order for the team's offense to reach its full potential.",
-      "publishedAt": "2026-12-14T11:57:58Z",
-      "teamIds": [
-        "2",
-        "17"
-      ]
-    },
-    {
-      "id": "16d0fecd2a42930e",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/matt-lafleurs-late-punt-showed-he-didnt-learn-from-how-dan-campbell-beat-him",
-      "title": "Matt LaFleur's late punt showed he didn't learn from how Dan Campbell beat him",
-      "summary": "In Sunday night's loss to the Bills, the Packers punted in the same situation when the Lions went for it to beat them earlier in the season.",
-      "publishedAt": "2026-12-14T11:33:19Z",
-      "teamIds": [
-        "2",
-        "8",
-        "9"
-      ]
-    },
-    {
-      "id": "be80023b52272fef",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/49745176/2026-nfl-playoff-predictions-afc-nfc-odds-super-bowl",
-      "title": "2026 NFL playoff picture: Chances to make it, risers and fallers after Week 14",
-      "summary": "With Week 14 complete, we're looking at how the 14-team playoff picture could line up en route to the Super Bowl. Which teams can still make the field?",
-      "publishedAt": "2026-12-14T11:00:13Z",
-      "teamIds": []
     }
   ]
 }
