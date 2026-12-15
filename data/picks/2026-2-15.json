@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 15,
-  "updatedAt": "2026-12-15T15:47:30Z",
+  "updatedAt": "2026-12-15T16:47:20Z",
   "source": "espn-pickem",
   "games": [
     {
@@ -21,11 +21,11 @@
       "gameId": "401873125",
       "homeId": "21",
       "awayId": "26",
-      "homeShare": 0.08,
-      "awayShare": 0.92,
-      "total": 114388,
+      "homeShare": 0.075,
+      "awayShare": 0.925,
+      "total": 123807,
       "scoringFormatId": 1,
-      "fetchedAt": "2026-12-15T14:47:22Z",
+      "fetchedAt": "2026-12-15T16:47:20Z",
       "locked": false
     },
     {
@@ -43,11 +43,11 @@
       "gameId": "401873127",
       "homeId": "28",
       "awayId": "1",
-      "homeShare": 0.876,
-      "awayShare": 0.124,
-      "total": 110954,
+      "homeShare": 0.882,
+      "awayShare": 0.118,
+      "total": 120229,
       "scoringFormatId": 1,
-      "fetchedAt": "2026-12-15T14:47:22Z",
+      "fetchedAt": "2026-12-15T16:47:20Z",
       "locked": false
     },
     {
@@ -76,11 +76,11 @@
       "gameId": "401873130",
       "homeId": "19",
       "awayId": "5",
-      "homeShare": 0.597,
-      "awayShare": 0.403,
-      "total": 115662,
+      "homeShare": 0.59,
+      "awayShare": 0.41,
+      "total": 120391,
       "scoringFormatId": 1,
-      "fetchedAt": "2026-12-15T15:47:30Z",
+      "fetchedAt": "2026-12-15T16:47:20Z",
       "locked": false
     },
     {
@@ -98,11 +98,11 @@
       "gameId": "401873132",
       "homeId": "34",
       "awayId": "30",
-      "homeShare": 0.242,
-      "awayShare": 0.758,
-      "total": 110528,
+      "homeShare": 0.237,
+      "awayShare": 0.763,
+      "total": 119796,
       "scoringFormatId": 1,
-      "fetchedAt": "2026-12-15T14:47:22Z",
+      "fetchedAt": "2026-12-15T16:47:20Z",
       "locked": false
     },
     {
@@ -153,11 +153,11 @@
       "gameId": "401873137",
       "homeId": "13",
       "awayId": "7",
-      "homeShare": 0.079,
-      "awayShare": 0.921,
-      "total": 102207,
+      "homeShare": 0.073,
+      "awayShare": 0.927,
+      "total": 119811,
       "scoringFormatId": 1,
-      "fetchedAt": "2026-12-15T12:47:20Z",
+      "fetchedAt": "2026-12-15T16:47:20Z",
       "locked": false
     },
     {
@@ -175,11 +175,11 @@
       "gameId": "401873139",
       "homeId": "12",
       "awayId": "17",
-      "homeShare": 0.899,
-      "awayShare": 0.101,
-      "total": 105775,
+      "homeShare": 0.904,
+      "awayShare": 0.096,
+      "total": 119426,
       "scoringFormatId": 1,
-      "fetchedAt": "2026-12-15T13:47:18Z",
+      "fetchedAt": "2026-12-15T16:47:20Z",
       "locked": false
     }
   ]
