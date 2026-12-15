@@ -1,7 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T00:47:26Z",
+  "updatedAt": "2026-12-15T01:47:24Z",
   "items": [
+    {
+      "id": "cfc09f2426a71ae1",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50782601/for-liam-coen-coaching-teaching",
+      "title": "For Liam Coen coaching is teaching",
+      "summary": null,
+      "publishedAt": "2026-12-15T00:53:15Z",
+      "teamIds": [
+        "30"
+      ]
+    },
     {
       "id": "0435bbce7d2048be",
       "source": "cbs",
@@ -1667,18 +1678,6 @@
       "publishedAt": "2026-12-14T02:41:19Z",
       "teamIds": [
         "3"
-      ]
-    },
-    {
-      "id": "548fbff289d48c84",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jordan-love-rushing-td-gives-packers-17-7-lead-over-bills",
-      "title": "Jordan Love rushing TD gives Packers 17-7 lead over Bills",
-      "summary": "Green Bay has extended its lead over Buffalo.",
-      "publishedAt": "2026-12-14T02:34:50Z",
-      "teamIds": [
-        "2",
-        "9"
       ]
     }
   ]
