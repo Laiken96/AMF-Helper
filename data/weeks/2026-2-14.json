@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 14,
-  "fetchedAt": "2026-12-15T01:47:20Z",
+  "fetchedAt": "2026-12-15T02:47:31Z",
   "source": "espn",
   "games": [
     {
@@ -323,9 +323,9 @@
       "homeId": "30",
       "awayId": "23",
       "status": "in_progress",
-      "statusDetail": "3:30 - 1st",
-      "homeScore": 0,
-      "awayScore": 3,
+      "statusDetail": "Halftime",
+      "homeScore": 17,
+      "awayScore": 6,
       "venue": "EverBank Stadium",
       "neutralSite": false,
       "venueInfo": {
