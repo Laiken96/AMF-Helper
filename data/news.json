@@ -1,7 +1,59 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T09:47:21Z",
+  "updatedAt": "2026-12-15T11:47:25Z",
   "items": [
+    {
+      "id": "22dc7a6aa996a66a",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50783365/week-15-seven-things-solak-thinks-packers-jets-chiefs",
+      "title": "Seven things Solak thinks for NFL Week 15: Takes on Packers, Aaron Glenn, Chiefs",
+      "summary": "Let's kick off Week 15 with takes on the Packers' postseason chances, two coaches and a GM on the hot seat, and Chuba Hubbard's breakout.",
+      "publishedAt": "2026-12-15T11:45:20Z",
+      "teamIds": [
+        "9",
+        "12"
+      ]
+    },
+    {
+      "id": "65b0e97d702e65c5",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50781944/nfl-pokemon-trading-cards-collections-charizard-pikachu",
+      "title": "Who's catching 'em all? A look at the Pokémon craze that's taking over the NFL",
+      "summary": "A dozen NFL players share how they've turned a hobby into a passion and, in some cases, a money-making obsession.",
+      "publishedAt": "2026-12-15T11:33:55Z",
+      "teamIds": []
+    },
+    {
+      "id": "16548afe7a874b9b",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50783370/nfl-power-rankings-week-15-most-shocking-rankings-stats",
+      "title": "NFL Power Rankings: Stacking 32 teams for Week 15, plus most shocking rankings",
+      "summary": "How does every NFL team stack up heading into Week 15? We made our 1-32 list and picked the most surprising statistical rankings for each squad.",
+      "publishedAt": "2026-12-15T11:27:10Z",
+      "teamIds": []
+    },
+    {
+      "id": "2eda7c1b9f63a603",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50781282/dallas-cowboys-quinnen-williams-dpoy",
+      "title": "Is Quinnen Williams having a DPOY season for Cowboys?",
+      "summary": "Williams is posting some high-end stats, but the Cowboys have one of the worst defenses in the NFL.",
+      "publishedAt": "2026-12-15T11:00:03Z",
+      "teamIds": [
+        "6"
+      ]
+    },
+    {
+      "id": "87b9c16e289221ed",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50783312/bengals-tee-higgins-passing-offense",
+      "title": "He's not WR1, but Bengals star Tee Higgins is a vital X factor",
+      "summary": "Higgins made a catch Sunday that few others can pull off, enhancing his reputation for coming up big in big moments.",
+      "publishedAt": "2026-12-15T11:00:02Z",
+      "teamIds": [
+        "4"
+      ]
+    },
     {
       "id": "57f5bf2ae6ed2ce4",
       "source": "pft",
@@ -1611,65 +1663,6 @@
         "24",
         "15",
         "10"
-      ]
-    },
-    {
-      "id": "ebe7ef02b330a516",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50776574/pittsburgh-steelers-patrick-graham-energizing-defense",
-      "title": "Quiet by nature, loud in impact: How Patrick Graham is energizing Steelers' defense",
-      "summary": "Entering Monday's showdown with the Jaguars (8:15 p.m. ET, ESPN), Pittsburgh's Patrick Graham is \"a really good leader of men.\"",
-      "publishedAt": "2026-12-14T11:00:03Z",
-      "teamIds": [
-        "23"
-      ]
-    },
-    {
-      "id": "1c7de91b8e886fcf",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-are-3-0-against-the-nfc-north-the-rest-of-the-nfl-is-4-31-against-the-nfc-north",
-      "title": "Bills are 3-0 against the NFC North. The rest of the NFL is 4-31 against the NFC North.",
-      "summary": "Saturday's Bears-Bills game in Buffalo is a big one, between the NFC North leader and the team that has owned the NFC North.",
-      "publishedAt": "2026-12-14T09:55:08Z",
-      "teamIds": [
-        "2",
-        "3"
-      ]
-    },
-    {
-      "id": "0a6bc745bab78318",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/packers-do-not-think-tucker-kraft-tore-his-acl-but-he-might-be-out-for-the-season",
-      "title": "Packers do not think Tucker Kraft tore his ACL, but he might be out for the season",
-      "summary": "The Packers' starting tight end was carted off the field during Sunday night's loss to the Bills.",
-      "publishedAt": "2026-12-14T09:06:50Z",
-      "teamIds": [
-        "2",
-        "9"
-      ]
-    },
-    {
-      "id": "50af4e1287e754a0",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50777989/matt-lafleur-regrets-59-yard-field-goal-try-swung-momentum-away-packers-loss-bills",
-      "title": "Matt LaFleur regrets 59-yard field goal try that swung momentum from Packers",
-      "summary": "Matt LaFleur said a conversation on the headset led him to call for a 59-yard field goal attempt that ended up swinging momentum away from the Packers in their collapse against the Bills. \"Hindsight's 20/20. Wish we would've punted the football,\" he said.",
-      "publishedAt": "2026-12-14T07:41:03Z",
-      "teamIds": [
-        "2",
-        "9"
-      ]
-    },
-    {
-      "id": "58065ee46c60f320",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50777875/bills-qb-josh-allen-leads-comeback-win-packers",
-      "title": "'Nothing wrong with Josh Allen': Bills QB leads comeback win over Packers",
-      "summary": "Josh Allen threw for 256 yards and four touchdowns, adding a game-winning 1-yard rushing score with 21 seconds left to bring the Bills all the way back from a 17-point second-half deficit against the Packers and rectify last week's loss to the Patriots.",
-      "publishedAt": "2026-12-14T07:35:02Z",
-      "teamIds": [
-        "2",
-        "9"
       ]
     }
   ]
