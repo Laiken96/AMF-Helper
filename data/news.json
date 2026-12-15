@@ -1,7 +1,28 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T08:47:23Z",
+  "updatedAt": "2026-12-15T09:47:21Z",
   "items": [
+    {
+      "id": "57f5bf2ae6ed2ce4",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/travis-hunter-and-dk-metcalf-scuffled-during-the-game-exchanged-words-after-the-game",
+      "title": "Travis Hunter and DK Metcalf scuffled during the game, exchanged words after the game",
+      "summary": "\"Ask him,\" Hunter said about Metcalf. \"He probably was upset about how the game went. I'm just out there having fun, playing football.\"",
+      "publishedAt": "2026-12-15T09:25:13Z",
+      "teamIds": []
+    },
+    {
+      "id": "eb40024e50fd5ab8",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/pete-priscos-nfl-week-15-power-rankings-broncos-afc",
+      "title": "Prisco's NFL Week 15 Power Rankings: Broncos keep winning, control destiny for top seed in AFC",
+      "summary": "Pete Prisco shares his Week 15 Power Rankings for the 2026 NFL season, including the Chiefs dropping four spots",
+      "publishedAt": "2026-12-15T09:00:52Z",
+      "teamIds": [
+        "7",
+        "12"
+      ]
+    },
     {
       "id": "a581aa5306131eac",
       "source": "espn",
@@ -943,10 +964,9 @@
       "source": "pft",
       "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-14",
       "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 14",
-      "summary": "The 49ers will clinch the NFC West if they beat the Rams.",
+      "summary": "The 49ers clinched the NFC West.",
       "publishedAt": "2026-12-14T17:48:00Z",
       "teamIds": [
-        "14",
         "25"
       ]
     },
@@ -1650,32 +1670,6 @@
       "teamIds": [
         "2",
         "9"
-      ]
-    },
-    {
-      "id": "f5686998f97ca810",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50736856/bills-beat-packers-sunday-night-football-josh-allen-jordan-love",
-      "title": "Bills overcome 17-point deficit to shock Packers at Lambeau, maintain AFC lead",
-      "summary": "The Bills came back from the brink, using five consecutive touchdown drives to erase a three-score deficit in Green Bay.",
-      "publishedAt": "2026-12-14T05:41:33Z",
-      "teamIds": [
-        "2",
-        "9"
-      ]
-    },
-    {
-      "id": "f891955c5f7d699d",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50773100/week-14-nfl-trolls",
-      "title": "From Philly to Lambeau: Colts and Bills lead NFL Week 14's best trolls",
-      "summary": "The Colts went full Philly on the Eagles, and the Panthers went into the archives after scoring 52 points.",
-      "publishedAt": "2026-12-14T05:20:39Z",
-      "teamIds": [
-        "2",
-        "29",
-        "11",
-        "21"
       ]
     }
   ]
