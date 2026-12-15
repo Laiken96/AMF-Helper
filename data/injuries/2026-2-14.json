@@ -1121,7 +1121,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-15T00:01:13Z",
+    "takenAt": "2026-12-15T00:10:38Z",
     "games": [
       {
         "gameId": "401873109",
@@ -2356,6 +2356,17 @@
               "rushing"
             ],
             "status": null
+          },
+          {
+            "athleteId": "4714771",
+            "name": "Drew Allar",
+            "pos": "QB",
+            "teamId": "23",
+            "teamAbbr": "PIT",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
           }
         ]
       }
@@ -2601,6 +2612,16 @@
       "kind": "weg",
       "from": "Questionable",
       "to": null
+    },
+    {
+      "gameId": "401873123",
+      "athleteId": "4714771",
+      "name": "Drew Allar",
+      "pos": "QB",
+      "teamAbbr": "PIT",
+      "kind": "neu",
+      "from": null,
+      "to": "Out"
     },
     {
       "gameId": "401873123",
