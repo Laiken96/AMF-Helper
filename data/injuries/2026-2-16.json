@@ -6,7 +6,7 @@
   "baselineFrom": "2026-12-24T05:00:00Z",
   "baseline": null,
   "current": {
-    "takenAt": "2026-12-15T05:47:33Z",
+    "takenAt": "2026-12-15T12:47:20Z",
     "games": [
       {
         "gameId": "401873140",
@@ -95,7 +95,7 @@
             "roles": [
               "rushing"
             ],
-            "status": null
+            "status": "Questionable"
           },
           {
             "athleteId": "4431299",
@@ -523,17 +523,6 @@
               "rushing"
             ],
             "status": null
-          },
-          {
-            "athleteId": "4714771",
-            "name": "Drew Allar",
-            "pos": "QB",
-            "teamId": "23",
-            "teamAbbr": "PIT",
-            "roles": [
-              "qb"
-            ],
-            "status": "Out"
           }
         ]
       },
@@ -650,17 +639,6 @@
             "status": null
           },
           {
-            "athleteId": "4430841",
-            "name": "Carson Beck",
-            "pos": "QB",
-            "teamId": "22",
-            "teamAbbr": "ARI",
-            "roles": [
-              "qb"
-            ],
-            "status": "Out"
-          },
-          {
             "athleteId": "4239996",
             "name": "Travis Etienne Jr.",
             "pos": "RB",
@@ -755,7 +733,7 @@
             "roles": [
               "rushing"
             ],
-            "status": "Out"
+            "status": "Questionable"
           },
           {
             "athleteId": "5083076",
@@ -818,7 +796,7 @@
               "qb",
               "passing"
             ],
-            "status": "Injured Reserve"
+            "status": null
           },
           {
             "athleteId": "4711533",
@@ -829,7 +807,7 @@
             "roles": [
               "rushing"
             ],
-            "status": null
+            "status": "Doubtful"
           },
           {
             "athleteId": "4869645",
@@ -840,7 +818,7 @@
             "roles": [
               "receiving"
             ],
-            "status": "Questionable"
+            "status": null
           }
         ]
       },
@@ -1113,7 +1091,7 @@
             "roles": [
               "receiving"
             ],
-            "status": "Questionable"
+            "status": null
           },
           {
             "athleteId": "4361579",
@@ -1147,7 +1125,7 @@
             "roles": [
               "receiving"
             ],
-            "status": null
+            "status": "Questionable"
           },
           {
             "athleteId": "4882093",
@@ -1198,7 +1176,7 @@
             "roles": [
               "rushing"
             ],
-            "status": null
+            "status": "Questionable"
           },
           {
             "athleteId": "4433970",

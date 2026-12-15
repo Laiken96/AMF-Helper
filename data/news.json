@@ -1,7 +1,30 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T11:47:25Z",
+  "updatedAt": "2026-12-15T12:47:22Z",
   "items": [
+    {
+      "id": "9f0d3f1598383f01",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/j-k-dobbins-monday-night-showed-i-was-done-dirty-by-the-broncos",
+      "title": "J.K. Dobbins: Monday night showed I was \"done dirty\" by the Broncos",
+      "summary": "Running back J.K.",
+      "publishedAt": "2026-12-15T12:06:39Z",
+      "teamIds": [
+        "7"
+      ]
+    },
+    {
+      "id": "e28bf3910028ef55",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-made-several-costly-decisions-in-sundays-overtime-loss",
+      "title": "Texans made several costly decisions in Sunday's overtime loss",
+      "summary": "Texans' coach DeMeco Ryans accepted the blame after his team's overtime loss to the Commanders, but he didn't explain his several questionable decisions, in which he coached as if he couldn't decide whether his team's six-point lead was safe, or whether to stay aggressive and keep throwing the ball.",
+      "publishedAt": "2026-12-15T11:46:04Z",
+      "teamIds": [
+        "34",
+        "28"
+      ]
+    },
     {
       "id": "22dc7a6aa996a66a",
       "source": "espn",
@@ -1079,10 +1102,13 @@
       "id": "9e9084f78093f22e",
       "source": "espn",
       "url": "https://espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
-      "title": "Fantasy football buzz: Who got the ball in Week 14?",
-      "summary": "Which players saw more opportunities in Week 14, and which running backs and receivers have momentum?",
+      "title": "Fantasy football buzz: Lawrence helps Meyers shine, but the QB may miss Week 15",
+      "summary": "Jaguars beat Steelers 27-9, but Trevor Lawrence placed in concussion protocol.",
       "publishedAt": "2026-12-14T17:30:53Z",
-      "teamIds": []
+      "teamIds": [
+        "30",
+        "23"
+      ]
     },
     {
       "id": "ee211795f72a2343",
@@ -1636,34 +1662,10 @@
       "id": "be80023b52272fef",
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/49745176/2026-nfl-playoff-predictions-afc-nfc-odds-super-bowl",
-      "title": "2026 NFL playoff picture: Chances to make it, risers and fallers in Week 14",
-      "summary": "With Week 14 almost complete, we're looking at how the 14-team playoff picture could line up en route to the Super Bowl. Which teams can still make the field?",
+      "title": "2026 NFL playoff picture: Chances to make it, risers and fallers after Week 14",
+      "summary": "With Week 14 complete, we're looking at how the 14-team playoff picture could line up en route to the Super Bowl. Which teams can still make the field?",
       "publishedAt": "2026-12-14T11:00:13Z",
       "teamIds": []
-    },
-    {
-      "id": "011860c4a8de015b",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50771422/jacksonville-jaguars-trevor-lawrence-hype-liam-coen",
-      "title": "Is Jaguars QB Trevor Lawrence living up to his predraft hype under Liam Coen?",
-      "summary": "Lawrence has arguably played the best football of his NFL career over the past 29 games. Is he finally considered an elite QB?",
-      "publishedAt": "2026-12-14T11:00:07Z",
-      "teamIds": [
-        "30"
-      ]
-    },
-    {
-      "id": "b0ae53c0449db437",
-      "source": "espn",
-      "url": "https://espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks",
-      "title": "2027 NFL draft order projections for Round 1, chances for top pick in Week 14",
-      "summary": "It's Dolphins vs. Chargers vs. Titans for the No. 1 pick. And ESPN's Football Power Index is projecting the full draft order for Round 1 throughout Week 14.",
-      "publishedAt": "2026-12-14T11:00:07Z",
-      "teamIds": [
-        "24",
-        "15",
-        "10"
-      ]
     }
   ]
 }
