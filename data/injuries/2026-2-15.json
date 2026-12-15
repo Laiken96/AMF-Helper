@@ -6,7 +6,7 @@
   "baselineFrom": "2026-12-17T05:00:00Z",
   "baseline": null,
   "current": {
-    "takenAt": "2026-12-15T05:10:34Z",
+    "takenAt": "2026-12-15T12:10:35Z",
     "games": [
       {
         "gameId": "401873124",
@@ -214,7 +214,7 @@
             "roles": [
               "rushing"
             ],
-            "status": null
+            "status": "Questionable"
           },
           {
             "athleteId": "4431299",
@@ -386,17 +386,6 @@
               "rushing"
             ],
             "status": null
-          },
-          {
-            "athleteId": "4714771",
-            "name": "Drew Allar",
-            "pos": "QB",
-            "teamId": "23",
-            "teamAbbr": "PIT",
-            "roles": [
-              "qb"
-            ],
-            "status": "Out"
           }
         ]
       },
@@ -692,7 +681,7 @@
             "roles": [
               "receiving"
             ],
-            "status": null
+            "status": "Questionable"
           },
           {
             "athleteId": "4882093",
@@ -965,7 +954,7 @@
             "roles": [
               "receiving"
             ],
-            "status": "Questionable"
+            "status": null
           },
           {
             "athleteId": "4361579",
@@ -1124,7 +1113,7 @@
             "roles": [
               "rushing"
             ],
-            "status": null
+            "status": "Questionable"
           },
           {
             "athleteId": "14880",
