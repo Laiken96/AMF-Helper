@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 14,
-  "fetchedAt": "2026-12-15T03:47:19Z",
+  "fetchedAt": "2026-12-15T04:47:19Z",
   "source": "espn",
   "games": [
     {
@@ -322,8 +322,8 @@
       "kickoffUtc": "2026-12-15T01:15:00Z",
       "homeId": "30",
       "awayId": "23",
-      "status": "in_progress",
-      "statusDetail": "7:27 - 4th",
+      "status": "final",
+      "statusDetail": "Final",
       "homeScore": 27,
       "awayScore": 9,
       "venue": "EverBank Stadium",

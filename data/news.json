@@ -1,7 +1,76 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T03:47:22Z",
+  "updatedAt": "2026-12-15T04:47:24Z",
   "items": [
+    {
+      "id": "df7edf2fbfab83cf",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50785706/james-harrison-trolls-peyton-manning-form-weight-room",
+      "title": "James Harrison trolls Peyton Manning's form in the weight room",
+      "summary": null,
+      "publishedAt": "2026-12-15T04:44:04Z",
+      "teamIds": []
+    },
+    {
+      "id": "52e17a3e659c928e",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50771972/2026-nfl-week-14-pittsburgh-steelers-jacksonville-jaguars",
+      "title": "Jags dominate Steelers, move to brink of AFC South title",
+      "summary": "Jacksonville can clinch the division next week after its defense shut down Pittsburgh.",
+      "publishedAt": "2026-12-15T04:34:53Z",
+      "teamIds": [
+        "30",
+        "23"
+      ]
+    },
+    {
+      "id": "a93d086d16c44d67",
+      "source": "espn",
+      "url": "https://espn.com/nfl/recap?gameId=401873123",
+      "title": "Jaguars lean on ground game and defense to beat Steelers 27-9 in a steady rain",
+      "summary": "Bhayshul Tuten scored in his return from a two-game absence, J.K. Dobbins found the end zone in his Jacksonville...",
+      "publishedAt": "2026-12-15T04:27:33Z",
+      "teamIds": [
+        "30",
+        "23"
+      ]
+    },
+    {
+      "id": "63ca57878e5829bb",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50786146/jaguars-make-easy-work-steelers-rain-mnf",
+      "title": "Jaguars make easy work of Steelers in the rain on MNF",
+      "summary": null,
+      "publishedAt": "2026-12-15T04:18:52Z",
+      "teamIds": [
+        "30",
+        "23"
+      ]
+    },
+    {
+      "id": "3b72832a216e28aa",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-jaguars-beat-up-steelers-27-9",
+      "title": "Monday Night Football: Jaguars beat up Steelers 27-9",
+      "summary": "The Jaguars, who had lost two of their past three games, moved to 9-4 with a dominating performance.",
+      "publishedAt": "2026-12-15T04:13:54Z",
+      "teamIds": [
+        "30",
+        "23"
+      ]
+    },
+    {
+      "id": "5e32deb44b05abba",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/travis-hunters-int-sets-up-jaguars-td-27-9-lead",
+      "title": "Travis Hunter's INT sets up Jaguars TD, 27-9 lead",
+      "summary": "The Steelers have repeatedly targeted Travis Hunter, with some success, but Mason Rudolph went at the Jaguars cornerback one too many times.",
+      "publishedAt": "2026-12-15T03:53:43Z",
+      "teamIds": [
+        "30",
+        "23"
+      ]
+    },
     {
       "id": "db0fe49124e9065e",
       "source": "pft",
@@ -1557,13 +1626,12 @@
       "id": "99cdd908d4241b6c",
       "source": "cbs",
       "url": "https://cbssports.com/nfl/news/nfl-week-14-grades-every-team-browns-colts-new-life-eagles-f-early-slate",
-      "title": "NFL Week 14 grades for every team: Giants fail in showdown with Seahawks, Browns earn 'A-' for big win",
+      "title": "NFL Week 14 grades for every team: Steelers get 'D' in blowout Monday night loss, Browns earn 'A-' for big win",
       "summary": "Based on the early slate's grades, the Cleveland Browns look like they have new life as a frisky wild-card threat.",
       "publishedAt": "2026-12-14T05:09:06Z",
       "teamIds": [
         "5",
-        "19",
-        "26"
+        "23"
       ]
     },
     {
@@ -1611,75 +1679,6 @@
       "publishedAt": "2026-12-14T04:45:12Z",
       "teamIds": [
         "26"
-      ]
-    },
-    {
-      "id": "9461fb7763c48de4",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jordan-love-throws-third-td-pass-packers-lead-bills-37-27",
-      "title": "Jordan Love throws third TD pass, Packers lead Bills 37-27",
-      "summary": "Matthew Golden caught his second touchdown of the game to put Green Bay up by 10 in the fourth quarter.",
-      "publishedAt": "2026-12-14T04:08:51Z",
-      "teamIds": [
-        "2",
-        "9"
-      ]
-    },
-    {
-      "id": "5a579e5b108e7ed5",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/james-cook-ties-nfl-record-with-rushing-td-bills-down-30-27-at-start-of-fourth-quarter",
-      "title": "James Cook ties NFL record with rushing TD, Bills down 30-27 at start of fourth quarter",
-      "summary": "Don’t look now, Packers fans.",
-      "publishedAt": "2026-12-14T03:55:02Z",
-      "teamIds": [
-        "2",
-        "9"
-      ]
-    },
-    {
-      "id": "1ab54ca22f1fd93c",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/mike-tomlins-coaching-future-possible-roadblock-could-prevent-teams-from-hiring",
-      "title": "Mike Tomlin's coaching future: NFL teams looking to hire former Steelers coach face possible roadblock",
-      "summary": "Tomlin's contract with the Steelers makes things complicated",
-      "publishedAt": "2026-12-14T03:52:14Z",
-      "teamIds": [
-        "23"
-      ]
-    },
-    {
-      "id": "92737f832f38b62b",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50777048/justin-herbert-best-game-season-chargers-rout-raiders",
-      "title": "QB Justin Herbert has best game of season in Chargers' rout of Raiders",
-      "summary": "Quarterback Justin Herbert threw for a season-high 272 yards and accounted for four touchdowns in the Chargers' first game since firing offensive coordinator Mike McDaniel, a 41-18 win over the Raiders.",
-      "publishedAt": "2026-12-14T03:44:50Z",
-      "teamIds": [
-        "24"
-      ]
-    },
-    {
-      "id": "64bf39b61d7a65d0",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/eagles-players-express-support-for-nick-sirianni",
-      "title": "Eagles players express support for Nick Sirianni",
-      "summary": "The Eagles failed to show up for Sunday's game against the Colts, resulting in a 27-0 shutout loss at home to a team that entered the game with a 3-9 record.",
-      "publishedAt": "2026-12-14T03:44:41Z",
-      "teamIds": [
-        "11",
-        "21"
-      ]
-    },
-    {
-      "id": "da6fe1738cc02774",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jordan-love-td-pass-gives-packers-30-13-lead-in-third-quarter",
-      "title": "Jordan Love TD pass gives Packers 30-13 lead in third quarter",
-      "summary": "Green Bay's offense is putting it on Buffalo.",
-      "publishedAt": "2026-12-14T03:28:42Z",
-      "teamIds": [
-        "9"
       ]
     }
   ]
