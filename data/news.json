@@ -1,7 +1,42 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T02:47:35Z",
+  "updatedAt": "2026-12-15T03:47:22Z",
   "items": [
+    {
+      "id": "db0fe49124e9065e",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/matthew-stafford-on-elbow-injury-i-can-still-make-all-the-throws-i-need-to-make",
+      "title": "Matthew Stafford on elbow injury: \"I can still make all the throws I need to make\"",
+      "summary": "After Sunday's 27-12 loss to the 49ers, Rams quarterback Matthew Stafford didn't have much to say about reports that he has a UCL sprain in his throwing elbow, which may require offseason surgery.",
+      "publishedAt": "2026-12-15T03:36:33Z",
+      "teamIds": [
+        "14",
+        "25"
+      ]
+    },
+    {
+      "id": "f955d894a6dc6fab",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/rams-rt-warren-mcclendon-out-for-season-with-ruptured-triceps",
+      "title": "Rams RT Warren McClendon out for season with ruptured triceps",
+      "summary": "Rams right tackle Warren McClendon will miss the rest of the season with a ruptured triceps, coach Sean McVay said Monday.",
+      "publishedAt": "2026-12-15T03:11:39Z",
+      "teamIds": [
+        "14"
+      ]
+    },
+    {
+      "id": "72f3fcd56d18430d",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-jaguars-run-by-steelers-in-first-half-lead-17-6",
+      "title": "Monday Night Football: Jaguars run by Steelers in first half, lead 17-6",
+      "summary": "Bhayshul Tuten and JK Dobbins have combined for 101 yards and two touchdowns.",
+      "publishedAt": "2026-12-15T02:53:19Z",
+      "teamIds": [
+        "30",
+        "23"
+      ]
+    },
     {
       "id": "b66db2486f28bb30",
       "source": "pft",
@@ -141,7 +176,7 @@
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50783904/minnesota-vikings-blake-cashman-frustrated-contract-situation",
       "title": "Vikings LB Blake Cashman acknowledges frustration with contract situation",
-      "summary": "Vikings linebacker Blake Cashman said Monday he believes he deserves a contract extension and is \"frustrated\" that he hasn't received one yet with his deal set to expire after this season.",
+      "summary": "Vikings linebacker Blake Cashman said Monday he believes he deserves a contract extension and is \"frustrated\" that he hasn't received one yet, with his deal set to expire after this season.",
       "publishedAt": "2026-12-14T23:41:52Z",
       "teamIds": [
         "16"
@@ -327,6 +362,20 @@
       "publishedAt": "2026-12-14T21:50:55Z",
       "teamIds": [
         "21"
+      ]
+    },
+    {
+      "id": "62385c52a1c600c4",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/2027-nfl-draft-order-first-round-picks-dolphins-jeremiah-smith-sweepstakes",
+      "title": "2027 NFL Draft order, full list of first-round picks: Dolphins take lead in Jeremiah Smith sweepstakes",
+      "summary": "Miami, the Titans and the Chargers headline the battle for the No. 1 overall pick, while the Jets hold three selections inside the top 12",
+      "publishedAt": "2026-12-14T21:42:44Z",
+      "teamIds": [
+        "24",
+        "15",
+        "20",
+        "10"
       ]
     },
     {
@@ -1629,50 +1678,6 @@
       "title": "Jordan Love TD pass gives Packers 30-13 lead in third quarter",
       "summary": "Green Bay's offense is putting it on Buffalo.",
       "publishedAt": "2026-12-14T03:28:42Z",
-      "teamIds": [
-        "9"
-      ]
-    },
-    {
-      "id": "163d18cbbdfdd90d",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/justin-herbert-resurgence-chargers-oc-jim-harbaugh",
-      "title": "Justin Herbert's resurgence raises questions about delayed OC change for Chargers",
-      "summary": "Justin Herbert delivered his best performance in months with a new play-caller, offering a glimpse of his old self while raising questions about why the Chargers waited so long to make a change",
-      "publishedAt": "2026-12-14T03:17:27Z",
-      "teamIds": [
-        "24"
-      ]
-    },
-    {
-      "id": "044dd83bdbab4310",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/josh-allen-sets-franchise-record-for-td-passes-packers-lead-23-13-at-halftime",
-      "title": "Josh Allen sets franchise record for TD passes, Packers lead 23-13 at halftime",
-      "summary": "Allen threw his 238th career regular-season touchdown pass late in the second quarter.",
-      "publishedAt": "2026-12-14T03:09:46Z",
-      "teamIds": [
-        "9"
-      ]
-    },
-    {
-      "id": "183a7dd9ef3a9cc4",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50776564/rams-matthew-stafford-eases-worries-ailing-elbow",
-      "title": "Rams' Matthew Stafford: Elbow fine, able to make throws all over field",
-      "summary": "Rams QB Matthew Stafford said his ailing elbow isn't affecting his ability to make throws to all parts of the field.",
-      "publishedAt": "2026-12-14T02:45:56Z",
-      "teamIds": [
-        "14"
-      ]
-    },
-    {
-      "id": "08d7eb3a61dc0034",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50776745/packers-tucker-kraft-carted-knee-injury-vs-bills",
-      "title": "Packers' Tucker Kraft carted off with knee injury vs. Bills",
-      "summary": "Packers TE Tucker Kraft was carted off with a knee injury Sunday night.",
-      "publishedAt": "2026-12-14T02:44:09Z",
       "teamIds": [
         "9"
       ]
