@@ -1,7 +1,42 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T22:47:18Z",
+  "updatedAt": "2026-12-16T23:47:35Z",
   "items": [
+    {
+      "id": "fd4fb66043cbedc7",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/packers-put-tucker-kraft-on-injured-reserve",
+      "title": "Packers put Tucker Kraft on injured reserve",
+      "summary": "Packers tight end Tucker Kraft tore his MCL last Sunday and he was officially ruled out for the rest of the regular season on Wednesday.",
+      "publishedAt": "2026-12-16T23:30:21Z",
+      "teamIds": [
+        "9"
+      ]
+    },
+    {
+      "id": "6eaddee0f50bd9b3",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50803053/jaguars-parker-washington-return-3-game-absence",
+      "title": "Jaguars' Parker Washington to return after 3-game absence",
+      "summary": "Jaguars receiver Parker Washington will make his return from a shoulder injury on Sunday vs. the Texans as Jacksonville looks to potentially win the AFC South.",
+      "publishedAt": "2026-12-16T23:10:18Z",
+      "teamIds": [
+        "34",
+        "30"
+      ]
+    },
+    {
+      "id": "f661f8af7ae898c3",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/caleb-williams-contract-bears-pro-bowl-lions-fan-site",
+      "title": "Lions fan site concocts devious scheme to get rival QB Caleb Williams in Pro Bowl — at great cost to the Bears",
+      "summary": "Detroit fans are putting their hatred of Chicago aside, hoping a Pro Bowl selection for Caleb Williams could create a costly problem for the Bears",
+      "publishedAt": "2026-12-16T22:50:04Z",
+      "teamIds": [
+        "3",
+        "8"
+      ]
+    },
     {
       "id": "9def83a8e239426d",
       "source": "pft",
@@ -1572,41 +1607,6 @@
       "teamIds": [
         "4",
         "12"
-      ]
-    },
-    {
-      "id": "ea86ffc13fdb7913",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/eagles-lb-jonathan-greenard-out-for-season-will-have-ankle-surgery",
-      "title": "Eagles LB Jonathan Greenard out for season, will have ankle surgery",
-      "summary": "Eagles head coach Nick Sirianni said that the team won't be changing their approach as they finish out a losing season, but their defensive approach will no longer include linebacker Jonathan Greenard.",
-      "publishedAt": "2026-12-15T21:56:54Z",
-      "teamIds": [
-        "21"
-      ]
-    },
-    {
-      "id": "c8cffd04266a787d",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-place-devin-bush-stephen-carlson-on-injured-reserve",
-      "title": "Bears place Devin Bush, Stephen Carlson on injured reserve",
-      "summary": "The Bears have made roster moves for two players who suffered season-ending injuries during Sunday's win over the Dolphins.",
-      "publishedAt": "2026-12-15T21:56:33Z",
-      "teamIds": [
-        "3",
-        "15"
-      ]
-    },
-    {
-      "id": "f2e22ae70ce51e4e",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50792168/texans-claim-former-patriots-dl-christian-barmore-waivers",
-      "title": "Texans claim former Patriots DL Christian Barmore off waivers",
-      "summary": "Defensive lineman Christian Barmore, who was released by the Patriots on Monday, has been claimed off waivers by the Texans.",
-      "publishedAt": "2026-12-15T21:46:03Z",
-      "teamIds": [
-        "34",
-        "17"
       ]
     }
   ]
