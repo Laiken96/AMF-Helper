@@ -1,7 +1,51 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T11:47:19Z",
+  "updatedAt": "2026-12-16T12:31:35Z",
   "items": [
+    {
+      "id": "53f0e2b84f74593e",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-mccarthy-no-negatives-to-dk-metcalfs-sideline-exchange-with-mason-rudolph",
+      "title": "Mike McCarthy: No negatives to DK Metcalf's sideline exchange with Mason Rudolph",
+      "summary": "Monday night's broadcast caught Steelers wide receiver DK Metcalf giving quarterback Mason Rudolph a piece of his mind after Rudolph threw an interception in the fourth quarter, but head coach Mike McCarthy wasn't bothered by the interaction.",
+      "publishedAt": "2026-12-16T12:16:00Z",
+      "teamIds": [
+        "23"
+      ]
+    },
+    {
+      "id": "7cb942f88093b6b5",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/bucky-irving-says-hes-closing-a-chapter-in-apparent-retirement-announcement",
+      "title": "Bucky Irving says he's \"closing a chapter\" in apparent retirement announcement",
+      "summary": "\"At 24, I’m closing a chapter that meant everything to me,\" Irving wrote.",
+      "publishedAt": "2026-12-16T11:59:22Z",
+      "teamIds": []
+    },
+    {
+      "id": "67d514abbee59fd4",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/afc-playoff-picture-ranking-wild-card-contenders-steelers-browns",
+      "title": "AFC playoff picture: Ranking wild card contenders as Steelers, Browns battle for final postseason spot",
+      "summary": "The AFC North could send three teams to the playoffs, but Pittsburgh and Cleveland are not safe just yet",
+      "publishedAt": "2026-12-16T11:52:23Z",
+      "teamIds": [
+        "5",
+        "23"
+      ]
+    },
+    {
+      "id": "8f1b90d2507b2e5b",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-optimistic-that-myles-price-nfls-top-return-man-will-play-against-the-lions",
+      "title": "Vikings optimistic that Myles Price, NFL's top return man, will play against the Lions",
+      "summary": "In a season when the Vikings haven't made many big plays on offense, they have the best special teams playmaker in the NFL in Myles Price.",
+      "publishedAt": "2026-12-16T11:50:04Z",
+      "teamIds": [
+        "8",
+        "16"
+      ]
+    },
     {
       "id": "f9ee8e8f6db68f7a",
       "source": "espn",
@@ -1544,53 +1588,6 @@
       "teamIds": [
         "30"
       ]
-    },
-    {
-      "id": "f069eee8b2aa285e",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-mccarthy-after-27-9-loss-to-jaguars-we-need-to-clean-our-own-house",
-      "title": "Mike McCarthy after 27-9 loss to Jaguars: We need to \"clean our own house\"",
-      "summary": "The Steelers had won two games in a row since the very public implosion of quarterback Aaron Rodgers's relationship with the team.",
-      "publishedAt": "2026-12-15T05:38:30Z",
-      "teamIds": [
-        "30",
-        "23"
-      ]
-    },
-    {
-      "id": "eeaff1c50b807cb5",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50786518/travis-hunter-addresses-field-exchange-dk-metcalf",
-      "title": "Travis Hunter addresses on-field exchange with DK Metcalf",
-      "summary": null,
-      "publishedAt": "2026-12-15T05:20:56Z",
-      "teamIds": [
-        "30",
-        "23"
-      ]
-    },
-    {
-      "id": "62385c52a1c600c4",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/2027-nfl-draft-order-first-round-picks-dolphins-jeremiah-smith-sweepstakes",
-      "title": "2027 NFL Draft order, full list of first-round picks: Dolphins take lead in Jeremiah Smith sweepstakes",
-      "summary": "Miami, the Titans and the Chargers headline the battle for the No. 1 overall pick, while the Jets hold three selections inside the top 12",
-      "publishedAt": "2026-12-15T04:45:59Z",
-      "teamIds": [
-        "24",
-        "15",
-        "20",
-        "10"
-      ]
-    },
-    {
-      "id": "df7edf2fbfab83cf",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50785706/james-harrison-trolls-peyton-manning-form-weight-room",
-      "title": "James Harrison trolls Peyton Manning's form in the weight room",
-      "summary": null,
-      "publishedAt": "2026-12-15T04:44:04Z",
-      "teamIds": []
     }
   ]
 }
