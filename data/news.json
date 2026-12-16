@@ -1,7 +1,39 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T03:47:34Z",
+  "updatedAt": "2026-12-16T04:47:18Z",
   "items": [
+    {
+      "id": "82ec5f3abc2a06df",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/ohio-state-dbs-jaylen-mcclain-jermaine-mathews-declare-for-nfl-draft",
+      "title": "Ohio State DBs Jaylen McClain, Jermaine Mathews declare for NFL draft",
+      "summary": "Ohio State is losing safety Jaylen McClain and cornerback Jermaine Mathews Jr. to the NFL as the Buckeyes defensive backs have declared for the 2027 draft.",
+      "publishedAt": "2026-12-16T04:39:21Z",
+      "teamIds": []
+    },
+    {
+      "id": "77fd9d6eab490e86",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/dallas-goedert-listed-as-limited-as-he-seeks-to-return-from-shoulder-injury",
+      "title": "Dallas Goedert listed as limited as he seeks to return from shoulder injury",
+      "summary": "The Eagles began preparations for Saturday's game against the Seahawks, holding a walkthrough Tuesday.",
+      "publishedAt": "2026-12-16T04:18:59Z",
+      "teamIds": [
+        "21",
+        "26"
+      ]
+    },
+    {
+      "id": "aa4f7a4b42dc0de9",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-evans-returns-to-a-limited-practice-giving-him-a-chance-to-play-thursday",
+      "title": "Mike Evans returns to a limited practice, giving him a chance to play Thursday",
+      "summary": "49ers wide receiver Mike Evans returned to practice Tuesday as a limited participant.",
+      "publishedAt": "2026-12-16T03:55:52Z",
+      "teamIds": [
+        "25"
+      ]
+    },
     {
       "id": "fe91eed4fc779f1f",
       "source": "pft",
@@ -760,8 +792,8 @@
       "id": "0b113d62cd805120",
       "source": "cbs",
       "url": "https://cbssports.com/nfl/news/is-bucky-irving-retiring-buccaneers-running-back-cryptic-messages-barry-sanders-instagam",
-      "title": "Is Bucky Irving retiring? Buccaneers running back posts cryptic messages on social media",
-      "summary": "Irving's posts would suggest that he is seriously considering walking away from football.",
+      "title": "Is Bucky Irving retiring? Buccaneers star running back posts cryptic messages on social media",
+      "summary": "Irving's posts appear to suggest that he is seriously considering walking away from football.",
       "publishedAt": "2026-12-15T17:19:10Z",
       "teamIds": [
         "27"
@@ -1569,40 +1601,6 @@
       "publishedAt": "2026-12-15T03:11:39Z",
       "teamIds": [
         "14"
-      ]
-    },
-    {
-      "id": "72f3fcd56d18430d",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-jaguars-run-by-steelers-in-first-half-lead-17-6",
-      "title": "Monday Night Football: Jaguars run by Steelers in first half, lead 17-6",
-      "summary": "Bhayshul Tuten and JK Dobbins have combined for 101 yards and two touchdowns.",
-      "publishedAt": "2026-12-15T02:53:19Z",
-      "teamIds": [
-        "30",
-        "23"
-      ]
-    },
-    {
-      "id": "b66db2486f28bb30",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/demeco-ryans-blame-me-for-texans-late-game-struggles",
-      "title": "DeMeco Ryans: Blame me for Texans' late-game struggles",
-      "summary": "The Texans tied an NFL record on Sunday, losing a seventh game while leading or tied in the final two minutes.",
-      "publishedAt": "2026-12-15T02:34:39Z",
-      "teamIds": [
-        "34"
-      ]
-    },
-    {
-      "id": "c85b1770af9dd2a0",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/j-k-dobbins-scores-in-his-jaguars-debut-for-10-6-lead",
-      "title": "J.K. Dobbins scores in his Jaguars debut for 10-6 lead",
-      "summary": "J.K.",
-      "publishedAt": "2026-12-15T02:26:03Z",
-      "teamIds": [
-        "30"
       ]
     }
   ]
