@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T20:47:25Z",
+  "updatedAt": "2026-12-16T05:47:23Z",
   "weeks": [
     {
       "season": 2026,
@@ -80,6 +80,15 @@
       "week": 16,
       "weekFile": "weeks/2026-2-16.json",
       "tipsFile": "tips/2026-2-16.json",
+      "reviewFile": null,
+      "opinionFile": null
+    },
+    {
+      "season": 2026,
+      "seasonType": 2,
+      "week": 17,
+      "weekFile": "weeks/2026-2-17.json",
+      "tipsFile": null,
       "reviewFile": null,
       "opinionFile": null
     }
