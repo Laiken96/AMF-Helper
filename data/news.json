@@ -1,7 +1,28 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T23:47:18Z",
+  "updatedAt": "2026-12-16T00:30:37Z",
   "items": [
+    {
+      "id": "61884fa3b659becf",
+      "source": "espn",
+      "url": "https://espn.com/fantasy/football/story/_/id/50792654/most-common-players-fantasy-football-playoff-teams",
+      "title": "Jaxon Smith-Njigba is the most common player on fantasy football playoff teams",
+      "summary": "Tristan H. Cockcroft highlights the players found on the highest percentage of teams in ESPN Fantasy leagues.",
+      "publishedAt": "2026-12-16T00:16:50Z",
+      "teamIds": []
+    },
+    {
+      "id": "7a595b659a69b895",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/foxs-week-14-early-window-led-by-chiefs-bengals-barely-beats-cbss-week-14-early-window",
+      "title": "Fox's Week 14 early window, led by Chiefs-Bengals, barely beats CBS's Week 14 early window",
+      "summary": "When it comes to Week 14 of the 2026 NFL season, the biggest upset comes from the TV ratings.",
+      "publishedAt": "2026-12-16T00:04:10Z",
+      "teamIds": [
+        "4",
+        "12"
+      ]
+    },
     {
       "id": "7f3ce4bb36cbb96e",
       "source": "espn",
@@ -1590,28 +1611,6 @@
       "publishedAt": "2026-12-14T23:43:54Z",
       "teamIds": [
         "33"
-      ]
-    },
-    {
-      "id": "7fe4ce569c37c291",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-work-out-ol-mekhi-becton",
-      "title": "Bills work out OL Mekhi Becton",
-      "summary": "The Bills worked out offensive lineman Mekhi Becton on Monday, according to the NFL's transactions report.",
-      "publishedAt": "2026-12-14T23:43:13Z",
-      "teamIds": [
-        "2"
-      ]
-    },
-    {
-      "id": "2804f01d3dc96c7c",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50783904/minnesota-vikings-blake-cashman-frustrated-contract-situation",
-      "title": "Vikings LB Blake Cashman acknowledges frustration with contract situation",
-      "summary": "Vikings linebacker Blake Cashman said Monday he believes he deserves a contract extension and is \"frustrated\" that he hasn't received one yet, with his deal set to expire after this season.",
-      "publishedAt": "2026-12-14T23:41:52Z",
-      "teamIds": [
-        "16"
       ]
     }
   ]
