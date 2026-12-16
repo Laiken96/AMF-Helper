@@ -1,7 +1,16 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T12:31:35Z",
+  "updatedAt": "2026-12-16T12:47:23Z",
   "items": [
+    {
+      "id": "dc86afb4360e0a42",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/nfl-qb-power-rankings-week-15-brock-purdy-patrick-mahomes-shedeur-sanders",
+      "title": "NFL QB Power Rankings Week 15: Brock Purdy's historic surge continues as Patrick Mahomes struggles",
+      "summary": "Brock Purdy continues his historic run atop the rankings, while Patrick Mahomes struggles and several quarterbacks make dramatic moves entering Week 15",
+      "publishedAt": "2026-12-16T12:16:57Z",
+      "teamIds": []
+    },
     {
       "id": "53f0e2b84f74593e",
       "source": "pft",
@@ -1576,17 +1585,6 @@
       "publishedAt": "2026-12-15T05:41:00Z",
       "teamIds": [
         "25"
-      ]
-    },
-    {
-      "id": "79399d94df81c15d",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50786598/jaguars-place-qb-lawrence-concussion-protocol-win",
-      "title": "Jaguars place Trevor Lawrence in concussion protocol after win",
-      "summary": "Jaguars QB Trevor Lawrence suffered a concussion in Monday night's win over the Steelers, and he has been placed in the concussion protocol.",
-      "publishedAt": "2026-12-15T05:39:35Z",
-      "teamIds": [
-        "30"
       ]
     }
   ]
