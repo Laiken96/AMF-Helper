@@ -1216,7 +1216,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-17T18:20:27Z",
+    "takenAt": "2026-12-17T18:40:39Z",
     "games": [
       {
         "gameId": "401873124",
@@ -1943,7 +1943,7 @@
             "roles": [
               "rushing"
             ],
-            "status": null
+            "status": "Questionable"
           },
           {
             "athleteId": "4869645",
@@ -2427,6 +2427,16 @@
     ]
   },
   "changes": [
+    {
+      "gameId": "401873133",
+      "athleteId": "4711533",
+      "name": "Ollie Gordon II",
+      "pos": "RB",
+      "teamAbbr": "MIA",
+      "kind": "neu",
+      "from": null,
+      "to": "Questionable"
+    },
     {
       "gameId": "401873133",
       "athleteId": "4248528",
