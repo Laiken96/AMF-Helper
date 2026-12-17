@@ -1216,7 +1216,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-17T18:40:39Z",
+    "takenAt": "2026-12-17T19:20:52Z",
     "games": [
       {
         "gameId": "401873124",
@@ -2301,7 +2301,7 @@
             "roles": [
               "rushing"
             ],
-            "status": null
+            "status": "Questionable"
           },
           {
             "athleteId": "14880",
@@ -2443,6 +2443,16 @@
       "name": "Christian Watson",
       "pos": "WR",
       "teamAbbr": "GB",
+      "kind": "neu",
+      "from": null,
+      "to": "Questionable"
+    },
+    {
+      "gameId": "401873138",
+      "athleteId": "4429795",
+      "name": "Jahmyr Gibbs",
+      "pos": "RB",
+      "teamAbbr": "DET",
       "kind": "neu",
       "from": null,
       "to": "Questionable"
