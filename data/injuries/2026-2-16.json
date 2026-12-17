@@ -6,7 +6,7 @@
   "baselineFrom": "2026-12-24T05:00:00Z",
   "baseline": null,
   "current": {
-    "takenAt": "2026-12-16T23:47:31Z",
+    "takenAt": "2026-12-17T01:47:21Z",
     "games": [
       {
         "gameId": "401873140",
@@ -711,17 +711,6 @@
               "rushing"
             ],
             "status": null
-          },
-          {
-            "athleteId": "3916387",
-            "name": "Lamar Jackson",
-            "pos": "QB",
-            "teamId": "33",
-            "teamAbbr": "BAL",
-            "roles": [
-              "qb"
-            ],
-            "status": "Injured Reserve"
           },
           {
             "athleteId": "4429615",

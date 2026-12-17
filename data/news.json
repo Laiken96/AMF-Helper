@@ -1,7 +1,16 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T00:47:21Z",
+  "updatedAt": "2026-12-17T01:47:24Z",
   "items": [
+    {
+      "id": "313807045c2f3c27",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50803326/beyonce-jay-z-super-bowl-lxi",
+      "title": "Jay-Z's Super Bowl halftime debut could be a family affair",
+      "summary": "The Carters could spend Valentine's Day sharing the Super Bowl halftime stage for the first time.",
+      "publishedAt": "2026-12-17T01:43:43Z",
+      "teamIds": []
+    },
     {
       "id": "5b90fb4b3bc05192",
       "source": "espn",
@@ -11,6 +20,18 @@
       "publishedAt": "2026-12-17T00:40:35Z",
       "teamIds": [
         "11"
+      ]
+    },
+    {
+      "id": "265dc5ba4cd38108",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/nfl-week-15-injuries-lions-bucky-irving-excused-from-practice",
+      "title": "NFL Week 15 injuries: Lions licking wounds; Bucky Irving excused from practice by Bucs",
+      "summary": "Trevor Lawrence enters concussion protocol on a short week, Mike Evans and Deebo Samuel are questionable for Thursday night, and updates on every practice report",
+      "publishedAt": "2026-12-17T00:37:41Z",
+      "teamIds": [
+        "8",
+        "27"
       ]
     },
     {
@@ -1556,6 +1577,15 @@
       ]
     },
     {
+      "id": "34eb16788c0ea78d",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/nfl-head-coach-hot-seat-rankings-kellen-moore-feeling-heat-entering-week-15",
+      "title": "NFL head coach hot seat rankings: Kellen Moore among coaches who are feeling the heat entering Week 15",
+      "summary": "Moore is one of eight head coaches who might be coaching for his job",
+      "publishedAt": "2026-12-15T22:49:03Z",
+      "teamIds": []
+    },
+    {
       "id": "43f7b10108c22010",
       "source": "espn",
       "url": "https://espn.com/fantasy/football/story/_/id/50117108/fantasy-football-2026-strength-schedule-rest-season",
@@ -1573,39 +1603,6 @@
       "publishedAt": "2026-12-15T22:48:21Z",
       "teamIds": [
         "16"
-      ]
-    },
-    {
-      "id": "b4e6a9b35584aee3",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50792551/eagles-put-jonathan-greenard-season-ending-ir",
-      "title": "Eagles place pass rushers Jonathan Greenard, Jalyx Hunt on IR",
-      "summary": "The Eagles placed edge rushers Jonathan Greenard and Jalyx Hunt on injured reserve, ending their 2026 seasons.",
-      "publishedAt": "2026-12-15T22:37:24Z",
-      "teamIds": [
-        "21"
-      ]
-    },
-    {
-      "id": "c48f7e01c1ababca",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/titans-claim-dt-demonte-capehart",
-      "title": "Titans claim DT DeMonte Capehart",
-      "summary": "The Titans are making a change to their defensive line for the final weeks of the regular season.",
-      "publishedAt": "2026-12-15T22:35:04Z",
-      "teamIds": [
-        "10"
-      ]
-    },
-    {
-      "id": "12e3b6c96616ced1",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-sign-k-ben-sauls-to-practice-squad-after-dominic-zvada-missed-another-kick",
-      "title": "Giants sign K Ben Sauls to practice squad after Dominic Zvada missed another kick",
-      "summary": "The Giants brought in competition for Dominic Zvada after he missed another field goal Sunday.",
-      "publishedAt": "2026-12-15T22:31:22Z",
-      "teamIds": [
-        "19"
       ]
     }
   ]
