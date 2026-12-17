@@ -1216,7 +1216,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-17T21:40:37Z",
+    "takenAt": "2026-12-17T21:50:30Z",
     "games": [
       {
         "gameId": "401873124",
@@ -1909,7 +1909,7 @@
             "roles": [
               "receiving"
             ],
-            "status": "Questionable"
+            "status": null
           },
           {
             "athleteId": "4819231",
@@ -2443,16 +2443,6 @@
       "name": "Ollie Gordon II",
       "pos": "RB",
       "teamAbbr": "MIA",
-      "kind": "neu",
-      "from": null,
-      "to": "Questionable"
-    },
-    {
-      "gameId": "401873133",
-      "athleteId": "4248528",
-      "name": "Christian Watson",
-      "pos": "WR",
-      "teamAbbr": "GB",
       "kind": "neu",
       "from": null,
       "to": "Questionable"
