@@ -1216,7 +1216,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-17T20:00:52Z",
+    "takenAt": "2026-12-17T21:10:32Z",
     "games": [
       {
         "gameId": "401873124",
@@ -1783,7 +1783,7 @@
             "roles": [
               "rushing"
             ],
-            "status": "Questionable"
+            "status": null
           },
           {
             "athleteId": "4688380",
@@ -2427,16 +2427,6 @@
     ]
   },
   "changes": [
-    {
-      "gameId": "401873131",
-      "athleteId": "3916148",
-      "name": "Tony Pollard",
-      "pos": "RB",
-      "teamAbbr": "TEN",
-      "kind": "neu",
-      "from": null,
-      "to": "Questionable"
-    },
     {
       "gameId": "401873133",
       "athleteId": "4711533",
