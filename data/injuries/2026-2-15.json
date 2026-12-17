@@ -1216,7 +1216,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-17T21:50:30Z",
+    "takenAt": "2026-12-17T22:01:03Z",
     "games": [
       {
         "gameId": "401873124",
@@ -1869,7 +1869,7 @@
             "roles": [
               "receiving"
             ],
-            "status": "Questionable"
+            "status": null
           },
           {
             "athleteId": "4882093",
@@ -2378,17 +2378,6 @@
             "status": null
           },
           {
-            "athleteId": "4240391",
-            "name": "Tommy DeVito",
-            "pos": "QB",
-            "teamId": "17",
-            "teamAbbr": "NE",
-            "roles": [
-              "qb"
-            ],
-            "status": "Questionable"
-          },
-          {
             "athleteId": "4427095",
             "name": "DeMario Douglas",
             "pos": "WR",
@@ -2397,7 +2386,7 @@
             "roles": [
               "receiving"
             ],
-            "status": null
+            "status": "Questionable"
           },
           {
             "athleteId": "4431452",
@@ -2420,7 +2409,7 @@
             "roles": [
               "rushing"
             ],
-            "status": null
+            "status": "Questionable"
           }
         ]
       }
@@ -2436,6 +2425,16 @@
       "kind": "neu",
       "from": null,
       "to": "Questionable"
+    },
+    {
+      "gameId": "401873132",
+      "athleteId": "4432620",
+      "name": "Parker Washington",
+      "pos": "WR",
+      "teamAbbr": "JAX",
+      "kind": "weg",
+      "from": "Questionable",
+      "to": null
     },
     {
       "gameId": "401873133",
@@ -2466,6 +2465,36 @@
       "kind": "weg",
       "from": "Questionable",
       "to": null
+    },
+    {
+      "gameId": "401873139",
+      "athleteId": "4240391",
+      "name": "Tommy DeVito",
+      "pos": "QB",
+      "teamAbbr": "NE",
+      "kind": "weg",
+      "from": "Questionable",
+      "to": null
+    },
+    {
+      "gameId": "401873139",
+      "athleteId": "4427095",
+      "name": "DeMario Douglas",
+      "pos": "WR",
+      "teamAbbr": "NE",
+      "kind": "neu",
+      "from": null,
+      "to": "Questionable"
+    },
+    {
+      "gameId": "401873139",
+      "athleteId": "4569173",
+      "name": "Rhamondre Stevenson",
+      "pos": "RB",
+      "teamAbbr": "NE",
+      "kind": "neu",
+      "from": null,
+      "to": "Questionable"
     }
   ]
 }
