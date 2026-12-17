@@ -1,7 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T02:31:58Z",
+  "updatedAt": "2026-12-17T02:47:19Z",
   "items": [
+    {
+      "id": "557f4a11dac6bc5f",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/steelers-jaguars-had-only-13-8-million-viewers-for-abc-espn-multicast",
+      "title": "Steelers-Jaguars had only 13.8 million viewers for ABC/ESPN multicast",
+      "summary": "Pittsburgh's two-game, post-Aaron Rodgers winning streak ended with a thud on Monday night in Jacksonville.",
+      "publishedAt": "2026-12-17T02:40:33Z",
+      "teamIds": [
+        "30",
+        "23"
+      ]
+    },
     {
       "id": "4804738707cf364a",
       "source": "pft",
@@ -1592,15 +1604,6 @@
       "title": "NFL head coach hot seat rankings: Kellen Moore among coaches who are feeling the heat entering Week 15",
       "summary": "Moore is one of eight head coaches who might be coaching for his job",
       "publishedAt": "2026-12-15T22:49:03Z",
-      "teamIds": []
-    },
-    {
-      "id": "43f7b10108c22010",
-      "source": "espn",
-      "url": "https://espn.com/fantasy/football/story/_/id/50117108/fantasy-football-2026-strength-schedule-rest-season",
-      "title": "Strength of schedule (SOS): Every team's year-to-date and rest-of-season ratings",
-      "summary": "Ranking each team's remaining schedule and how it might impact every position's fantasy performance.",
-      "publishedAt": "2026-12-15T22:48:36Z",
       "teamIds": []
     }
   ]
