@@ -1,7 +1,52 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T12:47:22Z",
+  "updatedAt": "2026-12-17T13:47:26Z",
   "items": [
+    {
+      "id": "d828cb996c783d13",
+      "source": "espn",
+      "url": "https://espn.com/fantasy/football/story/_/id/50789151/fantasy-playbook-projections-lineup-locks-week-15-shadow",
+      "title": "Fantasy playbook: Week 15's lineup locks and projected scores for each game",
+      "summary": "An all-encompassing look at the matchups to exploit or avoid and lineup locks in fantasy, as well as projected scores for all NFL games.",
+      "publishedAt": "2026-12-17T13:38:16Z",
+      "teamIds": []
+    },
+    {
+      "id": "42913b59e53bfe72",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/nfl-week-15-playoff-picture-2026-postseason",
+      "title": "NFL Week 15 playoff picture: Five games that could dramatically alter postseason chances",
+      "summary": "The dek should establish the playoff implications and explain why the projections make this analysis different from a standard Week 15 preview",
+      "publishedAt": "2026-12-17T13:11:57Z",
+      "teamIds": []
+    },
+    {
+      "id": "07b2bf7c6ca593b9",
+      "source": "cbs",
+      "url": "https://cbssports.com/betting/news/week-15-nfl-betting-odds-lines-totals-spreads",
+      "title": "Week 15 NFL odds, lines, totals, spreads for every game, including 49ers-Chargers, Bears-Bills, more",
+      "summary": "Check out the latest Week 15 NFL odds, lines, and spreads for every matchup, including 49ers-Chargers and Bills-Bears.",
+      "publishedAt": "2026-12-17T13:10:23Z",
+      "teamIds": [
+        "2",
+        "3",
+        "24",
+        "25"
+      ]
+    },
+    {
+      "id": "5cff3e7703e3c33b",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/nfl-week-15-picks-experts-bears-bills-chiefs-2026",
+      "title": "NFL Week 15 picks against the spread: Experts disagree on Bears-Bills, predict Chiefs rebound",
+      "summary": "CBS Sports writers Jordan Dajani and Jared Dubin predict this weekend's top games",
+      "publishedAt": "2026-12-17T12:27:54Z",
+      "teamIds": [
+        "2",
+        "3",
+        "12"
+      ]
+    },
     {
       "id": "6f993374bacb435c",
       "source": "pft",
@@ -1576,48 +1621,6 @@
       "teamIds": [
         "9",
         "15"
-      ]
-    },
-    {
-      "id": "b74765f75555ab35",
-      "source": "espn",
-      "url": "https://espn.com/nfl/draft2027/story/_/id/50772386/2027-nfl-mock-drafts-predictions-kiper-yates-reid-jeremiah",
-      "title": "2027 NFL mock drafts: Latest player, team pick predictions",
-      "summary": "Check out our experts' NFL mock drafts for the 2027 cycle, including projected landing spots for all the top quarterbacks.",
-      "publishedAt": "2026-12-16T11:17:44Z",
-      "teamIds": []
-    },
-    {
-      "id": "c269c8427d56eace",
-      "source": "espn",
-      "url": "https://espn.com/nfl/draft2027/story/_/id/50771977/2027-nfl-draft-rankings-top-prospects-position-board",
-      "title": "2027 NFL draft rankings: Top players at every position from Kiper, Reid, Yates",
-      "summary": "Who are the best draft prospects at every position? Our analysts give their top fives, plus their combined overall top-10 ranking for the 2027 class.",
-      "publishedAt": "2026-12-16T11:15:56Z",
-      "teamIds": []
-    },
-    {
-      "id": "6fc90d8406a0c378",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50789628/week-15-buzz-fantasy-predictions-graziano-fowler-2026",
-      "title": "NFL Week 15 latest intel, buzz questions, news, fantasy tips: What we're hearing",
-      "summary": "Will the Eagles really move on from Nick Sirianni? Which coordinators could get head coach interest? And could the Commanders jump the Giants?",
-      "publishedAt": "2026-12-16T11:14:53Z",
-      "teamIds": [
-        "19",
-        "21",
-        "28"
-      ]
-    },
-    {
-      "id": "98fe5f542473e4d4",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50790048/los-angeles-rams-fix-mental-errors-playoff-run",
-      "title": "Rams need to fix mental errors if they hope to make playoff run",
-      "summary": "Los Angeles knows it has to fix it -- and fast -- down the stretch before a playoff spot slips out of reach.",
-      "publishedAt": "2026-12-16T11:00:08Z",
-      "teamIds": [
-        "14"
       ]
     }
   ]
