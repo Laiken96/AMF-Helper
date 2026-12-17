@@ -1,7 +1,30 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T16:41:26Z",
+  "updatedAt": "2026-12-17T17:47:22Z",
   "items": [
+    {
+      "id": "5486fc8d52deeb42",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/pick-six-full-nfl-week-15-picks-playoff-clinch-scenarios-49ers-chargers-predictions-tnf",
+      "title": "Pick Six: Full NFL Week 15 picks, plus playoff clinch scenarios and 49ers-Chargers predictions for TNF",
+      "summary": "Here's everything you need to know about the NFL for Dec. 17",
+      "publishedAt": "2026-12-17T17:29:32Z",
+      "teamIds": [
+        "24",
+        "25"
+      ]
+    },
+    {
+      "id": "d8f6453567a1ceff",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/a-j-browns-season-ends-with-11-catches-and-the-highest-drop-rate-in-the-nfl",
+      "title": "A.J. Brown's season ends with 11 catches, and the highest drop rate in the NFL",
+      "summary": "The Patriots traded for wide receiver A.J.",
+      "publishedAt": "2026-12-17T16:50:16Z",
+      "teamIds": [
+        "17"
+      ]
+    },
     {
       "id": "5c119ddcd235bf04",
       "source": "espn",
@@ -52,6 +75,17 @@
       "summary": null,
       "publishedAt": "2026-12-17T16:24:10Z",
       "teamIds": []
+    },
+    {
+      "id": "cb8b6ffcbd76404f",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/shedeur-sanders-can-absolutely-be-browns-qb-2026-nfl",
+      "title": "Why there's growing belief that Shedeur Sanders can 'absolutely' be the Browns' answer at QB",
+      "summary": "After a string of impressive performances, Sanders is changing perceptions around the league and potentially altering Cleveland's plans at quarterback",
+      "publishedAt": "2026-12-17T16:22:43Z",
+      "teamIds": [
+        "5"
+      ]
     },
     {
       "id": "e9c7ebc2ddca9aee",
@@ -1606,45 +1640,6 @@
       "teamIds": [
         "19",
         "28"
-      ]
-    },
-    {
-      "id": "b3a1b63d440cd9ef",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/caleb-williams-josh-allen-is-a-special-player-im-excited-to-face-him",
-      "title": "Caleb Williams: Josh Allen is a special player, I'm excited to face him",
-      "summary": "The Bears and Bills will play in a marquee matchup on Saturday night, which will be the first time Caleb Williams and Josh Allen play one another.",
-      "publishedAt": "2026-12-16T15:17:09Z",
-      "teamIds": [
-        "2",
-        "3"
-      ]
-    },
-    {
-      "id": "6631b57bf5c63547",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/bucky-irving-retirement-speculation-buccaneers-message-football-future",
-      "title": "Bucky Irving retirement speculation grows as Buccaneers star shares message about football future",
-      "summary": "The 24-year-old Buccaneers star fueled retirement speculation with an emotional Instagram message after a series of cryptic social media posts",
-      "publishedAt": "2026-12-16T15:04:43Z",
-      "teamIds": [
-        "27"
-      ]
-    },
-    {
-      "id": "372351c6f679e1b4",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/priscos-week-15-nfl-picks-bills-bears-vikings-lions",
-      "title": "Prisco's Week 15 NFL picks: Bills outlast Bears, Vikings tackle Lions in NFC North matchup",
-      "summary": "Pete Prisco reveals all of his Week 15 picks, including the Broncos to roll over the Raiders",
-      "publishedAt": "2026-12-16T14:55:08Z",
-      "teamIds": [
-        "2",
-        "3",
-        "7",
-        "8",
-        "13",
-        "16"
       ]
     }
   ]
