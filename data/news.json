@@ -1,7 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T04:47:24Z",
+  "updatedAt": "2026-12-17T05:47:22Z",
   "items": [
+    {
+      "id": "de86e96c106cd5ff",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50664996/ann-michael-maye-drake-maye-bakemas",
+      "title": "Tracking Ann Michael Maye's 'Bakemas' recipes -- and Drake Maye's grades",
+      "summary": "Here's every recipe Ann Michael Maye posted during her annual 'Bakemas' tradition.",
+      "publishedAt": "2026-12-17T04:55:42Z",
+      "teamIds": [
+        "17"
+      ]
+    },
     {
       "id": "6390e4aa6c2e28de",
       "source": "pft",
@@ -1595,17 +1606,6 @@
       "teamIds": [
         "14",
         "25"
-      ]
-    },
-    {
-      "id": "71672e794a44c960",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jets-place-ot-blake-freeland-on-ir",
-      "title": "Jets place OT Blake Freeland on IR",
-      "summary": "The Jets placed offensive tackle Blake Freeland on injured reserve Tuesday, the team announced.",
-      "publishedAt": "2026-12-15T23:02:40Z",
-      "teamIds": [
-        "20"
       ]
     }
   ]
