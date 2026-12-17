@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "season": 2026,
+  "seasonType": 2,
+  "week": 15,
+  "updatedAt": "2026-12-17T19:21:14Z",
+  "model": "claude-haiku-5-5",
+  "opinions": [
+    {
+      "gameId": "401873124",
+      "createdAt": "2026-12-17T19:21:14Z",
+      "winnerTeamId": "25",
+      "pWinner": 0.82,
+      "marketPickTeamId": "25",
+      "marketProb": 0.7706,
+      "reasoning": "Die 49ers (12-1) reisen als klar stärkeres Team zu den Chargers (2-11), die wichtige Defensivkräfte wie Daiyan Henley und Kimani Vidal nicht im Kader haben und bei Derwin James noch unsicher sind. Bei San Francisco fehlt CB Deommodore Lenoir, während Mike Evans und Deebo Samuel nur fraglich sind, was das Team aber nicht entscheidend schwächt. Das Wetter in SoFi Stadium ist laut Vorhersage unauffällig, daher spricht die Lage klar für die Niners.",
+      "sources": [
+        {
+          "title": "San Francisco 49ers @ Los Angeles Chargers - ESPN",
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873124/49ers-chargers"
+        },
+        {
+          "title": "San Francisco 49ers Injury Status - ESPN",
+          "url": "https://www.espn.com/nfl/team/injuries/_/name/sf/san-francisco-49ers"
+        },
+        {
+          "title": "Short Week Tests 49ers With Evans and Samuel Questionable vs. Chargers - LWOSports",
+          "url": "https://lwosports.com/short-week-tests-49ers-evans-and-samuel-questionable/"
+        },
+        {
+          "title": "49ers At Chargers Weather Forecast - NFLWeather.com",
+          "url": "https://www.nflweather.com/games/2026/week-15/49ers-at-chargers"
+        }
+      ]
+    }
+  ]
+}
