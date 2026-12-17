@@ -1,7 +1,16 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T02:47:19Z",
+  "updatedAt": "2026-12-17T03:47:22Z",
   "items": [
+    {
+      "id": "1f8e0c1ffa39120d",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/derek-carr-is-set-to-become-a-high-school-football-coach",
+      "title": "Derek Carr is set to become a high-school football coach",
+      "summary": "Former NFL quarterback Derek Carr — who last played in 2024 and who has not yet fully closed the door on playing again — will be embarking on a new chapter in his broader football career.",
+      "publishedAt": "2026-12-17T03:17:51Z",
+      "teamIds": []
+    },
     {
       "id": "557f4a11dac6bc5f",
       "source": "pft",
@@ -1596,15 +1605,6 @@
       "teamIds": [
         "4"
       ]
-    },
-    {
-      "id": "34eb16788c0ea78d",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/nfl-head-coach-hot-seat-rankings-kellen-moore-feeling-heat-entering-week-15",
-      "title": "NFL head coach hot seat rankings: Kellen Moore among coaches who are feeling the heat entering Week 15",
-      "summary": "Moore is one of eight head coaches who might be coaching for his job",
-      "publishedAt": "2026-12-15T22:49:03Z",
-      "teamIds": []
     }
   ]
 }
