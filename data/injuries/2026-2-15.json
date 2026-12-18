@@ -1216,7 +1216,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-18T18:40:33Z",
+    "takenAt": "2026-12-18T20:40:32Z",
     "games": [
       {
         "gameId": "401873124",
@@ -1562,7 +1562,7 @@
             "roles": [
               "receiving"
             ],
-            "status": "Questionable"
+            "status": null
           },
           {
             "athleteId": "8439",
@@ -2447,6 +2447,16 @@
       "kind": "neu",
       "from": null,
       "to": "Out"
+    },
+    {
+      "gameId": "401873128",
+      "athleteId": "4429615",
+      "name": "Zay Flowers",
+      "pos": "WR",
+      "teamAbbr": "BAL",
+      "kind": "weg",
+      "from": "Questionable",
+      "to": null
     },
     {
       "gameId": "401873130",
