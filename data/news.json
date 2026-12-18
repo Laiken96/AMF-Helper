@@ -1,7 +1,55 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T23:47:26Z",
+  "updatedAt": "2026-12-18T00:47:26Z",
   "items": [
+    {
+      "id": "88fc58c70ebf32de",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50813336/nfl-fashion-arrivals-week-15",
+      "title": "NFL Week 15 Arrivals: Brock Purdy keeps it clean ahead of 49ers-Chargers",
+      "summary": "Players in the NFL show us their best fits to set the tone during pregame in Week 15.",
+      "publishedAt": "2026-12-18T00:42:11Z",
+      "teamIds": [
+        "24",
+        "25"
+      ]
+    },
+    {
+      "id": "b51c87effa3edc73",
+      "source": "espn",
+      "url": "https://espn.com/nfl/preview?gameId=401873127",
+      "title": "Commanders and standout rookie LB Sonny Styles hope to shut down Falcons' running game",
+      "summary": "As with any player taken with the seventh pick in the NFL draft, the Washington Commanders had high hopes for linebacker Sonny Styles.",
+      "publishedAt": "2026-12-18T00:25:33Z",
+      "teamIds": [
+        "1",
+        "28"
+      ]
+    },
+    {
+      "id": "c7ab424690060712",
+      "source": "espn",
+      "url": "https://espn.com/nfl/preview?gameId=401873136",
+      "title": "Rams, Cowboys both seek a skid-snapping win late in seasons rife with disappointment",
+      "summary": "Although the Dallas Cowboys and the Los Angeles Rams are still part of the NFC playoff race, they're currently on the outside looking in — and...",
+      "publishedAt": "2026-12-18T00:05:40Z",
+      "teamIds": [
+        "6",
+        "14"
+      ]
+    },
+    {
+      "id": "e742dd61f84e7cf8",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/thursday-night-football-mike-evans-deebo-samuel-active-for-49ers-chargers",
+      "title": "Thursday Night Football: Mike Evans, Deebo Samuel active for 49ers-Chargers",
+      "summary": "While they were listed as questionable, Evans and Samuel will both play for the NFC West champion 49ers.",
+      "publishedAt": "2026-12-17T23:56:49Z",
+      "teamIds": [
+        "24",
+        "25"
+      ]
+    },
     {
       "id": "a11cb5db93639891",
       "source": "espn",
@@ -1625,6 +1673,15 @@
       ]
     },
     {
+      "id": "4a4e40f8197f3280",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/agents-take-nfl-players-contract-years-parker-washington-geno-smith",
+      "title": "Agent's Take: NFL players making good use of a contract year with rising performances",
+      "summary": "These six players have given themselves a chance at earning good money this offseason",
+      "publishedAt": "2026-12-16T20:59:40Z",
+      "teamIds": []
+    },
+    {
       "id": "a658f411b5de3857",
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50801827/cardinals-again-start-kedon-slovis-qb",
@@ -1633,62 +1690,6 @@
       "publishedAt": "2026-12-16T20:46:54Z",
       "teamIds": [
         "22"
-      ]
-    },
-    {
-      "id": "ad03d638f0d14421",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50801803/drake-maye-join-patriots-upcoming-kansas-city-trip",
-      "title": "Drake Maye to join Patriots on Kansas City trip in latest step in QB's recovery",
-      "summary": "Drake Maye has taken a step forward in his recovery from a fractured right fibula and will join the Patriots on their road trip to face the Chiefs on Monday.",
-      "publishedAt": "2026-12-16T20:46:29Z",
-      "teamIds": [
-        "17"
-      ]
-    },
-    {
-      "id": "b739713ac8de7749",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50801489/titans-carnell-tate-early-doubters-kept-receipts",
-      "title": "Titans rookie Carnell Tate says he heard preseason doubters: 'I kept receipts'",
-      "summary": "Carnell Tate acknowledged that he \"took it personally\" when critics doubted his ability earlier this year, adding that he \"kept receipts.\"",
-      "publishedAt": "2026-12-16T20:45:36Z",
-      "teamIds": [
-        "10"
-      ]
-    },
-    {
-      "id": "ed5b6e1a05ee64e9",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-bench-k-dominic-zvada-but-he-will-remain-on-roster",
-      "title": "Giants bench K Dominic Zvada, but he will remain on roster",
-      "summary": "The Giants are making a kicking change for this Sunday's game against the Browns.",
-      "publishedAt": "2026-12-16T20:44:33Z",
-      "teamIds": [
-        "5",
-        "19"
-      ]
-    },
-    {
-      "id": "9beea0b54ca3c0d5",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/steelers-place-travis-homer-on-injured-reserve",
-      "title": "Steelers place Travis Homer on injured reserve",
-      "summary": "The Steelers will not have one of their key special teams contributors for the rest of the regular season.",
-      "publishedAt": "2026-12-16T20:32:30Z",
-      "teamIds": [
-        "23"
-      ]
-    },
-    {
-      "id": "5061bf837007d5c5",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50801246/todd-monken-cleveland-browns-spongebob",
-      "title": "Todd Monken doesn't want Cleveland Browns players to be like Patrick Star",
-      "summary": "The Cleveland Browns coach made a pointed \"SpongeBob SquarePants\" reference in a news conference Wednesday.",
-      "publishedAt": "2026-12-16T20:32:01Z",
-      "teamIds": [
-        "5"
       ]
     }
   ]

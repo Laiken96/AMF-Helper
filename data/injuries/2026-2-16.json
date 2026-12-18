@@ -6,7 +6,7 @@
   "baselineFrom": "2026-12-24T05:00:00Z",
   "baseline": null,
   "current": {
-    "takenAt": "2026-12-17T22:47:36Z",
+    "takenAt": "2026-12-18T00:47:24Z",
     "games": [
       {
         "gameId": "401873140",
@@ -764,6 +764,17 @@
         "kickoffUtc": "2026-12-27T18:00:00Z",
         "players": [
           {
+            "athleteId": "3886812",
+            "name": "Jake Browning",
+            "pos": "QB",
+            "teamId": "24",
+            "teamAbbr": "LAC",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
+          },
+          {
             "athleteId": "4038941",
             "name": "Justin Herbert",
             "pos": "QB",
@@ -1052,6 +1063,17 @@
               "passing"
             ],
             "status": null
+          },
+          {
+            "athleteId": "4430431",
+            "name": "Kurtis Rourke",
+            "pos": "QB",
+            "teamId": "25",
+            "teamAbbr": "SF",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
           }
         ]
       },
