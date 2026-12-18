@@ -1,7 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T05:47:29Z",
+  "updatedAt": "2026-12-18T07:47:31Z",
   "items": [
+    {
+      "id": "74ce31fd0d2db3b9",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50816194/niners-lose-mike-evans-deebo-samuel-injuries-vs-chargers",
+      "title": "Niners lose Mike Evans to new Achilles injury, Deebo Samuel to shoulder issue",
+      "summary": "Niners receivers Mike Evans (Achilles) and Deebo Samuel left with injuries in Thursday night's win over the Chargers as the team closes in on the NFC's No. 1 seed.",
+      "publishedAt": "2026-12-18T07:21:44Z",
+      "teamIds": [
+        "25"
+      ]
+    },
     {
       "id": "78999b6cb7eee747",
       "source": "espn",
@@ -1685,18 +1696,6 @@
       "teamIds": [
         "1",
         "5"
-      ]
-    },
-    {
-      "id": "edfbf738c19322fe",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/davante-adams-will-not-return-to-practice-for-week-15",
-      "title": "Davante Adams will not return to practice for Week 15",
-      "summary": "The Rams will not get one of their top receivers back for Sunday's game against the Cowboys.",
-      "publishedAt": "2026-12-16T22:08:55Z",
-      "teamIds": [
-        "6",
-        "14"
       ]
     }
   ]
