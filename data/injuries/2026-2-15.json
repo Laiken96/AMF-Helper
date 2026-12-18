@@ -1216,7 +1216,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-18T20:40:32Z",
+    "takenAt": "2026-12-18T20:50:30Z",
     "games": [
       {
         "gameId": "401873124",
@@ -2313,7 +2313,7 @@
             "roles": [
               "rushing"
             ],
-            "status": "Questionable"
+            "status": null
           },
           {
             "athleteId": "14880",
@@ -2507,16 +2507,6 @@
       "kind": "wechsel",
       "from": "Questionable",
       "to": "Out"
-    },
-    {
-      "gameId": "401873138",
-      "athleteId": "4429795",
-      "name": "Jahmyr Gibbs",
-      "pos": "RB",
-      "teamAbbr": "DET",
-      "kind": "neu",
-      "from": null,
-      "to": "Questionable"
     },
     {
       "gameId": "401873139",
