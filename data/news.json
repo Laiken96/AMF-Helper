@@ -1,7 +1,51 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T21:47:49Z",
+  "updatedAt": "2026-12-18T22:47:28Z",
   "items": [
+    {
+      "id": "dec8b0339357fedf",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50821308/parsons-puts-packers-struggles-players-not-coaches",
+      "title": "Micah Parsons puts Packers' recent struggles on the players, not coaches",
+      "summary": "Packers star Micah Parsons says coach Matt LaFleur and his staff are not to blame for team's recent struggles: \"It's not play calls. It's players.\"",
+      "publishedAt": "2026-12-18T22:43:52Z",
+      "teamIds": [
+        "9"
+      ]
+    },
+    {
+      "id": "5578c5423f654bfe",
+      "source": "espn",
+      "url": "https://espn.com/college-football/story/_/id/50821305/arizona-state-wide-receiver-reed-harris-enter-nfl-draft",
+      "title": "Arizona State receiver Reed Harris to enter NFL draft",
+      "summary": "Arizona State's Reed Harris, rated as the 18th best NFL prospect by ESPN's Mel Kiper, will enter the draft after leading the Big 12 with 1,332 receiving yards.",
+      "publishedAt": "2026-12-18T22:40:37Z",
+      "teamIds": []
+    },
+    {
+      "id": "85b28be9dfa655aa",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/cardinals-list-jeremiyah-love-as-questionable-to-face-jets",
+      "title": "Cardinals list Jeremiyah Love as questionable to face Jets",
+      "summary": "Cardinals rookie running back Jeremiyah Love could make his return from injured reserve for this Sunday's game against the Jets.",
+      "publishedAt": "2026-12-18T22:01:10Z",
+      "teamIds": [
+        "22",
+        "20"
+      ]
+    },
+    {
+      "id": "90b1776d6b4ab3c0",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-elevate-cb-michael-dansby-s-maxen-hook-for-saturdays-game",
+      "title": "Seahawks elevate CB Michael Dansby, S Maxen Hook for Saturday's game",
+      "summary": "The Seahawks have added a pair of defensive backs to the roster for Saturday's game against the Eagles.",
+      "publishedAt": "2026-12-18T21:46:39Z",
+      "teamIds": [
+        "21",
+        "26"
+      ]
+    },
     {
       "id": "91477a2bd0dfff5b",
       "source": "pft",
@@ -52,7 +96,7 @@
       "source": "pft",
       "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/falcons-waive-wr-beaux-collins",
       "title": "Falcons waive WR Beaux Collins",
-      "summary": "The Falcons have made a chance at receiver.",
+      "summary": "The Falcons have made a change at receiver.",
       "publishedAt": "2026-12-18T21:29:54Z",
       "teamIds": [
         "1"
@@ -67,6 +111,18 @@
       "publishedAt": "2026-12-18T21:25:26Z",
       "teamIds": [
         "15"
+      ]
+    },
+    {
+      "id": "8e42b0553168a459",
+      "source": "cbs",
+      "url": "https://cbssports.com/betting/news/nfl-odds-picks-predictions-lines-best-bets-for-week-15-2026",
+      "title": "Week 15 NFL odds, picks, predictions: Computer model backs Broncos and Colts",
+      "summary": "SportsLine's advanced model has simulated every game on the Week 15 NFL schedule 10,000 times and locked in its NFL best bets today",
+      "publishedAt": "2026-12-18T21:24:08Z",
+      "teamIds": [
+        "7",
+        "11"
       ]
     },
     {
@@ -1617,66 +1673,6 @@
       "teamIds": [
         "34",
         "30"
-      ]
-    },
-    {
-      "id": "54ab4187bf399556",
-      "source": "cbs",
-      "url": "https://cbssports.com/betting/news/49ers-vs-chargers-odds-picks-prediction-nfl-week-15-best-bets-player-props-for-thursday-night-football",
-      "title": "49ers vs. Chargers odds, picks, prediction: NFL Week 15 best bets, player props for Thursday Night Football",
-      "summary": "CBS Sports NFL expert Will Brinson shares his top picks and props for Thursday Night Football in NFL Week 15",
-      "publishedAt": "2026-12-17T22:22:15Z",
-      "teamIds": [
-        "24",
-        "25"
-      ]
-    },
-    {
-      "id": "6448d1ed398eabd3",
-      "source": "espn",
-      "url": "https://espn.com/nfl/preview?gameId=401873139",
-      "title": "Patriots and Chiefs understand the playoff stakes when they meet Monday night at Arrowhead Stadium",
-      "summary": "The Kansas City Chiefs are headed home for the first time in nearly a month to begin a four-game fight for a possible division title.",
-      "publishedAt": "2026-12-17T22:13:45Z",
-      "teamIds": [
-        "12",
-        "17"
-      ]
-    },
-    {
-      "id": "1d04cfb5aeed3d91",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-elevate-s-jalen-stroman-for-thursday-vs-chargers",
-      "title": "49ers elevate S Jalen Stroman for Thursday vs. Chargers",
-      "summary": "The 49ers have made one roster move ahead of Thursday night’s game against the Chargers.",
-      "publishedAt": "2026-12-17T22:13:01Z",
-      "teamIds": [
-        "24",
-        "25"
-      ]
-    },
-    {
-      "id": "bc5edd6d865b5a57",
-      "source": "espn",
-      "url": "https://espn.com/nfl/preview?gameId=401873138",
-      "title": "Lions-Vikings clash kicks off a thrilling final stretch for the loaded NFC North",
-      "summary": "Over the 25 seasons of the NFL 's 32-team era, none of the eight divisions have been stacked quite like this version of the NFC North.",
-      "publishedAt": "2026-12-17T22:12:33Z",
-      "teamIds": [
-        "8",
-        "16"
-      ]
-    },
-    {
-      "id": "0f893fe6718b9530",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/chargers-activate-s-derwin-james-before-thursdays-game-vs-49ers",
-      "title": "Chargers activate S Derwin James before Thursday's game vs. 49ers",
-      "summary": "The Chargers will get a boost to their defense for Thursday night's game against the 49ers.",
-      "publishedAt": "2026-12-17T22:01:04Z",
-      "teamIds": [
-        "24",
-        "25"
       ]
     }
   ]
