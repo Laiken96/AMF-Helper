@@ -1,7 +1,121 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T10:47:21Z",
+  "updatedAt": "2026-12-18T11:47:24Z",
   "items": [
+    {
+      "id": "b02405c4c230b552",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/dak-prescott-ill-check-other-scores-but-we-have-to-focus-on-winning",
+      "title": "Dak Prescott: I'll check other scores, but we have to focus on winning",
+      "summary": "The Cowboys have done plenty of damage to their playoff hopes over their first 13 games and any remaining hope of advancing to the postseason could be snuffed out on Sunday.",
+      "publishedAt": "2026-12-18T11:44:32Z",
+      "teamIds": [
+        "6"
+      ]
+    },
+    {
+      "id": "2989cd90bf14f16c",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50809766/2027-offseason-surprise-cuts-trades-cap-move-graziano",
+      "title": "2027 NFL offseason: 10 players who could be surprise cuts, trade candidates",
+      "summary": "Is DK Metcalf's time in Pittsburgh running out? Could the 49ers face salary cap decisions on Nick Bosa? Has Courtland Sutton become dispensable in Denver?",
+      "publishedAt": "2026-12-18T11:29:04Z",
+      "teamIds": [
+        "25"
+      ]
+    },
+    {
+      "id": "5d4cdd4656ef655c",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50811998/bobby-wagner-jamal-crawford-isaiah-thomas-pickup-basketball",
+      "title": "Inside Lions LB Bobby Wagner's pickup games with ex-NBAers Isaiah Thomas and Jamal Crawford",
+      "summary": "Wagner's Seattle runs with former NBA stars Isaiah Thomas and Jamal Crawford helped keep him in shape for his opportunity in Detroit.",
+      "publishedAt": "2026-12-18T11:00:35Z",
+      "teamIds": [
+        "8"
+      ]
+    },
+    {
+      "id": "8dbea6155ed4b4c2",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50811996/next-gen-bears-bills-chiefs-patriots-browns-giants",
+      "title": "A look at Week 15's biggest games through the Next Gen lens",
+      "summary": "Here's an advanced metrics look at Browns vs. Giants, Bears vs. Bills and Patriots vs. Chiefs.",
+      "publishedAt": "2026-12-18T11:00:24Z",
+      "teamIds": [
+        "2",
+        "3",
+        "5",
+        "12",
+        "17",
+        "19"
+      ]
+    },
+    {
+      "id": "4117795bbfe47a98",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50810492/texans-struggling-run-game-david-montgomery-woody-marks",
+      "title": "Texans' run game has struggled to find its footing for a second straight season",
+      "summary": "Houston traded for David Montgomery in the offseason to try to elevate its run, but the rushing attack has been worse.",
+      "publishedAt": "2026-12-18T11:00:23Z",
+      "teamIds": [
+        "34"
+      ]
+    },
+    {
+      "id": "b3e6e1cd25dda359",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50802990/jaguars-run-game-success-rb-bhayshul-tuten-jk-dobbins",
+      "title": "Jaguars hope their rushing success continues with Bhayshul Tuten, J.K. Dobbins",
+      "summary": "The Jaguars 1-2 punch at running back was on display vs. the Steelers. But can it continue vs. the Texans on Sunday -- and the rest of the way?",
+      "publishedAt": "2026-12-18T11:00:22Z",
+      "teamIds": [
+        "30"
+      ]
+    },
+    {
+      "id": "c4461b030f697560",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50799467/giants-browns-week-15-biggest-game-metlife-decade",
+      "title": "Is Giants vs. Browns the biggest game at MetLife Stadium in a decade?",
+      "summary": "Sunday's Week 15 game is at least playoff-like for New York, so let's look back at the biggest games at MetLife Stadium.",
+      "publishedAt": "2026-12-18T11:00:22Z",
+      "teamIds": [
+        "19"
+      ]
+    },
+    {
+      "id": "5bba2bbd8e044e21",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50792452/amon-ra-st-brown-blocking-wide-receivers-cooper-kupp",
+      "title": "Pancakes, a broken helmet and the art of being a physical WR",
+      "summary": "Amon-Ra St. Brown and Cooper Kupp are elite pass catchers, and they're among a WR group that emphasizes physicality.",
+      "publishedAt": "2026-12-18T11:00:10Z",
+      "teamIds": []
+    },
+    {
+      "id": "6a213e12cc7a0621",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50813746/playoff-push-falters-pittsburgh-steelers-test-young-qbs",
+      "title": "If playoff push falters, Steelers need to test young QBs",
+      "summary": "While Mason Rudolph might be the answer for now, Pittsburgh's future rests on the evaluation of its other rostered passers.",
+      "publishedAt": "2026-12-18T11:00:10Z",
+      "teamIds": [
+        "23"
+      ]
+    },
+    {
+      "id": "a7271a99f3b1d8e4",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/deebo-samuel-aggravated-his-shoulder-injury-late-on-thursday-night",
+      "title": "Deebo Samuel aggravated his shoulder injury late on Thursday night",
+      "summary": "San Francisco 49ers wide receiver Deebo Samuel aggravated his shoulder injury in Thursday night's win over the Chargers.",
+      "publishedAt": "2026-12-18T10:56:02Z",
+      "teamIds": [
+        "24",
+        "25"
+      ]
+    },
     {
       "id": "a0ada21f1986e6dd",
       "source": "pft",
@@ -1584,117 +1698,6 @@
       "summary": "The Carters could spend Valentine's Day sharing the Super Bowl halftime stage for the first time.",
       "publishedAt": "2026-12-17T01:43:43Z",
       "teamIds": []
-    },
-    {
-      "id": "5b90fb4b3bc05192",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50803041/colts-anthony-richardson-sr-eye-injury",
-      "title": "Inside Anthony Richardson's 'terrifying' eye injury",
-      "summary": "Just over a year ago, Colts QB Anthony Richardson wasn't sure he'd play again, and now he's looking for his second straight win.",
-      "publishedAt": "2026-12-17T00:40:35Z",
-      "teamIds": [
-        "11"
-      ]
-    },
-    {
-      "id": "265dc5ba4cd38108",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/nfl-week-15-injuries-lions-bucky-irving-excused-from-practice",
-      "title": "NFL Week 15 injuries: Lions licking wounds; Bucky Irving excused from practice by Bucs",
-      "summary": "Trevor Lawrence enters concussion protocol on a short week, Mike Evans and Deebo Samuel are questionable for Thursday night, and updates on every practice report",
-      "publishedAt": "2026-12-17T00:37:41Z",
-      "teamIds": [
-        "8",
-        "27"
-      ]
-    },
-    {
-      "id": "8818b2a5c2b15094",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-wild-card-game-remains-up-for-grabs",
-      "title": "Monday night wild-card game remains up for grabs",
-      "summary": "When the NFL added a pair of playoff teams in 2021, the wild-card round expanded to six games.",
-      "publishedAt": "2026-12-17T00:09:31Z",
-      "teamIds": []
-    },
-    {
-      "id": "8880f7e767950c74",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/quenton-nelson-demarcus-lawrence-remained-out-of-practice-wednesday",
-      "title": "Quenton Nelson, DeMarcus Lawrence remained out of practice Wednesday",
-      "summary": "The Seahawks estimated that left guard Quenton Nelson and linebacker DeMarcus Lawrence would have missed practice on Tuesday and their status didn't change when the team got on the field on Wednesday.",
-      "publishedAt": "2026-12-16T23:56:57Z",
-      "teamIds": [
-        "26"
-      ]
-    },
-    {
-      "id": "3da4bc793f8ec763",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/andy-reid-is-one-win-away-from-his-20th-10-win-season-tying-don-shula-and-bill-belichick",
-      "title": "Andy Reid is one win away from his 20th 10-win season, tying Don Shula and Bill Belichick",
-      "summary": "The Chiefs are 9-4, which puts head coach Andy Reid one win away from NFL history.",
-      "publishedAt": "2026-12-16T23:55:30Z",
-      "teamIds": [
-        "12"
-      ]
-    },
-    {
-      "id": "6e00c34d0af93fc4",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50802795/justin-jefferson-fairview-masonic-childrens-hospital-fashion-show",
-      "title": "Vikings WR Justin Jefferson hosts fashion show for local children's hospital",
-      "summary": "Justin Jefferson returned to host the fashion show at the children's hospital for the second consecutive year.",
-      "publishedAt": "2026-12-16T23:52:50Z",
-      "teamIds": [
-        "16"
-      ]
-    },
-    {
-      "id": "468ef90e3a51f77c",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/trevor-lawrence-in-meetings-but-out-of-practice-due-to-a-concussion",
-      "title": "Trevor Lawrence in meetings, but out of practice due to a concussion",
-      "summary": "Jaguars quarterback Trevor Lawrence did not practice on Wednesday.",
-      "publishedAt": "2026-12-16T23:47:33Z",
-      "teamIds": [
-        "30"
-      ]
-    },
-    {
-      "id": "fd4fb66043cbedc7",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/packers-put-tucker-kraft-on-injured-reserve",
-      "title": "Packers put Tucker Kraft on injured reserve",
-      "summary": "Packers tight end Tucker Kraft tore his MCL last Sunday and he was officially ruled out for the rest of the regular season on Wednesday.",
-      "publishedAt": "2026-12-16T23:30:21Z",
-      "teamIds": [
-        "9"
-      ]
-    },
-    {
-      "id": "6eaddee0f50bd9b3",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50803053/jaguars-parker-washington-return-3-game-absence",
-      "title": "Jaguars' Parker Washington to return after 3-game absence",
-      "summary": "Jaguars receiver Parker Washington will make his return from a shoulder injury on Sunday vs. the Texans as Jacksonville looks to potentially win the AFC South.",
-      "publishedAt": "2026-12-16T23:10:18Z",
-      "teamIds": [
-        "34",
-        "30"
-      ]
-    },
-    {
-      "id": "f661f8af7ae898c3",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/caleb-williams-contract-bears-pro-bowl-lions-fan-site",
-      "title": "Lions fan site concocts devious scheme to get rival QB Caleb Williams in Pro Bowl — at great cost to the Bears",
-      "summary": "Detroit fans are putting their hatred of Chicago aside, hoping a Pro Bowl selection for Caleb Williams could create a costly problem for the Bears",
-      "publishedAt": "2026-12-16T22:50:04Z",
-      "teamIds": [
-        "3",
-        "8"
-      ]
     }
   ]
 }
