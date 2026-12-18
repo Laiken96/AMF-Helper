@@ -1216,7 +1216,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-18T21:00:50Z",
+    "takenAt": "2026-12-18T21:40:39Z",
     "games": [
       {
         "gameId": "401873124",
@@ -1688,7 +1688,7 @@
               "qb",
               "passing"
             ],
-            "status": null
+            "status": "Injured Reserve"
           },
           {
             "athleteId": "4685702",
@@ -1710,7 +1710,7 @@
             "roles": [
               "receiving"
             ],
-            "status": "Questionable"
+            "status": null
           },
           {
             "athleteId": "4433970",
@@ -2460,6 +2460,16 @@
     },
     {
       "gameId": "401873130",
+      "athleteId": "3122840",
+      "name": "Deshaun Watson",
+      "pos": "QB",
+      "teamAbbr": "CLE",
+      "kind": "neu",
+      "from": null,
+      "to": "Injured Reserve"
+    },
+    {
+      "gameId": "401873130",
       "athleteId": "4685702",
       "name": "Quinshon Judkins",
       "pos": "RB",
@@ -2467,6 +2477,16 @@
       "kind": "wechsel",
       "from": "Questionable",
       "to": "Out"
+    },
+    {
+      "gameId": "401873130",
+      "athleteId": "5083076",
+      "name": "Harold Fannin Jr.",
+      "pos": "TE",
+      "teamAbbr": "CLE",
+      "kind": "weg",
+      "from": "Questionable",
+      "to": null
     },
     {
       "gameId": "401873132",
