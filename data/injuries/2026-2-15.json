@@ -1216,12 +1216,23 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-18T00:40:30Z",
+    "takenAt": "2026-12-18T01:20:28Z",
     "games": [
       {
         "gameId": "401873124",
         "kickoffUtc": "2026-12-18T01:15:00Z",
         "players": [
+          {
+            "athleteId": "3123076",
+            "name": "David Njoku",
+            "pos": "TE",
+            "teamId": "24",
+            "teamAbbr": "LAC",
+            "roles": [
+              "receiving"
+            ],
+            "status": null
+          },
           {
             "athleteId": "3886812",
             "name": "Jake Browning",
@@ -1246,17 +1257,6 @@
             "status": null
           },
           {
-            "athleteId": "4612826",
-            "name": "Ladd McConkey",
-            "pos": "WR",
-            "teamId": "24",
-            "teamAbbr": "LAC",
-            "roles": [
-              "receiving"
-            ],
-            "status": null
-          },
-          {
             "athleteId": "4685382",
             "name": "Omarion Hampton",
             "pos": "RB",
@@ -1264,40 +1264,6 @@
             "teamAbbr": "LAC",
             "roles": [
               "rushing"
-            ],
-            "status": null
-          },
-          {
-            "athleteId": "3040151",
-            "name": "George Kittle",
-            "pos": "TE",
-            "teamId": "25",
-            "teamAbbr": "SF",
-            "roles": [
-              "receiving"
-            ],
-            "status": null
-          },
-          {
-            "athleteId": "3117251",
-            "name": "Christian McCaffrey",
-            "pos": "RB",
-            "teamId": "25",
-            "teamAbbr": "SF",
-            "roles": [
-              "rushing"
-            ],
-            "status": null
-          },
-          {
-            "athleteId": "4361741",
-            "name": "Brock Purdy",
-            "pos": "QB",
-            "teamId": "25",
-            "teamAbbr": "SF",
-            "roles": [
-              "qb",
-              "passing"
             ],
             "status": null
           },
