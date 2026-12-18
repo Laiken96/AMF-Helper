@@ -1216,7 +1216,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-18T20:50:30Z",
+    "takenAt": "2026-12-18T21:00:50Z",
     "games": [
       {
         "gameId": "401873124",
@@ -1892,7 +1892,7 @@
             "roles": [
               "rushing"
             ],
-            "status": "Questionable"
+            "status": null
           }
         ]
       },
@@ -2483,6 +2483,16 @@
       "athleteId": "4432620",
       "name": "Parker Washington",
       "pos": "WR",
+      "teamAbbr": "JAX",
+      "kind": "weg",
+      "from": "Questionable",
+      "to": null
+    },
+    {
+      "gameId": "401873132",
+      "athleteId": "4882093",
+      "name": "Bhayshul Tuten",
+      "pos": "RB",
       "teamAbbr": "JAX",
       "kind": "weg",
       "from": "Questionable",
