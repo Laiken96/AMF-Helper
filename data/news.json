@@ -1,7 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T20:36:32Z",
+  "updatedAt": "2026-12-18T20:47:52Z",
   "items": [
+    {
+      "id": "90a4b2bfd51d9234",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/sean-mcvay-on-speculation-about-coaching-future-theres-no-news-there",
+      "title": "Sean McVay on speculation about coaching future: \"There's no news there\"",
+      "summary": "With the Rams’ season not going as planned, speculation has once again popped up that Sean McVay could depart after 2026 for the broadcasting booth.",
+      "publishedAt": "2026-12-18T20:36:03Z",
+      "teamIds": [
+        "14"
+      ]
+    },
     {
       "id": "cf27b5d57eb89da7",
       "source": "pft",
@@ -91,6 +102,18 @@
       "teamIds": [
         "5",
         "19"
+      ]
+    },
+    {
+      "id": "f3c1d36ecccceb39",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50793237/nfl-week-15-uniforms",
+      "title": "NFL Week 15 uniforms: Bills rocking red helmets, Vikings debut 'Rivalries'",
+      "summary": "Here's a look at what each NFL team is wearing in Week 15, led by an alternate helmet for the Buffalo Bills.",
+      "publishedAt": "2026-12-18T19:16:22Z",
+      "teamIds": [
+        "2",
+        "16"
       ]
     },
     {
@@ -1660,30 +1683,6 @@
       "publishedAt": "2026-12-17T20:43:31Z",
       "teamIds": [
         "3"
-      ]
-    },
-    {
-      "id": "ce89b94fb1e8697b",
-      "source": "espn",
-      "url": "https://espn.com/nfl/preview?gameId=401873128",
-      "title": "Steelers and Ravens face off with new faces on the sideline, but the same old intensity",
-      "summary": "Cam Heyward has been part of one of the NFL's most bitter rivalries for the better part of two decades.",
-      "publishedAt": "2026-12-17T20:37:33Z",
-      "teamIds": [
-        "33",
-        "23"
-      ]
-    },
-    {
-      "id": "fad82df65342848c",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50811759/chiefs-mahomes-hamstring-expects-play-monday-vs-patriots",
-      "title": "Chiefs' Patrick Mahomes (hamstring) expects to play Monday against Patriots",
-      "summary": "Chiefs QB Patrick Mahomes expects to play vs. the Patriots, and he said he doesn't anticipate that he'll have any limitations despite straining his hamstring.",
-      "publishedAt": "2026-12-17T20:35:52Z",
-      "teamIds": [
-        "12",
-        "17"
       ]
     }
   ]
