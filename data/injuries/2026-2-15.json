@@ -1216,7 +1216,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-18T21:40:39Z",
+    "takenAt": "2026-12-18T21:50:32Z",
     "games": [
       {
         "gameId": "401873124",
@@ -2390,6 +2390,17 @@
             "status": null
           },
           {
+            "athleteId": "4240391",
+            "name": "Tommy DeVito",
+            "pos": "QB",
+            "teamId": "17",
+            "teamAbbr": "NE",
+            "roles": [
+              "qb"
+            ],
+            "status": "Questionable"
+          },
+          {
             "athleteId": "4427095",
             "name": "DeMario Douglas",
             "pos": "WR",
@@ -2544,16 +2555,6 @@
       "name": "Patrick Mahomes",
       "pos": "QB",
       "teamAbbr": "KC",
-      "kind": "weg",
-      "from": "Questionable",
-      "to": null
-    },
-    {
-      "gameId": "401873139",
-      "athleteId": "4240391",
-      "name": "Tommy DeVito",
-      "pos": "QB",
-      "teamAbbr": "NE",
       "kind": "weg",
       "from": "Questionable",
       "to": null
