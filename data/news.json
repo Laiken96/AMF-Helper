@@ -1,7 +1,96 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T13:47:30Z",
+  "updatedAt": "2026-12-18T14:47:25Z",
   "items": [
+    {
+      "id": "24bd3ce8c5cf87f7",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50818284/dan-orlovsky-calls-malik-nabers-step-vs-denzel-ward",
+      "title": "Dan Orlovsky calls for Malik Nabers to step up vs. Denzel Ward",
+      "summary": null,
+      "publishedAt": "2026-12-18T14:46:42Z",
+      "teamIds": [
+        "5",
+        "19"
+      ]
+    },
+    {
+      "id": "317e784971bd95c0",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/kyle-shanahan-blocked-field-goal-wasnt-a-miss-by-eddy-pineiro-chargers-were-offside",
+      "title": "Kyle Shanahan: Blocked field goal wasn't a miss by Eddy Pineiro, Chargers were offside",
+      "summary": "San Francisco's Eddy Pineiro has been one of the worst kickers in the NFL this season, but coach Kyle Shanahan defended him after Thursday night's win over the Chargers.",
+      "publishedAt": "2026-12-18T14:42:52Z",
+      "teamIds": [
+        "24"
+      ]
+    },
+    {
+      "id": "c1c1d0094394f81b",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/brandon-aiyuk-is-not-expected-to-play-against-the-falcons",
+      "title": "Brandon Aiyuk is not expected to play against the Falcons",
+      "summary": "It looks like wide receiver Brandon Aiyuk will not be in the Commanders lineup against the Falcons on Sunday.",
+      "publishedAt": "2026-12-18T14:31:41Z",
+      "teamIds": [
+        "1",
+        "28"
+      ]
+    },
+    {
+      "id": "c6d78811b42a8bda",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/josh-allen-caleb-williams-bears-bills-showcase-of-nfls-most-elusive-star-qbs",
+      "title": "Magicians at work: Josh Allen, Caleb Williams meet in showcase of NFL's most elusive star QBs",
+      "summary": "Allen and Williams are as threatening with their legs as their arms, and Saturday's winner will take a step toward his first Super Bowl",
+      "publishedAt": "2026-12-18T14:30:27Z",
+      "teamIds": []
+    },
+    {
+      "id": "f04bfdb4ecc79952",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/nfl-week-15-bold-predictions-patrick-mahomes-shedeur-sanders",
+      "title": "NFL Week 15 bold predictions: Patrick Mahomes makes unwanted history, Giants silence Shedeur Sanders",
+      "summary": "Patrick Mahomes could make unwanted history, Shedeur Sanders faces a reality check and two rookies could deliver stunning performances in Week 15",
+      "publishedAt": "2026-12-18T14:29:59Z",
+      "teamIds": [
+        "19"
+      ]
+    },
+    {
+      "id": "d6bd433cc0c0936d",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/nfl-week-15-picks-odds-best-bets-caleb-williams-josh-allen-commanders",
+      "title": "Week 15 ATS picks, best bets: Caleb Williams bests Josh Allen, Commanders keep rolling in NFC East",
+      "summary": "Jordan Dajani gives his picks for this week's slate, including who takes Bengals at Panthers",
+      "publishedAt": "2026-12-18T13:51:30Z",
+      "teamIds": [
+        "29",
+        "4",
+        "28"
+      ]
+    },
+    {
+      "id": "d5e30a26751fed32",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/brock-purdy-experience-from-2023-helps-me-stay-focused-amid-mvp-talk",
+      "title": "Brock Purdy: Experience from 2023 helps me stay focused amid MVP talk",
+      "summary": "49ers quarterback Brock Purdy helped his MVP case against the Chargers on Thursday night by throwing for 327 yards and three touchdowns in a 31-21 win and he addressed playing amid that chatter after the game.",
+      "publishedAt": "2026-12-18T13:48:09Z",
+      "teamIds": [
+        "24",
+        "25"
+      ]
+    },
+    {
+      "id": "0de69b99a0256aed",
+      "source": "cbs",
+      "url": "https://cbssports.com/college-football/news/college-football-playoff-picks-cfp-thomas-castellanos-texas-tech-49ers-chargers-tnf-mike-evans-injury",
+      "title": "College Football Playoff first-round picks; Thomas Castellanos cleared to play; Mike Evans injured",
+      "summary": "Plus uncertainty around Kawhi Leonard and Bucky Irving",
+      "publishedAt": "2026-12-18T13:46:43Z",
+      "teamIds": []
+    },
     {
       "id": "d39e29e5e6e7fcb0",
       "source": "espn",
@@ -258,6 +347,23 @@
       "teamIds": []
     },
     {
+      "id": "8534477b87ef5ff9",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-15",
+      "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 15",
+      "summary": "The Bills, Jaguars, Broncos, Panthers, Bears, Lions and Vikings can all clinch playoff berths this week.",
+      "publishedAt": "2026-12-18T09:00:00Z",
+      "teamIds": [
+        "2",
+        "29",
+        "3",
+        "7",
+        "8",
+        "30",
+        "16"
+      ]
+    },
+    {
       "id": "74ce31fd0d2db3b9",
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50816194/niners-lose-mike-evans-deebo-samuel-injuries-vs-chargers",
@@ -290,6 +396,17 @@
       "teamIds": [
         "24",
         "25"
+      ]
+    },
+    {
+      "id": "de86e96c106cd5ff",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50664996/ann-michael-maye-drake-maye-bakemas",
+      "title": "Tracking Ann Michael Maye's 'Bakemas' recipes -- and Drake Maye's grades",
+      "summary": "Here's every recipe Ann Michael Maye posted during her annual 'Bakemas' tradition.",
+      "publishedAt": "2026-12-18T04:32:17Z",
+      "teamIds": [
+        "17"
       ]
     },
     {
@@ -1600,111 +1717,6 @@
       "publishedAt": "2026-12-17T12:03:56Z",
       "teamIds": [
         "20"
-      ]
-    },
-    {
-      "id": "5e2dd10337dcf661",
-      "source": "espn",
-      "url": "https://espn.com/fantasy/football/story/_/id/50800222/fantasy-football-dynasty-league-trade",
-      "title": "Fantasy football: Players to trade for, trade away in dynasty leagues",
-      "summary": "With the fantasy regular season behind us, many in dynasty leagues are left looking ahead to next season and how to improve their team.",
-      "publishedAt": "2026-12-17T11:44:38Z",
-      "teamIds": []
-    },
-    {
-      "id": "913ced0eb7da7484",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50801003/broncos-four-things-playoffs-bo-nix-run-defense-road-games",
-      "title": "Four keys to the Denver Broncos finishing the season strong for the playoff push",
-      "summary": "The Broncos control their own destiny for the No. 1 seed, but there's plenty up in the air on that quest. Here are four things to watch over the final month.",
-      "publishedAt": "2026-12-17T11:43:38Z",
-      "teamIds": [
-        "7"
-      ]
-    },
-    {
-      "id": "68bf8a5e442ff6e4",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50799583/san-francisco-49ers-kyle-shanahan-10-years-anecdotes",
-      "title": "What is Kyle Shanahan's impact on 49ers? 10 stories from his 10 years as coach",
-      "summary": "In Shanahan's 10th season as the 49ers' head coach, we asked 10 players and staffers to share top moments from the past decade.",
-      "publishedAt": "2026-12-17T11:30:47Z",
-      "teamIds": [
-        "25"
-      ]
-    },
-    {
-      "id": "eeb45ea0b93b260b",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/the-protect-college-sports-acts-new-buyout-limitation-could-have-an-easy-workaround",
-      "title": "The Protect College Sports Act's new buyout limitation could have an easy workaround",
-      "summary": "The Protect College Sports Act has found a grease-through-a-goose path out of the U.S.",
-      "publishedAt": "2026-12-17T11:26:48Z",
-      "teamIds": []
-    },
-    {
-      "id": "ad4b8425d5d5f164",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50789931/early-2027-draft-top-five-picks-race-dolphins-chargers-titans",
-      "title": "Race to the top of the 2027 NFL draft: Sizing up scenarios in the top five picks",
-      "summary": "There are nine teams with legitimate shots at picking in the top five at the NFL draft next April. How could the final four weeks of the season shake things up?",
-      "publishedAt": "2026-12-17T11:10:24Z",
-      "teamIds": []
-    },
-    {
-      "id": "c30f391be5a59949",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-eagles-christmas-eve-could-be-a-rare-prime-time-game-with-no-playoff-implications",
-      "title": "Texans-Eagles Christmas Eve could be a rare prime time game with no playoff implications",
-      "summary": "Since the NFL began flexible scheduling, prime time games almost always have playoff implications.",
-      "publishedAt": "2026-12-17T11:05:42Z",
-      "teamIds": [
-        "34",
-        "21"
-      ]
-    },
-    {
-      "id": "600c4ae43d917e7b",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50799200/minnesota-vikings-kirk-cousins-snf-detroit-lions",
-      "title": "The Vikings got Kirk Cousins for games like SNF vs. Lions",
-      "summary": "Minnesota hopes he generates more success against good teams than he did in his first stint with the team.",
-      "publishedAt": "2026-12-17T11:00:13Z",
-      "teamIds": [
-        "16"
-      ]
-    },
-    {
-      "id": "a166e19291c7c2dd",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50803260/green-bay-packers-jordan-love-run-miami-dolphins",
-      "title": "Why Packers want Jordan Love to run -- at least a bit more",
-      "summary": "Love has been posting great passing numbers but hasn't let loose with his legs -- yet.",
-      "publishedAt": "2026-12-17T11:00:08Z",
-      "teamIds": [
-        "9"
-      ]
-    },
-    {
-      "id": "34e0d102b5b89ff5",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50800762/los-angeles-chargers-justin-herbert-shane-day-first-game",
-      "title": "Can Shane Day keep Chargers' offense, Justin Herbert rolling against 49ers?",
-      "summary": "After the firing of its offensive coordinator, the Los Angeles offense looked impressive in its first game under Shane Day.",
-      "publishedAt": "2026-12-17T11:00:01Z",
-      "teamIds": [
-        "24"
-      ]
-    },
-    {
-      "id": "4c0e4b958c90ef09",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jerry-jones-denies-that-buyouts-impact-the-decision-to-keep-a-coach",
-      "title": "Jerry Jones denies that buyouts impact the decision to keep a coach",
-      "summary": "Cowboys owner and G.M.",
-      "publishedAt": "2026-12-17T10:01:00Z",
-      "teamIds": [
-        "6"
       ]
     }
   ]
