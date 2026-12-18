@@ -1,7 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T01:31:56Z",
+  "updatedAt": "2026-12-18T01:47:20Z",
   "items": [
+    {
+      "id": "23f8a9f5a21f3b61",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/christian-mccaffrey-scores-50-yard-td-after-chargers-fumble-opening-possession",
+      "title": "Christian McCaffrey scores 50-yard TD after Chargers fumble opening possession",
+      "summary": "The 49ers have gotten off to a hot start on Thursday night.",
+      "publishedAt": "2026-12-18T01:32:49Z",
+      "teamIds": [
+        "24",
+        "25"
+      ]
+    },
     {
       "id": "88fc58c70ebf32de",
       "source": "espn",
@@ -1680,17 +1692,6 @@
       "summary": "These six players have given themselves a chance at earning good money this offseason",
       "publishedAt": "2026-12-16T20:59:40Z",
       "teamIds": []
-    },
-    {
-      "id": "a658f411b5de3857",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50801827/cardinals-again-start-kedon-slovis-qb",
-      "title": "Cardinals to again start Kedon Slovis at QB, with Carson Beck as his backup",
-      "summary": "Kedon Slovis will start at quarterback for the Cardinals for the second game in a row on Sunday.",
-      "publishedAt": "2026-12-16T20:46:54Z",
-      "teamIds": [
-        "22"
-      ]
     }
   ]
 }
