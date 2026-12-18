@@ -1,7 +1,61 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T17:47:25Z",
+  "updatedAt": "2026-12-18T18:47:24Z",
   "items": [
+    {
+      "id": "180986e405f179f8",
+      "source": "espn",
+      "url": "https://espn.com/fantasy/football/story/_/id/50819811/draftkings-nfl-dfs-values-week-15",
+      "title": "DraftKings DFS cheat sheet: Best values for Sunday's main slate",
+      "summary": "Build a winning DFS lineup with our DraftKings NFL Week 15 cheat sheet identifying the best stacks and values",
+      "publishedAt": "2026-12-18T18:33:54Z",
+      "teamIds": []
+    },
+    {
+      "id": "8fd36f16e80f74cf",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/denzel-boston-questionable-quinshon-judkins-out-for-browns",
+      "title": "Denzel Boston questionable, Quinshon Judkins out for Browns",
+      "summary": "The Browns will remain without running back Quinshon Judkins in Sunday's game against the Giants, but they hope to have wide receiver Denzel Boston in the lineup.",
+      "publishedAt": "2026-12-18T18:27:46Z",
+      "teamIds": [
+        "5",
+        "19"
+      ]
+    },
+    {
+      "id": "dd487fc456750673",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/dan-quinn-confirms-brandon-aiyuk-wont-play-in-week-15-the-guy-is-working-his-ass-off",
+      "title": "Dan Quinn confirms Brandon Aiyuk won't play in Week 15: \"The guy is working his ass off\"",
+      "summary": "Brandon Aiyuk's Commanders debut won't happen in Week 15.",
+      "publishedAt": "2026-12-18T18:08:40Z",
+      "teamIds": [
+        "28"
+      ]
+    },
+    {
+      "id": "f27b118dfe57f9c0",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-burrow-is-good-to-go-for-sunday",
+      "title": "Joe Burrow is good to go for Sunday",
+      "summary": "Bengals quarterback Joe Burrow was limited in practice on Thursday, but the team doesn't expect him to have any limitations on Sunday.",
+      "publishedAt": "2026-12-18T17:53:55Z",
+      "teamIds": [
+        "4"
+      ]
+    },
+    {
+      "id": "a879c65c154d094c",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-likely-to-return-sunday-vs-vikings-but-isiah-pachecos-ankle-is-a-concern",
+      "title": "Jahmyr Gibbs likely to return Sunday vs. Vikings, but Isiah Pacheco's ankle is a concern",
+      "summary": "Head coach Dan Campbell told reporters on Friday that he doesn't foresee anything keeping Gibbs from playing in Week 15.",
+      "publishedAt": "2026-12-18T17:46:59Z",
+      "teamIds": [
+        "16"
+      ]
+    },
     {
       "id": "28747fe37d1e7d3a",
       "source": "espn",
@@ -115,6 +169,18 @@
       "summary": null,
       "publishedAt": "2026-12-18T16:49:33Z",
       "teamIds": []
+    },
+    {
+      "id": "14845c36de80d3fd",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/buccaneers-bucky-irving-retirement-news-instagram-live-2026",
+      "title": "Buccaneers' Bucky Irving says he's 'not a football player no more,' will not play vs. Saints in Week 15",
+      "summary": "The Buccaneers running back made his strongest statement yet about his NFL future during an Instagram Live on Thursday",
+      "publishedAt": "2026-12-18T16:46:20Z",
+      "teamIds": [
+        "18",
+        "27"
+      ]
     },
     {
       "id": "394c21dc54e62144",
@@ -371,8 +437,8 @@
       "id": "d41970b881e89b65",
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50818514/brandon-aiyuk-likely-make-commanders-debut-week",
-      "title": "Brandon Aiyuk likely won't make Commanders debut this week",
-      "summary": "Commanders GM Adam Peters said he doesn't think wide receiver Brandon Aiyuk will make his season debut this week.",
+      "title": "Brandon Aiyuk won't make Commanders debut this week",
+      "summary": "Wide receiver Brandon Aiyuk won't make his Commanders debut this week, with coach Dan Quinn saying, \"He's just not there yet.\"",
       "publishedAt": "2026-12-18T15:24:40Z",
       "teamIds": [
         "28"
@@ -1614,76 +1680,6 @@
       "publishedAt": "2026-12-17T19:15:27Z",
       "teamIds": [
         "19"
-      ]
-    },
-    {
-      "id": "3575eb08ebc56ab0",
-      "source": "espn",
-      "url": "https://espn.com/nfl/preview?gameId=401873133",
-      "title": "Plenty of familiar faces returning to Lambeau Field as the Packers host the Dolphins",
-      "summary": "The stakes involved for the home team remove much of the sentiment from what amounts to a reunion weekend when the Miami Dolphins visit the Green Bay Packers.",
-      "publishedAt": "2026-12-17T18:57:33Z",
-      "teamIds": [
-        "9",
-        "15"
-      ]
-    },
-    {
-      "id": "ac120e194168e5b4",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-c-bryan-hudson-out-for-season-with-ankle-injury",
-      "title": "Giants C Bryan Hudson out for season with ankle injury",
-      "summary": "The Giants will be without a key piece of their offensive line for the rest of the year.",
-      "publishedAt": "2026-12-17T18:39:17Z",
-      "teamIds": [
-        "19"
-      ]
-    },
-    {
-      "id": "3fa2edcb93928280",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/giants-bench-kicker-bizarre-issue-one-glaring-weakness-couldnt-fix",
-      "title": "Giants forced to bench their kicker over bizarre issue: One glaring weakness the team couldn't fix",
-      "summary": "All eight of Dominc Zvada's missed kicks this season had one thing in common",
-      "publishedAt": "2026-12-17T18:38:49Z",
-      "teamIds": [
-        "19"
-      ]
-    },
-    {
-      "id": "77f469c5593c23c6",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50810635/nfl-thursday-night-football-49ers-chargers-purdy-herbert",
-      "title": "Week 15 TNF 49ers at Chargers: See the highlights, key plays",
-      "summary": "Take a look back at the biggest plays from Thursday night's game between Los Angeles and San Francisco at SoFi Stadium.",
-      "publishedAt": "2026-12-17T18:30:59Z",
-      "teamIds": [
-        "24",
-        "25"
-      ]
-    },
-    {
-      "id": "467f7023dbbc558e",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/todd-bowles-accidentally-gave-the-game-ball-to-bauer-sharp-after-cade-ottons-td-catch",
-      "title": "Todd Bowles accidentally gave the game ball to Bauer Sharp after Cade Otton's TD catch",
-      "summary": "Buccaneers tight end Cade Otton earned a game ball when he caught the game-winning touchdown pass from Baker Mayfield with no time left in Sunday's win over the Ravens.",
-      "publishedAt": "2026-12-17T18:24:09Z",
-      "teamIds": [
-        "33",
-        "27"
-      ]
-    },
-    {
-      "id": "0d3dc8290cee0f5c",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50810705/biggest-threat-bills-afc-bengals",
-      "title": "Stephen A.: Biggest threat to Bills in AFC is the Bengals",
-      "summary": null,
-      "publishedAt": "2026-12-17T18:21:51Z",
-      "teamIds": [
-        "2",
-        "4"
       ]
     }
   ]
