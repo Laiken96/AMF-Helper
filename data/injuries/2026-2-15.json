@@ -1216,7 +1216,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-18T01:30:38Z",
+    "takenAt": "2026-12-18T16:00:47Z",
     "games": [
       {
         "gameId": "401873124",
@@ -1870,7 +1870,7 @@
               "qb",
               "passing"
             ],
-            "status": "Questionable"
+            "status": "Out"
           },
           {
             "athleteId": "4432620",
@@ -2457,6 +2457,16 @@
       "kind": "neu",
       "from": null,
       "to": "Questionable"
+    },
+    {
+      "gameId": "401873132",
+      "athleteId": "4360310",
+      "name": "Trevor Lawrence",
+      "pos": "QB",
+      "teamAbbr": "JAX",
+      "kind": "wechsel",
+      "from": "Questionable",
+      "to": "Out"
     },
     {
       "gameId": "401873132",
