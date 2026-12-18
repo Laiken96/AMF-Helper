@@ -1216,7 +1216,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-18T17:40:38Z",
+    "takenAt": "2026-12-18T18:40:33Z",
     "games": [
       {
         "gameId": "401873124",
@@ -1699,7 +1699,7 @@
             "roles": [
               "rushing"
             ],
-            "status": "Questionable"
+            "status": "Out"
           },
           {
             "athleteId": "5083076",
@@ -2446,6 +2446,16 @@
       "teamAbbr": "SF",
       "kind": "neu",
       "from": null,
+      "to": "Out"
+    },
+    {
+      "gameId": "401873130",
+      "athleteId": "4685702",
+      "name": "Quinshon Judkins",
+      "pos": "RB",
+      "teamAbbr": "CLE",
+      "kind": "wechsel",
+      "from": "Questionable",
       "to": "Out"
     },
     {
