@@ -1,13 +1,72 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T22:47:28Z",
+  "updatedAt": "2026-12-18T23:47:39Z",
   "items": [
+    {
+      "id": "e3b93301bff205f6",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50821430/what-gone-wrong-steelers-offense",
+      "title": "What has gone wrong with the Steelers offense?",
+      "summary": "What Brooke Pryor reports on the Steelers failing offense with Mason McCormick and Chris Boswell out on injury.",
+      "publishedAt": "2026-12-18T23:03:13Z",
+      "teamIds": [
+        "23"
+      ]
+    },
+    {
+      "id": "7f0ca5e31971dcca",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/eagles-vs-seahawks-where-to-watch-tv-channel-live-stream-prediction-2026",
+      "title": "Eagles vs. Seahawks where to watch: TV channel, live stream, prediction as Seattle looks to stay hot",
+      "summary": "Seattle looks to make it three straight wins despite a short week and a cross-country flight",
+      "publishedAt": "2026-12-18T23:00:19Z",
+      "teamIds": [
+        "21",
+        "26"
+      ]
+    },
+    {
+      "id": "bb87e9477fab7b0c",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/bears-vs-bills-prediction-odds-pick-caleb-williams-josh-allen",
+      "title": "Bears vs. Bills prediction, odds, pick: Caleb Williams looks to outduel Josh Allen in Saturday night showdown",
+      "summary": "Both 11-2 powerhouses face off in a potential Super Bowl preview featuring two offenses averaging an identical 30 points per game with their starting QBs",
+      "publishedAt": "2026-12-18T23:00:18Z",
+      "teamIds": [
+        "2",
+        "3"
+      ]
+    },
+    {
+      "id": "807d19d709d7dd2f",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/ravens-cutting-riley-patterson-tyler-loop-will-kick-sunday-vs-steelers",
+      "title": "Ravens cutting Riley Patterson, Tyler Loop will kick Sunday vs. Steelers",
+      "summary": "The Ravens are making a change at kicker for Sunday's game against the Steelers.",
+      "publishedAt": "2026-12-18T22:46:14Z",
+      "teamIds": [
+        "33",
+        "23"
+      ]
+    },
+    {
+      "id": "51a96e31e8086d9d",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-rule-out-two-list-six-as-questionable",
+      "title": "Texans rule out two, list six as questionable",
+      "summary": "Unlike the Jaguars, the Texans will have their quarterback.",
+      "publishedAt": "2026-12-18T22:44:20Z",
+      "teamIds": [
+        "34",
+        "30"
+      ]
+    },
     {
       "id": "dec8b0339357fedf",
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50821308/parsons-puts-packers-struggles-players-not-coaches",
       "title": "Micah Parsons puts Packers' recent struggles on the players, not coaches",
-      "summary": "Packers star Micah Parsons says coach Matt LaFleur and his staff are not to blame for team's recent struggles: \"It's not play calls. It's players.\"",
+      "summary": "Packers star Micah Parsons says coach Matt LaFleur and his staff are not to blame for team's recent struggles: \"It's not playcalls. It's players.\"",
       "publishedAt": "2026-12-18T22:43:52Z",
       "teamIds": [
         "9"
@@ -18,7 +77,7 @@
       "source": "espn",
       "url": "https://espn.com/college-football/story/_/id/50821305/arizona-state-wide-receiver-reed-harris-enter-nfl-draft",
       "title": "Arizona State receiver Reed Harris to enter NFL draft",
-      "summary": "Arizona State's Reed Harris, rated as the 18th best NFL prospect by ESPN's Mel Kiper, will enter the draft after leading the Big 12 with 1,332 receiving yards.",
+      "summary": "Arizona State's Reed Harris, rated as the 18th-best NFL prospect by ESPN's Mel Kiper, will enter the draft after leading the Big 12 with 1,332 receiving yards.",
       "publishedAt": "2026-12-18T22:40:37Z",
       "teamIds": []
     },
@@ -971,7 +1030,7 @@
       "source": "cbs",
       "url": "https://cbssports.com/nfl/news/should-dak-prescott-consider-future-with-cowboys-potential-trades-landing-spots",
       "title": "Should Dak Prescott consider his future with the Cowboys? What potential trades, landing spots look like",
-      "summary": "Would Prescott consider following in Stafford's footsteps at 33-years-old?",
+      "summary": "Would Prescott consider following in Stafford's footsteps at 33-years-old? It would be his choice alone since Dallas doesn't want to ever deal their star QB",
       "publishedAt": "2026-12-18T13:11:22Z",
       "teamIds": [
         "6"
@@ -1612,67 +1671,6 @@
         "3",
         "24",
         "25"
-      ]
-    },
-    {
-      "id": "99a316afd3002e7f",
-      "source": "espn",
-      "url": "https://espn.com/nfl/preview?gameId=401873134",
-      "title": "Buccaneers don't expect to have Irving as they chase playoff spot vs. spoiler-minded Saints",
-      "summary": "After nearly 10 years as an NFL head coach, not much surprises Todd Bowles.",
-      "publishedAt": "2026-12-17T22:54:33Z",
-      "teamIds": [
-        "18",
-        "27"
-      ]
-    },
-    {
-      "id": "7dcb2771530c5d47",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50812796/lions-rb-jahmyr-gibbs-trending-return-vs-vikings",
-      "title": "Lions' Jahmyr Gibbs says ankle feels '90-95%,' trending toward return",
-      "summary": "Lions star Jahmyr Gibbs is trending toward playing Sunday night against the Vikings after missing last week's win over the Titans due to a low ankle sprain.",
-      "publishedAt": "2026-12-17T22:44:10Z",
-      "teamIds": [
-        "8",
-        "16"
-      ]
-    },
-    {
-      "id": "c27d02d58716f78d",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50812451/dak-prescott-check-scoreboard-cowboys-need-help",
-      "title": "Dak Prescott to check scoreboard as Cowboys need help to stay alive",
-      "summary": "The Cowboys, at 5-8 and in third place in the NFC East, will need help from the Giants and Commanders if they want to win the division.",
-      "publishedAt": "2026-12-17T22:37:42Z",
-      "teamIds": [
-        "6",
-        "19",
-        "28"
-      ]
-    },
-    {
-      "id": "ed0096ff1b581c05",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/chargers-49ers-prediction-justin-herbert-offense-best-performance-season",
-      "title": "Chargers vs. 49ers prediction: Can LA build off last week's strong showing as it faces NFC West champs?",
-      "summary": "Justin Herbert looks to stay hot against the best team in the NFC.",
-      "publishedAt": "2026-12-17T22:33:10Z",
-      "teamIds": [
-        "24",
-        "25"
-      ]
-    },
-    {
-      "id": "f209eef91d2b6377",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/trevor-lawrence-officially-dnp-thursday-parker-washington-upgraded-to-full",
-      "title": "Trevor Lawrence officially DNP Thursday, Parker Washington upgraded to full",
-      "summary": "At this point in the week, things are trending toward Quinn Ewers making his first start for the Jaguars when they play the Texans on Sunday.",
-      "publishedAt": "2026-12-17T22:29:23Z",
-      "teamIds": [
-        "34",
-        "30"
       ]
     }
   ]
