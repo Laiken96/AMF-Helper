@@ -6,7 +6,7 @@
   "baselineFrom": "2026-12-24T05:00:00Z",
   "baseline": null,
   "current": {
-    "takenAt": "2026-12-18T18:47:22Z",
+    "takenAt": "2026-12-18T20:36:30Z",
     "games": [
       {
         "gameId": "401873140",
@@ -721,7 +721,7 @@
             "roles": [
               "receiving"
             ],
-            "status": "Questionable"
+            "status": null
           },
           {
             "athleteId": "3122840",
@@ -1063,17 +1063,6 @@
               "passing"
             ],
             "status": null
-          },
-          {
-            "athleteId": "4430431",
-            "name": "Kurtis Rourke",
-            "pos": "QB",
-            "teamId": "25",
-            "teamAbbr": "SF",
-            "roles": [
-              "qb"
-            ],
-            "status": "Out"
           }
         ]
       },
