@@ -6,7 +6,7 @@
   "baselineFrom": "2026-12-24T05:00:00Z",
   "baseline": null,
   "current": {
-    "takenAt": "2026-12-18T20:36:30Z",
+    "takenAt": "2026-12-18T21:47:47Z",
     "games": [
       {
         "gameId": "401873140",
@@ -733,7 +733,7 @@
               "qb",
               "passing"
             ],
-            "status": null
+            "status": "Injured Reserve"
           },
           {
             "athleteId": "4685702",
@@ -755,7 +755,7 @@
             "roles": [
               "receiving"
             ],
-            "status": "Questionable"
+            "status": null
           }
         ]
       },
@@ -848,6 +848,17 @@
         "gameId": "401873151",
         "kickoffUtc": "2026-12-27T18:00:00Z",
         "players": [
+          {
+            "athleteId": "4240391",
+            "name": "Tommy DeVito",
+            "pos": "QB",
+            "teamId": "17",
+            "teamAbbr": "NE",
+            "roles": [
+              "qb"
+            ],
+            "status": "Questionable"
+          },
           {
             "athleteId": "4427095",
             "name": "DeMario Douglas",
@@ -1136,7 +1147,7 @@
             "roles": [
               "rushing"
             ],
-            "status": "Questionable"
+            "status": null
           }
         ]
       },
@@ -1176,7 +1187,7 @@
             "roles": [
               "rushing"
             ],
-            "status": "Questionable"
+            "status": null
           },
           {
             "athleteId": "4433970",
