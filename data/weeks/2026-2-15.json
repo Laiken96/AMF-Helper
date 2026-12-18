@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 15,
-  "fetchedAt": "2026-12-18T03:47:22Z",
+  "fetchedAt": "2026-12-18T04:47:24Z",
   "source": "espn",
   "games": [
     {
@@ -14,10 +14,10 @@
       "kickoffUtc": "2026-12-18T01:15:00Z",
       "homeId": "24",
       "awayId": "25",
-      "status": "in_progress",
-      "statusDetail": "13:16 - 4th",
-      "homeScore": 7,
-      "awayScore": 28,
+      "status": "final",
+      "statusDetail": "Final",
+      "homeScore": 21,
+      "awayScore": 31,
       "venue": "SoFi Stadium",
       "neutralSite": false,
       "venueInfo": {
