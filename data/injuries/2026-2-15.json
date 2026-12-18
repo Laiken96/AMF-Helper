@@ -1216,7 +1216,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-17T22:01:03Z",
+    "takenAt": "2026-12-18T00:00:52Z",
     "games": [
       {
         "gameId": "401873124",
@@ -1289,6 +1289,17 @@
               "passing"
             ],
             "status": null
+          },
+          {
+            "athleteId": "4430431",
+            "name": "Kurtis Rourke",
+            "pos": "QB",
+            "teamId": "25",
+            "teamAbbr": "SF",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
           }
         ]
       },
@@ -2416,6 +2427,16 @@
     ]
   },
   "changes": [
+    {
+      "gameId": "401873124",
+      "athleteId": "4430431",
+      "name": "Kurtis Rourke",
+      "pos": "QB",
+      "teamAbbr": "SF",
+      "kind": "neu",
+      "from": null,
+      "to": "Out"
+    },
     {
       "gameId": "401873129",
       "athleteId": "3915511",
