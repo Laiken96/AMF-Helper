@@ -1,7 +1,20 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T01:47:43Z",
+  "updatedAt": "2026-12-19T02:47:30Z",
   "items": [
+    {
+      "id": "7a5cb93718983721",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/nfl-week-15-injury-report-lions-jahmyr-gibbs-back-rams-myles-garrett-questionable",
+      "title": "NFL Week 15 injury report: Lions' Jahmyr Gibbs back in action, Rams' Myles Garrett questionable",
+      "summary": "The Jacksonville Jaguars will be without quarterback Trevor Lawrence (concussion)",
+      "publishedAt": "2026-12-19T02:00:56Z",
+      "teamIds": [
+        "8",
+        "30",
+        "14"
+      ]
+    },
     {
       "id": "9235bf2e202871e8",
       "source": "espn",
@@ -1647,18 +1660,6 @@
       "publishedAt": "2026-12-17T23:36:24Z",
       "teamIds": [
         "26"
-      ]
-    },
-    {
-      "id": "8b6f2341af989df7",
-      "source": "espn",
-      "url": "https://espn.com/nfl/preview?gameId=401873135",
-      "title": "After a big win and long break, Cardinals look to continue momentum vs. the Jets",
-      "summary": "The Arizona Cardinals were in a pretty dark place as a franchise just a couple of weeks ago after dropping four straight games and carrying the...",
-      "publishedAt": "2026-12-17T23:32:33Z",
-      "teamIds": [
-        "22",
-        "20"
       ]
     }
   ]
