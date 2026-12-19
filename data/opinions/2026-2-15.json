@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 15,
-  "updatedAt": "2026-12-17T19:21:14Z",
+  "updatedAt": "2026-12-19T16:01:05Z",
   "model": "claude-haiku-5-5",
   "opinions": [
     {
@@ -30,6 +30,33 @@
         {
           "title": "49ers At Chargers Weather Forecast - NFLWeather.com",
           "url": "https://www.nflweather.com/games/2026/week-15/49ers-at-chargers"
+        }
+      ]
+    },
+    {
+      "gameId": "401873125",
+      "createdAt": "2026-12-19T16:01:05Z",
+      "winnerTeamId": "26",
+      "pWinner": 0.75,
+      "marketPickTeamId": "26",
+      "marketProb": 0.8029,
+      "reasoning": "Die Seahawks sind mit 8-5 deutlich stabiler als die Eagles mit 4-9, die zuletzt mit 0:27 gegen die Colts untergingen und auf dem Cornerback-Posten dünn besetzt sind. Trotz der Ausfälle von Lawrence, Okada und Pritchett bei Seattle spricht die Form klar für die Gäste, auch wenn die Meldungen den ESPN-Hinweis auf fehlende Schlüsselausfälle nicht ganz decken (Goedert und Woolen fehlen den Eagles).",
+      "sources": [
+        {
+          "title": "Seattle Seahawks Injury Report: 3 ruled out, Charbonnet questionable vs Eagles",
+          "url": "https://sports.mynorthwest.com/nfl/seattle-seahawks/seattle-seahawks-injury-report-zach-charbonnet-eagles"
+        },
+        {
+          "title": "Eagles-Seahawks Final Injury Report: Dallas Goedert OUT, Philly thin at cornerback",
+          "url": "https://www.bleedinggreennation.com/philadelphia-eagles-injuries/193994/eagles-seahawks-final-injury-report-dallas-goedert-out-philly-thin-at-cornerback"
+        },
+        {
+          "title": "How to Watch Seattle Seahawks at Philadelphia Eagles at Lincoln Financial Field on December 19th, 2026",
+          "url": "https://www.seahawks.com/game-day/2026/reg-week15/seahawks-at-eagles/how-to-watch"
+        },
+        {
+          "title": "Seahawks vs Eagles Prediction, Picks & Odds | 19 Dec 2026",
+          "url": "https://www.sportsgambler.com/betting-tips/nfl/seattle-seahawks-vs-philadelphia-eagles-prediction-odds-2026-12-19/"
         }
       ]
     }
