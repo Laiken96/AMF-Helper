@@ -1,7 +1,65 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T18:47:49Z",
+  "updatedAt": "2026-12-19T19:47:33Z",
   "items": [
+    {
+      "id": "ce570e7c02bf71d7",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50829137/dolphins-activate-qb-malik-willis-injured-reserve",
+      "title": "Dolphins QB Malik Willis returning to face Packers after IR activation",
+      "summary": "Dolphins quarterback Malik Willis has been activated from injured reserve in time to face his former team, the Packers.",
+      "publishedAt": "2026-12-19T19:40:56Z",
+      "teamIds": [
+        "9",
+        "15"
+      ]
+    },
+    {
+      "id": "8b327db3da433b73",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-go-for-their-first-nine-game-winning-streak-since-1985-86",
+      "title": "Bears go for their first nine-game winning streak since 1985-86",
+      "summary": "The 11-2 Bears have won eight games in a row.",
+      "publishedAt": "2026-12-19T19:24:48Z",
+      "teamIds": [
+        "3"
+      ]
+    },
+    {
+      "id": "d54f85c720a21a76",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50828937/colts-sign-kicker-spencer-shrader-multiyear-extension",
+      "title": "Colts commit to kicker Spencer Shrader with multiyear extension",
+      "summary": "The Colts have signed kicker Spencer Shrader to a multiyear contract extension, with a source telling ESPN the new deal runs through the 2029 season.",
+      "publishedAt": "2026-12-19T19:22:42Z",
+      "teamIds": [
+        "11"
+      ]
+    },
+    {
+      "id": "b88f9299ceb13519",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/dolphins-activate-malik-willis-for-sunday-vs-packers",
+      "title": "Dolphins activate Malik Willis for Sunday vs. Packers",
+      "summary": "Willis will be active against his former team on Sunday.",
+      "publishedAt": "2026-12-19T18:51:14Z",
+      "teamIds": [
+        "9",
+        "15"
+      ]
+    },
+    {
+      "id": "ed9971eb0c8c4c42",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/vikings-vs-lions-minnesota-clinch-playoff-berth-ailing-detroit-offense",
+      "title": "Vikings vs. Lions: Minnesota aims to clinch playoff berth against ailing Detroit offense",
+      "summary": "Injuries on the Lions' offensive line tilt the AFC North showdown in the Vikings' favor, but Jahmyr Gibbs will be back in action",
+      "publishedAt": "2026-12-19T18:45:35Z",
+      "teamIds": [
+        "8",
+        "16"
+      ]
+    },
     {
       "id": "6600a5a4fdafe57c",
       "source": "espn",
@@ -1586,60 +1644,6 @@
       "publishedAt": "2026-12-18T11:00:23Z",
       "teamIds": [
         "34"
-      ]
-    },
-    {
-      "id": "b3e6e1cd25dda359",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50802990/jaguars-run-game-success-rb-bhayshul-tuten-jk-dobbins",
-      "title": "Jaguars hope their rushing success continues with Bhayshul Tuten, J.K. Dobbins",
-      "summary": "The Jaguars 1-2 punch at running back was on display vs. the Steelers. But can it continue vs. the Texans on Sunday -- and the rest of the way?",
-      "publishedAt": "2026-12-18T11:00:22Z",
-      "teamIds": [
-        "30"
-      ]
-    },
-    {
-      "id": "c4461b030f697560",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50799467/giants-browns-week-15-biggest-game-metlife-decade",
-      "title": "Is Browns vs. Giants the biggest game at MetLife Stadium in a decade?",
-      "summary": "Sunday's Week 15 game is at least playoff-like for New York, so let's look back at the biggest games at MetLife Stadium.",
-      "publishedAt": "2026-12-18T11:00:22Z",
-      "teamIds": [
-        "19"
-      ]
-    },
-    {
-      "id": "5bba2bbd8e044e21",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50792452/amon-ra-st-brown-blocking-wide-receivers-cooper-kupp",
-      "title": "Pancakes, a broken helmet and the art of being a physical WR",
-      "summary": "Amon-Ra St. Brown and Cooper Kupp are elite pass catchers, and they're among a WR group that emphasizes physicality.",
-      "publishedAt": "2026-12-18T11:00:10Z",
-      "teamIds": []
-    },
-    {
-      "id": "6a213e12cc7a0621",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50813746/playoff-push-falters-pittsburgh-steelers-test-young-qbs",
-      "title": "If playoff push falters, Steelers need to test young QBs",
-      "summary": "While Mason Rudolph might be the answer for now, Pittsburgh's future rests on the evaluation of its other rostered passers.",
-      "publishedAt": "2026-12-18T11:00:10Z",
-      "teamIds": [
-        "23"
-      ]
-    },
-    {
-      "id": "a7271a99f3b1d8e4",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/deebo-samuel-aggravated-his-shoulder-injury-late-on-thursday-night",
-      "title": "Deebo Samuel aggravated his shoulder injury late on Thursday night",
-      "summary": "San Francisco 49ers wide receiver Deebo Samuel aggravated his shoulder injury in Thursday night's win over the Chargers.",
-      "publishedAt": "2026-12-18T10:56:02Z",
-      "teamIds": [
-        "24",
-        "25"
       ]
     }
   ]
