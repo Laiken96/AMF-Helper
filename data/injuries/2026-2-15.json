@@ -1216,7 +1216,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-19T18:30:41Z",
+    "takenAt": "2026-12-19T20:10:55Z",
     "games": [
       {
         "gameId": "401873124",
@@ -2443,7 +2443,7 @@
             "roles": [
               "rushing"
             ],
-            "status": "Questionable"
+            "status": null
           }
         ]
       }
@@ -2605,16 +2605,6 @@
       "athleteId": "4427095",
       "name": "DeMario Douglas",
       "pos": "WR",
-      "teamAbbr": "NE",
-      "kind": "neu",
-      "from": null,
-      "to": "Questionable"
-    },
-    {
-      "gameId": "401873139",
-      "athleteId": "4569173",
-      "name": "Rhamondre Stevenson",
-      "pos": "RB",
       "teamAbbr": "NE",
       "kind": "neu",
       "from": null,
