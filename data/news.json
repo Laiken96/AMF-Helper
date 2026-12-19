@@ -1,7 +1,30 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T13:47:25Z",
+  "updatedAt": "2026-12-19T14:47:45Z",
   "items": [
+    {
+      "id": "41b8a01bbb7e633d",
+      "source": "cbs",
+      "url": "https://cbssports.com/betting/news/week-15-nfl-betting-lines-odds-spreads-totals",
+      "title": "Week 15 NFL odds, lines, totals, spreads for every game, including Bears-Bills, Seahawks-Eagles, more",
+      "summary": "Check out the latest Week 15 NFL odds, lines, and spreads for every matchup, including Eagles-Seahawks and Bills-Bears.",
+      "publishedAt": "2026-12-19T14:07:06Z",
+      "teamIds": [
+        "2",
+        "3",
+        "21",
+        "26"
+      ]
+    },
+    {
+      "id": "358b013a86a774eb",
+      "source": "cbs",
+      "url": "https://cbssports.com/betting/news/nfl-odds-picks-brinsons-week-15-best-bets-player-props-anytime-td-scorers-for-sundays-matchups",
+      "title": "NFL odds, picks: Brinson's Week 15 best bets, player props, anytime TD scorers for Sunday's matchups",
+      "summary": "CBS Sports NFL expert Will Brinson shares his top picks and props for Sunday's games in NFL Week 15",
+      "publishedAt": "2026-12-19T13:55:14Z",
+      "teamIds": []
+    },
     {
       "id": "64505553a543c2d0",
       "source": "espn",
@@ -1635,28 +1658,6 @@
       "teamIds": [
         "30",
         "23"
-      ]
-    },
-    {
-      "id": "c08456ab21e4a5f4",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/49ers-mike-evans-suffers-injury-update-achilles-chargers",
-      "title": "Mike Evans injury update: WR injures Achilles, 49ers to 'wait and see' on severity",
-      "summary": "Evans dealt with Achilles tendinitis in his other leg earlier in the season",
-      "publishedAt": "2026-12-18T04:07:26Z",
-      "teamIds": [
-        "25"
-      ]
-    },
-    {
-      "id": "115e76aa9fb4ac00",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-evans-questionable-to-return-with-achilles-injury",
-      "title": "Mike Evans questionable to return with Achilles injury",
-      "summary": "The 49ers are well on their way to their 13th victory of the season.",
-      "publishedAt": "2026-12-18T03:45:40Z",
-      "teamIds": [
-        "25"
       ]
     }
   ]
