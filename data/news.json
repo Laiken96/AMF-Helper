@@ -1,7 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T04:47:29Z",
+  "updatedAt": "2026-12-19T05:47:27Z",
   "items": [
+    {
+      "id": "5486fc8d52deeb42",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/pick-six-full-nfl-week-15-picks-playoff-clinch-scenarios-49ers-chargers-predictions-tnf",
+      "title": "Pick Six: Full NFL Week 15 picks, plus playoff clinch scenarios and 49ers-Chargers predictions for TNF",
+      "summary": "Here's everything you need to know about the NFL for Dec. 17",
+      "publishedAt": "2026-12-19T05:36:40Z",
+      "teamIds": [
+        "24",
+        "25"
+      ]
+    },
     {
       "id": "f796f4a5b331dab6",
       "source": "pft",
@@ -1648,18 +1660,6 @@
       "teamIds": [
         "7",
         "13"
-      ]
-    },
-    {
-      "id": "f67f545c6a93fee2",
-      "source": "espn",
-      "url": "https://espn.com/nfl/preview?gameId=401873129",
-      "title": "Panthers hope to avoid playoff race drama, wrap up NFC South title this weekend",
-      "summary": "Carolina tight end Tommy Tremble remembers the stress of having to wait a full 24 hours after the Panthers' final regular-season game last season to learn if he and his teammates would be playing in the postseason.",
-      "publishedAt": "2026-12-17T23:36:33Z",
-      "teamIds": [
-        "29",
-        "4"
       ]
     }
   ]
