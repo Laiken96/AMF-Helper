@@ -1216,7 +1216,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-19T21:20:32Z",
+    "takenAt": "2026-12-19T22:10:52Z",
     "games": [
       {
         "gameId": "401873124",
@@ -1320,8 +1320,8 @@
             "status": null
           },
           {
-            "athleteId": "4040715",
-            "name": "Jalen Hurts",
+            "athleteId": "4360698",
+            "name": "Joe Milton III",
             "pos": "QB",
             "teamId": "21",
             "teamAbbr": "PHI",
@@ -1332,9 +1332,9 @@
             "status": null
           },
           {
-            "athleteId": "4241478",
-            "name": "DeVonta Smith",
-            "pos": "WR",
+            "athleteId": "4431574",
+            "name": "Eli Stowers",
+            "pos": "TE",
             "teamId": "21",
             "teamAbbr": "PHI",
             "roles": [
@@ -1363,40 +1363,6 @@
               "qb"
             ],
             "status": "Out"
-          },
-          {
-            "athleteId": "3912547",
-            "name": "Sam Darnold",
-            "pos": "QB",
-            "teamId": "26",
-            "teamAbbr": "SEA",
-            "roles": [
-              "qb",
-              "passing"
-            ],
-            "status": null
-          },
-          {
-            "athleteId": "4430878",
-            "name": "Jaxon Smith-Njigba",
-            "pos": "WR",
-            "teamId": "26",
-            "teamAbbr": "SEA",
-            "roles": [
-              "receiving"
-            ],
-            "status": null
-          },
-          {
-            "athleteId": "4887558",
-            "name": "Emanuel Wilson",
-            "pos": "RB",
-            "teamId": "26",
-            "teamAbbr": "SEA",
-            "roles": [
-              "rushing"
-            ],
-            "status": null
           }
         ]
       },
@@ -1977,7 +1943,7 @@
               "qb",
               "passing"
             ],
-            "status": null
+            "status": "Questionable"
           },
           {
             "athleteId": "4711533",
@@ -2608,9 +2574,9 @@
       "name": "Malik Willis",
       "pos": "QB",
       "teamAbbr": "MIA",
-      "kind": "weg",
+      "kind": "wechsel",
       "from": "Injured Reserve",
-      "to": null
+      "to": "Questionable"
     },
     {
       "gameId": "401873133",
