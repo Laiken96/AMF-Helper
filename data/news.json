@@ -1,7 +1,29 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T16:47:40Z",
+  "updatedAt": "2026-12-19T18:47:49Z",
   "items": [
+    {
+      "id": "6600a5a4fdafe57c",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50828840/patriots-qb-tommy-devito-ribs-questionable-mnf",
+      "title": "Patriots QB Tommy DeVito (ribs) questionable for MNF",
+      "summary": "Patriots quarterback Tommy DeVito is questionable for Monday night's game against the Chiefs with a rib injury.",
+      "publishedAt": "2026-12-19T18:44:59Z",
+      "teamIds": [
+        "17"
+      ]
+    },
+    {
+      "id": "0e7028d3c7c3fbdf",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/colts-sign-kicker-spencer-shrader-to-contract-extension",
+      "title": "Colts sign kicker Spencer Shrader to contract extension",
+      "summary": "The Colts have spent this season moving on from many of their veteran players, but kicker Spencer Shrader is one player they want to keep around.",
+      "publishedAt": "2026-12-19T18:39:08Z",
+      "teamIds": [
+        "11"
+      ]
+    },
     {
       "id": "9a72d3d270cc4b7d",
       "source": "espn",
@@ -1619,27 +1641,6 @@
         "24",
         "25"
       ]
-    },
-    {
-      "id": "a0ada21f1986e6dd",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/kyle-shanahan-ive-never-heard-a-stadium-as-loud-for-the-road-team-as-49ers-fans-made-sofi",
-      "title": "Kyle Shanahan: I've never heard a stadium as loud for the road team as 49ers fans made SoFi",
-      "summary": "The Chargers had to use silent counts all night on their home field because of the huge influx of 49ers fans in the stands.",
-      "publishedAt": "2026-12-18T10:02:42Z",
-      "teamIds": [
-        "24",
-        "25"
-      ]
-    },
-    {
-      "id": "ae02f096f8ca31bb",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-evans-could-miss-a-couple-weeks-with-another-achilles-injury",
-      "title": "Mike Evans could miss a couple weeks with another Achilles injury",
-      "summary": "Evans had been dealing with tendinitis in his right Achilles, but hurt his left Achilles on Thursday night.",
-      "publishedAt": "2026-12-18T09:37:50Z",
-      "teamIds": []
     }
   ]
 }
