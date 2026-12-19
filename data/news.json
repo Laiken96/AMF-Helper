@@ -1,7 +1,33 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T22:17:42Z",
+  "updatedAt": "2026-12-19T22:47:24Z",
   "items": [
+    {
+      "id": "b0bbebfc38cfab72",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-milton-runs-for-16-yard-td-eagles-lead-10-3",
+      "title": "Joe Milton runs for 16-yard TD, Eagles lead 10-3",
+      "summary": "It’s been tough for teams to score on the Seahawks all year.",
+      "publishedAt": "2026-12-19T22:40:15Z",
+      "teamIds": [
+        "21",
+        "26"
+      ]
+    },
+    {
+      "id": "88fc58c70ebf32de",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50813336/nfl-fashion-arrivals-week-15",
+      "title": "NFL Week 15 Arrivals: Smith-Njigba rocks leather before Seahawks-Eagles",
+      "summary": "Players in the NFL show us their best fits to set the tone during pregame in Week 15.",
+      "publishedAt": "2026-12-19T22:17:41Z",
+      "teamIds": [
+        "24",
+        "21",
+        "26",
+        "25"
+      ]
+    },
     {
       "id": "5e021ad03ee55b3e",
       "source": "pft",
@@ -720,6 +746,17 @@
       "summary": "Arizona State's Reed Harris, rated as the 18th-best NFL prospect by ESPN's Mel Kiper, will enter the draft after leading the Big 12 with 1,332 receiving yards.",
       "publishedAt": "2026-12-18T22:40:37Z",
       "teamIds": []
+    },
+    {
+      "id": "2174566acffe712c",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/should-dak-prescott-consider-future-with-cowboys-potential-trades-landing-spots",
+      "title": "Should Dak Prescott consider his future with the Cowboys? What potential trades, landing spots look like",
+      "summary": "Would Prescott consider following in Stafford's footsteps at 33-years-old? It would be his choice alone since Dallas doesn't want to ever deal their star QB",
+      "publishedAt": "2026-12-18T22:22:49Z",
+      "teamIds": [
+        "6"
+      ]
     },
     {
       "id": "85b28be9dfa655aa",
@@ -1607,40 +1644,6 @@
       "teamIds": [
         "19"
       ]
-    },
-    {
-      "id": "d6bd433cc0c0936d",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/nfl-week-15-picks-odds-best-bets-caleb-williams-josh-allen-commanders",
-      "title": "Week 15 ATS picks, best bets: Caleb Williams bests Josh Allen, Commanders keep rolling in NFC East",
-      "summary": "Jordan Dajani gives his picks for this week's slate, including who takes Bengals at Panthers",
-      "publishedAt": "2026-12-18T13:51:30Z",
-      "teamIds": [
-        "29",
-        "4",
-        "28"
-      ]
-    },
-    {
-      "id": "d5e30a26751fed32",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/brock-purdy-experience-from-2023-helps-me-stay-focused-amid-mvp-talk",
-      "title": "Brock Purdy: Experience from 2023 helps me stay focused amid MVP talk",
-      "summary": "49ers quarterback Brock Purdy helped his MVP case against the Chargers on Thursday night by throwing for 327 yards and three touchdowns in a 31-21 win and he addressed playing amid that chatter after the game.",
-      "publishedAt": "2026-12-18T13:48:09Z",
-      "teamIds": [
-        "24",
-        "25"
-      ]
-    },
-    {
-      "id": "0de69b99a0256aed",
-      "source": "cbs",
-      "url": "https://cbssports.com/college-football/news/college-football-playoff-picks-cfp-thomas-castellanos-texas-tech-49ers-chargers-tnf-mike-evans-injury",
-      "title": "College Football Playoff first-round picks; Thomas Castellanos cleared to play; Mike Evans injured",
-      "summary": "Plus uncertainty around Kawhi Leonard and Bucky Irving",
-      "publishedAt": "2026-12-18T13:46:43Z",
-      "teamIds": []
     }
   ]
 }
