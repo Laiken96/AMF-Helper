@@ -1,7 +1,58 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T23:47:39Z",
+  "updatedAt": "2026-12-19T00:39:46Z",
   "items": [
+    {
+      "id": "106fc6e788018d15",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/kyle-shanahan-opens-the-door-to-working-out-kickers",
+      "title": "Kyle Shanahan opens the door to working out kickers",
+      "summary": "After 49ers kicker Eddy Piñeiro missed two more kicks on Thursday night, the team has opened the door to potentially exploring alternatives.",
+      "publishedAt": "2026-12-19T00:28:13Z",
+      "teamIds": [
+        "25"
+      ]
+    },
+    {
+      "id": "c931b64ed51ed6cd",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50821638/raiders-want-rookie-qb-fernando-mendoza-evergreen-tree-trust-process",
+      "title": "Raiders want QB Fernando Mendoza to be 'evergreen tree,' trust the process",
+      "summary": "While the Raiders admire rookie Fernando Mendoza's determination to be great, they want him to allow a bit of grace for himself and trust the process. \"Rome wasn't built in a day,\" QB coach Mike Sullivan said. \"It's a process. There's no shortcut.\"",
+      "publishedAt": "2026-12-19T00:27:23Z",
+      "teamIds": [
+        "13"
+      ]
+    },
+    {
+      "id": "2d5ae534ed4731bc",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/ncaa-loses-appeal-of-texas-tech-qb-thomas-castellanos-ruling",
+      "title": "NCAA loses appeal of Texas Tech QB Thomas Castellanos ruling",
+      "summary": "Appeal denied.",
+      "publishedAt": "2026-12-19T00:16:38Z",
+      "teamIds": []
+    },
+    {
+      "id": "122610f233cfd714",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/micah-parsons-gives-matt-lafleur-a-vote-of-confidence-says-blame-the-players",
+      "title": "Micah Parsons gives Matt LaFleur a vote of confidence, says blame the players",
+      "summary": "The Packers can't win for losing, literally.",
+      "publishedAt": "2026-12-18T23:47:11Z",
+      "teamIds": [
+        "9"
+      ]
+    },
+    {
+      "id": "d8eb0633ab53fc1f",
+      "source": "espn",
+      "url": "https://espn.com/fantasy/football/story/_/page/FFSundayInactives-50809116/fantasy-football-injuries-nfl-week-15-inactive-active",
+      "title": "Fantasy football Week 15 inactives: Who's in and who's out?",
+      "summary": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
+      "publishedAt": "2026-12-18T23:07:35Z",
+      "teamIds": []
+    },
     {
       "id": "e3b93301bff205f6",
       "source": "espn",
@@ -1609,68 +1660,6 @@
       "teamIds": [
         "5",
         "19"
-      ]
-    },
-    {
-      "id": "2ba4ac7d519d0c2a",
-      "source": "espn",
-      "url": "https://espn.com/nfl/preview?gameId=401873125",
-      "title": "Defending Super Bowl champion Seahawks must keep playoff hopes alive with win against woeful Eagles",
-      "summary": "The NFL has improbably turned its regular-season schedule release each spring into one of the most anticipated days of the sports calendar.",
-      "publishedAt": "2026-12-17T23:22:33Z",
-      "teamIds": [
-        "21",
-        "26"
-      ]
-    },
-    {
-      "id": "a266f170c206712a",
-      "source": "cbs",
-      "url": "https://cbssports.com/betting/news/week-15-nfl-betting-promos-get-nearly-4000-in-bonuses-from-betting-apps-sportsbooks-for-chargers-vs-49ers",
-      "title": "Week 15 NFL betting promos: Get nearly $4,000 in bonuses from betting apps, sportsbooks for Chargers vs. 49ers",
-      "summary": "Top Week 15 NFL betting apps include DraftKings, FanDuel, BetMGM, bet365, Caesars, Fanatics Sportsbook and Hard Rock Bet",
-      "publishedAt": "2026-12-17T23:19:14Z",
-      "teamIds": [
-        "24",
-        "25"
-      ]
-    },
-    {
-      "id": "6609f8a3ee235e82",
-      "source": "cbs",
-      "url": "https://cbssports.com/betting/news/chargers-49ers-odds-prediction-betting-preview-start-time-thursday-night-football-picks-best-bets",
-      "title": "Chargers vs. 49ers odds, prediction, betting preview, start time: Thursday Night Football picks, best bets",
-      "summary": "Best bets and betting preview for Los Angeles Chargers vs. San Francisco 49ers on Thursday Night Football",
-      "publishedAt": "2026-12-17T23:08:58Z",
-      "teamIds": [
-        "24",
-        "25"
-      ]
-    },
-    {
-      "id": "3519eca5c46f5f91",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/quenton-nelson-good-to-go-demarcus-lawrence-out-for-seahawks-vs-eagles",
-      "title": "Quenton Nelson good to go, DeMarcus Lawrence out for Seahawks vs. Eagles",
-      "summary": "Seahawks left guard Quenton Nelson will play on Saturday against the Eagles.",
-      "publishedAt": "2026-12-17T23:02:59Z",
-      "teamIds": [
-        "21",
-        "26"
-      ]
-    },
-    {
-      "id": "02249086a969a40e",
-      "source": "cbs",
-      "url": "https://cbssports.com/betting/news/week-15-nfl-betting-lines-odds-totals-spreads",
-      "title": "Week 15 NFL odds, lines, totals, spreads for every game, including Chargers-49ers, Bears-Bills, more",
-      "summary": "Check out the latest Week 15 NFL odds, lines, and spreads for every matchup, including 49ers-Chargers and Bills-Bears.",
-      "publishedAt": "2026-12-17T22:58:05Z",
-      "teamIds": [
-        "2",
-        "3",
-        "24",
-        "25"
       ]
     }
   ]
