@@ -1,7 +1,16 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T12:47:27Z",
+  "updatedAt": "2026-12-19T13:22:25Z",
   "items": [
+    {
+      "id": "af13303e2d1edbf4",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/quarterback-of-the-future-enters-the-home-stretch",
+      "title": "Quarterback of the Future enters the home stretch",
+      "summary": "As Christmas week begins, which hopefully will see the world slow down a bit for most of you, it's a great time to take a look at Quarterback of the Future, my crappy football/time travel novel from 25 years ago, which has been rewritten in commemoration of the 25th anniversary of the launch of PFT.",
+      "publishedAt": "2026-12-19T13:01:22Z",
+      "teamIds": []
+    },
     {
       "id": "77d8550c90a11311",
       "source": "pft",
@@ -10,6 +19,18 @@
       "summary": "The NFL would prefer that all playoff spots remain unclinched until the final week of the regular season.",
       "publishedAt": "2026-12-19T12:30:10Z",
       "teamIds": []
+    },
+    {
+      "id": "29329ce76fa6d026",
+      "source": "cbs",
+      "url": "https://cbssports.com/betting/news/nfl-odds-picks-predictions-betting-lines-for-week-15-2026",
+      "title": "Week 15 NFL odds, picks, predictions: Computer model backs Broncos and Colts",
+      "summary": "SportsLine's advanced model has simulated every game on the Week 15 NFL schedule 10,000 times and locked in its NFL best bets today",
+      "publishedAt": "2026-12-19T12:00:19Z",
+      "teamIds": [
+        "7",
+        "11"
+      ]
     },
     {
       "id": "be80023b52272fef",
@@ -1631,27 +1652,6 @@
       "summary": "San Francisco had scored on its first 49 red zone possessions this season, but a big play from Mack put an end to that streak.",
       "publishedAt": "2026-12-18T03:22:57Z",
       "teamIds": [
-        "25"
-      ]
-    },
-    {
-      "id": "780ab21ea34f4345",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/c-j-gardner-johnson-takes-job-as-high-school-defensive-coordinator",
-      "title": "C.J. Gardner-Johnson takes job as high-school defensive coordinator",
-      "summary": "Free-agent safety C.J.",
-      "publishedAt": "2026-12-18T03:18:01Z",
-      "teamIds": []
-    },
-    {
-      "id": "cea0c55b87d43b73",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/brock-purdys-third-touchdown-pass-gives-49ers-28-7-lead-over-chargers",
-      "title": "Brock Purdy's third touchdown pass gives 49ers 28-7 lead over Chargers",
-      "summary": "Purdy hit Mike Evans for a 42-yard gain before connecting with Kyle Juzczcyk for the score.",
-      "publishedAt": "2026-12-18T03:08:13Z",
-      "teamIds": [
-        "24",
         "25"
       ]
     }
