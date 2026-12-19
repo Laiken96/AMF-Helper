@@ -1,13 +1,33 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T15:47:24Z",
+  "updatedAt": "2026-12-19T16:47:40Z",
   "items": [
+    {
+      "id": "9a72d3d270cc4b7d",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50821092/nfl-stars-high-school-state-title",
+      "title": "Patrick Mahomes, Josh Allen among NFL stars to never win a high school state title",
+      "summary": "Many NFL players hoisted a state championship trophy, but these stars surprisingly never achieved the feat.",
+      "publishedAt": "2026-12-19T16:10:46Z",
+      "teamIds": []
+    },
+    {
+      "id": "81009ce8d7130e2c",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/eagles-are-set-for-three-straight-standalone-games",
+      "title": "Eagles are set for three straight standalone games",
+      "summary": "The experiment (if it is one) to place teams in multiple consecutive standalone games will be tested over the next three weekends.",
+      "publishedAt": "2026-12-19T15:45:06Z",
+      "teamIds": [
+        "21"
+      ]
+    },
     {
       "id": "5c87d01603ab1cbe",
       "source": "espn",
       "url": "https://espn.com/college-football/story/_/id/50827420/scouts-split-arch-manning-first-round-nfl-draft-pick",
       "title": "Scouts split on Arch Manning as first-round NFL draft pick if he leaves Texas",
-      "summary": "With a decision about where he'll play next year still to be made, NFL scouts are split on if Texas QB Arch Manning would be a first-round draft pick if he went pro.",
+      "summary": "With a decision about where he will play next year still to be made, NFL scouts are split on whether Texas QB Arch Manning would be a first-round draft pick if he went pro.",
       "publishedAt": "2026-12-19T15:44:37Z",
       "teamIds": []
     },
@@ -1620,34 +1640,6 @@
       "summary": "Evans had been dealing with tendinitis in his right Achilles, but hurt his left Achilles on Thursday night.",
       "publishedAt": "2026-12-18T09:37:50Z",
       "teamIds": []
-    },
-    {
-      "id": "8534477b87ef5ff9",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-15",
-      "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 15",
-      "summary": "The Bills, Jaguars, Broncos, Panthers, Bears, Lions and Vikings can all clinch playoff berths this week.",
-      "publishedAt": "2026-12-18T09:00:00Z",
-      "teamIds": [
-        "2",
-        "29",
-        "3",
-        "7",
-        "8",
-        "30",
-        "16"
-      ]
-    },
-    {
-      "id": "74ce31fd0d2db3b9",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50816194/niners-lose-mike-evans-deebo-samuel-injuries-vs-chargers",
-      "title": "Niners lose Mike Evans to new Achilles injury, Deebo Samuel to shoulder issue",
-      "summary": "Niners receivers Mike Evans (Achilles) and Deebo Samuel left with injuries in Thursday night's win over the Chargers as the team closes in on the NFC's No. 1 seed.",
-      "publishedAt": "2026-12-18T07:21:44Z",
-      "teamIds": [
-        "25"
-      ]
     }
   ]
 }
