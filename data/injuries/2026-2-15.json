@@ -1216,7 +1216,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-19T20:50:40Z",
+    "takenAt": "2026-12-19T21:20:32Z",
     "games": [
       {
         "gameId": "401873124",
@@ -1488,7 +1488,7 @@
               "qb",
               "passing"
             ],
-            "status": null
+            "status": "Injured Reserve"
           },
           {
             "athleteId": "4426502",
@@ -2511,6 +2511,16 @@
       "kind": "neu",
       "from": null,
       "to": "Out"
+    },
+    {
+      "gameId": "401873127",
+      "athleteId": "4360423",
+      "name": "Michael Penix Jr.",
+      "pos": "QB",
+      "teamAbbr": "ATL",
+      "kind": "neu",
+      "from": null,
+      "to": "Injured Reserve"
     },
     {
       "gameId": "401873128",
