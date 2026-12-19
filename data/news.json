@@ -1,7 +1,32 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T22:47:24Z",
+  "updatedAt": "2026-12-19T23:47:33Z",
   "items": [
+    {
+      "id": "87c36039f9d78609",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/saquon-barkley-ruled-out-of-eagles-seahawks-with-stinger",
+      "title": "Saquon Barkley ruled out of Eagles-Seahawks with stinger",
+      "summary": "If the Eagles are going to finish Saturday's game with a win, they're going to have to do it without their starting running back.",
+      "publishedAt": "2026-12-19T23:35:04Z",
+      "teamIds": [
+        "21",
+        "26"
+      ]
+    },
+    {
+      "id": "7d4674c693d4d651",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/eagles-lead-seahawks-10-6-at-halftime",
+      "title": "Eagles lead Seahawks 10-6 at halftime",
+      "summary": "After getting shut out last week against the Colts, the Eagles have been taking it to the league’s best defense.",
+      "publishedAt": "2026-12-19T23:17:35Z",
+      "teamIds": [
+        "11",
+        "21",
+        "26"
+      ]
+    },
     {
       "id": "b0bbebfc38cfab72",
       "source": "pft",
@@ -554,6 +579,19 @@
       "publishedAt": "2026-12-19T09:32:03Z",
       "teamIds": [
         "12"
+      ]
+    },
+    {
+      "id": "d6bd433cc0c0936d",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/nfl-week-15-picks-odds-best-bets-caleb-williams-josh-allen-commanders",
+      "title": "Week 15 ATS picks, best bets: Caleb Williams bests Josh Allen, Commanders keep rolling in NFC East",
+      "summary": "Jordan Dajani gives his picks for this week's slate, including who takes Bengals at Panthers",
+      "publishedAt": "2026-12-19T05:40:20Z",
+      "teamIds": [
+        "29",
+        "4",
+        "28"
       ]
     },
     {
@@ -1611,38 +1649,6 @@
       "publishedAt": "2026-12-18T14:42:52Z",
       "teamIds": [
         "24"
-      ]
-    },
-    {
-      "id": "c1c1d0094394f81b",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/brandon-aiyuk-is-not-expected-to-play-against-the-falcons",
-      "title": "Brandon Aiyuk is not expected to play against the Falcons",
-      "summary": "It looks like wide receiver Brandon Aiyuk will not be in the Commanders lineup against the Falcons on Sunday.",
-      "publishedAt": "2026-12-18T14:31:41Z",
-      "teamIds": [
-        "1",
-        "28"
-      ]
-    },
-    {
-      "id": "c6d78811b42a8bda",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/josh-allen-caleb-williams-bears-bills-showcase-of-nfls-most-elusive-star-qbs",
-      "title": "Magicians at work: Josh Allen, Caleb Williams meet in showcase of NFL's most elusive star QBs",
-      "summary": "Allen and Williams are as threatening with their legs as their arms, and Saturday's winner will take a step toward his first Super Bowl",
-      "publishedAt": "2026-12-18T14:30:27Z",
-      "teamIds": []
-    },
-    {
-      "id": "f04bfdb4ecc79952",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/nfl-week-15-bold-predictions-patrick-mahomes-shedeur-sanders",
-      "title": "NFL Week 15 bold predictions: Patrick Mahomes makes unwanted history, Giants silence Shedeur Sanders",
-      "summary": "Patrick Mahomes could make unwanted history, Shedeur Sanders faces a reality check and two rookies could deliver stunning performances in Week 15",
-      "publishedAt": "2026-12-18T14:29:59Z",
-      "teamIds": [
-        "19"
       ]
     }
   ]
