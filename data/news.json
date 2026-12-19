@@ -1,7 +1,49 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T11:47:25Z",
+  "updatedAt": "2026-12-19T12:47:27Z",
   "items": [
+    {
+      "id": "77d8550c90a11311",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/four-division-titles-could-be-clinched-with-three-weeks-left",
+      "title": "Four division titles could be clinched, with three weeks left",
+      "summary": "The NFL would prefer that all playoff spots remain unclinched until the final week of the regular season.",
+      "publishedAt": "2026-12-19T12:30:10Z",
+      "teamIds": []
+    },
+    {
+      "id": "be80023b52272fef",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/49745176/2026-nfl-playoff-predictions-afc-nfc-odds-super-bowl",
+      "title": "2026 NFL playoff picture: Chances to make it, risers and fallers for Week 15",
+      "summary": "With Week 15 underway, we're looking at how the 14-team playoff picture could line up en route to the Super Bowl. Which teams can still make the field?",
+      "publishedAt": "2026-12-19T11:55:13Z",
+      "teamIds": []
+    },
+    {
+      "id": "b0ae53c0449db437",
+      "source": "espn",
+      "url": "https://espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks",
+      "title": "2027 NFL draft order projections for Round 1, chances for top pick in Week 15",
+      "summary": "It's Dolphins vs. Chargers vs. Titans for the No. 1 pick. And ESPN's Football Power Index is projecting the full draft order for Round 1 throughout Week 15.",
+      "publishedAt": "2026-12-19T11:53:38Z",
+      "teamIds": [
+        "24",
+        "15",
+        "10"
+      ]
+    },
+    {
+      "id": "97706751ff19b8b5",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50808871/new-orleans-saints-jordyn-tyson-rookie-receiver-healthy",
+      "title": "Healthy and primed, watch out for Saints WR Jordyn Tyson",
+      "summary": "Wide receivers coach Keith Williams said the rookie's \"got a chance to be a really good player, great player if he continues on this trajectory.\"",
+      "publishedAt": "2026-12-19T11:50:50Z",
+      "teamIds": [
+        "18"
+      ]
+    },
     {
       "id": "2ce8858ccbe1ed99",
       "source": "espn",
@@ -51,8 +93,8 @@
       "id": "b0c0c502f4d93329",
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50820070/bears-bills-dj-moore-rome-odunze-luther-burden",
-      "title": "The Bears' WR room post-D.J. Moore is deep and thriving",
-      "summary": "With Rome Odunze and Luther Burden III leading the way, the Bears no longer rely on one alpha WR like D.J. Moore.",
+      "title": "The Bears' WR room post-DJ Moore is deep and thriving",
+      "summary": "With Rome Odunze and Luther Burden III leading the way, the Bears no longer rely on one alpha WR like DJ Moore.",
       "publishedAt": "2026-12-19T11:00:02Z",
       "teamIds": [
         "2",
@@ -1611,52 +1653,6 @@
       "teamIds": [
         "24",
         "25"
-      ]
-    },
-    {
-      "id": "60f095f2dac0494f",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/thursday-night-football-49ers-lead-chargers-21-7-at-halftime",
-      "title": "Thursday Night Football: 49ers lead Chargers 21-7 at halftime",
-      "summary": "Brock Purdy threw for 212 yards with two touchdowns and an interception in the first half.",
-      "publishedAt": "2026-12-18T02:51:54Z",
-      "teamIds": [
-        "24",
-        "25"
-      ]
-    },
-    {
-      "id": "07a93b6f036e5c0c",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/brock-purdys-second-td-pass-gives-49ers-21-7-lead",
-      "title": "Brock Purdy's second TD pass gives 49ers 21-7 lead",
-      "summary": "Purdy hit George Kittle for the tight end's 11th touchdown of the season.",
-      "publishedAt": "2026-12-18T02:10:02Z",
-      "teamIds": [
-        "25"
-      ]
-    },
-    {
-      "id": "314ada414bd6f816",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/kaelon-black-puts-49ers-back-on-top-with-8-yard-td",
-      "title": "Kaelon Black puts 49ers back on top with 8-yard TD",
-      "summary": "San Francisco now has a 14-7 lead over Los Angeles late in the first quarter of Thursday night's game.",
-      "publishedAt": "2026-12-18T01:52:47Z",
-      "teamIds": [
-        "25"
-      ]
-    },
-    {
-      "id": "340108c0a123caf9",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/with-chris-boswell-injured-steelers-worked-out-three-kickers",
-      "title": "With Chris Boswell injured, Steelers worked out three kickers",
-      "summary": "As the Steelers prepare to host the Ravens in what could be a low-scoring game, every point will matter.",
-      "publishedAt": "2026-12-18T01:46:47Z",
-      "teamIds": [
-        "33",
-        "23"
       ]
     }
   ]
