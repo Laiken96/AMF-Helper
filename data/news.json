@@ -1,7 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T00:39:46Z",
+  "updatedAt": "2026-12-19T01:47:43Z",
   "items": [
+    {
+      "id": "9235bf2e202871e8",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50822135/jaguars-getting-help-back-special-teams",
+      "title": "Jaguars getting help back on special teams",
+      "summary": "Mike DiRocco explains the reinforcements the Jaguars are getting on special teams.",
+      "publishedAt": "2026-12-19T01:02:42Z",
+      "teamIds": [
+        "30"
+      ]
+    },
     {
       "id": "106fc6e788018d15",
       "source": "pft",
@@ -1648,18 +1659,6 @@
       "teamIds": [
         "22",
         "20"
-      ]
-    },
-    {
-      "id": "11ad6c1539776484",
-      "source": "espn",
-      "url": "https://espn.com/nfl/preview?gameId=401873130",
-      "title": "Harbaugh and Monken reunite when Giants host Browns with both teams in playoff position",
-      "summary": "New York Giants coach John Harbaugh will be facing a former assistant for the second straight week when the Cleveland Browns visit MetLife Stadium this weekend.",
-      "publishedAt": "2026-12-17T23:26:33Z",
-      "teamIds": [
-        "5",
-        "19"
       ]
     }
   ]
