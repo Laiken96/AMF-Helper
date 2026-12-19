@@ -1,7 +1,43 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T21:47:30Z",
+  "updatedAt": "2026-12-19T22:17:42Z",
   "items": [
+    {
+      "id": "5e021ad03ee55b3e",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/titans-ot-jc-latham-fined-twice-for-altercation-with-lions-s-chuck-clark",
+      "title": "Titans OT JC Latham fined twice for altercation with Lions S Chuck Clark",
+      "summary": "Clark was ejected last Sunday and suspended for this week's game.",
+      "publishedAt": "2026-12-19T22:08:00Z",
+      "teamIds": [
+        "8",
+        "10"
+      ]
+    },
+    {
+      "id": "245052c39ef0daf2",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50830268/week-15-sunday-highlights-best-plays-touchdowns-2026",
+      "title": "Week 15 NFL highlights: Best plays, moments, touchdowns, more",
+      "summary": "Check here for Saturday's top moments and TDs as the Seattle Seahawks and Philadelphia Eagles take the field.",
+      "publishedAt": "2026-12-19T21:58:49Z",
+      "teamIds": [
+        "21",
+        "26"
+      ]
+    },
+    {
+      "id": "5e7cc2b05f0f4c7e",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/denzel-boston-clears-concussion-protocol-remains-questionable-for-sunday",
+      "title": "Denzel Boston clears concussion protocol, remains questionable for Sunday",
+      "summary": "Browns wide receiver Denzel Boston has cleared the concussion protocol, but it isn't definite that he'll be playing against the Giants on Sunday.",
+      "publishedAt": "2026-12-19T21:54:35Z",
+      "teamIds": [
+        "5",
+        "19"
+      ]
+    },
     {
       "id": "0b5068924829a022",
       "source": "pft",
@@ -539,6 +575,20 @@
       "publishedAt": "2026-12-19T01:02:42Z",
       "teamIds": [
         "30"
+      ]
+    },
+    {
+      "id": "fe033e3a3c24ebaf",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/nfl-week-15-expert-picks-odds-best-bets-teasers-survivor-picks",
+      "title": "NFL Week 15 expert picks, best bets, odds: Bears or Bills in Buffalo? Can Vikings get revenge vs. Lions?",
+      "summary": "CBSSports.com and SportsLine break down every single NFL game in Week 15 table",
+      "publishedAt": "2026-12-19T00:39:50Z",
+      "teamIds": [
+        "2",
+        "3",
+        "8",
+        "16"
       ]
     },
     {
@@ -1591,49 +1641,6 @@
       "summary": "Plus uncertainty around Kawhi Leonard and Bucky Irving",
       "publishedAt": "2026-12-18T13:46:43Z",
       "teamIds": []
-    },
-    {
-      "id": "d39e29e5e6e7fcb0",
-      "source": "espn",
-      "url": "https://espn.com/fantasy/football/story/_/id/50799342/fantasy-football-lineup-sit-start-nfl-week-15",
-      "title": "What to know for Week 15: Ride with Prescott and Bryant, Harvey impresses",
-      "summary": "Adam Rank catches you up on the vital information and insight to make your toughest lineup decisions.",
-      "publishedAt": "2026-12-18T13:32:12Z",
-      "teamIds": []
-    },
-    {
-      "id": "a0d88ad89a4024df",
-      "source": "espn",
-      "url": "https://espn.com/espn/betting/story/_/id/50780613/2026-nfl-week-15-schedule-odds-point-spreads-totals",
-      "title": "NFL odds for every game: Vikings, Bills are small home favorites in big matchups",
-      "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 15.",
-      "publishedAt": "2026-12-18T13:16:46Z",
-      "teamIds": [
-        "2",
-        "16"
-      ]
-    },
-    {
-      "id": "aa9204c34de5ebd1",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/defensive-tackles-bears-jeffery-simmons-leading-pass-rush-revolution",
-      "title": "Earthmovers and shakers: Jeffery Simmons and heavyweights leading a pass rush revolution",
-      "summary": "Elite defensive tackles are the new championship blueprint the Bears and the rest of the league are following",
-      "publishedAt": "2026-12-18T13:16:12Z",
-      "teamIds": [
-        "3"
-      ]
-    },
-    {
-      "id": "2174566acffe712c",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/should-dak-prescott-consider-future-with-cowboys-potential-trades-landing-spots",
-      "title": "Should Dak Prescott consider his future with the Cowboys? What potential trades, landing spots look like",
-      "summary": "Would Prescott consider following in Stafford's footsteps at 33-years-old? It would be his choice alone since Dallas doesn't want to ever deal their star QB",
-      "publishedAt": "2026-12-18T13:11:22Z",
-      "teamIds": [
-        "6"
-      ]
     }
   ]
 }

@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 15,
-  "fetchedAt": "2026-12-18T04:47:24Z",
+  "fetchedAt": "2026-12-19T22:17:33Z",
   "source": "espn",
   "games": [
     {
@@ -36,10 +36,10 @@
       "kickoffUtc": "2026-12-19T22:00:00Z",
       "homeId": "21",
       "awayId": "26",
-      "status": "scheduled",
-      "statusDetail": "12/19 - 5:00 PM EST",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "in_progress",
+      "statusDetail": "6:12 - 1st",
+      "homeScore": 3,
+      "awayScore": 0,
       "venue": "Lincoln Financial Field",
       "neutralSite": false,
       "venueInfo": {
