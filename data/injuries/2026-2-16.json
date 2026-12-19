@@ -6,7 +6,7 @@
   "baselineFrom": "2026-12-24T05:00:00Z",
   "baseline": null,
   "current": {
-    "takenAt": "2026-12-19T18:33:16Z",
+    "takenAt": "2026-12-19T20:47:28Z",
     "games": [
       {
         "gameId": "401873140",
@@ -79,6 +79,17 @@
               "receiving"
             ],
             "status": null
+          },
+          {
+            "athleteId": "4879250",
+            "name": "Cole Payton",
+            "pos": "QB",
+            "teamId": "21",
+            "teamAbbr": "PHI",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
           }
         ]
       },
@@ -267,6 +278,17 @@
               "rushing"
             ],
             "status": null
+          },
+          {
+            "athleteId": "3059989",
+            "name": "Nick Mullens",
+            "pos": "QB",
+            "teamId": "26",
+            "teamAbbr": "SEA",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
           },
           {
             "athleteId": "3912547",
@@ -891,7 +913,7 @@
             "roles": [
               "rushing"
             ],
-            "status": "Questionable"
+            "status": null
           },
           {
             "athleteId": "15864",
