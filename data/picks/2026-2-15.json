@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 15,
-  "updatedAt": "2026-12-20T17:47:28Z",
+  "updatedAt": "2026-12-20T18:47:23Z",
   "source": "espn-pickem",
   "games": [
     {
@@ -48,7 +48,7 @@
       "total": 366823,
       "scoringFormatId": 1,
       "fetchedAt": "2026-12-17T15:47:24Z",
-      "locked": false
+      "locked": true
     },
     {
       "gameId": "401873128",
@@ -59,7 +59,7 @@
       "total": 559253,
       "scoringFormatId": 1,
       "fetchedAt": "2026-12-20T16:47:24Z",
-      "locked": false
+      "locked": true
     },
     {
       "gameId": "401873129",
@@ -70,7 +70,7 @@
       "total": 397874,
       "scoringFormatId": 1,
       "fetchedAt": "2026-12-17T17:47:20Z",
-      "locked": false
+      "locked": true
     },
     {
       "gameId": "401873130",
@@ -81,7 +81,7 @@
       "total": 533689,
       "scoringFormatId": 1,
       "fetchedAt": "2026-12-19T18:47:46Z",
-      "locked": false
+      "locked": true
     },
     {
       "gameId": "401873131",
@@ -92,7 +92,7 @@
       "total": 439616,
       "scoringFormatId": 1,
       "fetchedAt": "2026-12-17T21:19:16Z",
-      "locked": false
+      "locked": true
     },
     {
       "gameId": "401873132",
@@ -103,7 +103,7 @@
       "total": 561860,
       "scoringFormatId": 1,
       "fetchedAt": "2026-12-20T17:47:28Z",
-      "locked": false
+      "locked": true
     },
     {
       "gameId": "401873133",
@@ -114,7 +114,7 @@
       "total": 192426,
       "scoringFormatId": 1,
       "fetchedAt": "2026-12-15T19:47:25Z",
-      "locked": false
+      "locked": true
     },
     {
       "gameId": "401873134",
@@ -125,7 +125,7 @@
       "total": 521333,
       "scoringFormatId": 1,
       "fetchedAt": "2026-12-19T01:47:41Z",
-      "locked": false
+      "locked": true
     },
     {
       "gameId": "401873135",

@@ -1,7 +1,90 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T17:47:32Z",
+  "updatedAt": "2026-12-20T18:47:25Z",
   "items": [
+    {
+      "id": "316d3f1950559e80",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/carnell-tate-heads-to-locker-room-with-ankle-injury",
+      "title": "Carnell Tate heads to locker room with ankle injury",
+      "summary": "Tate was injured while making his third catch of the game.",
+      "publishedAt": "2026-12-20T18:38:39Z",
+      "teamIds": []
+    },
+    {
+      "id": "805d5c7c273133f4",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/tee-higgins-bengals-answer-panthers-with-long-td",
+      "title": "Tee Higgins, Bengals answer Panthers with long TD",
+      "summary": "Tee Higgins answered Tetairoa McMillan with a long touchdown of his own.",
+      "publishedAt": "2026-12-20T18:29:54Z",
+      "teamIds": [
+        "29",
+        "4"
+      ]
+    },
+    {
+      "id": "fe033e3a3c24ebaf",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/nfl-week-15-expert-picks-odds-best-bets-teasers-survivor-picks",
+      "title": "NFL Week 15 expert picks, best bets, odds: Vikings to get revenge vs. Lions? Take Browns over Giants?",
+      "summary": "CBS Sports and SportsLine experts break down every single NFL game in Week 15 table",
+      "publishedAt": "2026-12-20T18:26:38Z",
+      "teamIds": [
+        "5",
+        "8",
+        "16",
+        "19"
+      ]
+    },
+    {
+      "id": "25cdbdd8385afd01",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/titans-force-fumble-increase-lead-to-14-0",
+      "title": "Titans force fumble, increase lead to 14-0",
+      "summary": "The Colts have run one offensive play in Nashville and find themselves down 14-0.",
+      "publishedAt": "2026-12-20T18:22:16Z",
+      "teamIds": [
+        "11",
+        "10"
+      ]
+    },
+    {
+      "id": "8bd2246d2cb283a9",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/panthers-take-early-7-0-lead-on-bengals",
+      "title": "Panthers take early 7-0 lead on Bengals",
+      "summary": "Panthers receiver Tetairoa McMillan has the longest catch of his career, and it likely was the easiest touchdown he's ever had.",
+      "publishedAt": "2026-12-20T18:21:26Z",
+      "teamIds": [
+        "29",
+        "4"
+      ]
+    },
+    {
+      "id": "42b8e6bb616ea6db",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/titans-out-to-quick-7-0-lead-over-colts",
+      "title": "Titans out to quick 7-0 lead over Colts",
+      "summary": "The Titans got off to a fast start at home against the Colts.",
+      "publishedAt": "2026-12-20T18:13:31Z",
+      "teamIds": [
+        "11",
+        "10"
+      ]
+    },
+    {
+      "id": "2ac792059006e1ab",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/kirk-cousins-has-a-117-5-career-passer-rating-vs-the-lions",
+      "title": "Kirk Cousins has a 117.5 career passer rating vs. the Lions",
+      "summary": "The last time the Vikings played the Lions, Minnesota lost by four points with a quarterback who was unable to hit open receivers — and whom coach Kevin O'Connell didn't trust to convert a fourth-and-five play from the Vikings' 33 with 3:01 remaining.",
+      "publishedAt": "2026-12-20T17:53:49Z",
+      "teamIds": [
+        "8",
+        "16"
+      ]
+    },
     {
       "id": "96534b99c8795ebd",
       "source": "pft",
@@ -580,8 +663,8 @@
       "id": "3ad15705e4e415fc",
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50835805/bears-secondary-takes-more-injury-hits-loss-bills",
-      "title": "Bears' injury woes mount in secondary as Bills snap eight-game winning streak",
-      "summary": "Chicago lost defensive backs Kyler Gordon, Dillon Thieneman and Elijah Hicks to injuries as Buffalo snapped the Bears' eight-game winning streak Saturday night.",
+      "title": "Bears' injury woes in secondary mount as Bills snap eight-game winning streak",
+      "summary": "Chicago lost defensive backs Kyler Gordon, Dillon Thieneman and Elijah Hicks to injuries as Buffalo snapped the Bears' eight-game winning streak.",
       "publishedAt": "2026-12-20T07:36:26Z",
       "teamIds": [
         "3"
@@ -862,6 +945,8 @@
       "summary": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each Saturday game.",
       "publishedAt": "2026-12-20T01:42:51Z",
       "teamIds": [
+        "2",
+        "3",
         "21",
         "26"
       ]
@@ -1606,87 +1691,6 @@
       "summary": "With Week 15 underway, we're looking at how the 14-team playoff picture could line up en route to the Super Bowl. Which teams can still make the field?",
       "publishedAt": "2026-12-19T11:55:13Z",
       "teamIds": []
-    },
-    {
-      "id": "b0ae53c0449db437",
-      "source": "espn",
-      "url": "https://espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks",
-      "title": "2027 NFL draft order projections for Round 1, chances for top pick in Week 15",
-      "summary": "It's Dolphins vs. Chargers vs. Titans for the No. 1 pick. And ESPN's Football Power Index is projecting the full draft order for Round 1 throughout Week 15.",
-      "publishedAt": "2026-12-19T11:53:38Z",
-      "teamIds": [
-        "24",
-        "15",
-        "10"
-      ]
-    },
-    {
-      "id": "97706751ff19b8b5",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50808871/new-orleans-saints-jordyn-tyson-rookie-receiver-healthy",
-      "title": "Healthy and primed, watch out for Saints WR Jordyn Tyson",
-      "summary": "Wide receivers coach Keith Williams said the rookie's \"got a chance to be a really good player, great player if he continues on this trajectory.\"",
-      "publishedAt": "2026-12-19T11:50:50Z",
-      "teamIds": [
-        "18"
-      ]
-    },
-    {
-      "id": "2ce8858ccbe1ed99",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50809979/week-15-predictions-upsets-fantasy-sleepers-stats-2026",
-      "title": "NFL Week 15 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more",
-      "summary": "A touchdown for Matthew Golden? Fantasy potential for Cade Otton? And the Commanders taking control of the NFC East? Let's predict 15 things for Week 15.",
-      "publishedAt": "2026-12-19T11:46:24Z",
-      "teamIds": [
-        "28"
-      ]
-    },
-    {
-      "id": "18268145d9300dc1",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50799364/baltimore-ravens-derrick-henry-slump-blame-collective",
-      "title": "Ravens' Derrick Henry says slump is on him, but others call it 'collective effort'",
-      "summary": "There are other factors in play for why the Baltimore RB is averaging a career-worst 3.9 yards per carry.",
-      "publishedAt": "2026-12-19T11:00:13Z",
-      "teamIds": [
-        "33"
-      ]
-    },
-    {
-      "id": "3ad522bb02a03e0f",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50800102/bills-dj-moore-trade-face-bears",
-      "title": "Why the Bills traded for DJ Moore ahead of the WR's crucial matchup vs. Bears",
-      "summary": "Buffalo was able to fulfill its need for a WR1 by trading for Moore after three years in Chicago.",
-      "publishedAt": "2026-12-19T11:00:12Z",
-      "teamIds": [
-        "2",
-        "3"
-      ]
-    },
-    {
-      "id": "4d2f8695a739b533",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50814600/las-vegas-raiders-interior-defensive-line-struggles",
-      "title": "Has the Raiders' lack of interior DL improvement haunted them?",
-      "summary": "Is the Raiders' lack of improvement along the defensive line costing them? Why it's a glaring issue right now.",
-      "publishedAt": "2026-12-19T11:00:03Z",
-      "teamIds": [
-        "13"
-      ]
-    },
-    {
-      "id": "b0c0c502f4d93329",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50820070/bears-bills-dj-moore-rome-odunze-luther-burden",
-      "title": "The Bears' WR room post-DJ Moore is deep and thriving",
-      "summary": "With Rome Odunze and Luther Burden III leading the way, the Bears no longer rely on one alpha WR like DJ Moore.",
-      "publishedAt": "2026-12-19T11:00:02Z",
-      "teamIds": [
-        "2",
-        "3"
-      ]
     }
   ]
 }
