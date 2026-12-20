@@ -1216,7 +1216,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-20T21:40:37Z",
+    "takenAt": "2026-12-20T22:20:47Z",
     "games": [
       {
         "gameId": "401873124",
@@ -2328,6 +2328,17 @@
             "status": null
           },
           {
+            "athleteId": "2573079",
+            "name": "Carson Wentz",
+            "pos": "QB",
+            "teamId": "16",
+            "teamAbbr": "MIN",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
+          },
+          {
             "athleteId": "3042519",
             "name": "Aaron Jones Sr.",
             "pos": "RB",
@@ -2705,6 +2716,16 @@
       "name": "Sam Ehlinger",
       "pos": "QB",
       "teamAbbr": "DEN",
+      "kind": "neu",
+      "from": null,
+      "to": "Out"
+    },
+    {
+      "gameId": "401873138",
+      "athleteId": "2573079",
+      "name": "Carson Wentz",
+      "pos": "QB",
+      "teamAbbr": "MIN",
       "kind": "neu",
       "from": null,
       "to": "Out"
