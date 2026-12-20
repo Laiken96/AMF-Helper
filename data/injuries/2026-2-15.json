@@ -1216,7 +1216,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-20T17:10:45Z",
+    "takenAt": "2026-12-20T17:20:31Z",
     "games": [
       {
         "gameId": "401873124",
@@ -1806,6 +1806,17 @@
         "gameId": "401873131",
         "kickoffUtc": "2026-12-20T18:00:00Z",
         "players": [
+          {
+            "athleteId": "4039034",
+            "name": "Shane Buechele",
+            "pos": "QB",
+            "teamId": "11",
+            "teamAbbr": "IND",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
+          },
           {
             "athleteId": "4242335",
             "name": "Jonathan Taylor",
@@ -2644,6 +2655,16 @@
       "kind": "weg",
       "from": "Questionable",
       "to": null
+    },
+    {
+      "gameId": "401873131",
+      "athleteId": "4039034",
+      "name": "Shane Buechele",
+      "pos": "QB",
+      "teamAbbr": "IND",
+      "kind": "neu",
+      "from": null,
+      "to": "Out"
     },
     {
       "gameId": "401873132",
