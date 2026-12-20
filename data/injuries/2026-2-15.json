@@ -1216,7 +1216,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-20T16:50:29Z",
+    "takenAt": "2026-12-20T17:00:52Z",
     "games": [
       {
         "gameId": "401873124",
@@ -1465,7 +1465,7 @@
               "qb",
               "passing"
             ],
-            "status": "Injured Reserve"
+            "status": null
           },
           {
             "athleteId": "4426502",
@@ -1490,6 +1490,17 @@
             "status": null
           },
           {
+            "athleteId": "5344782",
+            "name": "Jack Strand",
+            "pos": "QB",
+            "teamId": "1",
+            "teamAbbr": "ATL",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
+          },
+          {
             "athleteId": "2976212",
             "name": "Stefon Diggs",
             "pos": "WR",
@@ -1511,6 +1522,17 @@
               "passing"
             ],
             "status": null
+          },
+          {
+            "athleteId": "4432722",
+            "name": "Athan Kaliakmanis",
+            "pos": "QB",
+            "teamId": "28",
+            "teamAbbr": "WSH",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
           },
           {
             "athleteId": "4575131",
@@ -2053,6 +2075,17 @@
             "status": null
           },
           {
+            "athleteId": "3120590",
+            "name": "Easton Stick",
+            "pos": "QB",
+            "teamId": "27",
+            "teamAbbr": "TB",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
+          },
+          {
             "athleteId": "4567750",
             "name": "Emeka Egbuka",
             "pos": "WR",
@@ -2523,13 +2556,23 @@
     },
     {
       "gameId": "401873127",
-      "athleteId": "4360423",
-      "name": "Michael Penix Jr.",
+      "athleteId": "5344782",
+      "name": "Jack Strand",
       "pos": "QB",
       "teamAbbr": "ATL",
       "kind": "neu",
       "from": null,
-      "to": "Injured Reserve"
+      "to": "Out"
+    },
+    {
+      "gameId": "401873127",
+      "athleteId": "4432722",
+      "name": "Athan Kaliakmanis",
+      "pos": "QB",
+      "teamAbbr": "WSH",
+      "kind": "neu",
+      "from": null,
+      "to": "Out"
     },
     {
       "gameId": "401873128",
@@ -2647,6 +2690,16 @@
       "name": "Tyler Shough",
       "pos": "QB",
       "teamAbbr": "NO",
+      "kind": "neu",
+      "from": null,
+      "to": "Out"
+    },
+    {
+      "gameId": "401873134",
+      "athleteId": "3120590",
+      "name": "Easton Stick",
+      "pos": "QB",
+      "teamAbbr": "TB",
       "kind": "neu",
       "from": null,
       "to": "Out"
