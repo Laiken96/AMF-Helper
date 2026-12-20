@@ -1,7 +1,106 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T23:47:33Z",
+  "updatedAt": "2026-12-20T00:47:24Z",
   "items": [
+    {
+      "id": "22d63d6ce15385ed",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-on-week-14-headset-issue-verizon-has-acknowledged-responsibility",
+      "title": "NFL on Week 14 headset issue: \"Verizon has acknowledged responsibility\"",
+      "summary": "Last Sunday, when the headsets simultaneously shat the bed during the 1:00 p.m.",
+      "publishedAt": "2026-12-20T00:38:45Z",
+      "teamIds": []
+    },
+    {
+      "id": "dcc798301da94575",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/zach-charbonnet-ruled-out-due-to-a-concussion",
+      "title": "Zach Charbonnet ruled out due to a concussion",
+      "summary": "The Seahawks have now lost their starting running back for at least the rest of Saturday's game against the Eagles.",
+      "publishedAt": "2026-12-20T00:36:40Z",
+      "teamIds": [
+        "21",
+        "26"
+      ]
+    },
+    {
+      "id": "1d4dda0118083d95",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/cooper-kupp-touchdown-catch-gives-seahawks-22-17-lead-in-fourth-quarter",
+      "title": "Cooper Kupp touchdown catch gives Seahawks 22-17 lead in fourth quarter",
+      "summary": "For the first time on Saturday, the Seahawks have a lead over the Eagles.",
+      "publishedAt": "2026-12-20T00:23:36Z",
+      "teamIds": [
+        "21",
+        "26"
+      ]
+    },
+    {
+      "id": "f855d95f11015b09",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaxon-smith-njigba-sets-new-single-season-franchise-record-for-receiving-touchdowns",
+      "title": "Jaxon Smith-Njigba sets new single-season franchise record for receiving touchdowns",
+      "summary": "Smith-Njigba caught his 15th TD of the season, but Seattle still trails Philadelphia 17-15 at the start of the fourth quarter.",
+      "publishedAt": "2026-12-20T00:03:29Z",
+      "teamIds": []
+    },
+    {
+      "id": "33aa93b2f32c603e",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-olb-greg-rousseau-is-officially-inactive-vs-bears",
+      "title": "Bills OLB Greg Rousseau is officially inactive vs. Bears",
+      "summary": "The Bills won't have outside linebacker Greg Rousseau for a second consecutive game.",
+      "publishedAt": "2026-12-20T00:02:05Z",
+      "teamIds": [
+        "2",
+        "3"
+      ]
+    },
+    {
+      "id": "cf8ae8b7b82328f4",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/another-saquon-barkley-injury-eagles-running-exits-seahawks-game-stinger",
+      "title": "Saquon Barkley injury: Eagles running exits Seahawks game with stinger",
+      "summary": "Barkley has dealt with stingers throughout the 2026 season.",
+      "publishedAt": "2026-12-20T00:01:45Z",
+      "teamIds": [
+        "21",
+        "26"
+      ]
+    },
+    {
+      "id": "a0a744cce05d4e2f",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50832077/eagles-saquon-barkley-game-suffering-stinger",
+      "title": "Eagles' Saquon Barkley suffers another stinger, ruled out of game vs. Seahawks",
+      "summary": "Eagles running back Saquon Barkley, who has a history of stingers, suffered another in the second quarter of Saturday's game a gainst the Seahawks and was ruled out.",
+      "publishedAt": "2026-12-19T23:56:43Z",
+      "teamIds": [
+        "21"
+      ]
+    },
+    {
+      "id": "62010007f3fcd362",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/devonta-smiths-73-yard-touchdown-gives-eagles-17-9-lead",
+      "title": "DeVonta Smith's 73-yard touchdown gives Eagles 17-9 lead",
+      "summary": "Smith used his considerable speed to outrun Seattle's defense midway through the third quarter.",
+      "publishedAt": "2026-12-19T23:48:29Z",
+      "teamIds": [
+        "21"
+      ]
+    },
+    {
+      "id": "4fc5a6b696cc262e",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaguars-elevate-qb-carter-bradley-from-the-practice-squad",
+      "title": "Jaguars elevate QB Carter Bradley from the practice squad",
+      "summary": "With Trevor Lawrence in concussion protocol and out for Sunday's game, the Jaguars activated quarterback Carter Bradley from the practice squad.",
+      "publishedAt": "2026-12-19T23:47:29Z",
+      "teamIds": [
+        "30"
+      ]
+    },
     {
       "id": "87c36039f9d78609",
       "source": "pft",
@@ -593,6 +692,15 @@
         "4",
         "28"
       ]
+    },
+    {
+      "id": "c6d78811b42a8bda",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/josh-allen-caleb-williams-bears-bills-showcase-of-nfls-most-elusive-star-qbs",
+      "title": "Magicians at work: Josh Allen, Caleb Williams meet in showcase of NFL's most elusive star QBs",
+      "summary": "Allen and Williams are as threatening with their legs as their arms, and Saturday's winner will take a step toward his first Super Bowl",
+      "publishedAt": "2026-12-19T05:39:42Z",
+      "teamIds": []
     },
     {
       "id": "5486fc8d52deeb42",
@@ -1538,118 +1646,6 @@
       "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
       "publishedAt": "2026-12-18T15:40:54Z",
       "teamIds": []
-    },
-    {
-      "id": "837988a8df55f2ec",
-      "source": "cbs",
-      "url": "https://cbssports.com/betting/news/parlay-special-epic-saturday-on-skydance-networks-includes-unc-kentucky-texas-tech-miami-and-bears-bills",
-      "title": "Parlay special: Epic Saturday on Skydance networks includes UNC-Kentucky, Texas Tech-Miami and Bears-Bills",
-      "summary": "CBS and TNT have an incredible lineup of big-time games Saturday, and I have a six-leg parlay to make it even more interesting",
-      "publishedAt": "2026-12-18T15:40:54Z",
-      "teamIds": [
-        "2",
-        "3"
-      ]
-    },
-    {
-      "id": "390e3dab7a9b5347",
-      "source": "espn",
-      "url": "https://espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50786140/nfl-fantasy-football-rankings-2026-idp",
-      "title": "Fantasy football rankings for Week 15: IDP",
-      "summary": "Weekly fantasy football draft rankings for IDP leagues from Mike Clay, Tristan H. Cockcroft and Eric Moody.",
-      "publishedAt": "2026-12-18T15:40:18Z",
-      "teamIds": []
-    },
-    {
-      "id": "1ee1b786c141ec53",
-      "source": "cbs",
-      "url": "https://cbssports.com/betting/news/nfl-odds-picks-predictions-lines-best-bets-week-15-2026",
-      "title": "Week 15 NFL odds, picks, predictions: Computer model backs Broncos and Colts",
-      "summary": "SportsLine's advanced model has simulated every game on the Week 15 NFL schedule 10,000 times and locked in its NFL best bets today",
-      "publishedAt": "2026-12-18T15:25:16Z",
-      "teamIds": [
-        "7",
-        "11"
-      ]
-    },
-    {
-      "id": "d41970b881e89b65",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50818514/brandon-aiyuk-likely-make-commanders-debut-week",
-      "title": "Brandon Aiyuk won't make Commanders debut this week",
-      "summary": "Wide receiver Brandon Aiyuk won't make his Commanders debut this week, with coach Dan Quinn saying, \"He's just not there yet.\"",
-      "publishedAt": "2026-12-18T15:24:40Z",
-      "teamIds": [
-        "28"
-      ]
-    },
-    {
-      "id": "e8f21f99a33444a3",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50818409/are-49ers-prohibitive-favorites-nfc",
-      "title": "Are the 49ers the prohibitive favorites in the NFC?",
-      "summary": null,
-      "publishedAt": "2026-12-18T15:16:54Z",
-      "teamIds": [
-        "25"
-      ]
-    },
-    {
-      "id": "f11f34975fa239a2",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/could-bill-belichick-and-the-bucs-be-a-match",
-      "title": "Could Bill Belichick and the Bucs be a match?",
-      "summary": "Seven years ago in March, the Buccaneers laid the foundation for an immediate Super Bowl run by signing long-time Patriots quarterback Tom Brady.",
-      "publishedAt": "2026-12-18T15:05:03Z",
-      "teamIds": [
-        "17",
-        "27"
-      ]
-    },
-    {
-      "id": "80049fab44bc105b",
-      "source": "espn",
-      "url": "https://espn.com/fantasy/football/story/_/id/50801797/fantasy-football-hall-fame-jerome-harrison",
-      "title": "Playoff hero Jerome Harrison inducted into Fantasy Football Hall of Fame",
-      "summary": "Harrison's historic 286-yard rushing game came at an opportune time in fantasy: the playoffs.",
-      "publishedAt": "2026-12-18T14:58:37Z",
-      "teamIds": [
-        "5"
-      ]
-    },
-    {
-      "id": "bc8ffc46e898ba7d",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/brandon-aiyuks-commanders-debut-gm-adam-peters",
-      "title": "Brandon Aiyuk's Commanders debut remains on hold as Adam Peters addresses WR's status",
-      "summary": "Commanders GM Adam Peters says the team has no timetable for Aiyuk's return as the former All-Pro continues working toward his first NFL appearance since 2024",
-      "publishedAt": "2026-12-18T14:50:47Z",
-      "teamIds": [
-        "28"
-      ]
-    },
-    {
-      "id": "24bd3ce8c5cf87f7",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50818284/dan-orlovsky-calls-malik-nabers-step-vs-denzel-ward",
-      "title": "Dan Orlovsky calls for Malik Nabers to step up vs. Denzel Ward",
-      "summary": null,
-      "publishedAt": "2026-12-18T14:46:42Z",
-      "teamIds": [
-        "5",
-        "19"
-      ]
-    },
-    {
-      "id": "317e784971bd95c0",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/kyle-shanahan-blocked-field-goal-wasnt-a-miss-by-eddy-pineiro-chargers-were-offside",
-      "title": "Kyle Shanahan: Blocked field goal wasn't a miss by Eddy Pineiro, Chargers were offside",
-      "summary": "San Francisco's Eddy Pineiro has been one of the worst kickers in the NFL this season, but coach Kyle Shanahan defended him after Thursday night's win over the Chargers.",
-      "publishedAt": "2026-12-18T14:42:52Z",
-      "teamIds": [
-        "24"
-      ]
     }
   ]
 }
