@@ -1,12 +1,47 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T04:47:28Z",
+  "updatedAt": "2026-12-20T05:47:32Z",
   "items": [
+    {
+      "id": "6a82e423f07c4649",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/nick-sirianni-on-being-eliminated-i-fight-until-the-very-end",
+      "title": "Nick Sirianni on being eliminated: \"I fight until the very end\"",
+      "summary": "The Eagles had qualified for the postseason in each of coach Nick Sirianni's first five seasons, with a pair of Super Bowl appearances and one NFL championship.",
+      "publishedAt": "2026-12-20T05:24:20Z",
+      "teamIds": [
+        "21"
+      ]
+    },
+    {
+      "id": "f5f4fa18b32ddf04",
+      "source": "espn",
+      "url": "https://espn.com/nfl/recap?gameId=401873126",
+      "title": "Josh Allen throws 4 TD passes and Bills clinch AFC East with 34-28 win over Chicago Bears",
+      "summary": "Josh Allen threw four touchdown passes and the Bills rallied from a 14-point, first-half deficit to beat the Chicago Bears 34-28 on Saturday night and clinch Buffalo its sixth AFC East title in seven years.",
+      "publishedAt": "2026-12-20T05:07:32Z",
+      "teamIds": [
+        "2",
+        "3"
+      ]
+    },
+    {
+      "id": "2e0c8cfd571dc676",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-clinch-afc-east-with-34-28-win-over-bears",
+      "title": "Bills clinch AFC East with 34-28 win over Bears",
+      "summary": "Bills wide receiver DJ Moore caught six passes for 113 yards and two touchdowns against his former team.",
+      "publishedAt": "2026-12-20T04:44:51Z",
+      "teamIds": [
+        "2",
+        "3"
+      ]
+    },
     {
       "id": "b474864310cdf633",
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50832416/bears-bills-josh-allen-caleb-williams",
-      "title": "Josh Allen fires 4 TD passes, Bills edge Bears, win AFC East",
+      "title": "Josh Allen fires 4 TD passes as Bills edge Bears, win AFC East",
       "summary": "Ex-Bears WR DJ Moore had two TD catches for the Bills, who scored 24 unanswered after a slow start.",
       "publishedAt": "2026-12-20T04:44:34Z",
       "teamIds": [
@@ -30,7 +65,7 @@
       "id": "5d3454e6f039a058",
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50834582/seahawks-bypass-fancy-points-do-enough-outlast-eagles",
-      "title": "Seahawks find 'ways to win,' take 1.5-game lead over Rams in NFC wild-card chase",
+      "title": "Seahawks find 'ways to win,' take 1½-game lead over Rams in NFC wild-card chase",
       "summary": "Despite being heavily favored over the four-win Philadelphia Eagles, the Seattle Seahawks needed a second-half rally and an interception on a Hail Mary attempt in the closing seconds to escape Lincoln Financial Field with a 25-17 victory Saturday night.",
       "publishedAt": "2026-12-20T04:30:45Z",
       "teamIds": [
@@ -499,7 +534,7 @@
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50830268/week-15-sunday-highlights-best-plays-touchdowns-2026",
       "title": "Week 15 NFL highlights: Best plays, moments, touchdowns, more",
-      "summary": "Check here for Saturday's top moments and TDs as the Bears and Bills battle it out.",
+      "summary": "Check here for Saturday's top moments and TDs.",
       "publishedAt": "2026-12-19T21:58:49Z",
       "teamIds": [
         "2",
@@ -1670,35 +1705,6 @@
       "teamIds": [
         "4"
       ]
-    },
-    {
-      "id": "ee8ef8b50369763d",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/tom-brady-miami-dolphins-home-field-advantage",
-      "title": "Tom Brady says one NFL team has a sneaky good home-field advantage late in the season and he might be right",
-      "summary": "The seven-time Super Bowl champion explained why Miami's warm weather can be a nightmare for visiting teams late in the season",
-      "publishedAt": "2026-12-18T17:30:11Z",
-      "teamIds": []
-    },
-    {
-      "id": "fa6505b5bf1be9b3",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/nflpa-names-jeffery-simmons-their-community-mvp-for-week-15",
-      "title": "NFLPA names Jeffery Simmons their Community MVP for Week 15",
-      "summary": "The NFL Players Association announced on Friday that Bears defensive tackle Jeffery Simmons has been named their Community MVP for Week 15.",
-      "publishedAt": "2026-12-18T17:27:10Z",
-      "teamIds": [
-        "3"
-      ]
-    },
-    {
-      "id": "bfdf2525abe547b7",
-      "source": "espn",
-      "url": "https://espn.com/espn/betting/story/_/id/47809892/2026-super-bowl-lxi-odds-nfl-sports-betting-season-win-totals-playoffs",
-      "title": "Super Bowl LXI odds: All 32 teams' odds to win the championship",
-      "summary": "Every NFL team's win total, as well as odds to win the division, the conference and Super Bowl LXI.",
-      "publishedAt": "2026-12-18T17:24:27Z",
-      "teamIds": []
     }
   ]
 }
