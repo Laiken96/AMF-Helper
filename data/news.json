@@ -1,7 +1,50 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T02:47:35Z",
+  "updatedAt": "2026-12-20T03:47:26Z",
   "items": [
+    {
+      "id": "fae92c65420bb185",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/dj-moores-second-td-gives-bills-17-14-lead",
+      "title": "DJ Moore's second TD gives Bills 17-14 lead",
+      "summary": "Bills wide receiver DJ Moore is having a day against his former team.",
+      "publishedAt": "2026-12-20T03:34:04Z",
+      "teamIds": [
+        "2"
+      ]
+    },
+    {
+      "id": "a561c1d3c09cfa6a",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-have-five-healthy-dbs-remaining-in-second-half",
+      "title": "Bears have five healthy DBs remaining in second half",
+      "summary": "The Bears have only five healthy defensive backs available for the rest of the second half tonight.",
+      "publishedAt": "2026-12-20T03:26:45Z",
+      "teamIds": [
+        "3"
+      ]
+    },
+    {
+      "id": "a312ac90e1fe6989",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-dominate-first-half-but-lead-bills-only-14-9-at-halftime",
+      "title": "Bears dominate first half but lead Bills only 14-9 at halftime",
+      "summary": "The Bears outgained the Bills 307 to 151, but failed to score on drives to the Buffalo 34, 42 and 34.",
+      "publishedAt": "2026-12-20T02:56:55Z",
+      "teamIds": [
+        "2",
+        "3"
+      ]
+    },
+    {
+      "id": "84daf7ccb19976dc",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/theres-an-easy-fix-for-the-annual-nfl-vs-cfp-saturday-showdown",
+      "title": "There's an easy fix for the annual NFL vs. CFP Saturday showdown",
+      "summary": "The expansion of the College Football Playoff has created an unfortunate (for college football) dynamic in the first round of action.",
+      "publishedAt": "2026-12-20T02:49:15Z",
+      "teamIds": []
+    },
     {
       "id": "6f8fb585e12a1b2f",
       "source": "pft",
@@ -28,8 +71,8 @@
       "id": "37e86087342b1240",
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50833526/bears-kyler-gordon-late-scratch-vs-bills-hamstring-injury",
-      "title": "Bears CB Kyler Gordon scratched after injuring hamstring in pregame warmups",
-      "summary": "Bears cornerback Kyler Gordon was downgraded to out after a hamstring injury during warmups before Saturday's game against the Bills.",
+      "title": "Bears lose Kyler Gordon in warmups, Dillon Thieneman to concussion against Bills",
+      "summary": "Bears cornerback Kyler Gordon was scratched after suffering a hamstring injury during warmups, and safety Dillon Thieneman was ruled out with a concussion Saturday against the Bills.",
       "publishedAt": "2026-12-20T02:21:43Z",
       "teamIds": [
         "3"
@@ -289,7 +332,7 @@
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50832077/eagles-saquon-barkley-game-suffering-stinger",
       "title": "Eagles' Saquon Barkley suffers another stinger, Joe Milton carted off in loss",
-      "summary": "Eagles running back Saquon Barkley exited with another stinger in the first half, and quarterback Joe Milton was carted off with an ankle injury in the fourth quarter of Saturday's 25-17 loss to the Seahawks.",
+      "summary": "Eagles running back Saquon Barkley exited with another stinger in the first half, and quarterback Joe Milton III was carted off with an ankle injury in the fourth quarter of Saturday's 25-17 loss to the Seahawks.",
       "publishedAt": "2026-12-19T23:56:43Z",
       "teamIds": [
         "21"
@@ -1647,47 +1690,6 @@
       "teamIds": [
         "24",
         "25"
-      ]
-    },
-    {
-      "id": "0a94f4ae0744bded",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50818728/how-denzel-boston-potential-absence-affects-kc-concepcion",
-      "title": "How Denzel Boston's potential absence affects KC Concepcion",
-      "summary": null,
-      "publishedAt": "2026-12-18T16:40:00Z",
-      "teamIds": []
-    },
-    {
-      "id": "5bba2bbd8e044e21",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50792452/amon-ra-st-brown-blocking-wide-receivers-cooper-kupp",
-      "title": "Pancakes, a broken helmet and the art of being a physical WR",
-      "summary": "Amon-Ra St. Brown and Cooper Kupp are elite pass catchers, and they're among a WR group that emphasizes physicality.",
-      "publishedAt": "2026-12-18T16:38:10Z",
-      "teamIds": []
-    },
-    {
-      "id": "837988a8df55f2ec",
-      "source": "cbs",
-      "url": "https://cbssports.com/betting/news/parlay-special-epic-saturday-on-skydance-networks-includes-unc-kentucky-texas-tech-miami-and-bears-bills",
-      "title": "Parlay special: Epic Saturday on Skydance networks includes UNC-Kentucky, Texas Tech-Miami and Bears-Bills",
-      "summary": "CBS and TNT have an incredible lineup of big-time games Saturday, and I have a six-leg parlay to make it even more interesting",
-      "publishedAt": "2026-12-18T16:37:42Z",
-      "teamIds": [
-        "2",
-        "3"
-      ]
-    },
-    {
-      "id": "3884b8912be8ef3e",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/dolphins-players-dismiss-talk-of-tanking",
-      "title": "Dolphins players dismiss talk of tanking",
-      "summary": "The first rule of tank club is you do not talk about tank club.",
-      "publishedAt": "2026-12-18T16:37:35Z",
-      "teamIds": [
-        "15"
       ]
     }
   ]
