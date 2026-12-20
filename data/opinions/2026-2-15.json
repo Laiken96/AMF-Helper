@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 15,
-  "updatedAt": "2026-12-20T12:11:00Z",
+  "updatedAt": "2026-12-20T15:10:47Z",
   "model": "claude-haiku-5-5",
   "opinions": [
     {
@@ -300,6 +300,33 @@
         {
           "title": "Bucs vs. Saints: Pewter Preview And Predictions",
           "url": "https://www.pewterreport.com/bucs-vs-saints-pewter-preview-predictions/"
+        }
+      ]
+    },
+    {
+      "gameId": "401873135",
+      "createdAt": "2026-12-20T15:10:47Z",
+      "winnerTeamId": "22",
+      "pWinner": 0.6,
+      "marketPickTeamId": "20",
+      "marketProb": 0.6306,
+      "reasoning": "Beide Teams haben die Saison mit 4-9 eingeleitet, daher spricht die Heimstärke für die Cardinals. Die Jets fehlen mit Edge Tyler Baron und OL Anez Cooper, während bei den Cardinals Quarterback Carson Beck nur fraglich ist und als Backup hinter Kedon Slovis gilt, was die Lage für Arizona zwar unsicher, aber weniger belastend macht.",
+      "sources": [
+        {
+          "title": "NFL Week 15 injury report: Player statuses for all 16 games",
+          "url": "https://www.nfl.com/news/nfl-week-15-injury-report-2026-season"
+        },
+        {
+          "title": "Carson Beck (back) questionable for Week 15 - NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-18/carson-beck-back-questionable-for-week-15"
+        },
+        {
+          "title": "Cardinals QB Carson Beck expected to back up Kedon Slovis vs. Jets",
+          "url": "https://wire.report/article/cardinals-qb-carson-beck-expected-to-back-up-kedon-slovis-vs-2026-12-20"
+        },
+        {
+          "title": "New York Jets vs. Arizona Cardinals Week 15 Injury Report - Friday",
+          "url": "https://www.newyorkjets.com/news/jets-injury-report-week-15-vs-cardinals-friday-12-18-2026"
         }
       ]
     }
