@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 15,
-  "fetchedAt": "2026-12-20T01:47:22Z",
+  "fetchedAt": "2026-12-20T01:59:20Z",
   "source": "espn",
   "games": [
     {
@@ -59,8 +59,8 @@
       "homeId": "2",
       "awayId": "3",
       "status": "in_progress",
-      "statusDetail": "4:42 - 1st",
-      "homeScore": 0,
+      "statusDetail": "1:56 - 1st",
+      "homeScore": 6,
       "awayScore": 14,
       "venue": "Highmark Stadium",
       "neutralSite": false,

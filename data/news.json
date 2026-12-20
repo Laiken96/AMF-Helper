@@ -1,7 +1,31 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T01:47:27Z",
+  "updatedAt": "2026-12-20T01:59:24Z",
   "items": [
+    {
+      "id": "10c662970d4696bf",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/dk-metcalf-travis-hunter-draw-no-fines-for-their-monday-night-altercation",
+      "title": "DK Metcalf, Travis Hunter draw no fines for their Monday night altercation",
+      "summary": "On Monday night, Steelers receiver DK Metcalf and Jaguars cornerback Travis Hunter had an on-field scuffle.",
+      "publishedAt": "2026-12-20T01:54:42Z",
+      "teamIds": [
+        "30",
+        "23"
+      ]
+    },
+    {
+      "id": "15a367f68d2c1cb0",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-lead-14-0-after-caleb-williams-first-rushing-td-since-week-1",
+      "title": "Bears lead 14-0 after Caleb Williams' first rushing TD since Week 1",
+      "summary": "Caleb Williams had two rushing touchdowns in the season opener against the Panthers.",
+      "publishedAt": "2026-12-20T01:53:56Z",
+      "teamIds": [
+        "29",
+        "3"
+      ]
+    },
     {
       "id": "a77f5fa400537891",
       "source": "espn",
@@ -1658,27 +1682,6 @@
       "summary": null,
       "publishedAt": "2026-12-18T16:05:30Z",
       "teamIds": [
-        "30"
-      ]
-    },
-    {
-      "id": "2bd3fc627e0d444b",
-      "source": "espn",
-      "url": "https://espn.com/fantasy/football/story/_/id/50790074/fantasy-football-superflex-rankings-2026-qb-rb-wr-te",
-      "title": "Fantasy football flex and superflex rankings for Week 15",
-      "summary": "Trying to decide between a couple of closely ranked players this week? Eric Karabell's ranks are here to help.",
-      "publishedAt": "2026-12-18T15:57:54Z",
-      "teamIds": []
-    },
-    {
-      "id": "4ee0f4ab2782ad56",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/trevor-lawrence-injury-update-jaguars-qb-out-texans-concussion-quinn-ewers",
-      "title": "Trevor Lawrence injury update: Jaguars QB ruled out vs. Texans with concussion; Quinn Ewers to start",
-      "summary": "Trevor Lawrence remains in concussion protocol and will miss Jacksonville's matchup with Houston, giving Quinn Ewers the start as the Jaguars look to clinch the AFC South",
-      "publishedAt": "2026-12-18T15:57:19Z",
-      "teamIds": [
-        "34",
         "30"
       ]
     }
