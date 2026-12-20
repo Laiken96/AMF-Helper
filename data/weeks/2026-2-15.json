@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 15,
-  "fetchedAt": "2026-12-20T00:47:20Z",
+  "fetchedAt": "2026-12-20T01:47:22Z",
   "source": "espn",
   "games": [
     {
@@ -36,10 +36,10 @@
       "kickoffUtc": "2026-12-19T22:00:00Z",
       "homeId": "21",
       "awayId": "26",
-      "status": "in_progress",
-      "statusDetail": "1:16 - 4th",
+      "status": "final",
+      "statusDetail": "Final",
       "homeScore": 17,
-      "awayScore": 22,
+      "awayScore": 25,
       "venue": "Lincoln Financial Field",
       "neutralSite": false,
       "venueInfo": {
@@ -58,10 +58,10 @@
       "kickoffUtc": "2026-12-20T01:20:00Z",
       "homeId": "2",
       "awayId": "3",
-      "status": "scheduled",
-      "statusDetail": "12/19 - 8:20 PM EST",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "in_progress",
+      "statusDetail": "4:42 - 1st",
+      "homeScore": 0,
+      "awayScore": 14,
       "venue": "Highmark Stadium",
       "neutralSite": false,
       "venueInfo": {
