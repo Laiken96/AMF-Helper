@@ -1216,7 +1216,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-20T17:00:52Z",
+    "takenAt": "2026-12-20T17:10:45Z",
     "games": [
       {
         "gameId": "401873124",
@@ -1618,6 +1618,17 @@
               "rushing"
             ],
             "status": null
+          },
+          {
+            "athleteId": "4714771",
+            "name": "Drew Allar",
+            "pos": "QB",
+            "teamId": "23",
+            "teamAbbr": "PIT",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
           }
         ]
       },
@@ -2570,6 +2581,16 @@
       "name": "Athan Kaliakmanis",
       "pos": "QB",
       "teamAbbr": "WSH",
+      "kind": "neu",
+      "from": null,
+      "to": "Out"
+    },
+    {
+      "gameId": "401873128",
+      "athleteId": "4714771",
+      "name": "Drew Allar",
+      "pos": "QB",
+      "teamAbbr": "PIT",
       "kind": "neu",
       "from": null,
       "to": "Out"
