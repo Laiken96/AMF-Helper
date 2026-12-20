@@ -1216,7 +1216,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-20T00:01:10Z",
+    "takenAt": "2026-12-20T01:30:47Z",
     "games": [
       {
         "gameId": "401873124",
@@ -1371,29 +1371,6 @@
         "kickoffUtc": "2026-12-20T01:20:00Z",
         "players": [
           {
-            "athleteId": "3918298",
-            "name": "Josh Allen",
-            "pos": "QB",
-            "teamId": "2",
-            "teamAbbr": "BUF",
-            "roles": [
-              "qb",
-              "passing"
-            ],
-            "status": null
-          },
-          {
-            "athleteId": "4373678",
-            "name": "Khalil Shakir",
-            "pos": "WR",
-            "teamId": "2",
-            "teamAbbr": "BUF",
-            "roles": [
-              "receiving"
-            ],
-            "status": null
-          },
-          {
             "athleteId": "4379399",
             "name": "James Cook III",
             "pos": "RB",
@@ -1416,8 +1393,20 @@
             "status": "Out"
           },
           {
-            "athleteId": "4259545",
-            "name": "D'Andre Swift",
+            "athleteId": "4431611",
+            "name": "Caleb Williams",
+            "pos": "QB",
+            "teamId": "3",
+            "teamAbbr": "CHI",
+            "roles": [
+              "qb",
+              "passing"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4608686",
+            "name": "Kyle Monangai",
             "pos": "RB",
             "teamId": "3",
             "teamAbbr": "CHI",
@@ -1427,25 +1416,13 @@
             "status": null
           },
           {
-            "athleteId": "4431299",
-            "name": "Rome Odunze",
+            "athleteId": "4685278",
+            "name": "Luther Burden III",
             "pos": "WR",
             "teamId": "3",
             "teamAbbr": "CHI",
             "roles": [
               "receiving"
-            ],
-            "status": null
-          },
-          {
-            "athleteId": "4431611",
-            "name": "Caleb Williams",
-            "pos": "QB",
-            "teamId": "3",
-            "teamAbbr": "CHI",
-            "roles": [
-              "qb",
-              "passing"
             ],
             "status": null
           }
