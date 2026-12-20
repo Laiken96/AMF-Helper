@@ -1216,7 +1216,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-20T18:10:32Z",
+    "takenAt": "2026-12-20T18:20:39Z",
     "games": [
       {
         "gameId": "401873124",
@@ -1491,6 +1491,19 @@
             "status": "Out"
           },
           {
+            "athleteId": "4426348",
+            "name": "Jayden Daniels",
+            "pos": "QB",
+            "teamId": "28",
+            "teamAbbr": "WSH",
+            "roles": [
+              "qb",
+              "passing",
+              "rushing"
+            ],
+            "status": null
+          },
+          {
             "athleteId": "4432722",
             "name": "Athan Kaliakmanis",
             "pos": "QB",
@@ -1500,6 +1513,17 @@
               "qb"
             ],
             "status": "Out"
+          },
+          {
+            "athleteId": "4567156",
+            "name": "Treylon Burks",
+            "pos": "WR",
+            "teamId": "28",
+            "teamAbbr": "WSH",
+            "roles": [
+              "receiving"
+            ],
+            "status": null
           }
         ]
       },
@@ -1520,13 +1544,24 @@
             "status": null
           },
           {
+            "athleteId": "3043078",
+            "name": "Derrick Henry",
+            "pos": "RB",
+            "teamId": "33",
+            "teamAbbr": "BAL",
+            "roles": [
+              "rushing"
+            ],
+            "status": null
+          },
+          {
             "athleteId": "4038441",
             "name": "Justice Hill",
             "pos": "RB",
             "teamId": "33",
             "teamAbbr": "BAL",
             "roles": [
-              "rushing"
+              "receiving"
             ],
             "status": null
           },
@@ -1538,7 +1573,19 @@
             "teamAbbr": "PIT",
             "roles": [
               "qb",
+              "passing",
               "rushing"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4035687",
+            "name": "Michael Pittman Jr.",
+            "pos": "WR",
+            "teamId": "23",
+            "teamAbbr": "PIT",
+            "roles": [
+              "receiving"
             ],
             "status": null
           },
@@ -1560,6 +1607,17 @@
         "kickoffUtc": "2026-12-20T18:00:00Z",
         "players": [
           {
+            "athleteId": "4241416",
+            "name": "Chuba Hubbard",
+            "pos": "RB",
+            "teamId": "29",
+            "teamAbbr": "CAR",
+            "roles": [
+              "rushing"
+            ],
+            "status": null
+          },
+          {
             "athleteId": "4428993",
             "name": "Haynes King",
             "pos": "QB",
@@ -1569,6 +1627,29 @@
               "qb"
             ],
             "status": "Out"
+          },
+          {
+            "athleteId": "4685472",
+            "name": "Tetairoa McMillan",
+            "pos": "WR",
+            "teamId": "29",
+            "teamAbbr": "CAR",
+            "roles": [
+              "receiving"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4685720",
+            "name": "Bryce Young",
+            "pos": "QB",
+            "teamId": "29",
+            "teamAbbr": "CAR",
+            "roles": [
+              "qb",
+              "passing"
+            ],
+            "status": null
           },
           {
             "athleteId": "3915511",
@@ -1583,17 +1664,6 @@
             "status": null
           },
           {
-            "athleteId": "4239993",
-            "name": "Tee Higgins",
-            "pos": "WR",
-            "teamId": "4",
-            "teamAbbr": "CIN",
-            "roles": [
-              "receiving"
-            ],
-            "status": null
-          },
-          {
             "athleteId": "4362238",
             "name": "Chase Brown",
             "pos": "RB",
@@ -1601,6 +1671,17 @@
             "teamAbbr": "CIN",
             "roles": [
               "rushing"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4362628",
+            "name": "Ja'Marr Chase",
+            "pos": "WR",
+            "teamId": "4",
+            "teamAbbr": "CIN",
+            "roles": [
+              "receiving"
             ],
             "status": null
           }
@@ -1654,6 +1735,30 @@
               "receiving"
             ],
             "status": null
+          },
+          {
+            "athleteId": "4433970",
+            "name": "J.J. McCarthy",
+            "pos": "QB",
+            "teamId": "19",
+            "teamAbbr": "NYG",
+            "roles": [
+              "qb",
+              "passing"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4696981",
+            "name": "Cam Skattebo",
+            "pos": "RB",
+            "teamId": "19",
+            "teamAbbr": "NYG",
+            "roles": [
+              "rushing",
+              "receiving"
+            ],
+            "status": null
           }
         ]
       },
@@ -1673,6 +1778,29 @@
             "status": "Out"
           },
           {
+            "athleteId": "4429084",
+            "name": "Anthony Richardson Sr.",
+            "pos": "QB",
+            "teamId": "11",
+            "teamAbbr": "IND",
+            "roles": [
+              "qb",
+              "passing"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4431459",
+            "name": "Tyler Warren",
+            "pos": "TE",
+            "teamId": "11",
+            "teamAbbr": "IND",
+            "roles": [
+              "receiving"
+            ],
+            "status": null
+          },
+          {
             "athleteId": "3916148",
             "name": "Tony Pollard",
             "pos": "RB",
@@ -1684,9 +1812,9 @@
             "status": null
           },
           {
-            "athleteId": "4431353",
-            "name": "Xavier Restrepo",
-            "pos": "WR",
+            "athleteId": "4686728",
+            "name": "Gunnar Helm",
+            "pos": "TE",
             "teamId": "10",
             "teamAbbr": "TEN",
             "roles": [
@@ -1745,6 +1873,40 @@
               "receiving"
             ],
             "status": null
+          },
+          {
+            "athleteId": "4430539",
+            "name": "Brenton Strange",
+            "pos": "TE",
+            "teamId": "30",
+            "teamAbbr": "JAX",
+            "roles": [
+              "receiving"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4882093",
+            "name": "Bhayshul Tuten",
+            "pos": "RB",
+            "teamId": "30",
+            "teamAbbr": "JAX",
+            "roles": [
+              "rushing"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4889929",
+            "name": "Quinn Ewers",
+            "pos": "QB",
+            "teamId": "30",
+            "teamAbbr": "JAX",
+            "roles": [
+              "qb",
+              "passing"
+            ],
+            "status": null
           }
         ]
       },
@@ -1787,6 +1949,18 @@
             "status": null
           },
           {
+            "athleteId": "4242512",
+            "name": "Malik Willis",
+            "pos": "QB",
+            "teamId": "15",
+            "teamAbbr": "MIA",
+            "roles": [
+              "qb",
+              "passing"
+            ],
+            "status": null
+          },
+          {
             "athleteId": "4429435",
             "name": "Brady Cook",
             "pos": "QB",
@@ -1796,6 +1970,28 @@
               "qb"
             ],
             "status": "Out"
+          },
+          {
+            "athleteId": "4682745",
+            "name": "Jaylen Wright",
+            "pos": "RB",
+            "teamId": "15",
+            "teamAbbr": "MIA",
+            "roles": [
+              "rushing"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4869961",
+            "name": "Chris Bell",
+            "pos": "WR",
+            "teamId": "15",
+            "teamAbbr": "MIA",
+            "roles": [
+              "receiving"
+            ],
+            "status": null
           }
         ]
       },
@@ -1827,6 +2023,30 @@
             "status": null
           },
           {
+            "athleteId": "4569682",
+            "name": "Audric Estime",
+            "pos": "RB",
+            "teamId": "18",
+            "teamAbbr": "NO",
+            "roles": [
+              "rushing",
+              "receiving"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "3052587",
+            "name": "Baker Mayfield",
+            "pos": "QB",
+            "teamId": "27",
+            "teamAbbr": "TB",
+            "roles": [
+              "qb",
+              "passing"
+            ],
+            "status": null
+          },
+          {
             "athleteId": "3120590",
             "name": "Easton Stick",
             "pos": "QB",
@@ -1845,6 +2065,17 @@
             "teamAbbr": "TB",
             "roles": [
               "rushing"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "5220680",
+            "name": "Ted Hurst III",
+            "pos": "WR",
+            "teamId": "27",
+            "teamAbbr": "TB",
+            "roles": [
+              "receiving"
             ],
             "status": null
           }
