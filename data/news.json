@@ -1,7 +1,101 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T19:47:27Z",
+  "updatedAt": "2026-12-20T20:09:37Z",
   "items": [
+    {
+      "id": "e21b65d7a3ebbc22",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50839573/titans-star-rookie-wr-carnell-tate-leaves-ankle-injury",
+      "title": "Titans star rookie WR Carnell Tate leaves game with ankle injury",
+      "summary": "Titans rookie receiver Carnell Tate was ruled out for the remainder of Sunday's game because of an ankle injury.",
+      "publishedAt": "2026-12-20T20:09:05Z",
+      "teamIds": [
+        "10"
+      ]
+    },
+    {
+      "id": "2668ddbd10576208",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/sonny-styles-puts-commanders-up-14-7-with-fumble-return-td",
+      "title": "Sonny Styles puts Commanders up 14-7 with fumble return TD",
+      "summary": "It looked like Sunday's game was starting to get away from the Commanders, but their defense came up with a play to swing the momentum back in their favor.",
+      "publishedAt": "2026-12-20T20:01:59Z",
+      "teamIds": [
+        "28"
+      ]
+    },
+    {
+      "id": "43eb961aba7e7f59",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/cam-skattebo-touchdown-gets-giants-back-in-it-browns-lead-10-7",
+      "title": "Cam Skattebo touchdown gets Giants back in it, Browns lead 10-7",
+      "summary": "Giants head coach John Harbaugh told the CBS broadcast coming out of halftime that his team needed to run the ball in the second half.",
+      "publishedAt": "2026-12-20T20:01:53Z",
+      "teamIds": [
+        "5",
+        "19"
+      ]
+    },
+    {
+      "id": "10985298de56ae4f",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/tetairoa-mcmillan-panthers-lead-bengals-24-13-at-halftime",
+      "title": "Tetairoa McMillan, Panthers lead Bengals 31-13 at halftime",
+      "summary": "Tetairoa McMillan is having a day.",
+      "publishedAt": "2026-12-20T19:54:55Z",
+      "teamIds": [
+        "29",
+        "4"
+      ]
+    },
+    {
+      "id": "86c4519dd27253c2",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/falcons-tie-commanders-7-7-on-andy-dalton-td-pass",
+      "title": "Falcons tie Commanders 7-7 on Andy Dalton TD pass",
+      "summary": "The Falcons are finally on the board in Washington.",
+      "publishedAt": "2026-12-20T19:53:55Z",
+      "teamIds": [
+        "1",
+        "28"
+      ]
+    },
+    {
+      "id": "8798f2b60db4a6a9",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaguars-lead-texans-13-3-at-halftime",
+      "title": "Jaguars lead Texans 13-3 at halftime",
+      "summary": "The Texans aren't eliminated from the postseason yet, but they are playing like a team ready for the offseason.",
+      "publishedAt": "2026-12-20T19:51:08Z",
+      "teamIds": [
+        "34",
+        "30"
+      ]
+    },
+    {
+      "id": "ec9b1dcf1a7bd50d",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/carson-beck-is-active-as-the-cardinals-backup-qb",
+      "title": "Carson Beck is active as the Cardinals' backup QB",
+      "summary": "Carson Beck will be available for the Cardinals on Sunday afternoon.",
+      "publishedAt": "2026-12-20T19:47:18Z",
+      "teamIds": [
+        "22"
+      ]
+    },
+    {
+      "id": "a3b6a9c0d83c0378",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/commanders-stefon-diggs-reaches-historic-milestone-career-receptions",
+      "title": "Stefon Diggs reaches historic milestone as Commanders aim to catch Giants in NFC East race",
+      "summary": "Diggs had a strong first half against the Falcons",
+      "publishedAt": "2026-12-20T19:43:15Z",
+      "teamIds": [
+        "1",
+        "19",
+        "28"
+      ]
+    },
     {
       "id": "9c647e7eb044d523",
       "source": "pft",
@@ -29,8 +123,8 @@
       "id": "5642d751a93c6242",
       "source": "pft",
       "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/titans-up-20-7-over-colts-at-halftime",
-      "title": "Titans up 20-7 over Colts at halftime",
-      "summary": "The Titans dominated most of the first half of Sunday's game against the Colts, but Indianapolis was able to get on the scoreboard before the halftime break.",
+      "title": "Titans up 20-7 over Colts at halftime, Carnell Tate ruled out",
+      "summary": "Tate suffered an ankle injury.",
       "publishedAt": "2026-12-20T19:41:01Z",
       "teamIds": [
         "11",
@@ -142,7 +236,7 @@
       "id": "613b306b85b86027",
       "source": "cbs",
       "url": "https://cbssports.com/nfl/news/titans-carnell-tate-locker-room-ankle-injury-first-quarter-vs-colts",
-      "title": "Titans' Carnell Tate heads to locker room after suffering ankle injury in first quarter vs. Colts",
+      "title": "Titans' Carnell Tate ruled out after suffering injury in first quarter vs. Colts",
       "summary": "The Offensive Rookie of the Year favorite walked to the locker room after catching three passes for 21 yards, leaving Tennessee without the NFL's rookie receiving leader",
       "publishedAt": "2026-12-20T18:53:25Z",
       "teamIds": [
@@ -798,6 +892,15 @@
         "22",
         "20"
       ]
+    },
+    {
+      "id": "be80023b52272fef",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/49745176/2026-nfl-playoff-predictions-afc-nfc-odds-super-bowl",
+      "title": "2026 NFL playoff picture: Chances to make it, risers and fallers for Week 15",
+      "summary": "With Week 15 underway, we're looking at how the 14-team playoff picture could line up en route to the Super Bowl. Which teams can still make the field?",
+      "publishedAt": "2026-12-20T11:00:22Z",
+      "teamIds": []
     },
     {
       "id": "998f6a19883b03fb",
@@ -1603,105 +1706,6 @@
       "teamIds": [
         "9",
         "15"
-      ]
-    },
-    {
-      "id": "8b327db3da433b73",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-go-for-their-first-nine-game-winning-streak-since-1985-86",
-      "title": "Bears go for their first nine-game winning streak since 1985-86",
-      "summary": "The 11-2 Bears have won eight games in a row.",
-      "publishedAt": "2026-12-19T19:24:48Z",
-      "teamIds": [
-        "3"
-      ]
-    },
-    {
-      "id": "d54f85c720a21a76",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50828937/colts-sign-kicker-spencer-shrader-multiyear-extension",
-      "title": "Colts commit to kicker Spencer Shrader with multiyear extension",
-      "summary": "The Colts have signed kicker Spencer Shrader to a multiyear contract extension, with a source telling ESPN the new deal runs through the 2029 season.",
-      "publishedAt": "2026-12-19T19:22:42Z",
-      "teamIds": [
-        "11"
-      ]
-    },
-    {
-      "id": "15e9f3f38d03e8e6",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/agents-take-economic-fallout-potential-bucky-irving-retirement",
-      "title": "Agent's Take: The economic fallout of a potential Bucky Irving retirement",
-      "summary": "The fallout and potential retirement from the Bucky Irving situation could have financial implications for the Buccaneers going forward.",
-      "publishedAt": "2026-12-19T19:05:25Z",
-      "teamIds": [
-        "27"
-      ]
-    },
-    {
-      "id": "b88f9299ceb13519",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/dolphins-activate-malik-willis-for-sunday-vs-packers",
-      "title": "Dolphins activate Malik Willis for Sunday vs. Packers",
-      "summary": "Willis will be active against his former team on Sunday.",
-      "publishedAt": "2026-12-19T18:51:14Z",
-      "teamIds": [
-        "9",
-        "15"
-      ]
-    },
-    {
-      "id": "ed9971eb0c8c4c42",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/vikings-vs-lions-minnesota-clinch-playoff-berth-ailing-detroit-offense",
-      "title": "Vikings vs. Lions: Minnesota aims to clinch playoff berth against ailing Detroit offense",
-      "summary": "Injuries on the Lions' offensive line tilt the AFC North showdown in the Vikings' favor, but Jahmyr Gibbs will be back in action",
-      "publishedAt": "2026-12-19T18:45:35Z",
-      "teamIds": [
-        "8",
-        "16"
-      ]
-    },
-    {
-      "id": "6600a5a4fdafe57c",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50828840/patriots-qb-tommy-devito-ribs-questionable-mnf",
-      "title": "Patriots QB Tommy DeVito (ribs) questionable for MNF",
-      "summary": "Patriots quarterback Tommy DeVito is questionable for Monday night's game against the Chiefs with a rib injury.",
-      "publishedAt": "2026-12-19T18:44:59Z",
-      "teamIds": [
-        "17"
-      ]
-    },
-    {
-      "id": "0e7028d3c7c3fbdf",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/colts-sign-kicker-spencer-shrader-to-contract-extension",
-      "title": "Colts sign kicker Spencer Shrader to contract extension",
-      "summary": "The Colts have spent this season moving on from many of their veteran players, but kicker Spencer Shrader is one player they want to keep around.",
-      "publishedAt": "2026-12-19T18:39:08Z",
-      "teamIds": [
-        "11"
-      ]
-    },
-    {
-      "id": "9a72d3d270cc4b7d",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50821092/nfl-stars-high-school-state-title",
-      "title": "Patrick Mahomes, Josh Allen among NFL stars to never win a high school state title",
-      "summary": "Many NFL players hoisted a state championship trophy, but these stars surprisingly never achieved the feat.",
-      "publishedAt": "2026-12-19T16:10:46Z",
-      "teamIds": []
-    },
-    {
-      "id": "81009ce8d7130e2c",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/eagles-are-set-for-three-straight-standalone-games",
-      "title": "Eagles are set for three straight standalone games",
-      "summary": "The experiment (if it is one) to place teams in multiple consecutive standalone games will be tested over the next three weekends.",
-      "publishedAt": "2026-12-19T15:45:06Z",
-      "teamIds": [
-        "21"
       ]
     }
   ]
