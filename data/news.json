@@ -1,7 +1,99 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T12:47:24Z",
+  "updatedAt": "2026-12-20T13:47:26Z",
   "items": [
+    {
+      "id": "2ab0e89861ddf0d2",
+      "source": "espn",
+      "url": "https://espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26main-49797082/fantasy-football-rankings-2026-qb-rb-wr-te-dst",
+      "title": "Fantasy football rankings Week 15: PPR and superflex",
+      "summary": "Weekly composite ranks for each position in PPR and IDP formats, as well as Eric Karabell's superflex ranks.",
+      "publishedAt": "2026-12-20T13:46:20Z",
+      "teamIds": []
+    },
+    {
+      "id": "2bd3fc627e0d444b",
+      "source": "espn",
+      "url": "https://espn.com/fantasy/football/story/_/id/50790074/fantasy-football-superflex-rankings-2026-qb-rb-wr-te",
+      "title": "Fantasy football flex and superflex rankings for Week 15",
+      "summary": "Trying to decide between a couple of closely ranked players this week? Eric Karabell's ranks are here to help.",
+      "publishedAt": "2026-12-20T13:45:44Z",
+      "teamIds": []
+    },
+    {
+      "id": "40cbedc09d168691",
+      "source": "espn",
+      "url": "https://espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50785259/nfl-fantasy-football-rankings-2026-rb-running-back",
+      "title": "Fantasy football rankings for Week 15: Running back",
+      "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+      "publishedAt": "2026-12-20T13:37:24Z",
+      "teamIds": []
+    },
+    {
+      "id": "09da1f99ed04124e",
+      "source": "espn",
+      "url": "https://espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50785565/nfl-fantasy-football-rankings-2026-wr-wide-receiver",
+      "title": "Fantasy football rankings for Week 15: Wide receiver",
+      "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+      "publishedAt": "2026-12-20T13:37:05Z",
+      "teamIds": []
+    },
+    {
+      "id": "bf4fd4d9e41c1e8e",
+      "source": "espn",
+      "url": "https://espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50785709/nfl-fantasy-football-rankings-2026-te-tight-end",
+      "title": "Fantasy football rankings for Week 15: Tight end",
+      "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+      "publishedAt": "2026-12-20T13:36:47Z",
+      "teamIds": []
+    },
+    {
+      "id": "2bea2d3ba53a063b",
+      "source": "espn",
+      "url": "https://espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50785050/nfl-fantasy-football-rankings-2026-qb-quarterback",
+      "title": "Fantasy football rankings for Week 15: Quarterback",
+      "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+      "publishedAt": "2026-12-20T13:36:27Z",
+      "teamIds": []
+    },
+    {
+      "id": "c20cf05e8cc6112f",
+      "source": "espn",
+      "url": "https://espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50785986/nfl-fantasy-football-rankings-2026-dst-defense",
+      "title": "Fantasy football rankings for Week 15: D/ST",
+      "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+      "publishedAt": "2026-12-20T13:36:08Z",
+      "teamIds": []
+    },
+    {
+      "id": "212fadd22a35f23c",
+      "source": "espn",
+      "url": "https://espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50786086/nfl-fantasy-football-rankings-2026-k-kicker",
+      "title": "Fantasy football rankings for Week 15: Kicker",
+      "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+      "publishedAt": "2026-12-20T13:35:51Z",
+      "teamIds": []
+    },
+    {
+      "id": "390e3dab7a9b5347",
+      "source": "espn",
+      "url": "https://espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50786140/nfl-fantasy-football-rankings-2026-idp",
+      "title": "Fantasy football rankings for Week 15: IDP",
+      "summary": "Weekly fantasy football draft rankings for IDP leagues from Mike Clay, Tristan H. Cockcroft and Eric Moody.",
+      "publishedAt": "2026-12-20T13:35:18Z",
+      "teamIds": []
+    },
+    {
+      "id": "1877d23f2b77e1e9",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50834001/sources-buccaneers-focused-supporting-bucky-irving",
+      "title": "Sources: Buccaneers focused on supporting Bucky Irving, not RB's football future",
+      "summary": "The Buccaneers are focused on supporting Bucky Irving and making sure the RB receives the care he needs, according to sources.",
+      "publishedAt": "2026-12-20T13:34:45Z",
+      "teamIds": [
+        "27"
+      ]
+    },
     {
       "id": "118ec61af15ccc87",
       "source": "espn",
@@ -454,6 +546,18 @@
       "teamIds": [
         "2",
         "3"
+      ]
+    },
+    {
+      "id": "f3c1d36ecccceb39",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50793237/nfl-week-15-uniforms",
+      "title": "NFL Week 15 uniforms: Bills rocking red helmets, Vikings debut 'Rivalries'",
+      "summary": "Here's a look at what each NFL team is wearing in Week 15, led by an alternate helmet for the Buffalo Bills.",
+      "publishedAt": "2026-12-20T01:17:55Z",
+      "teamIds": [
+        "2",
+        "16"
       ]
     },
     {
@@ -1592,126 +1696,6 @@
       "teamIds": [
         "34",
         "30"
-      ]
-    },
-    {
-      "id": "18e1a43c3e3c71c8",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/rams-expect-trent-mcduffie-myles-garrett-to-play-sunday-vs-cowboys",
-      "title": "Rams expect Trent McDuffie, Myles Garrett to play Sunday vs. Cowboys",
-      "summary": "The Rams should have two of their key defensive players when they play the Cowboys on Sunday.",
-      "publishedAt": "2026-12-18T20:50:30Z",
-      "teamIds": [
-        "6",
-        "14"
-      ]
-    },
-    {
-      "id": "f7434e4e7c2abac5",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/ncaa-files-emergency-appeal-to-keep-texas-tech-qb-thomas-castellanos-from-playing",
-      "title": "NCAA files emergency appeal to keep Texas Tech QB Thomas Castellanos from playing",
-      "summary": "Last night's item regarding the TRO that allows Texas Tech quarterback Thomas Castellanos to play against Miami in Saturday night's College Football Playoff game finished with this statement regarding the NCAA's options: \"The easiest path would be to pursue an emergency appeal to a court not consisting of judges voted into (and possibly out of) office by the folks who live in Lubbock.\"",
-      "publishedAt": "2026-12-18T20:47:05Z",
-      "teamIds": []
-    },
-    {
-      "id": "cc36b029b39ac45d",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-evanss-new-achilles-injury-doesnt-seem-as-bad-as-previous-one",
-      "title": "Mike Evans's new Achilles injury \"didn't seem as bad\" as previous one",
-      "summary": "Head coach Kyle Shanahan also had an update on wide receiver Deebo Samuel's shoulder injury.",
-      "publishedAt": "2026-12-18T20:45:36Z",
-      "teamIds": []
-    },
-    {
-      "id": "90a4b2bfd51d9234",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/sean-mcvay-on-speculation-about-coaching-future-theres-no-news-there",
-      "title": "Sean McVay on speculation about coaching future: \"There's no news there\"",
-      "summary": "With the Rams’ season not going as planned, speculation has once again popped up that Sean McVay could depart after 2026 for the broadcasting booth.",
-      "publishedAt": "2026-12-18T20:36:03Z",
-      "teamIds": [
-        "14"
-      ]
-    },
-    {
-      "id": "cf27b5d57eb89da7",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/chris-boswell-listed-as-questionable-for-the-steelers",
-      "title": "Chris Boswell listed as questionable for the Steelers",
-      "summary": "Chris Boswell remained a limited participant in practice on Friday and the Steelers are uncertain if their kicker will be ready to go against the Ravens on Sunday.",
-      "publishedAt": "2026-12-18T20:32:14Z",
-      "teamIds": [
-        "33",
-        "23"
-      ]
-    },
-    {
-      "id": "6d2720a8552574c4",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50820296/ravens-place-trey-hendrickson-elbow-ir",
-      "title": "Ravens to place Trey Hendrickson (elbow) on IR",
-      "summary": "The Ravens are putting edge rusher Trey Hendrickson on IR with an elbow injury, ending a disappointing first season in Baltimore.",
-      "publishedAt": "2026-12-18T20:25:30Z",
-      "teamIds": [
-        "33"
-      ]
-    },
-    {
-      "id": "e3114966d3431b95",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/ravens-place-trey-hendrickson-on-injured-reserve-2026-season",
-      "title": "Ravens place Trey Hendrickson on injured reserve, ending star pass rusher's disappointing 2026 season",
-      "summary": "Hendrickson's injury brings a disappointing first season in Baltimore to an end as the Ravens continue to struggle through an injury-riddled 2026 campaign",
-      "publishedAt": "2026-12-18T20:19:34Z",
-      "teamIds": [
-        "33"
-      ]
-    },
-    {
-      "id": "c84d62c32bd4b7d4",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50799439/tennessee-titans-rb-tony-pollard-workout-routine",
-      "title": "Water treadmills, weights and workouts: Inside Titans RB Tony Pollard's routine",
-      "summary": "The success of Tennessee's 29-year-old featured back is a testament to the sweat equity he puts in leading up to game days.",
-      "publishedAt": "2026-12-18T20:09:36Z",
-      "teamIds": [
-        "10"
-      ]
-    },
-    {
-      "id": "15e9f3f38d03e8e6",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/agents-take-economic-fallout-potential-bucky-irving-retirement",
-      "title": "Agent's Take: The economic fallout of a potential Bucky Irving retirement",
-      "summary": "The fallout and potential retirement from the Bucky Irving situation could have financial implications for the Buccaneers going forward.",
-      "publishedAt": "2026-12-18T20:04:42Z",
-      "teamIds": [
-        "27"
-      ]
-    },
-    {
-      "id": "2fd0ce22c89c3080",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50820210/chuba-hubbard-credits-panthers-superstar-character-team-success",
-      "title": "Chuba Hubbard credits Panthers' 'superstar character' for team's success",
-      "summary": null,
-      "publishedAt": "2026-12-18T19:51:56Z",
-      "teamIds": [
-        "29"
-      ]
-    },
-    {
-      "id": "3d0ffc1c1ef2da9a",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-list-t-j-hockenson-as-questionable-for-sunday-night",
-      "title": "Vikings list T.J. Hockenson as questionable for Sunday night",
-      "summary": "The Vikings only issued one injury designation for Sunday night's game against the Lions.",
-      "publishedAt": "2026-12-18T19:23:28Z",
-      "teamIds": [
-        "8",
-        "16"
       ]
     }
   ]
