@@ -6,7 +6,7 @@
   "baselineFrom": "2026-12-24T05:00:00Z",
   "baseline": null,
   "current": {
-    "takenAt": "2026-12-20T21:47:26Z",
+    "takenAt": "2026-12-20T22:47:39Z",
     "games": [
       {
         "gameId": "401873140",
@@ -152,7 +152,7 @@
             "roles": [
               "rushing"
             ],
-            "status": null
+            "status": "Questionable"
           },
           {
             "athleteId": "4248528",
@@ -448,6 +448,17 @@
               "passing"
             ],
             "status": null
+          },
+          {
+            "athleteId": "2573079",
+            "name": "Carson Wentz",
+            "pos": "QB",
+            "teamId": "16",
+            "teamAbbr": "MIN",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
           },
           {
             "athleteId": "3042519",
