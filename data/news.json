@@ -1,7 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T06:47:29Z",
+  "updatedAt": "2026-12-20T07:47:27Z",
   "items": [
+    {
+      "id": "3ad15705e4e415fc",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50835805/bears-secondary-takes-more-injury-hits-loss-bills",
+      "title": "Bears' injury woes mount in secondary as Bills snap eight-game winning streak",
+      "summary": "Chicago lost defensive backs Kyler Gordon, Dillon Thieneman and Elijah Hicks to injuries as Buffalo snapped the Bears' eight-game winning streak Saturday night.",
+      "publishedAt": "2026-12-20T07:36:26Z",
+      "teamIds": [
+        "3"
+      ]
+    },
     {
       "id": "d27d440bfbe42dc2",
       "source": "espn",
@@ -1701,15 +1712,6 @@
       "teamIds": [
         "16"
       ]
-    },
-    {
-      "id": "28747fe37d1e7d3a",
-      "source": "espn",
-      "url": "https://espn.com/espn/betting/story/_/id/48476156/2026-nfl-awards-betting-odds-mvp-rookie-year-offensive-defensive-player-coach",
-      "title": "2026 NFL awards tracker: Odds for MVP, Rookie of the Year and more",
-      "summary": "Who are the favorites to win seasonlong honors? Here are the odds for MVP, Rookie of the Year and more.",
-      "publishedAt": "2026-12-18T17:37:01Z",
-      "teamIds": []
     }
   ]
 }
