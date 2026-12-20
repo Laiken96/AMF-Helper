@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 15,
-  "updatedAt": "2026-12-19T19:20:40Z",
+  "updatedAt": "2026-12-20T12:01:25Z",
   "model": "claude-haiku-5-5",
   "opinions": [
     {
@@ -84,6 +84,114 @@
         {
           "title": "Bears At Bills Weather Forecast",
           "url": "https://www.nflweather.com/games/2026/week-15/bears-at-bills"
+        }
+      ]
+    },
+    {
+      "gameId": "401873127",
+      "createdAt": "2026-12-20T12:00:59Z",
+      "winnerTeamId": "28",
+      "pWinner": 0.72,
+      "marketPickTeamId": "28",
+      "marketProb": 0.6581,
+      "reasoning": "Die Commanders sind klarer Favorit, weil die Falcons mit Andy Dalton als Starter antreten, nachdem Michael Penix Jr. auf Injured Reserve steht, und zuletzt sechs Spiele in Folge verloren haben. Bei Washington fehlen mit Terry McLaurin und Luke McCaffrey zwar wichtige Receiver, Quarterback Jayden Daniels ist aber nach seiner Ellbogenverletzung wieder voll im Training. Das Wetter mit rund 46 Grad und geringer Regenwahrscheinlichkeit beeinflusst das Spiel kaum.",
+      "sources": [
+        {
+          "title": "Falcons vs. Commanders: Week 15 Preview and Injury Notes (Goal.com)",
+          "url": "https://www.goal.com/en/news/live-stream-online-tv-where-to-watch-washington-commanders-v-atlanta-falcons/bltc6c5f19371fe6d3c"
+        },
+        {
+          "title": "Injury Report: Atlanta Falcons at Washington Commanders (Yahoo Sports)",
+          "url": "https://sports.yahoo.com/nfl/articles/injury-report-atlanta-falcons-washington-220927244.html"
+        },
+        {
+          "title": "Andy Dalton to Retain Starting Role for Falcons Against Commanders (Sports-Now)",
+          "url": "https://www.sports-now.com/nfl/andy-dalton-to-remain-falcons-starter-against-commanders-article-156668999"
+        },
+        {
+          "title": "Commanders-Falcons Weather Forecast (SI)",
+          "url": "https://www.si.com/nfl/commanders/onsi/commanders-falcons-weather-forecast-week-15"
+        }
+      ]
+    },
+    {
+      "gameId": "401873128",
+      "createdAt": "2026-12-20T12:01:10Z",
+      "winnerTeamId": "23",
+      "pWinner": 0.68,
+      "marketPickTeamId": "23",
+      "marketProb": 0.5735,
+      "reasoning": "Die Ravens gehen mit Brissett statt des verletzten Lamar Jackson ins Spiel und verlieren aktuell viele Partien in Folge, dazu fehlen mehrere Cornerbacks und Edge Hendrickson. Die Steelers sind zu Hause stark, haben aber mit Rudolph und den Ausfällen in der Defensive eigene Sorgen, weshalb ich die Partie nicht als klar entschieden sehe. Entgegen der ESPN-Meldung „keine Ausfälle“ stehen in den Quellen mehrere relevante Abwesenheiten, die ich in die Einschätzung einbezogen habe.",
+      "sources": [
+        {
+          "title": "Ravens' Injury Report Just Handed the Steelers a Huge Week 15 Opening - Athlon",
+          "url": "https://athlonsports.com/nfl/ravens-injury-report-just-handed-the-steelers-a-huge-week-15-opening"
+        },
+        {
+          "title": "Who wins? Steelers vs. Ravens in Week 15 - Lindy's Sports",
+          "url": "https://lindyssports.com/nfl/pittsburgh-steelers/who-wins-steelers-vs-ravens-in-week-15"
+        },
+        {
+          "title": "Ravens vs. Steelers Week 15 Preview - Statchasers",
+          "url": "https://statchasers.com/nfl/game-preview/ravens-vs-steelers-week-15-2026/"
+        },
+        {
+          "title": "Steelers Injury Report - Steelers.com",
+          "url": "https://www.steelers.com/team/injury-report/"
+        }
+      ]
+    },
+    {
+      "gameId": "401873129",
+      "createdAt": "2026-12-20T12:01:19Z",
+      "winnerTeamId": "4",
+      "pWinner": 0.6,
+      "marketPickTeamId": "4",
+      "marketProb": 0.5879,
+      "reasoning": "Die Bengals (9-4) sind gesundheitlich relativ komplett, Joe Burrow steht nach dem Freitagsbericht ohne Einschränkung im Kader, während Samaje Perine fraglich ist und Oren Burks weiter auf der Injured Reserve steht. Bei den Panthers fällt Devin Lloyd laut Berichten etwa zwei Wochen aus, und Ikem Ekwonu gilt als fraglich, daher ist der Heimvorteil für Carolina (7-6) nur ein moderater Ausgleich.",
+      "sources": [
+        {
+          "title": "Joe Burrow removed from Bengals injury report before Panthers matchup",
+          "url": "https://sportsnewsreport.com/stories/joe-burrow-removed-from-bengals-injury-report-before-panthers-matchup-mxtiye0o-9b2k"
+        },
+        {
+          "title": "Bengals vs. Panthers Injury Report: Joe Burrow will play amid rib issue; Samaje Perine questionable",
+          "url": "https://www.cincyjungle.com/cincinnati-bengals-injuries/208895/bengals-vs-panthers-injury-report-joe-burrow-darren-waller-samaje-perine"
+        },
+        {
+          "title": "Panthers All-Pro At Risk Of Missing Week 16 Steelers Game",
+          "url": "https://steelersdepot.com/2026/12/panthers-all-pro-at-risk-of-missing-week-16-steelers-game/"
+        },
+        {
+          "title": "Bengals vs. Panthers bold predictions for NFL Week 15",
+          "url": "https://clutchpoints.com/nfl/nfl-stories/bengals-panthers-bold-predictions-nfl-week-15-2026"
+        }
+      ]
+    },
+    {
+      "gameId": "401873130",
+      "createdAt": "2026-12-20T12:01:25Z",
+      "winnerTeamId": "5",
+      "pWinner": 0.56,
+      "marketPickTeamId": "19",
+      "marketProb": 0.5879,
+      "reasoning": "Die Browns gehen mit Rookie-QB Shedeur Sanders, zwei Siegen in Folge und einer starken Pass-Rush-Abwehr in das Spiel, während bei den Giants Rechtsgarde Francis Mauigoa fehlt und Center Bryan Hudson laut Berichten für die Saison ausfällt. Das Heimrecht der Giants und die Abwesenheit von RB Quinshon Judkins bei den Browns wiegen dagegen schwer, daher bleibt das Urteil knapp.",
+      "sources": [
+        {
+          "title": "Browns-Giants injury report: Final update on key starters for huge Week 15 game - Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/browns-giants-injury-report-final-211754350.html"
+        },
+        {
+          "title": "Browns vs. Giants (Dec 20, 2026) Live Score - ESPN",
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873130/browns-giants"
+        },
+        {
+          "title": "Browns vs Giants Prediction: Shedeur Sanders Has Thrown Zero Interceptions - The Union Star",
+          "url": "https://www.theunionstar.com/browns-vs-giants-prediction-week-15-2026/"
+        },
+        {
+          "title": "NY Giants-Cleveland Browns injury report: Center Bryan Hudson likely out Sunday - Big Blue View",
+          "url": "https://www.bigblueview.com/new-york-giants-injuries/184174/injury-report-center-bryan-hudson-likely-out-sunday"
         }
       ]
     }
