@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 15,
-  "updatedAt": "2026-12-20T12:01:25Z",
+  "updatedAt": "2026-12-20T12:11:00Z",
   "model": "claude-haiku-5-5",
   "opinions": [
     {
@@ -192,6 +192,114 @@
         {
           "title": "NY Giants-Cleveland Browns injury report: Center Bryan Hudson likely out Sunday - Big Blue View",
           "url": "https://www.bigblueview.com/new-york-giants-injuries/184174/injury-report-center-bryan-hudson-likely-out-sunday"
+        }
+      ]
+    },
+    {
+      "gameId": "401873131",
+      "createdAt": "2026-12-20T12:10:39Z",
+      "winnerTeamId": "11",
+      "pWinner": 0.6,
+      "marketPickTeamId": "11",
+      "marketProb": 0.5442,
+      "reasoning": "Die Colts (4-9) kommen nach dem 27-0 bei den Eagles mit mehr Schwung als die Titans (2-11), die zuletzt 31-24 in Detroit verloren. Trotz Ausfällen wie Key, Ogletree und Mallory sowie Unsicherheit bei Walley und den Titans-Guards Latham und Skoronski spricht die bessere Form und die Laufstärke von Jonathan Taylor für die Colts, auch wenn die Titans zu Hause spielen und das Hinspiel gewonnen haben.",
+      "sources": [
+        {
+          "title": "Colts 27-0 Eagles (Dec 13, 2026) Game Recap - ESPN",
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873114"
+        },
+        {
+          "title": "Titans Can't Sustain Momentum in Detroit, Lose 31-24 to the Lions",
+          "url": "https://www.tennesseetitans.com/news/titans-can-t-sustain-momentum-in-detroit-lose-31-24-to-the-lions"
+        },
+        {
+          "title": "What to know about the Titans' injuries heading into Sunday's game against the Colts",
+          "url": "https://fox17.com/news/local/what-to-know-about-the-titans-injuries-heading-into-sundays-game-against-the-colts"
+        },
+        {
+          "title": "Colts vs. Titans (Dec 20, 2026) Live Score - ESPN",
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873131/colts-titans"
+        }
+      ]
+    },
+    {
+      "gameId": "401873132",
+      "createdAt": "2026-12-20T12:10:46Z",
+      "winnerTeamId": "34",
+      "pWinner": 0.62,
+      "marketPickTeamId": "34",
+      "marketProb": 0.6023,
+      "reasoning": "Die Jaguars müssen ohne den verletzten Trevor Lawrence antreten, Quinn Ewers erhält seinen Startereinsatz und ist ein Backup. Die Texans haben zwar eigene Ausfälle wie Ed Ingram und Marlin Klein, spielen aber zu Hause und haben im Oktober das letzte Duell knapp mit 34:31 gewonnen.",
+      "sources": [
+        {
+          "title": "Trevor Lawrence Injury: Hopeful to return for Week 16 (RotoWire)",
+          "url": "https://www.rotowire.com/football/headlines/trevor-lawrence-injury-hopeful-to-return-for-week-16-654040"
+        },
+        {
+          "title": "Parker Washington off injury report, set to return vs. Texans on Sunday (NBC Sports)",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/parker-washington-off-injury-report-set-to-return-vs-texans-on-sunday"
+        },
+        {
+          "title": "Trevor Lawrence injury update: Jaguars QB ruled out vs. Texans with concussion (CBS Sports)",
+          "url": "https://www.cbssports.com/nfl/news/trevor-lawrence-injury-update-jaguars-qb-out-texans-concussion-quinn-ewers/"
+        },
+        {
+          "title": "Houston Texans vs. Jacksonville Jaguars: Injury Report (NewsBreak)",
+          "url": "https://www.newsbreak.com/news/5080811641851-houston-texans-vs-jacksonville-jaguars-injury-report"
+        }
+      ]
+    },
+    {
+      "gameId": "401873133",
+      "createdAt": "2026-12-20T12:10:53Z",
+      "winnerTeamId": "9",
+      "pWinner": 0.78,
+      "marketPickTeamId": "9",
+      "marketProb": 0.8413,
+      "reasoning": "Die Dolphins (1-12, ohne Playoff-Chance) gehen mit der Rückkehr von QB Malik Willis aus dem IR ins Spiel, doch RB Ollie Gordon II fällt wohl wegen seines Knöchels aus und hat unter der Woche kaum voll trainiert. Die Packers (7-6) kämpfen um die Playoffs, haben zu Hause Heimvorteil und müssen auf mehrere Ausfälle in der Defensive reagieren, was den klaren Favoriten Green Bay bestätigt.",
+      "sources": [
+        {
+          "title": "Dolphins Activate Willis for Packers Game After Five-Game Injury Absence",
+          "url": "https://tldrdailynews.com/news/sports/sports/dolphins-activate-willis-for-packers-game-after-five-game-injury-absence-p4-godsafd"
+        },
+        {
+          "title": "Dolphins Saturday Updates for Week 15; Malik Makes His Return But Don't Count on Gordon",
+          "url": "https://www.si.com/nfl/dolphins/onsi/dolphins-saturday-updates-for-week-15-malik-makes-his-return-but-don-t-count-on-gordon-01ma7tqytpve"
+        },
+        {
+          "title": "Packers Injury Report",
+          "url": "https://www.packers.com/team/injury-report/"
+        },
+        {
+          "title": "Dolphins vs. Packers Week 15 Preview & Prediction",
+          "url": "https://statchasers.com/nfl/game-preview/dolphins-vs-packers-week-15-2026/"
+        }
+      ]
+    },
+    {
+      "gameId": "401873134",
+      "createdAt": "2026-12-20T12:11:00Z",
+      "winnerTeamId": "27",
+      "pWinner": 0.68,
+      "marketPickTeamId": "27",
+      "marketProb": 0.6849,
+      "reasoning": "Die Saints müssen ohne den verletzten Stammquarterback Tyler Shough antreten, Spencer Rattler startet, und ihre Verteidigung verliert Werner und Emerson. Tampa Bay fehlt Bucky Irving und Antoine Winfield Jr., hat aber mit Sean Tucker und Josh Williams Ersatz und spielt zuhause um die Playoff-Chance im NFC South. Ich sehe die Bucs klar vorn, wobei Irvings Ausfall und ihre schwache Heimbilanz das Ergebnis etwas offen halten.",
+      "sources": [
+        {
+          "title": "NFL Week 15 injury report: Player statuses for all 16 games",
+          "url": "https://www.nfl.com/news/nfl-week-15-injury-report-2026-season"
+        },
+        {
+          "title": "Bucs vs. Saints final injury report: Bucky Irving, Antoine Winfield Jr. among three ruled out",
+          "url": "https://www.bucsnation.com/tampa-bay-buccaneers-injuries/70431/buccaneers-vs-saints-final-injury-report-bucky-irving-antoine-winfield-jr-among-three-ruled-out"
+        },
+        {
+          "title": "Pete Werner ruled out on Saints' Week 15 injury report - LouisianaSports.Net",
+          "url": "https://www.louisianasports.net/2026/12/18/pete-werner-ruled-out-on-saints-week-15-injury-report/latest-stories/"
+        },
+        {
+          "title": "Bucs vs. Saints: Pewter Preview And Predictions",
+          "url": "https://www.pewterreport.com/bucs-vs-saints-pewter-preview-predictions/"
         }
       ]
     }
