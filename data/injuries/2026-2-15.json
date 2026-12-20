@@ -1216,7 +1216,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-20T02:30:42Z",
+    "takenAt": "2026-12-20T16:40:34Z",
     "games": [
       {
         "gameId": "401873124",
@@ -1943,7 +1943,18 @@
               "qb",
               "passing"
             ],
-            "status": "Questionable"
+            "status": null
+          },
+          {
+            "athleteId": "4429435",
+            "name": "Brady Cook",
+            "pos": "QB",
+            "teamId": "15",
+            "teamAbbr": "MIA",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
           },
           {
             "athleteId": "4711533",
@@ -1954,7 +1965,7 @@
             "roles": [
               "rushing"
             ],
-            "status": "Questionable"
+            "status": "Out"
           },
           {
             "athleteId": "4869645",
@@ -2574,9 +2585,19 @@
       "name": "Malik Willis",
       "pos": "QB",
       "teamAbbr": "MIA",
-      "kind": "wechsel",
+      "kind": "weg",
       "from": "Injured Reserve",
-      "to": "Questionable"
+      "to": null
+    },
+    {
+      "gameId": "401873133",
+      "athleteId": "4429435",
+      "name": "Brady Cook",
+      "pos": "QB",
+      "teamAbbr": "MIA",
+      "kind": "neu",
+      "from": null,
+      "to": "Out"
     },
     {
       "gameId": "401873133",
@@ -2586,7 +2607,7 @@
       "teamAbbr": "MIA",
       "kind": "neu",
       "from": null,
-      "to": "Questionable"
+      "to": "Out"
     },
     {
       "gameId": "401873134",
