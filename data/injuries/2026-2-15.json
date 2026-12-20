@@ -1216,7 +1216,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-19T22:10:52Z",
+    "takenAt": "2026-12-20T00:01:10Z",
     "games": [
       {
         "gameId": "401873124",
@@ -1403,6 +1403,17 @@
               "rushing"
             ],
             "status": null
+          },
+          {
+            "athleteId": "15168",
+            "name": "Case Keenum",
+            "pos": "QB",
+            "teamId": "3",
+            "teamAbbr": "CHI",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
           },
           {
             "athleteId": "4259545",
@@ -2474,6 +2485,16 @@
       "name": "Nick Mullens",
       "pos": "QB",
       "teamAbbr": "SEA",
+      "kind": "neu",
+      "from": null,
+      "to": "Out"
+    },
+    {
+      "gameId": "401873126",
+      "athleteId": "15168",
+      "name": "Case Keenum",
+      "pos": "QB",
+      "teamAbbr": "CHI",
       "kind": "neu",
       "from": null,
       "to": "Out"
