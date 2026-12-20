@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 15,
-  "updatedAt": "2026-12-20T15:10:47Z",
+  "updatedAt": "2026-12-20T15:30:59Z",
   "model": "claude-haiku-5-5",
   "opinions": [
     {
@@ -327,6 +327,60 @@
         {
           "title": "New York Jets vs. Arizona Cardinals Week 15 Injury Report - Friday",
           "url": "https://www.newyorkjets.com/news/jets-injury-report-week-15-vs-cardinals-friday-12-18-2026"
+        }
+      ]
+    },
+    {
+      "gameId": "401873136",
+      "createdAt": "2026-12-20T15:30:50Z",
+      "winnerTeamId": "14",
+      "pWinner": 0.62,
+      "marketPickTeamId": "14",
+      "marketProb": 0.6023,
+      "reasoning": "Die Rams sind als Heimteam im SoFi Stadium klar im Vorteil, obwohl Puka Nacua und Davante Adams fehlen und Myles Garrett sowie Trent McDuffie zuletzt im Training pausierten. Die Cowboys (5-8) haben ein schwaches Laufverteidigungsspiel, und die Rams laufen seit Wochen stark, was ihnen entgegenkommt. Dallas hat mit Jake Ferguson und KaVontae Turpin noch zwei fragliche Offensivspieler, daher bleibt das Ergebnis eher knapp, aber die Rams sind leicht favorisiert.",
+      "sources": [
+        {
+          "title": "Rams-Cowboys injury report: Myles Garrett questionable, 2 others ruled out - Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/rams-cowboys-injury-report-myles-193510963.html"
+        },
+        {
+          "title": "Dallas Cowboys List 2 Players as Questionable on Final Injury Report vs. Rams",
+          "url": "https://www.si.com/nfl/cowboys/onsi/dallas-cowboys-list-2-players-questionable-final-injury-report-vs-rams"
+        },
+        {
+          "title": "Cowboys at Risk of Losing Two Key Players to Injury Before Rams Game With Playoffs on Line - NewsBreak",
+          "url": "https://www.newsbreak.com/essentially-sports-363861119/5079853206435-cowboys-at-risk-of-losing-two-key-players-to-injury-before-rams-game-with-playoffs-on-line"
+        },
+        {
+          "title": "Cowboys vs. Rams (Dec 20, 2026) Pregame - ESPN",
+          "url": "https://www.espn.com/nfl/preview?gameId=401873136"
+        }
+      ]
+    },
+    {
+      "gameId": "401873137",
+      "createdAt": "2026-12-20T15:30:59Z",
+      "winnerTeamId": "7",
+      "pWinner": 0.72,
+      "marketPickTeamId": "7",
+      "marketProb": 0.6849,
+      "reasoning": "Die Broncos gehen mit 10-3 in die Partie, während die Raiders mit 5-8 nach einer deutlichen Niederlage gegen die Chargers unter Druck stehen. Denver hat die Hinpartie in Woche 11 mit 38:24 gewonnen, und bei den Raiders fehlen weiterhin mehrere Spieler wie WR Jack Bech, der fraglich ist. Gegen die Broncos sprechen Quarterback Bo Nix mit zuletzt schwankenden Leistungen und der Ausfall von Jonathon Cooper, daher bleibt die Wahrscheinlichkeit für Denver bei rund 72 Prozent.",
+      "sources": [
+        {
+          "title": "Denver Broncos vs. Las Vegas Raiders Preview (SI)",
+          "url": "https://www.si.com/nfl/scoreboard/broncos-vs-raiders-12-20-2026-604"
+        },
+        {
+          "title": "Game Preview: Broncos set for divisional road matchup vs. Raiders",
+          "url": "https://www.denverbroncos.com/news/game-preview-broncos-set-for-divisional-road-matchup-vs-raiders"
+        },
+        {
+          "title": "Raiders Week 15: The Broncos that pose the biggest threats",
+          "url": "https://www.silverandblackpride.com/las-vegas-raiders-game-information/149084/raiders-2026-week-15-broncos-preview"
+        },
+        {
+          "title": "Payton, Nix keep 10-3 Broncos focused on Week 15 Raiders trip",
+          "url": "https://wire.report/article/payton-nix-keep-10-3-broncos-focused-on-week-15-raiders-trip-2026-12-16"
         }
       ]
     }
