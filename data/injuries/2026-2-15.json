@@ -1216,7 +1216,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-20T18:20:39Z",
+    "takenAt": "2026-12-20T18:30:38Z",
     "games": [
       {
         "gameId": "401873124",
@@ -1515,8 +1515,8 @@
             "status": "Out"
           },
           {
-            "athleteId": "4567156",
-            "name": "Treylon Burks",
+            "athleteId": "5081432",
+            "name": "Antonio Williams",
             "pos": "WR",
             "teamId": "28",
             "teamAbbr": "WSH",
@@ -1555,9 +1555,9 @@
             "status": null
           },
           {
-            "athleteId": "4038441",
-            "name": "Justice Hill",
-            "pos": "RB",
+            "athleteId": "3116365",
+            "name": "Mark Andrews",
+            "pos": "TE",
             "teamId": "33",
             "teamAbbr": "BAL",
             "roles": [
@@ -1573,14 +1573,24 @@
             "teamAbbr": "PIT",
             "roles": [
               "qb",
-              "passing",
+              "passing"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4569987",
+            "name": "Jaylen Warren",
+            "pos": "RB",
+            "teamId": "23",
+            "teamAbbr": "PIT",
+            "roles": [
               "rushing"
             ],
             "status": null
           },
           {
-            "athleteId": "4035687",
-            "name": "Michael Pittman Jr.",
+            "athleteId": "4685261",
+            "name": "Germie Bernard",
             "pos": "WR",
             "teamId": "23",
             "teamAbbr": "PIT",
@@ -1664,6 +1674,17 @@
             "status": null
           },
           {
+            "athleteId": "4239993",
+            "name": "Tee Higgins",
+            "pos": "WR",
+            "teamId": "4",
+            "teamAbbr": "CIN",
+            "roles": [
+              "receiving"
+            ],
+            "status": null
+          },
+          {
             "athleteId": "4362238",
             "name": "Chase Brown",
             "pos": "RB",
@@ -1671,17 +1692,6 @@
             "teamAbbr": "CIN",
             "roles": [
               "rushing"
-            ],
-            "status": null
-          },
-          {
-            "athleteId": "4362628",
-            "name": "Ja'Marr Chase",
-            "pos": "WR",
-            "teamId": "4",
-            "teamAbbr": "CIN",
-            "roles": [
-              "receiving"
             ],
             "status": null
           }
@@ -1785,7 +1795,8 @@
             "teamAbbr": "IND",
             "roles": [
               "qb",
-              "passing"
+              "passing",
+              "rushing"
             ],
             "status": null
           },
@@ -1841,8 +1852,8 @@
         "kickoffUtc": "2026-12-20T18:00:00Z",
         "players": [
           {
-            "athleteId": "4429059",
-            "name": "Woody Marks",
+            "athleteId": "4429939",
+            "name": "Jawhar Jordan",
             "pos": "RB",
             "teamId": "34",
             "teamAbbr": "HOU",
@@ -1961,6 +1972,17 @@
             "status": null
           },
           {
+            "athleteId": "4367209",
+            "name": "Greg Dulcich",
+            "pos": "TE",
+            "teamId": "15",
+            "teamAbbr": "MIA",
+            "roles": [
+              "receiving"
+            ],
+            "status": null
+          },
+          {
             "athleteId": "4429435",
             "name": "Brady Cook",
             "pos": "QB",
@@ -1981,17 +2003,6 @@
               "rushing"
             ],
             "status": null
-          },
-          {
-            "athleteId": "4869961",
-            "name": "Chris Bell",
-            "pos": "WR",
-            "teamId": "15",
-            "teamAbbr": "MIA",
-            "roles": [
-              "receiving"
-            ],
-            "status": null
           }
         ]
       },
@@ -1999,6 +2010,17 @@
         "gameId": "401873134",
         "kickoffUtc": "2026-12-20T18:00:00Z",
         "players": [
+          {
+            "athleteId": "4239996",
+            "name": "Travis Etienne Jr.",
+            "pos": "RB",
+            "teamId": "18",
+            "teamAbbr": "NO",
+            "roles": [
+              "rushing"
+            ],
+            "status": null
+          },
           {
             "athleteId": "4360689",
             "name": "Tyler Shough",
@@ -2023,13 +2045,12 @@
             "status": null
           },
           {
-            "athleteId": "4569682",
-            "name": "Audric Estime",
-            "pos": "RB",
+            "athleteId": "4880281",
+            "name": "Jordyn Tyson",
+            "pos": "WR",
             "teamId": "18",
             "teamAbbr": "NO",
             "roles": [
-              "rushing",
               "receiving"
             ],
             "status": null
