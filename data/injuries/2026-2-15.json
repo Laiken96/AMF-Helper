@@ -1216,7 +1216,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-20T18:40:30Z",
+    "takenAt": "2026-12-20T19:50:29Z",
     "games": [
       {
         "gameId": "401873124",
@@ -2107,6 +2107,17 @@
         "kickoffUtc": "2026-12-20T21:05:00Z",
         "players": [
           {
+            "athleteId": "11394",
+            "name": "Josh Johnson",
+            "pos": "QB",
+            "teamId": "22",
+            "teamAbbr": "ARI",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
+          },
+          {
             "athleteId": "4361307",
             "name": "Trey McBride",
             "pos": "TE",
@@ -2139,17 +2150,6 @@
               "passing"
             ],
             "status": null
-          },
-          {
-            "athleteId": "4430841",
-            "name": "Carson Beck",
-            "pos": "QB",
-            "teamId": "22",
-            "teamAbbr": "ARI",
-            "roles": [
-              "qb"
-            ],
-            "status": "Questionable"
           },
           {
             "athleteId": "15864",
@@ -2713,6 +2713,26 @@
       "name": "Bucky Irving",
       "pos": "RB",
       "teamAbbr": "TB",
+      "kind": "weg",
+      "from": "Questionable",
+      "to": null
+    },
+    {
+      "gameId": "401873135",
+      "athleteId": "11394",
+      "name": "Josh Johnson",
+      "pos": "QB",
+      "teamAbbr": "ARI",
+      "kind": "neu",
+      "from": null,
+      "to": "Out"
+    },
+    {
+      "gameId": "401873135",
+      "athleteId": "4430841",
+      "name": "Carson Beck",
+      "pos": "QB",
+      "teamAbbr": "ARI",
       "kind": "weg",
       "from": "Questionable",
       "to": null
