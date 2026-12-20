@@ -6,7 +6,7 @@
   "baselineFrom": "2026-12-24T05:00:00Z",
   "baseline": null,
   "current": {
-    "takenAt": "2026-12-20T18:47:24Z",
+    "takenAt": "2026-12-20T19:47:24Z",
     "games": [
       {
         "gameId": "401873140",
@@ -617,7 +617,7 @@
             "roles": [
               "receiving"
             ],
-            "status": null
+            "status": "Out"
           },
           {
             "athleteId": "4430807",
@@ -693,6 +693,17 @@
         "kickoffUtc": "2026-12-27T18:00:00Z",
         "players": [
           {
+            "athleteId": "11394",
+            "name": "Josh Johnson",
+            "pos": "QB",
+            "teamId": "22",
+            "teamAbbr": "ARI",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
+          },
+          {
             "athleteId": "4361307",
             "name": "Trey McBride",
             "pos": "TE",
@@ -727,17 +738,6 @@
             "status": null
           },
           {
-            "athleteId": "4430841",
-            "name": "Carson Beck",
-            "pos": "QB",
-            "teamId": "22",
-            "teamAbbr": "ARI",
-            "roles": [
-              "qb"
-            ],
-            "status": "Questionable"
-          },
-          {
             "athleteId": "4239996",
             "name": "Travis Etienne Jr.",
             "pos": "RB",
@@ -758,7 +758,7 @@
               "qb",
               "passing"
             ],
-            "status": "Out"
+            "status": null
           },
           {
             "athleteId": "4361370",
@@ -843,7 +843,7 @@
             "roles": [
               "rushing"
             ],
-            "status": "Out"
+            "status": null
           },
           {
             "athleteId": "5083076",
@@ -939,7 +939,7 @@
             "roles": [
               "rushing"
             ],
-            "status": "Out"
+            "status": null
           },
           {
             "athleteId": "4869645",
