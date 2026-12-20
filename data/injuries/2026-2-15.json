@@ -1216,7 +1216,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-20T20:30:45Z",
+    "takenAt": "2026-12-20T21:10:30Z",
     "games": [
       {
         "gameId": "401873124",
@@ -2118,17 +2118,6 @@
             "status": "Out"
           },
           {
-            "athleteId": "4361307",
-            "name": "Trey McBride",
-            "pos": "TE",
-            "teamId": "22",
-            "teamAbbr": "ARI",
-            "roles": [
-              "receiving"
-            ],
-            "status": null
-          },
-          {
             "athleteId": "4373626",
             "name": "Tyler Allgeier",
             "pos": "RB",
@@ -2136,18 +2125,6 @@
             "teamAbbr": "ARI",
             "roles": [
               "rushing"
-            ],
-            "status": null
-          },
-          {
-            "athleteId": "4428512",
-            "name": "Kedon Slovis",
-            "pos": "QB",
-            "teamId": "22",
-            "teamAbbr": "ARI",
-            "roles": [
-              "qb",
-              "passing"
             ],
             "status": null
           },
@@ -2164,19 +2141,8 @@
             "status": null
           },
           {
-            "athleteId": "4569618",
-            "name": "Garrett Wilson",
-            "pos": "WR",
-            "teamId": "20",
-            "teamAbbr": "NYJ",
-            "roles": [
-              "receiving"
-            ],
-            "status": null
-          },
-          {
-            "athleteId": "4685247",
-            "name": "Braelon Allen",
+            "athleteId": "4427366",
+            "name": "Breece Hall",
             "pos": "RB",
             "teamId": "20",
             "teamAbbr": "NYJ",
