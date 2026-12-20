@@ -1216,7 +1216,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-20T16:40:34Z",
+    "takenAt": "2026-12-20T16:50:29Z",
     "games": [
       {
         "gameId": "401873124",
@@ -1615,6 +1615,17 @@
             "status": null
           },
           {
+            "athleteId": "4428993",
+            "name": "Haynes King",
+            "pos": "QB",
+            "teamId": "29",
+            "teamAbbr": "CAR",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
+          },
+          {
             "athleteId": "4685472",
             "name": "Tetairoa McMillan",
             "pos": "WR",
@@ -1687,7 +1698,18 @@
               "qb",
               "passing"
             ],
-            "status": "Injured Reserve"
+            "status": null
+          },
+          {
+            "athleteId": "4431325",
+            "name": "Taylen Green",
+            "pos": "QB",
+            "teamId": "5",
+            "teamAbbr": "CLE",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
           },
           {
             "athleteId": "4685702",
@@ -1869,7 +1891,7 @@
               "qb",
               "passing"
             ],
-            "status": "Out"
+            "status": null
           },
           {
             "athleteId": "4432620",
@@ -2005,7 +2027,7 @@
               "qb",
               "passing"
             ],
-            "status": null
+            "status": "Out"
           },
           {
             "athleteId": "4361370",
@@ -2520,14 +2542,24 @@
       "to": null
     },
     {
+      "gameId": "401873129",
+      "athleteId": "4428993",
+      "name": "Haynes King",
+      "pos": "QB",
+      "teamAbbr": "CAR",
+      "kind": "neu",
+      "from": null,
+      "to": "Out"
+    },
+    {
       "gameId": "401873130",
-      "athleteId": "3122840",
-      "name": "Deshaun Watson",
+      "athleteId": "4431325",
+      "name": "Taylen Green",
       "pos": "QB",
       "teamAbbr": "CLE",
       "kind": "neu",
       "from": null,
-      "to": "Injured Reserve"
+      "to": "Out"
     },
     {
       "gameId": "401873130",
@@ -2555,9 +2587,9 @@
       "name": "Trevor Lawrence",
       "pos": "QB",
       "teamAbbr": "JAX",
-      "kind": "wechsel",
+      "kind": "weg",
       "from": "Questionable",
-      "to": "Out"
+      "to": null
     },
     {
       "gameId": "401873132",
@@ -2605,6 +2637,16 @@
       "name": "Ollie Gordon II",
       "pos": "RB",
       "teamAbbr": "MIA",
+      "kind": "neu",
+      "from": null,
+      "to": "Out"
+    },
+    {
+      "gameId": "401873134",
+      "athleteId": "4360689",
+      "name": "Tyler Shough",
+      "pos": "QB",
+      "teamAbbr": "NO",
       "kind": "neu",
       "from": null,
       "to": "Out"
