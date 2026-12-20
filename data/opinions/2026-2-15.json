@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 15,
-  "updatedAt": "2026-12-20T15:30:59Z",
+  "updatedAt": "2026-12-20T19:20:44Z",
   "model": "claude-haiku-5-5",
   "opinions": [
     {
@@ -381,6 +381,33 @@
         {
           "title": "Payton, Nix keep 10-3 Broncos focused on Week 15 Raiders trip",
           "url": "https://wire.report/article/payton-nix-keep-10-3-broncos-focused-on-week-15-raiders-trip-2026-12-16"
+        }
+      ]
+    },
+    {
+      "gameId": "401873138",
+      "createdAt": "2026-12-20T19:20:44Z",
+      "winnerTeamId": "16",
+      "pWinner": 0.62,
+      "marketPickTeamId": "16",
+      "marketProb": 0.6023,
+      "reasoning": "Entgegen der ESPN-Meldung \"keine bekannt\" fehlen den Lions laut Verletzungsbericht vom 18. Dezember beide Starttackles (Sewell auf IR, Miller out), dazu RB Vaki und Pacheco, während Gibbs spielen soll. Die Vikings haben mit Heimvorteil die stärkste Defensive der Liga (wenigste Punkte pro Spiel) und mit Cousins eine verbesserte Offensive, deshalb sehe ich sie leicht vorne. Wetter spielt im Dach-Stadion keine Rolle, und Lions-Form (10-3, zwei Siege in Folge) hält das Spiel offen.",
+      "sources": [
+        {
+          "title": "Lions at Vikings injury report Dec. 18",
+          "url": "https://www.detroitlions.com/news/lions-at-vikings-injury-report-dec-18-gibbs-rakestraw-miller"
+        },
+        {
+          "title": "Vikings Final Injury Report: Lions have a brutal depth issue",
+          "url": "https://www.yardbarker.com/nfl/articles/vikings_final_injury_report_lions_have_a_brutal_depth_issue_that_could_cost_them_the_game/s1_17313_44732385"
+        },
+        {
+          "title": "Lions vs. Vikings 5 Qs preview: How Kirk Cousins has transformed Minnesota's offense",
+          "url": "https://www.prideofdetroit.com/detroit-lions-analysis/185667/lions-vikings-5-qs-preview-kirk-cousins-transformed-offense"
+        },
+        {
+          "title": "Detroit Lions Standings 2026",
+          "url": "https://standingstoday.com/nfl/teams/detroit-lions/"
         }
       ]
     }
