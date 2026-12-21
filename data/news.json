@@ -1,7 +1,54 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T20:47:37Z",
+  "updatedAt": "2026-12-21T21:47:51Z",
   "items": [
+    {
+      "id": "8f3fc6450c0fab2c",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50851230/can-howard-carry-steelers-panthers",
+      "title": "Can Will Howard carry the Steelers past the Panthers?",
+      "summary": null,
+      "publishedAt": "2026-12-21T21:43:30Z",
+      "teamIds": [
+        "23"
+      ]
+    },
+    {
+      "id": "68e3b8b080f295c1",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/chiefs-activate-cb-ljarius-sneed-off-injured-reserve",
+      "title": "Chiefs activate CB L'Jarius Sneed off injured reserve",
+      "summary": "The Chiefs will have one of their veteran defenders back for Monday night's game against the Patriots.",
+      "publishedAt": "2026-12-21T21:32:08Z",
+      "teamIds": [
+        "12",
+        "17"
+      ]
+    },
+    {
+      "id": "b79076a4691af93c",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/leaky-roof-lets-rain-on-fans-at-jaguars-texans-game-in-houston",
+      "title": "Leaky roof lets rain on fans at Jaguars-Texans game in Houston",
+      "summary": "When it rains, it leaks.",
+      "publishedAt": "2026-12-21T21:27:23Z",
+      "teamIds": [
+        "34",
+        "30"
+      ]
+    },
+    {
+      "id": "5ee3584887a22b3e",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-mccarthy-switching-offensive-play-caller-is-not-a-consideration",
+      "title": "Mike McCarthy: Switching offensive play-caller is \"not a consideration\"",
+      "summary": "In the aftermath of the tie between the Steelers and Ravens on Sunday, there was some scuttlebutt coming from Pittsburgh that head coach Mike McCarthy could give up offensive play-calling.",
+      "publishedAt": "2026-12-21T21:16:48Z",
+      "teamIds": [
+        "33",
+        "23"
+      ]
+    },
     {
       "id": "4ec8d04c3058a60e",
       "source": "cbs",
@@ -742,7 +789,7 @@
       "id": "72116ff27034411a",
       "source": "cbs",
       "url": "https://cbssports.com/nfl/news/chiefs-patriots-preview-prediction-how-to-watch-odds",
-      "title": "Chiefs-Patriots: Can Mahomes, Walker III bounce back against frisky, injured Patriots team?",
+      "title": "Chiefs vs. Patriots prediction: Can Mahomes bounce back against Pats team looking for playoff spot??",
       "summary": "Mahomes and the Chiefs' offense have struggled over the last three weeks. Can they get right against the Patriots in time for a playoff push?",
       "publishedAt": "2026-12-21T13:11:52Z",
       "teamIds": [
@@ -988,12 +1035,11 @@
       "id": "3dfe540f89389b31",
       "source": "cbs",
       "url": "https://cbssports.com/nfl/news/amon-ra-st-brown-injury-lions-rib-vikings",
-      "title": "Amon-Ra St. Brown injury update: Lions star wide receiver suffered rib injury vs. Vikings",
-      "summary": "St. Brown did not come out of the locker room with the team after halftime",
+      "title": "Amon-Ra St. Brown injury update: Lions hopeful star WR will avoid long-term absence",
+      "summary": "St. Brown did not come out of the locker room with the team after halftime on Sunday",
       "publishedAt": "2026-12-21T03:47:44Z",
       "teamIds": [
-        "8",
-        "16"
+        "8"
       ]
     },
     {
@@ -1655,50 +1701,6 @@
       "publishedAt": "2026-12-20T23:29:15Z",
       "teamIds": [
         "14"
-      ]
-    },
-    {
-      "id": "a77f5fa400537891",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50812331/week-15-games-takeaways-questions-2026",
-      "title": "NFL Week 15: Big takeaways, questions and fantasy spin from every weekend game",
-      "summary": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each game on Saturday and Sunday.",
-      "publishedAt": "2026-12-20T23:28:24Z",
-      "teamIds": []
-    },
-    {
-      "id": "606351c738c6fb53",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/fernando-mendoza-scrambles-for-56-yard-touchdown-raiders-lead-27-24",
-      "title": "Fernando Mendoza scrambles for 56-yard touchdown, Raiders lead 27-24",
-      "summary": "Fernando Mendoza has put the Raiders back on top in Las Vegas.",
-      "publishedAt": "2026-12-20T23:27:02Z",
-      "teamIds": [
-        "13"
-      ]
-    },
-    {
-      "id": "ecf52c880bc5c920",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/geno-smith-goes-for-concussion-evaluation-cade-klubnik-throws-a-td",
-      "title": "Geno Smith goes for concussion evaluation, Cade Klubnik throws a TD",
-      "summary": "The Jets saw quarterback Geno Smith head to the sideline medical tent in the third quarter, but they were still able to extend their lead over the Cardinals.",
-      "publishedAt": "2026-12-20T23:25:22Z",
-      "teamIds": [
-        "22",
-        "20"
-      ]
-    },
-    {
-      "id": "4194d3cb0550e114",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/nfl-week-15-winners-losers-panthers-jaguars-hot-seat-coaches-reach-new-lows",
-      "title": "NFL Week 15 winners and losers: Panthers, Jaguars clinch divisions while hot-seat coaches reach new lows",
-      "summary": "By clinching postseason berths, the Panthers and Jaguars dealt devastating blows to a couple of coaches fighting for their jobs",
-      "publishedAt": "2026-12-20T23:20:41Z",
-      "teamIds": [
-        "29",
-        "30"
       ]
     }
   ]
