@@ -1,7 +1,38 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T22:47:25Z",
+  "updatedAt": "2026-12-21T23:06:04Z",
   "items": [
+    {
+      "id": "36179c4b32c3a9a3",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50852123/california-sues-draftkings-offering-daily-fantasy-contests",
+      "title": "California files lawsuit against DraftKings over daily fantasy sports contests",
+      "summary": "California attorney general Rob Bonta on Monday announced a lawsuit against DraftKings, accusing the company of offering daily fantasy sports contests, options that constitute \"unlawful bookmaking, pool setting, and other gambling related activities.\"",
+      "publishedAt": "2026-12-21T23:01:49Z",
+      "teamIds": []
+    },
+    {
+      "id": "f0ebb127475fa3f6",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-designate-rookie-julian-neal-to-return-from-ir",
+      "title": "Seahawks designate rookie Julian Neal to return from IR",
+      "summary": "The Seahawks designated rookie cornerback Julian Neal to return from injured reserve on Monday, the team announced.",
+      "publishedAt": "2026-12-21T22:49:52Z",
+      "teamIds": [
+        "26"
+      ]
+    },
+    {
+      "id": "5fb9147d737f652d",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/brian-schottenheimer-on-brandon-aubrey-unfortunately-this-is-not-a-perfect-business",
+      "title": "Brian Schottenheimer on Brandon Aubrey: \"Unfortunately, this is not a perfect business\"",
+      "summary": "Cowboys kicker Brandon Aubrey is struggling through the worst season of his career, and he missed another extra point on Sunday.",
+      "publishedAt": "2026-12-21T22:46:34Z",
+      "teamIds": [
+        "6"
+      ]
+    },
     {
       "id": "e66fa2a5346c66ea",
       "source": "espn",
@@ -961,6 +992,18 @@
       ]
     },
     {
+      "id": "54bf7242cb72c8f7",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/steelers-jaylen-warren-echoes-aaron-rodgers-criticize-game-planning-culture-mike-mccarthy",
+      "title": "Steelers' Jaylen Warren echoes Aaron Rodgers, hints at larger team issues after tie vs. Ravens",
+      "summary": "Warren is the first Steelers offensive player since Rodgers to publicly voice his frustrations with the state of the team",
+      "publishedAt": "2026-12-21T13:19:14Z",
+      "teamIds": [
+        "33",
+        "23"
+      ]
+    },
+    {
       "id": "72116ff27034411a",
       "source": "cbs",
       "url": "https://cbssports.com/nfl/news/chiefs-patriots-preview-prediction-how-to-watch-odds",
@@ -1439,6 +1482,17 @@
       ]
     },
     {
+      "id": "b28ad07863067eca",
+      "source": "espn",
+      "url": "https://espn.com/fantasy/football/story/_/page/FFSundayHighLows-50841695/nfl-week-15-fantasy-football-winners-losers-injuries-rankings-more",
+      "title": "Fantasy winners and losers: Panthers deliver in big way; Taylor, Warren go quiet",
+      "summary": "Tetairoa McMillian, Caleb Williams and Josh Allen propelled fantasy teams in Week 15, while CeeDee Lamb, Jonathan Taylor and Jaylen Warren were among the biggest disappointments.",
+      "publishedAt": "2026-12-21T01:46:23Z",
+      "teamIds": [
+        "29"
+      ]
+    },
+    {
       "id": "65627f3015ab67d1",
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50843428/jaylen-warren-says-steelers-lacking-game-plan-culture",
@@ -1631,64 +1685,6 @@
       "teamIds": [
         "6",
         "14"
-      ]
-    },
-    {
-      "id": "2fb1205dfba8ecc3",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50843267/rams-eliminate-cowboys-playoff-contention-win",
-      "title": "Rams eliminate Cowboys from playoff contention with win",
-      "summary": null,
-      "publishedAt": "2026-12-21T00:30:13Z",
-      "teamIds": [
-        "6",
-        "14"
-      ]
-    },
-    {
-      "id": "9d991fa740894e7b",
-      "source": "espn",
-      "url": "https://espn.com/nfl/recap?gameId=401873135",
-      "title": "Geno Smith throws 2 TDs and Jets top Cardinals 35-14 in their highest-scoring game of the season",
-      "summary": "Part of the deal when playing for the Jets is the noise of the New York media market, and the decibel-level was deafening this week after a last-second...",
-      "publishedAt": "2026-12-21T00:23:33Z",
-      "teamIds": [
-        "22",
-        "20"
-      ]
-    },
-    {
-      "id": "455e564d4700d14c",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50843045/jaguars-clinch-second-straight-afc-south-title",
-      "title": "Jaguars clinch AFC South for back-to-back playoff trips for 1st time since 1998-99",
-      "summary": "Sunday's victory over the Texans gave the Jaguars their second straight AFC South title, marking the first time they have made the playoffs in back-to-back seasons since 1998-99.",
-      "publishedAt": "2026-12-21T00:23:16Z",
-      "teamIds": [
-        "30"
-      ]
-    },
-    {
-      "id": "5ae5fdc02137066c",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/joe-milton-injury-update-eagles-qb-high-ankle-sprain",
-      "title": "Joe Milton injury update: Eagles QB has high ankle sprain, potentially ending his season",
-      "summary": "Milton, who didn't even start the season with the Eagles, made plenty of impressive plays amid trying circumstances",
-      "publishedAt": "2026-12-21T00:16:51Z",
-      "teamIds": [
-        "21"
-      ]
-    },
-    {
-      "id": "6b15651b975c6426",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jets-stomp-cardinals-35-14-for-third-straight-road-win",
-      "title": "Jets stomp Cardinals 35-14 for third straight road win",
-      "summary": "Geno Smith threw a pair of touchdowns as the Jets improved to 5-9.",
-      "publishedAt": "2026-12-21T00:12:25Z",
-      "teamIds": [
-        "22",
-        "20"
       ]
     }
   ]
