@@ -6,7 +6,7 @@
   "baselineFrom": "2026-12-24T05:00:00Z",
   "baseline": null,
   "current": {
-    "takenAt": "2026-12-21T00:47:22Z",
+    "takenAt": "2026-12-21T03:47:22Z",
     "games": [
       {
         "gameId": "401873140",
@@ -589,6 +589,17 @@
               "passing"
             ],
             "status": null
+          },
+          {
+            "athleteId": "3116407",
+            "name": "Mason Rudolph",
+            "pos": "QB",
+            "teamId": "23",
+            "teamAbbr": "PIT",
+            "roles": [
+              "qb"
+            ],
+            "status": "Questionable"
           },
           {
             "athleteId": "4047650",
@@ -1308,7 +1319,7 @@
             "roles": [
               "receiving"
             ],
-            "status": null
+            "status": "Out"
           },
           {
             "athleteId": "4429795",
