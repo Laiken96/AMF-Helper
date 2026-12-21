@@ -1,7 +1,62 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T09:47:27Z",
+  "updatedAt": "2026-12-21T11:47:28Z",
   "items": [
+    {
+      "id": "67fabc6ee7d1852a",
+      "source": "espn",
+      "url": "https://espn.com/espn/betting/story/_/id/50675992/nfl-week-15-odds-patriots-chiefs-betting-preview-props",
+      "title": "Patriots-Chiefs betting preview: Tips, analysis and our top prop plays",
+      "summary": "Odds, analysis and recommended plays to help you bet Monday night's Patriots-Chiefs game.",
+      "publishedAt": "2026-12-21T11:42:26Z",
+      "teamIds": [
+        "12",
+        "17"
+      ]
+    },
+    {
+      "id": "648b08a997d871ff",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/dan-quinn-explains-late-timeout-that-set-up-falcons-game-winning-touchdown",
+      "title": "Dan Quinn explains late timeout that set up Falcons' game-winning touchdown",
+      "summary": "Quinn said he wanted to make sure he had the right personnel on the field: \"You're certainly not thinking the next play is going to be a 25-yard touchdown pass.\"",
+      "publishedAt": "2026-12-21T11:10:32Z",
+      "teamIds": [
+        "1"
+      ]
+    },
+    {
+      "id": "c32384858799ebfd",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50838948/mahomes-milestone-td-footballs-chiefs-teammates",
+      "title": "How Patrick Mahomes became the Chiefs' best retriever, and why teammates love it",
+      "summary": "Over his 10 NFL seasons, Mahomes is known for having developed an innate instinct to collect the ball after the milestone moments of teammates.",
+      "publishedAt": "2026-12-21T11:00:20Z",
+      "teamIds": [
+        "12"
+      ]
+    },
+    {
+      "id": "b0ae53c0449db437",
+      "source": "espn",
+      "url": "https://espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks",
+      "title": "2027 NFL draft order projections for Round 1, chances for top pick in Week 15",
+      "summary": "It looks like Dolphins vs. Chargers for the No. 1 pick. And ESPN's Football Power Index is projecting the full draft order for Round 1 throughout Week 15.",
+      "publishedAt": "2026-12-21T11:00:17Z",
+      "teamIds": [
+        "24",
+        "15"
+      ]
+    },
+    {
+      "id": "be80023b52272fef",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/49745176/2026-nfl-playoff-predictions-afc-nfc-odds-super-bowl",
+      "title": "2026 NFL playoff picture: Chances to make it, risers and fallers for Week 15",
+      "summary": "With Week 15 nearly complete, we're looking at how the 14-team playoff picture could line up en route to the Super Bowl. Which teams can still make the field?",
+      "publishedAt": "2026-12-21T11:00:10Z",
+      "teamIds": []
+    },
     {
       "id": "5e38272135008d49",
       "source": "pft",
@@ -1669,62 +1724,6 @@
       "summary": null,
       "publishedAt": "2026-12-20T19:30:00Z",
       "teamIds": []
-    },
-    {
-      "id": "4cc26b8e370e1b44",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50839214/falcons-wr-drake-london-suffers-concussion-commanders",
-      "title": "Falcons stun Commanders despite London, Robinson being sidelined with injuries",
-      "summary": "Falcons stars Drake London and Bijan Robinson came out of Sunday's game with injuries, but the Falcons still managed to rally past the Commanders.",
-      "publishedAt": "2026-12-20T19:29:54Z",
-      "teamIds": [
-        "1"
-      ]
-    },
-    {
-      "id": "f08d7d91debdc5f0",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50839267/dj-moore-wr2-wr1-upside",
-      "title": "Eric Moody: DJ Moore a WR2 with WR1 upside",
-      "summary": null,
-      "publishedAt": "2026-12-20T19:26:07Z",
-      "teamIds": []
-    },
-    {
-      "id": "2eaf535812d08c7a",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/commanders-lead-falcons-7-0-at-halftime",
-      "title": "Commanders lead Falcons 7-0 at halftime",
-      "summary": "The Commanders can move into first place in the NFC East with a win and a Giants loss on Sunday and they're off to a good start on their side of that equation.",
-      "publishedAt": "2026-12-20T19:17:50Z",
-      "teamIds": [
-        "1",
-        "19",
-        "28"
-      ]
-    },
-    {
-      "id": "51c2a24c0940fe60",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/sean-mcvays-effort-to-be-truthful-about-the-future-raised-more-questions",
-      "title": "Sean McVay's effort to be truthful about the future raised more questions",
-      "summary": "Twenty years ago tomorrow, then-Dolphins coach Nick Saban was questioned about whether he may leave the NFL for Alabama.",
-      "publishedAt": "2026-12-20T19:02:58Z",
-      "teamIds": [
-        "15"
-      ]
-    },
-    {
-      "id": "c66ef6dc78414971",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/raheim-sanders-1-yard-touchdown-gives-browns-10-0-lead-over-giants",
-      "title": "Raheim Sanders 1-yard touchdown gives Browns 10-0 lead over Giants",
-      "summary": "The Browns are off to another good start, this time on the road.",
-      "publishedAt": "2026-12-20T18:59:46Z",
-      "teamIds": [
-        "5",
-        "19"
-      ]
     }
   ]
 }
