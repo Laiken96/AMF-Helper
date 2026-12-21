@@ -1,7 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T05:47:22Z",
+  "updatedAt": "2026-12-21T06:47:29Z",
   "items": [
+    {
+      "id": "c6856c1befb26304",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50846041/cousins-shoulders-blame-vikings-final-offensive-play",
+      "title": "Kirk Cousins shoulders blame for interception on Vikings' final offensive play",
+      "summary": "Pressured most of the night, Vikings quarterback Kirk Cousins shouldered nearly all the blame for a disastrous final offensive play in Sunday's 27-24 loss to the Lions, an effort that resulted in a game-sealing interception by Detroit safety Andre Cisco.",
+      "publishedAt": "2026-12-21T06:42:05Z",
+      "teamIds": [
+        "8",
+        "16"
+      ]
+    },
     {
       "id": "e074dce358bdc252",
       "source": "pft",
@@ -65,7 +77,7 @@
       "source": "espn",
       "url": "https://espn.com/nfl/recap?gameId=401873138",
       "title": "Lions defense delivers a 27-24 victory over the Vikings to force a tie for first with the Bears",
-      "summary": "Detroit had seven sacks and two interceptions and Jahmyr Gibbs rushed for 133 yards and two touchdowns as the Lions beat the Minnesota Vikings 27-24 on Sunday to move into a tie for first place in the fiercely competitive NFC North.",
+      "summary": "The Detroit Lions got yet another gritty win under coach Dan Campbell.",
       "publishedAt": "2026-12-21T04:40:32Z",
       "teamIds": [
         "8",
@@ -123,7 +135,7 @@
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50845031/lions-amon-ra-st-brown-ribs-ruled-vs-vikings",
       "title": "Lions' Amon-Ra St. Brown to have rib injury reevaluated Monday",
-      "summary": "Lions receiver Amon-Ra St. Brown was ruled out of Sunday night's win over the Vikings because of a ribs injury.",
+      "summary": "Lions wide receiver Amon-Ra St. Brown was ruled out of Sunday night's win over the Vikings because of a rib injury.",
       "publishedAt": "2026-12-21T03:41:59Z",
       "teamIds": [
         "8"
@@ -303,7 +315,7 @@
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50843428/jaylen-warren-says-steelers-lacking-game-plan-culture",
       "title": "Warren says Steelers lacking game plan, culture after tie against Ravens",
-      "summary": "Jaylen Warren said the Steelers were missing a game plan and culture after their unsettling tie Sunday versus the Ravens.",
+      "summary": "Jaylen Warren said the Steelers were missing a game plan and culture after their unsettling tie Sunday against the Ravens.",
       "publishedAt": "2026-12-21T01:45:58Z",
       "teamIds": [
         "23"
@@ -1713,18 +1725,6 @@
       "teamIds": [
         "1",
         "28"
-      ]
-    },
-    {
-      "id": "613b306b85b86027",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/titans-carnell-tate-locker-room-ankle-injury-first-quarter-vs-colts",
-      "title": "Titans' Carnell Tate ruled out after suffering injury in first quarter vs. Colts",
-      "summary": "The Offensive Rookie of the Year favorite walked to the locker room after catching three passes for 21 yards, leaving Tennessee without the NFL's rookie receiving leader",
-      "publishedAt": "2026-12-20T18:53:25Z",
-      "teamIds": [
-        "11",
-        "10"
       ]
     }
   ]
