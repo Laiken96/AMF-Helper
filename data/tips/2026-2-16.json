@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 16,
-  "updatedAt": "2026-12-21T00:47:21Z",
+  "updatedAt": "2026-12-21T01:47:18Z",
   "maxDeviations": 0,
   "tips": [
     {
@@ -37,8 +37,8 @@
       "odds": {
         "provider": "DraftKings",
         "spreadHome": -4.5,
-        "overUnder": 48.5,
-        "fetchedAt": "2026-12-20T23:40:34Z"
+        "overUnder": 47.5,
+        "fetchedAt": "2026-12-21T01:47:18Z"
       },
       "pHome": 0.6306,
       "pickTeamId": "3",
@@ -111,13 +111,13 @@
       "kickoffUtc": "2026-12-26T21:30:00Z",
       "odds": {
         "provider": "DraftKings",
-        "spreadHome": 7,
+        "spreadHome": 7.5,
         "overUnder": 53.5,
-        "fetchedAt": "2026-12-20T23:40:34Z"
+        "fetchedAt": "2026-12-21T01:47:18Z"
       },
-      "pHome": 0.302,
+      "pHome": 0.2893,
       "pickTeamId": "4",
-      "pickProb": 0.698,
+      "pickProb": 0.7107,
       "level": "favorit",
       "deviation": false,
       "firstPickTeamId": "4",
@@ -186,13 +186,13 @@
       "kickoffUtc": "2026-12-27T18:00:00Z",
       "odds": {
         "provider": "DraftKings",
-        "spreadHome": 3,
+        "spreadHome": 2.5,
         "overUnder": 42.5,
-        "fetchedAt": "2026-12-20T23:40:34Z"
+        "fetchedAt": "2026-12-21T01:47:18Z"
       },
-      "pHome": 0.4121,
+      "pHome": 0.4265,
       "pickTeamId": "27",
-      "pickProb": 0.5879,
+      "pickProb": 0.5735,
       "level": "unklar",
       "deviation": false,
       "firstPickTeamId": "27",
@@ -335,14 +335,14 @@
       "gameId": "401873153",
       "kickoffUtc": "2026-12-27T21:25:00Z",
       "odds": {
-        "provider": "Draft Kings",
-        "spreadHome": 2.5,
+        "provider": "DraftKings",
+        "spreadHome": 3,
         "overUnder": 48.5,
-        "fetchedAt": "2026-12-15T20:47:20Z"
+        "fetchedAt": "2026-12-21T01:47:18Z"
       },
-      "pHome": 0.4265,
+      "pHome": 0.4121,
       "pickTeamId": "25",
-      "pickProb": 0.5735,
+      "pickProb": 0.5879,
       "level": "unklar",
       "deviation": false,
       "firstPickTeamId": "25",
