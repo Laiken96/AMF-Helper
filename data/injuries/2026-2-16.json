@@ -6,7 +6,7 @@
   "baselineFrom": "2026-12-24T05:00:00Z",
   "baseline": null,
   "current": {
-    "takenAt": "2026-12-20T23:40:36Z",
+    "takenAt": "2026-12-21T00:47:22Z",
     "games": [
       {
         "gameId": "401873140",
@@ -450,17 +450,6 @@
             "status": null
           },
           {
-            "athleteId": "2573079",
-            "name": "Carson Wentz",
-            "pos": "QB",
-            "teamId": "16",
-            "teamAbbr": "MIN",
-            "roles": [
-              "qb"
-            ],
-            "status": "Out"
-          },
-          {
             "athleteId": "3042519",
             "name": "Aaron Jones Sr.",
             "pos": "RB",
@@ -481,6 +470,17 @@
               "receiving"
             ],
             "status": null
+          },
+          {
+            "athleteId": "4573398",
+            "name": "Max Brosmer",
+            "pos": "QB",
+            "teamId": "16",
+            "teamAbbr": "MIN",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
           },
           {
             "athleteId": "2976212",
@@ -757,7 +757,7 @@
               "qb",
               "passing"
             ],
-            "status": "Out"
+            "status": "Questionable"
           },
           {
             "athleteId": "4239996",

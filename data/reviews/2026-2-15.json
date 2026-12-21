@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 15,
-  "updatedAt": "2026-12-20T21:47:28Z",
+  "updatedAt": "2026-12-21T00:47:23Z",
   "complete": false,
   "games": [
     {
@@ -120,9 +120,9 @@
       "gameId": "401873135",
       "pickTeamId": "20",
       "favoriteTeamId": "20",
-      "winnerTeamId": null,
-      "final": false,
-      "correct": null,
+      "winnerTeamId": "20",
+      "final": true,
+      "correct": true,
       "deviation": false,
       "deviationEffect": null
     },
@@ -130,9 +130,9 @@
       "gameId": "401873136",
       "pickTeamId": "14",
       "favoriteTeamId": "14",
-      "winnerTeamId": null,
-      "final": false,
-      "correct": null,
+      "winnerTeamId": "14",
+      "final": true,
+      "correct": true,
       "deviation": false,
       "deviationEffect": null
     },
@@ -140,9 +140,9 @@
       "gameId": "401873137",
       "pickTeamId": "7",
       "favoriteTeamId": "7",
-      "winnerTeamId": null,
-      "final": false,
-      "correct": null,
+      "winnerTeamId": "7",
+      "final": true,
+      "correct": true,
       "deviation": false,
       "deviationEffect": null
     },
@@ -167,7 +167,7 @@
       "deviationEffect": null
     }
   ],
-  "points": 6,
+  "points": 9,
   "tipped": 16,
   "deviationNet": 0,
   "tiebreakers": [
@@ -184,7 +184,7 @@
       "gameId": "401873139",
       "slot": "monday",
       "predictedHome": 24,
-      "predictedAway": 13,
+      "predictedAway": 14,
       "actualHome": null,
       "actualAway": null,
       "diff": null
@@ -192,13 +192,13 @@
   ],
   "opinionCompare": {
     "opinions": 15,
-    "scored": 10,
-    "marketHits": 5,
-    "aiHits": 4,
-    "marketHitRate": 0.5,
-    "aiHitRate": 0.4,
-    "marketBrier": 0.2363,
-    "aiBrier": 0.2702,
+    "scored": 13,
+    "marketHits": 8,
+    "aiHits": 6,
+    "marketHitRate": 0.6154,
+    "aiHitRate": 0.4615,
+    "marketBrier": 0.2121,
+    "aiBrier": 0.2527,
     "disagreements": [
       {
         "gameId": "401873130",
@@ -210,7 +210,7 @@
         "gameId": "401873135",
         "marketPickTeamId": "20",
         "aiPickTeamId": "22",
-        "winnerTeamId": null
+        "winnerTeamId": "20"
       }
     ]
   }
