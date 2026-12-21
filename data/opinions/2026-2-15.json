@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 15,
-  "updatedAt": "2026-12-20T19:20:44Z",
+  "updatedAt": "2026-12-21T19:20:43Z",
   "model": "claude-haiku-5-5",
   "opinions": [
     {
@@ -408,6 +408,29 @@
         {
           "title": "Detroit Lions Standings 2026",
           "url": "https://standingstoday.com/nfl/teams/detroit-lions/"
+        }
+      ]
+    },
+    {
+      "gameId": "401873139",
+      "createdAt": "2026-12-21T19:20:43Z",
+      "winnerTeamId": "12",
+      "pWinner": 0.72,
+      "marketPickTeamId": "12",
+      "marketProb": 0.7817,
+      "reasoning": "Die Chiefs spielen zuhause und haben Patrick Mahomes ohne Einschränkung, während die Patriots ohne Drake Maye auskommen müssen und Backup Tommy DeVito mit Brustverletzung nur eingeschränkt trainieren konnte. Die Chiefs haben allerdings mehrere fragliche Defensivspieler, und der starke Wind mit Böen um 30 bis 40 mph könnte Passspiel und Kicking für beide Seiten erschweren.",
+      "sources": [
+        {
+          "title": "Patriots vs. Chiefs: Mahomes cleared, DeVito questionable for MNF (DAZN)",
+          "url": "https://www.dazn.com/en-GB/news/american-football/patriots-chiefs-mahomes-devito-injury-update-monday-night-football/17w5xke8j3uwn115qlebs90dxu"
+        },
+        {
+          "title": "Chiefs-Patriots Week 15 Final injury report: 5 Chiefs listed questionable (Arrowhead Pride)",
+          "url": "https://www.arrowheadpride.com/kansas-city-chiefs-injuries/219770/chiefs-patriots-week-15-final-injury-report-5-chiefs-listed-questionable"
+        },
+        {
+          "title": "Patriots vs. Chiefs weather forecast presents significant concern for Week 15 game (Yahoo Sports)",
+          "url": "https://sports.yahoo.com/nfl/articles/patriots-vs-chiefs-weather-forecast-142259869.html"
         }
       ]
     }
