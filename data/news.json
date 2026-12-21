@@ -1,7 +1,28 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T11:47:28Z",
+  "updatedAt": "2026-12-21T12:47:25Z",
   "items": [
+    {
+      "id": "78f7295ca3418dee",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/brandon-aubreys-bad-season-continues-with-another-missed-extra-point",
+      "title": "Brandon Aubrey's bad season continues with another missed extra point",
+      "summary": "The NFL's highest-paid kicker has also been one of the NFL's worst kickers this season.",
+      "publishedAt": "2026-12-21T12:41:25Z",
+      "teamIds": []
+    },
+    {
+      "id": "8457d24692f5eca2",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/nfl-week-16-odds-betting-lines-for-every-game-2026",
+      "title": "NFL Week 16 early odds: Bills favored over Broncos in Christmas showdown, betting lines for every game",
+      "summary": "The NFL's holiday slate features three Christmas Day showdowns, including a pivotal AFC matchup between the Bills and Broncos",
+      "publishedAt": "2026-12-21T12:34:39Z",
+      "teamIds": [
+        "2",
+        "7"
+      ]
+    },
     {
       "id": "67fabc6ee7d1852a",
       "source": "espn",
@@ -1703,27 +1724,6 @@
         "5",
         "19"
       ]
-    },
-    {
-      "id": "65606af6bf8f894c",
-      "source": "cbs",
-      "url": "https://cbssports.com/betting/news/jets-cardinals-odds-picks-prediction-spread-nfl-week-15-betting-preview-best-bets-sunday",
-      "title": "Jets vs. Cardinals odds, picks, prediction, spread: NFL Week 15 betting preview, best bets for Sunday",
-      "summary": "Here's everything bettors need to know for Jets vs. Cardinals in NFL Week 15",
-      "publishedAt": "2026-12-20T19:35:59Z",
-      "teamIds": [
-        "22",
-        "20"
-      ]
-    },
-    {
-      "id": "fcc48a801f7b27ec",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50839338/is-jsn-worthy-consideration-top-overall-fantasy-pick-2027",
-      "title": "Is JSN worthy of consideration for the top overall fantasy pick in 2027?",
-      "summary": null,
-      "publishedAt": "2026-12-20T19:30:00Z",
-      "teamIds": []
     }
   ]
 }
