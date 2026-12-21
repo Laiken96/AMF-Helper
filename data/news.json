@@ -1,7 +1,42 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T04:47:44Z",
+  "updatedAt": "2026-12-21T05:47:22Z",
   "items": [
+    {
+      "id": "e074dce358bdc252",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/with-cowboys-eliminated-brian-schottenheimers-future-becomes-the-focal-point",
+      "title": "With Cowboys eliminated, Brian Schottenheimer's future becomes the focal point",
+      "summary": "After the Cowboys lost to the Seahawks to cap Week 13, owner and G.M.",
+      "publishedAt": "2026-12-21T04:56:35Z",
+      "teamIds": [
+        "6",
+        "26"
+      ]
+    },
+    {
+      "id": "de86e96c106cd5ff",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50664996/ann-michael-maye-drake-maye-bakemas",
+      "title": "Tracking Ann Michael Maye's 'Bakemas' recipes -- and Drake Maye's grades",
+      "summary": "Here's every recipe Ann Michael Maye posted during her annual 'Bakemas' tradition.",
+      "publishedAt": "2026-12-21T04:55:25Z",
+      "teamIds": [
+        "17"
+      ]
+    },
+    {
+      "id": "db35c97f0ac0a744",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50845520/game-highlights",
+      "title": "Detroit Lions vs. Minnesota Vikings: Game Highlights",
+      "summary": null,
+      "publishedAt": "2026-12-21T04:51:38Z",
+      "teamIds": [
+        "8",
+        "16"
+      ]
+    },
     {
       "id": "601efd604b880af4",
       "source": "espn",
@@ -87,7 +122,7 @@
       "id": "7569cc5d926059ef",
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50845031/lions-amon-ra-st-brown-ribs-ruled-vs-vikings",
-      "title": "Lions' Amon-Ra St. Brown ruled out in second half with ribs injury",
+      "title": "Lions' Amon-Ra St. Brown to have rib injury reevaluated Monday",
       "summary": "Lions receiver Amon-Ra St. Brown was ruled out of Sunday night's win over the Vikings because of a ribs injury.",
       "publishedAt": "2026-12-21T03:41:59Z",
       "teamIds": [
@@ -905,8 +940,8 @@
       "id": "9e9084f78093f22e",
       "source": "espn",
       "url": "https://espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
-      "title": "Fantasy football: Leading scorers through Sunday's 4 p.m. ET games",
-      "summary": "A closer look at the leading scorers in fantasy football through Sunday's 4 p.m. ET games.",
+      "title": "Fantasy football: Leading scorers through \"Sunday Night Football\"",
+      "summary": "A closer look at the leading scorers in fantasy football through \"Sunday Night Football.\"",
       "publishedAt": "2026-12-20T22:33:34Z",
       "teamIds": []
     },
@@ -1691,38 +1726,6 @@
         "11",
         "10"
       ]
-    },
-    {
-      "id": "396cd2083fe0f87b",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jordan-love-rush-td-gives-packers-7-0-lead-over-dolphins",
-      "title": "Jordan Love rush TD gives Packers 7-0 lead over Dolphins",
-      "summary": "The Packers' running game stinks, so Jordan Love is taking matters into his own hands.",
-      "publishedAt": "2026-12-20T18:49:36Z",
-      "teamIds": [
-        "9",
-        "15"
-      ]
-    },
-    {
-      "id": "73af21ee5a09d1ce",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-de-dominique-robinson-carted-with-knee-injury",
-      "title": "Texans DE Dominique Robinson carted with knee injury",
-      "summary": "The Texans lost a core special teams player in the first quarter when defensive end Dominique Robinson was carted to the training room.",
-      "publishedAt": "2026-12-20T18:45:25Z",
-      "teamIds": [
-        "34"
-      ]
-    },
-    {
-      "id": "316d3f1950559e80",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/carnell-tate-heads-to-locker-room-with-ankle-injury",
-      "title": "Carnell Tate heads to locker room with ankle injury",
-      "summary": "Tate was injured while making his third catch of the game.",
-      "publishedAt": "2026-12-20T18:38:39Z",
-      "teamIds": []
     }
   ]
 }
