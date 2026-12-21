@@ -1,7 +1,90 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T13:47:30Z",
+  "updatedAt": "2026-12-21T14:47:37Z",
   "items": [
+    {
+      "id": "00f844c139a1e09b",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50848489/how-dangerous-panthers-postseason",
+      "title": "How dangerous can the Panthers be in the postseason?",
+      "summary": null,
+      "publishedAt": "2026-12-21T14:44:58Z",
+      "teamIds": [
+        "29"
+      ]
+    },
+    {
+      "id": "c64b1f9b76f8f270",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50848505/are-vikings-super-bowl-contenders-pretenders-kirk-cousins",
+      "title": "Are the Vikings Super Bowl contenders or pretenders with Kirk Cousins?",
+      "summary": null,
+      "publishedAt": "2026-12-21T14:41:31Z",
+      "teamIds": [
+        "16"
+      ]
+    },
+    {
+      "id": "2f5aa9c73a292b51",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50848291/cowboys-most-undisciplined-team-league",
+      "title": "Rex Ryan: Cowboys are the most undisciplined team in the league",
+      "summary": null,
+      "publishedAt": "2026-12-21T14:34:49Z",
+      "teamIds": [
+        "6"
+      ]
+    },
+    {
+      "id": "8f3fe93f46e91f55",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/brock-purdys-perceived-grip-on-the-mvp-award-strengthens",
+      "title": "Brock Purdy's perceived grip on the MVP award strengthens",
+      "summary": "Three weeks from today, the regular season will be over.",
+      "publishedAt": "2026-12-21T14:33:59Z",
+      "teamIds": []
+    },
+    {
+      "id": "30ce190cd629442f",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-s-andre-cisco-no-sob-stories-because-of-missing-players-coaches-believe-in-all-of-us",
+      "title": "Lions S Andre Cisco: No sob stories because of missing players, coaches believe in all of us",
+      "summary": "The Lions sealed Sunday night's win over the Vikings with an interception by safety Andre Cisco, who probably wouldn't have been on the field if the Lions weren't shorthanded in the secondary due to Chuck Clark's suspension.",
+      "publishedAt": "2026-12-21T14:26:06Z",
+      "teamIds": [
+        "8",
+        "16"
+      ]
+    },
+    {
+      "id": "0906e9ba47cdfdc4",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50838870/week-15-playoffs-beat-49ers-super-bowl-contenders-barnwell",
+      "title": "Can any NFL team beat the 49ers in the playoffs? Sizing up 12 contenders",
+      "summary": "Are the 13-1 Niners inevitable Super Bowl champs? Are the Bills, Lions, Jaguars or Bears legit threats? Would the Steelers, Giants or Panthers have a chance?",
+      "publishedAt": "2026-12-21T13:48:22Z",
+      "teamIds": [
+        "2",
+        "29",
+        "3",
+        "8",
+        "30",
+        "19",
+        "23",
+        "25"
+      ]
+    },
+    {
+      "id": "3946f9182ec27ec2",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/aaron-rodgers-steelers-nfl-week-15-cfp-college-football-playoff-quarterfinal-picks",
+      "title": "Aaron Rodgers may have been right about Steelers; CFP coaching blunders and quarterfinal picks",
+      "summary": "Plus Adam Finkelstein's latest 2027 NBA Mock Draft",
+      "publishedAt": "2026-12-21T13:42:22Z",
+      "teamIds": [
+        "23"
+      ]
+    },
     {
       "id": "ff83d5d81bba5be5",
       "source": "pft",
@@ -23,6 +106,18 @@
       "publishedAt": "2026-12-21T13:37:06Z",
       "teamIds": [
         "23"
+      ]
+    },
+    {
+      "id": "0b1d670b610a6b66",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/nfl-playoff-picture-standings-scenarios-week-16-2026",
+      "title": "NFL playoff picture, standings: Four divisions clinched, Bills and 49ers lead No. 1 seed races",
+      "summary": "A comprehensive look at all seven seeds in the AFC and NFC and the teams on the outside looking in",
+      "publishedAt": "2026-12-21T13:31:14Z",
+      "teamIds": [
+        "2",
+        "25"
       ]
     },
     {
@@ -1118,8 +1213,8 @@
       "id": "9e9084f78093f22e",
       "source": "espn",
       "url": "https://espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
-      "title": "Fantasy football: Leading scorers through \"Sunday Night Football\"",
-      "summary": "A closer look at the leading scorers in fantasy football through \"Sunday Night Football.\"",
+      "title": "Who got the ball in Week 15? Usage trends to help you set your fantasy lineups",
+      "summary": "Eric Moody outlines all of the Week 15 usage trends to help fantasy managers decide who to start in Week 16.",
       "publishedAt": "2026-12-20T22:33:34Z",
       "teamIds": []
     },
@@ -1625,100 +1720,6 @@
       "teamIds": [
         "3",
         "9"
-      ]
-    },
-    {
-      "id": "4191ec4711c606b7",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/tyrone-tracy-13-yard-touchdown-gives-giants-14-10-lead-over-browns",
-      "title": "Tyrone Tracy 13-yard touchdown gives Giants 14-10 lead over Browns",
-      "summary": "The first half at MetLife Stadium was all Browns.",
-      "publishedAt": "2026-12-20T20:24:27Z",
-      "teamIds": [
-        "5",
-        "19"
-      ]
-    },
-    {
-      "id": "166a478627967a73",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/rams-olb-myles-garrett-cowboys-wr-kavontae-turpin-are-active",
-      "title": "Rams OLB Myles Garrett, Cowboys WR KaVontae Turpin are active",
-      "summary": "The Rams will have outside linebacker Myles Garrett as expected Sunday.",
-      "publishedAt": "2026-12-20T20:13:52Z",
-      "teamIds": [
-        "6",
-        "14"
-      ]
-    },
-    {
-      "id": "e21b65d7a3ebbc22",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50839573/titans-star-rookie-wr-carnell-tate-leaves-ankle-injury",
-      "title": "Titans star rookie WR Carnell Tate leaves victory with ankle injury",
-      "summary": "Titans rookie receiver Carnell Tate was ruled out for the remainder of Sunday's game because of an ankle injury in the first quarter.",
-      "publishedAt": "2026-12-20T20:09:05Z",
-      "teamIds": [
-        "10"
-      ]
-    },
-    {
-      "id": "2668ddbd10576208",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/sonny-styles-puts-commanders-up-14-7-with-fumble-return-td",
-      "title": "Sonny Styles puts Commanders up 14-7 with fumble return TD",
-      "summary": "It looked like Sunday's game was starting to get away from the Commanders, but their defense came up with a play to swing the momentum back in their favor.",
-      "publishedAt": "2026-12-20T20:01:59Z",
-      "teamIds": [
-        "28"
-      ]
-    },
-    {
-      "id": "43eb961aba7e7f59",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/cam-skattebo-touchdown-gets-giants-back-in-it-browns-lead-10-7",
-      "title": "Cam Skattebo touchdown gets Giants back in it, Browns lead 10-7",
-      "summary": "Giants head coach John Harbaugh told the CBS broadcast coming out of halftime that his team needed to run the ball in the second half.",
-      "publishedAt": "2026-12-20T20:01:53Z",
-      "teamIds": [
-        "5",
-        "19"
-      ]
-    },
-    {
-      "id": "10985298de56ae4f",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/tetairoa-mcmillan-panthers-lead-bengals-24-13-at-halftime",
-      "title": "Tetairoa McMillan, Panthers lead Bengals 31-13 at halftime",
-      "summary": "Tetairoa McMillan is having a day.",
-      "publishedAt": "2026-12-20T19:54:55Z",
-      "teamIds": [
-        "29",
-        "4"
-      ]
-    },
-    {
-      "id": "86c4519dd27253c2",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/falcons-tie-commanders-7-7-on-andy-dalton-td-pass",
-      "title": "Falcons tie Commanders 7-7 on Andy Dalton TD pass",
-      "summary": "The Falcons are finally on the board in Washington.",
-      "publishedAt": "2026-12-20T19:53:55Z",
-      "teamIds": [
-        "1",
-        "28"
-      ]
-    },
-    {
-      "id": "8798f2b60db4a6a9",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaguars-lead-texans-13-3-at-halftime",
-      "title": "Jaguars lead Texans 13-3 at halftime",
-      "summary": "The Texans aren't eliminated from the postseason yet, but they are playing like a team ready for the offseason.",
-      "publishedAt": "2026-12-20T19:51:08Z",
-      "teamIds": [
-        "34",
-        "30"
       ]
     }
   ]
