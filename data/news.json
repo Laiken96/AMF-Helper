@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T06:47:29Z",
+  "updatedAt": "2026-12-21T07:47:24Z",
   "items": [
     {
       "id": "c6856c1befb26304",
@@ -1556,6 +1556,18 @@
       ]
     },
     {
+      "id": "613b306b85b86027",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/titans-carnell-tate-locker-room-ankle-injury-first-quarter-vs-colts",
+      "title": "Titans' Carnell Tate ruled out after suffering injury in first quarter vs. Colts",
+      "summary": "The Offensive Rookie of the Year favorite walked to the locker room after catching three passes for 21 yards, leaving Tennessee without the NFL's rookie receiving leader",
+      "publishedAt": "2026-12-20T19:49:05Z",
+      "teamIds": [
+        "11",
+        "10"
+      ]
+    },
+    {
       "id": "ec9b1dcf1a7bd50d",
       "source": "pft",
       "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/carson-beck-is-active-as-the-cardinals-backup-qb",
@@ -1713,18 +1725,6 @@
       "teamIds": [
         "18",
         "27"
-      ]
-    },
-    {
-      "id": "59460a1463fc7ead",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/commanders-lead-falcons-7-0-drake-london-to-locker-room-for-concussion-evaluation",
-      "title": "Commanders lead Falcons 7-0, Drake London to locker room for concussion evaluation",
-      "summary": "The Commanders have the first points of Sunday's home game against the Falcons.",
-      "publishedAt": "2026-12-20T18:56:59Z",
-      "teamIds": [
-        "1",
-        "28"
       ]
     }
   ]
