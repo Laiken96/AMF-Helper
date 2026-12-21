@@ -1,7 +1,51 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T23:06:04Z",
+  "updatedAt": "2026-12-21T23:47:30Z",
   "items": [
+    {
+      "id": "a487ea622c24b379",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50852404/cardinals-qb-carson-beck-start-vs-saints",
+      "title": "Cardinals to start Carson Beck at QB for Saints game",
+      "summary": "Cardinals rookie quarterback Carson Beck will start Sunday against the Saints as Kedon Slovis recovers from an abdomen injury, coach Mike LaFleur said Monday.",
+      "publishedAt": "2026-12-21T23:38:28Z",
+      "teamIds": [
+        "22"
+      ]
+    },
+    {
+      "id": "9d44dada30b96358",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50852208/lions-amon-ra-st-brown-gets-good-news-rib-injury",
+      "title": "Sources: Lions WR St. Brown gets good news on injury, has chance to face Giants",
+      "summary": "Lions WR Amon-Ra St. Brown received good news as testing on his ribs revealed he doesn't have a long-term injury, sources told NFL Network's Ian Rapoport.",
+      "publishedAt": "2026-12-21T23:29:08Z",
+      "teamIds": [
+        "8"
+      ]
+    },
+    {
+      "id": "085fbcac5de0a466",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/demeco-ryans-on-calls-for-his-firing-it-comes-with-the-territory-and-i-get-it",
+      "title": "DeMeco Ryans on calls for his firing: It comes with the territory, and I get it",
+      "summary": "The Texans will miss the playoffs for the first time in DeMeco Ryans' four seasons.",
+      "publishedAt": "2026-12-21T23:27:23Z",
+      "teamIds": [
+        "34"
+      ]
+    },
+    {
+      "id": "e091bac0c81d208f",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/dave-canales-no-thought-to-resting-starters-now-will-look-at-whole-scenario-each-week",
+      "title": "Dave Canales: No thought to resting starters now, will look at whole scenario each week",
+      "summary": "The Panthers are NFC South champions for the second straight season, but this year's divisional crown came a few weeks earlier than the first one.",
+      "publishedAt": "2026-12-21T23:06:05Z",
+      "teamIds": [
+        "29"
+      ]
+    },
     {
       "id": "36179c4b32c3a9a3",
       "source": "espn",
@@ -1262,7 +1306,7 @@
       "id": "3dfe540f89389b31",
       "source": "cbs",
       "url": "https://cbssports.com/nfl/news/amon-ra-st-brown-injury-lions-rib-vikings",
-      "title": "Amon-Ra St. Brown injury update: Lions hopeful star WR will avoid long-term absence",
+      "title": "Amon-Ra St. Brown injury update: Lions star WR gets good news after tests conducted on ribs",
       "summary": "St. Brown did not come out of the locker room with the team after halftime on Sunday",
       "publishedAt": "2026-12-21T03:47:44Z",
       "teamIds": [
@@ -1638,53 +1682,6 @@
       "teamIds": [
         "7",
         "13"
-      ]
-    },
-    {
-      "id": "8e44912f4c95b8ed",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50843393/game-highlights",
-      "title": "Denver Broncos vs. Las Vegas Raiders: Game Highlights",
-      "summary": null,
-      "publishedAt": "2026-12-21T00:35:43Z",
-      "teamIds": [
-        "7",
-        "13"
-      ]
-    },
-    {
-      "id": "1568c6f9eece9a1c",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50843399/ravens-take-issue-officials-calls-ot-vs-steelers",
-      "title": "Ravens take issue with officials' calls in OT as tie cements playoff-less season",
-      "summary": "The Ravens questioned some of the officials' calls in OT of their 13-13 tie with the Steelers, which eventually led to their playoff hopes being ended.",
-      "publishedAt": "2026-12-21T00:35:37Z",
-      "teamIds": [
-        "33"
-      ]
-    },
-    {
-      "id": "1f7e38a878e20699",
-      "source": "espn",
-      "url": "https://espn.com/nfl/recap?gameId=401873136",
-      "title": "Rams eliminate Cowboys from playoff race with 30-23 victory led by Blake Corum, Matthew Stafford",
-      "summary": "Myles Garrett grew up 10 miles from the Dallas Cowboys' stadium, and his mother is among several big Cowboys fans in his family.",
-      "publishedAt": "2026-12-21T00:32:34Z",
-      "teamIds": [
-        "6",
-        "14"
-      ]
-    },
-    {
-      "id": "7062104baa49af2c",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/rams-move-to-8-6-and-eliminate-cowboys-with-30-23-win",
-      "title": "Rams move to 8-6 and eliminate Cowboys with 30-23 win",
-      "summary": "The Cowboys will miss the playoffs for a third consecutive season.",
-      "publishedAt": "2026-12-21T00:31:33Z",
-      "teamIds": [
-        "6",
-        "14"
       ]
     }
   ]
