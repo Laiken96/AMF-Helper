@@ -6,7 +6,7 @@
   "baselineFrom": "2026-12-24T05:00:00Z",
   "baseline": null,
   "current": {
-    "takenAt": "2026-12-21T05:47:20Z",
+    "takenAt": "2026-12-21T17:47:38Z",
     "games": [
       {
         "gameId": "401873140",
@@ -206,17 +206,6 @@
             "status": null
           },
           {
-            "athleteId": "4241820",
-            "name": "Sam Ehlinger",
-            "pos": "QB",
-            "teamId": "7",
-            "teamAbbr": "DEN",
-            "roles": [
-              "qb"
-            ],
-            "status": "Out"
-          },
-          {
             "athleteId": "4372016",
             "name": "Jaylen Waddle",
             "pos": "WR",
@@ -277,7 +266,7 @@
             "roles": [
               "receiving"
             ],
-            "status": null
+            "status": "Injured Reserve"
           },
           {
             "athleteId": "4429096",
@@ -289,28 +278,6 @@
               "rushing"
             ],
             "status": null
-          },
-          {
-            "athleteId": "4685522",
-            "name": "Ty Simpson",
-            "pos": "QB",
-            "teamId": "14",
-            "teamAbbr": "LAR",
-            "roles": [
-              "qb"
-            ],
-            "status": "Out"
-          },
-          {
-            "athleteId": "3059989",
-            "name": "Nick Mullens",
-            "pos": "QB",
-            "teamId": "26",
-            "teamAbbr": "SEA",
-            "roles": [
-              "qb"
-            ],
-            "status": "Out"
           },
           {
             "athleteId": "3912547",
@@ -387,17 +354,6 @@
             "status": null
           },
           {
-            "athleteId": "4039034",
-            "name": "Shane Buechele",
-            "pos": "QB",
-            "teamId": "11",
-            "teamAbbr": "IND",
-            "roles": [
-              "qb"
-            ],
-            "status": "Out"
-          },
-          {
             "athleteId": "4242335",
             "name": "Jonathan Taylor",
             "pos": "RB",
@@ -450,6 +406,17 @@
             "status": null
           },
           {
+            "athleteId": "2573079",
+            "name": "Carson Wentz",
+            "pos": "QB",
+            "teamId": "16",
+            "teamAbbr": "MIN",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
+          },
+          {
             "athleteId": "3042519",
             "name": "Aaron Jones Sr.",
             "pos": "RB",
@@ -470,17 +437,6 @@
               "receiving"
             ],
             "status": null
-          },
-          {
-            "athleteId": "4573398",
-            "name": "Max Brosmer",
-            "pos": "QB",
-            "teamId": "16",
-            "teamAbbr": "MIN",
-            "roles": [
-              "qb"
-            ],
-            "status": "Out"
           },
           {
             "athleteId": "2976212",
@@ -543,17 +499,6 @@
               "rushing"
             ],
             "status": null
-          },
-          {
-            "athleteId": "4428993",
-            "name": "Haynes King",
-            "pos": "QB",
-            "teamId": "29",
-            "teamAbbr": "CAR",
-            "roles": [
-              "qb"
-            ],
-            "status": "Out"
           },
           {
             "athleteId": "4685472",
@@ -650,7 +595,7 @@
               "qb",
               "passing"
             ],
-            "status": null
+            "status": "Injured Reserve"
           },
           {
             "athleteId": "4426502",
@@ -673,17 +618,6 @@
               "rushing"
             ],
             "status": "Questionable"
-          },
-          {
-            "athleteId": "5344782",
-            "name": "Jack Strand",
-            "pos": "QB",
-            "teamId": "1",
-            "teamAbbr": "ATL",
-            "roles": [
-              "qb"
-            ],
-            "status": "Out"
           },
           {
             "athleteId": "3052587",
@@ -791,7 +725,7 @@
               "qb",
               "passing"
             ],
-            "status": null
+            "status": "Out"
           },
           {
             "athleteId": "4361370",
@@ -857,17 +791,6 @@
             "status": null
           },
           {
-            "athleteId": "4431325",
-            "name": "Taylen Green",
-            "pos": "QB",
-            "teamId": "5",
-            "teamAbbr": "CLE",
-            "roles": [
-              "qb"
-            ],
-            "status": "Out"
-          },
-          {
             "athleteId": "4685702",
             "name": "Quinshon Judkins",
             "pos": "RB",
@@ -876,7 +799,7 @@
             "roles": [
               "rushing"
             ],
-            "status": null
+            "status": "Out"
           },
           {
             "athleteId": "5083076",
@@ -895,17 +818,6 @@
         "gameId": "401873150",
         "kickoffUtc": "2026-12-27T18:00:00Z",
         "players": [
-          {
-            "athleteId": "3886812",
-            "name": "Jake Browning",
-            "pos": "QB",
-            "teamId": "24",
-            "teamAbbr": "LAC",
-            "roles": [
-              "qb"
-            ],
-            "status": "Out"
-          },
           {
             "athleteId": "4038941",
             "name": "Justin Herbert",
@@ -953,17 +865,6 @@
             "status": null
           },
           {
-            "athleteId": "4429435",
-            "name": "Brady Cook",
-            "pos": "QB",
-            "teamId": "15",
-            "teamAbbr": "MIA",
-            "roles": [
-              "qb"
-            ],
-            "status": "Out"
-          },
-          {
             "athleteId": "4711533",
             "name": "Ollie Gordon II",
             "pos": "RB",
@@ -972,7 +873,7 @@
             "roles": [
               "rushing"
             ],
-            "status": null
+            "status": "Out"
           },
           {
             "athleteId": "4869645",
@@ -1268,7 +1169,7 @@
               "qb",
               "passing"
             ],
-            "status": null
+            "status": "Out"
           },
           {
             "athleteId": "4432620",
@@ -1319,7 +1220,7 @@
             "roles": [
               "receiving"
             ],
-            "status": "Questionable"
+            "status": null
           },
           {
             "athleteId": "4429795",
