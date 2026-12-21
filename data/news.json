@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T15:45:00Z",
+  "updatedAt": "2026-12-21T15:47:29Z",
   "items": [
     {
       "id": "e70d424ed99b8477",
@@ -468,6 +468,15 @@
         "8",
         "16"
       ]
+    },
+    {
+      "id": "245052c39ef0daf2",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50830268/week-15-sunday-highlights-best-plays-touchdowns-2026",
+      "title": "Week 15 NFL highlights: Best plays, moments, touchdowns, more",
+      "summary": "Check here for top moments and TDs from Week 15.",
+      "publishedAt": "2026-12-21T04:34:50Z",
+      "teamIds": []
     },
     {
       "id": "fe41a68fbcd8137c",
@@ -1494,6 +1503,18 @@
       ]
     },
     {
+      "id": "15679c0fb37464f2",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/bears-to-sign-veteran-defensive-back-c-j-gardner-johnson",
+      "title": "Bears to sign veteran defensive back C.J. Gardner-Johnson amid slew of defensive injuries",
+      "summary": "A rash of injuries against Buffalo left Chicago thin on the back end, with a quick turnaround before hosting the Packers on Christmas",
+      "publishedAt": "2026-12-20T21:49:21Z",
+      "teamIds": [
+        "3",
+        "9"
+      ]
+    },
+    {
       "id": "19f32a5d0d16f6e9",
       "source": "espn",
       "url": "https://espn.com/video/clip/_/id/50841103/saints-steal-double-digit-win-tampa",
@@ -1690,32 +1711,6 @@
       "teamIds": [
         "29",
         "4"
-      ]
-    },
-    {
-      "id": "057dd3b03b66e90d",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/panthers-rout-bengals-45-20-clinch-nfc-south",
-      "title": "Panthers rout Bengals 45-20, clinch NFC South",
-      "summary": "The Panthers wrapped up the NFC South with the Buccaneers' loss to the Saints.",
-      "publishedAt": "2026-12-20T21:21:39Z",
-      "teamIds": [
-        "29",
-        "4",
-        "18",
-        "27"
-      ]
-    },
-    {
-      "id": "0ad5221199d3d11c",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/buccaneers-eliminated-from-playoff-contention-with-32-20-loss-to-saints",
-      "title": "Buccaneers eliminated from playoff contention with 32-20 loss to Saints",
-      "summary": "The Bucs are mathematically eliminated from the playoffs.",
-      "publishedAt": "2026-12-20T21:21:30Z",
-      "teamIds": [
-        "18",
-        "27"
       ]
     }
   ]
