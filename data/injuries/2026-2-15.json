@@ -1216,7 +1216,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-20T22:20:47Z",
+    "takenAt": "2026-12-21T00:00:51Z",
     "games": [
       {
         "gameId": "401873124",
@@ -2359,6 +2359,17 @@
               "receiving"
             ],
             "status": null
+          },
+          {
+            "athleteId": "4573398",
+            "name": "Max Brosmer",
+            "pos": "QB",
+            "teamId": "16",
+            "teamAbbr": "MIN",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
           }
         ]
       },
@@ -2724,6 +2735,16 @@
       "gameId": "401873138",
       "athleteId": "2573079",
       "name": "Carson Wentz",
+      "pos": "QB",
+      "teamAbbr": "MIN",
+      "kind": "neu",
+      "from": null,
+      "to": "Out"
+    },
+    {
+      "gameId": "401873138",
+      "athleteId": "4573398",
+      "name": "Max Brosmer",
       "pos": "QB",
       "teamAbbr": "MIN",
       "kind": "neu",
