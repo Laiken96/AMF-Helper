@@ -1,7 +1,97 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T19:47:47Z",
+  "updatedAt": "2026-12-22T20:47:30Z",
   "items": [
+    {
+      "id": "508fc6632bb373f8",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50860972/mike-vrabel-says-backs-tommy-devito-agent-sean-stellato",
+      "title": "Mike Vrabel dismisses idea that Pats asked Tommy DeVito agent Sean Stellato to tone down persona",
+      "summary": "Patriots coach Mike Vrabel says the organization is happy to have Sean Stellato, the agent for QB Tommy DeVito, around the team.",
+      "publishedAt": "2026-12-22T20:37:24Z",
+      "teamIds": [
+        "17"
+      ]
+    },
+    {
+      "id": "601dfc00cd625ca0",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50861198/annabel-bowlen-wife-late-broncos-owner-pat-dies-74",
+      "title": "Annabel Bowlen, wife of late Broncos owner Pat, dies at 74",
+      "summary": "Annabel Bowlen, wife of the late Denver Broncos owner Pat Bowlen, died Monday at age 74.",
+      "publishedAt": "2026-12-22T20:36:28Z",
+      "teamIds": [
+        "7"
+      ]
+    },
+    {
+      "id": "a100f78d8a35b3d1",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/c-j-gardner-johnson-expects-to-do-great-things-with-bears",
+      "title": "C.J. Gardner-Johnson expects to do \"great things\" with Bears",
+      "summary": "Defensive back C.J.",
+      "publishedAt": "2026-12-22T20:24:05Z",
+      "teamIds": [
+        "3"
+      ]
+    },
+    {
+      "id": "858ff5403e99bdda",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50860765/jerry-jones-talks-cowboys-being-eliminated-schottenheimer",
+      "title": "Jones 'very disappointed' in being eliminated, talks risks with Schottenheimer",
+      "summary": "When Jerry Jones named Brian Schottenheimer as the 10th coach in Cowboys history in 2025, he acknowledged it was risky to hire a first-time head coach.",
+      "publishedAt": "2026-12-22T20:16:53Z",
+      "teamIds": [
+        "6"
+      ]
+    },
+    {
+      "id": "611a2e516e289e6b",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/ravens-wr-rashod-bateman-nfl-exempt-list-domestic-violence-indictment",
+      "title": "Ravens WR Rashod Bateman placed on NFL exempt list following domestic violence indictment",
+      "summary": "Bateman is barred from Ravens games and team activities after being indicted on charges stemming from an alleged incident involving the mother of his child",
+      "publishedAt": "2026-12-22T19:58:47Z",
+      "teamIds": [
+        "33"
+      ]
+    },
+    {
+      "id": "60737610aa9dc838",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-alec-pierce-has-started-running-routes-remains-unlikely-to-play-again-in-2026",
+      "title": "Report: Alec Pierce has started running routes, remains unlikely to play again in 2026",
+      "summary": "In what's been a lost season for the Colts, it does not look like receiver Alec Pierce will return to the field this year.",
+      "publishedAt": "2026-12-22T19:57:36Z",
+      "teamIds": [
+        "11"
+      ]
+    },
+    {
+      "id": "4aba542be4dd572e",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50860783/nick-allegretti-dalton-risner-reflect-memorable-gifts-qbs",
+      "title": "Nick Allegretti, Dalton Risner reflect on memorable gifts from QBs",
+      "summary": null,
+      "publishedAt": "2026-12-22T19:51:02Z",
+      "teamIds": [
+        "4",
+        "28"
+      ]
+    },
+    {
+      "id": "2feb091044d9f5e0",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/when-tanking-goes-wrong-chargers-dolphins-2027-nfl-draft",
+      "title": "When tanking goes wrong: How the Chargers-Dolphins winner could win again at the 2027 NFL Draft",
+      "summary": "History is littered with teams that won meaningless games and landed franchise-changing players.",
+      "publishedAt": "2026-12-22T19:42:51Z",
+      "teamIds": [
+        "24",
+        "15"
+      ]
+    },
     {
       "id": "05e90df669220a7d",
       "source": "espn",
@@ -22,6 +112,23 @@
       "summary": "The NFL has stolen Christmas from the NBA.",
       "publishedAt": "2026-12-22T19:40:55Z",
       "teamIds": []
+    },
+    {
+      "id": "40ad29bcc4677b4d",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/nfl-playoff-clinching-scenarios-week-16-2026-scenarios",
+      "title": "NFL playoff clinching scenarios for Week 16: Five teams can punch postseason, here are all 14 scenarios",
+      "summary": "The Bears, Lions, Vikings, Giants and Broncos can all clinch playoff berths in Week 16, while the Bills and 49ers have a chance to secure home-field advantage throughout the postseason",
+      "publishedAt": "2026-12-22T19:15:50Z",
+      "teamIds": [
+        "2",
+        "3",
+        "7",
+        "8",
+        "16",
+        "19",
+        "25"
+      ]
     },
     {
       "id": "fb8802b4969c1963",
@@ -252,11 +359,12 @@
       "id": "652a471c2e023f4e",
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50859032/falcons-start-daniel-jones-vs-bucs-sources-say",
-      "title": "Sources: Falcons to start Daniel Jones vs. Bucs",
-      "summary": "The Falcons are planning to start Daniel Jones at quarterback, sources told ESPN's Adam Schefter. He will be the team's fourth starting QB this season.",
+      "title": "Falcons to start Daniel Jones at QB against Buccaneers",
+      "summary": "The Falcons will start Daniel Jones at quarterback against the Buccaneers. He will be the team's fourth starting QB this season.",
       "publishedAt": "2026-12-22T16:44:27Z",
       "teamIds": [
-        "1"
+        "1",
+        "27"
       ]
     },
     {
@@ -1525,108 +1633,6 @@
       "teamIds": [
         "24",
         "15"
-      ]
-    },
-    {
-      "id": "4ec8d04c3058a60e",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/will-howard-nfl-debut-start-steelers-week-16-mason-rudolph-hamstring-injury",
-      "title": "Will Howard to make NFL debut, start for Steelers in Week 16 as Mason Rudolph nurses hamstring injury",
-      "summary": "Howard's regular season debut will come nearly two full years into his NFL career",
-      "publishedAt": "2026-12-21T20:35:14Z",
-      "teamIds": [
-        "23"
-      ]
-    },
-    {
-      "id": "2b84222ab7a6be8c",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50850741/steelers-start-howard-qb-rudolph-hamstring-injured",
-      "title": "Steelers turn to Will Howard as QB1 with Mason Rudolph out with hamstring injury",
-      "summary": "The Steelers will start Will Howard at quarterback on Sunday against the Panthers, coach Mike McCarthy announced Monday.",
-      "publishedAt": "2026-12-21T20:32:01Z",
-      "teamIds": [
-        "29",
-        "23"
-      ]
-    },
-    {
-      "id": "3c02f41994f825ac",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/will-howard-to-start-for-steelers-mason-rudolph-out-with-hamstring-injury",
-      "title": "Will Howard to start for Steelers, Mason Rudolph out with hamstring injury",
-      "summary": "HC Mike McCarthy told reporters that Rudolph will be sidelined for multiple weeks.",
-      "publishedAt": "2026-12-21T20:30:34Z",
-      "teamIds": [
-        "23"
-      ]
-    },
-    {
-      "id": "c15480243dafe6cd",
-      "source": "cbs",
-      "url": "https://cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-patriots-vs-chiefs-on-mnf-kings-vs-magic-and-more",
-      "title": "Today's top games to watch, best bets, odds: Patriots vs. Chiefs on MNF, Kings vs. Magic and more",
-      "summary": "Find best bets and props for the biggest games in sports on Monday from the SportsLine Projection Model and top CBS Sports experts",
-      "publishedAt": "2026-12-21T20:30:18Z",
-      "teamIds": [
-        "12",
-        "17"
-      ]
-    },
-    {
-      "id": "64b3e5445f1f54d8",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-place-de-dominique-robinson-on-ir",
-      "title": "Texans place DE Dominique Robinson on IR",
-      "summary": "Texans defensive end Dominique Robinson injured his knee in Sunday's loss to the Jaguars, requiring a cart to get to the training room.",
-      "publishedAt": "2026-12-21T20:16:47Z",
-      "teamIds": [
-        "34",
-        "30"
-      ]
-    },
-    {
-      "id": "3bda98cd3714039c",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/maxx-crosby-undergoing-imaging-for-shoulder-injury-suffered-vs-broncos",
-      "title": "Maxx Crosby undergoing imaging for shoulder injury suffered vs. Broncos",
-      "summary": "The Raiders are seeking some more clarity on the injury Maxx Crosby suffered during Sunday's loss to the Broncos.",
-      "publishedAt": "2026-12-21T20:04:54Z",
-      "teamIds": [
-        "7",
-        "13"
-      ]
-    },
-    {
-      "id": "e15c039c1ef61b89",
-      "source": "espn",
-      "url": "https://espn.com/fantasy/football/story/_/page/FFWaiverWirePickUp-50847554/fantasy-football-waivers-free-agent-pickups-nfl-week-16",
-      "title": "Fantasy football pickups: Mendoza, Wilson lead the way for Week 16",
-      "summary": "Eric Karabell lists the top available players worth adding for the week ahead.",
-      "publishedAt": "2026-12-21T19:45:01Z",
-      "teamIds": []
-    },
-    {
-      "id": "6a5c85eaf20619ef",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jeff-hafley-i-dont-think-its-fair-to-ask-players-about-tanking-for-a-higher-draft-pick",
-      "title": "Jeff Hafley: I don't think it's fair to ask players about tanking for a higher draft pick",
-      "summary": "The Dolphins have the worst record in the NFL.",
-      "publishedAt": "2026-12-21T19:42:15Z",
-      "teamIds": [
-        "15"
-      ]
-    },
-    {
-      "id": "0e01fdb11c600431",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/browns-cb-tyson-campbell-week-to-week-with-ankle-injury",
-      "title": "Browns CB Tyson Campbell week-to-week with ankle injury",
-      "summary": "The Browns have a couple of players who could miss time after suffering injuries during Sunday's loss to the Giants.",
-      "publishedAt": "2026-12-21T19:36:40Z",
-      "teamIds": [
-        "5",
-        "19"
       ]
     }
   ]
