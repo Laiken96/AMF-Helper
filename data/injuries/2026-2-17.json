@@ -6,7 +6,7 @@
   "baselineFrom": "2026-12-31T05:00:00Z",
   "baseline": null,
   "current": {
-    "takenAt": "2026-12-22T15:47:45Z",
+    "takenAt": "2026-12-22T16:47:23Z",
     "games": [
       {
         "gameId": "401873156",
@@ -83,72 +83,72 @@
         ]
       },
       {
-        "gameId": "401873157",
-        "kickoffUtc": "2027-01-03T05:00:00Z",
+        "gameId": "401873160",
+        "kickoffUtc": "2027-01-02T21:30:00Z",
         "players": [
           {
-            "athleteId": "4372016",
-            "name": "Jaylen Waddle",
+            "athleteId": "4360310",
+            "name": "Trevor Lawrence",
+            "pos": "QB",
+            "teamId": "30",
+            "teamAbbr": "JAX",
+            "roles": [
+              "qb",
+              "passing"
+            ],
+            "status": "Questionable"
+          },
+          {
+            "athleteId": "4432620",
+            "name": "Parker Washington",
             "pos": "WR",
-            "teamId": "7",
-            "teamAbbr": "DEN",
+            "teamId": "30",
+            "teamAbbr": "JAX",
             "roles": [
               "receiving"
             ],
             "status": null
           },
           {
-            "athleteId": "4426338",
-            "name": "Bo Nix",
-            "pos": "QB",
-            "teamId": "7",
-            "teamAbbr": "DEN",
-            "roles": [
-              "qb",
-              "passing"
-            ],
-            "status": null
-          },
-          {
-            "athleteId": "4702555",
-            "name": "Jonah Coleman",
+            "athleteId": "4882093",
+            "name": "Bhayshul Tuten",
             "pos": "RB",
-            "teamId": "7",
-            "teamAbbr": "DEN",
+            "teamId": "30",
+            "teamAbbr": "JAX",
             "roles": [
               "rushing"
             ],
             "status": null
           },
           {
-            "athleteId": "4427095",
-            "name": "DeMario Douglas",
+            "athleteId": "2976212",
+            "name": "Stefon Diggs",
             "pos": "WR",
-            "teamId": "17",
-            "teamAbbr": "NE",
+            "teamId": "28",
+            "teamAbbr": "WSH",
             "roles": [
               "receiving"
             ],
             "status": null
           },
           {
-            "athleteId": "4431452",
-            "name": "Drake Maye",
+            "athleteId": "4426348",
+            "name": "Jayden Daniels",
             "pos": "QB",
-            "teamId": "17",
-            "teamAbbr": "NE",
+            "teamId": "28",
+            "teamAbbr": "WSH",
             "roles": [
               "qb",
               "passing"
             ],
-            "status": "Out"
+            "status": null
           },
           {
-            "athleteId": "4569173",
-            "name": "Rhamondre Stevenson",
+            "athleteId": "4575131",
+            "name": "Jacory Croskey-Merritt",
             "pos": "RB",
-            "teamId": "17",
-            "teamAbbr": "NE",
+            "teamId": "28",
+            "teamAbbr": "WSH",
             "roles": [
               "rushing"
             ],
@@ -158,7 +158,7 @@
       },
       {
         "gameId": "401873158",
-        "kickoffUtc": "2027-01-03T05:00:00Z",
+        "kickoffUtc": "2027-01-03T01:00:00Z",
         "players": [
           {
             "athleteId": "15847",
@@ -232,7 +232,7 @@
       },
       {
         "gameId": "401873159",
-        "kickoffUtc": "2027-01-03T05:00:00Z",
+        "kickoffUtc": "2027-01-03T18:00:00Z",
         "players": [
           {
             "athleteId": "12483",
@@ -301,80 +301,6 @@
               "rushing"
             ],
             "status": "Questionable"
-          }
-        ]
-      },
-      {
-        "gameId": "401873160",
-        "kickoffUtc": "2027-01-03T05:00:00Z",
-        "players": [
-          {
-            "athleteId": "4360310",
-            "name": "Trevor Lawrence",
-            "pos": "QB",
-            "teamId": "30",
-            "teamAbbr": "JAX",
-            "roles": [
-              "qb",
-              "passing"
-            ],
-            "status": "Questionable"
-          },
-          {
-            "athleteId": "4432620",
-            "name": "Parker Washington",
-            "pos": "WR",
-            "teamId": "30",
-            "teamAbbr": "JAX",
-            "roles": [
-              "receiving"
-            ],
-            "status": null
-          },
-          {
-            "athleteId": "4882093",
-            "name": "Bhayshul Tuten",
-            "pos": "RB",
-            "teamId": "30",
-            "teamAbbr": "JAX",
-            "roles": [
-              "rushing"
-            ],
-            "status": null
-          },
-          {
-            "athleteId": "2976212",
-            "name": "Stefon Diggs",
-            "pos": "WR",
-            "teamId": "28",
-            "teamAbbr": "WSH",
-            "roles": [
-              "receiving"
-            ],
-            "status": null
-          },
-          {
-            "athleteId": "4426348",
-            "name": "Jayden Daniels",
-            "pos": "QB",
-            "teamId": "28",
-            "teamAbbr": "WSH",
-            "roles": [
-              "qb",
-              "passing"
-            ],
-            "status": null
-          },
-          {
-            "athleteId": "4575131",
-            "name": "Jacory Croskey-Merritt",
-            "pos": "RB",
-            "teamId": "28",
-            "teamAbbr": "WSH",
-            "roles": [
-              "rushing"
-            ],
-            "status": null
           }
         ]
       },
@@ -1068,7 +994,7 @@
       },
       {
         "gameId": "401873170",
-        "kickoffUtc": "2027-01-04T01:20:00Z",
+        "kickoffUtc": "2027-01-03T21:25:00Z",
         "players": [
           {
             "athleteId": "3929630",
@@ -1135,6 +1061,80 @@
             "roles": [
               "qb",
               "passing"
+            ],
+            "status": null
+          }
+        ]
+      },
+      {
+        "gameId": "401873157",
+        "kickoffUtc": "2027-01-04T01:20:00Z",
+        "players": [
+          {
+            "athleteId": "4372016",
+            "name": "Jaylen Waddle",
+            "pos": "WR",
+            "teamId": "7",
+            "teamAbbr": "DEN",
+            "roles": [
+              "receiving"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4426338",
+            "name": "Bo Nix",
+            "pos": "QB",
+            "teamId": "7",
+            "teamAbbr": "DEN",
+            "roles": [
+              "qb",
+              "passing"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4702555",
+            "name": "Jonah Coleman",
+            "pos": "RB",
+            "teamId": "7",
+            "teamAbbr": "DEN",
+            "roles": [
+              "rushing"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4427095",
+            "name": "DeMario Douglas",
+            "pos": "WR",
+            "teamId": "17",
+            "teamAbbr": "NE",
+            "roles": [
+              "receiving"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4431452",
+            "name": "Drake Maye",
+            "pos": "QB",
+            "teamId": "17",
+            "teamAbbr": "NE",
+            "roles": [
+              "qb",
+              "passing"
+            ],
+            "status": "Out"
+          },
+          {
+            "athleteId": "4569173",
+            "name": "Rhamondre Stevenson",
+            "pos": "RB",
+            "teamId": "17",
+            "teamAbbr": "NE",
+            "roles": [
+              "rushing"
             ],
             "status": null
           }
