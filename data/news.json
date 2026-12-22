@@ -1,7 +1,28 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T19:26:55Z",
+  "updatedAt": "2026-12-22T19:47:47Z",
   "items": [
+    {
+      "id": "05e90df669220a7d",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50860740/nick-allegretti-dalton-risner-reflect-memorable-gifts-qbs",
+      "title": "Nick Allegretti, Dalton Risner reflect on memorable gifts from QBs",
+      "summary": null,
+      "publishedAt": "2026-12-22T19:41:05Z",
+      "teamIds": [
+        "4",
+        "28"
+      ]
+    },
+    {
+      "id": "57e65581fff28d67",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-plays-on-five-straight-days-for-the-first-time-ever",
+      "title": "NFL plays on five straight days, for the first time ever",
+      "summary": "The NFL has stolen Christmas from the NBA.",
+      "publishedAt": "2026-12-22T19:40:55Z",
+      "teamIds": []
+    },
     {
       "id": "fb8802b4969c1963",
       "source": "espn",
@@ -1197,6 +1218,17 @@
       ]
     },
     {
+      "id": "a79e544fa5eb75a4",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/cowboys-george-pickens-responded-right-way-benching-woff-field-issues-impact-free-agency",
+      "title": "Cowboys' George Pickens 'responded the right way' to benching: Will off-field issues impact his free agency?",
+      "summary": "Coach Brian Schottenheimer disciplined Pickens for the second time in as many years",
+      "publishedAt": "2026-12-21T23:08:12Z",
+      "teamIds": [
+        "6"
+      ]
+    },
+    {
       "id": "e091bac0c81d208f",
       "source": "pft",
       "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/dave-canales-no-thought-to-resting-starters-now-will-look-at-whole-scenario-each-week",
@@ -1595,39 +1627,6 @@
       "teamIds": [
         "5",
         "19"
-      ]
-    },
-    {
-      "id": "9ffbcbb7e0440f47",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50850083/falcons-rb-bijan-robinson-no-structural-damage-knee",
-      "title": "Falcons RB Bijan Robinson has no structural damage in knee",
-      "summary": "Falcons running back Bijan Robinson has no structural damage in his knee and is day-to-day. Meanwhile, top wideout Drake London is in the concussion protocol.",
-      "publishedAt": "2026-12-21T19:17:22Z",
-      "teamIds": [
-        "1"
-      ]
-    },
-    {
-      "id": "db5618883d78a9ff",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/bucky-irving-doing-better-hinting-retirement-buccaneers-support-star-rb-personal-matter",
-      "title": "Bucky Irving 'doing better' after hinting at retirement: Buccaneers support star RB through personal matter",
-      "summary": "Irving reportedly has \"positive communication\" with the team amid a personal situation that has played out in public",
-      "publishedAt": "2026-12-21T19:16:46Z",
-      "teamIds": [
-        "27"
-      ]
-    },
-    {
-      "id": "da0fea0490bd0056",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50849816/sources-jaguars-ot-cole-van-lanen-fractured-ankle",
-      "title": "Sources: Jaguars lose another OT as Cole Van Lanen has fractured ankle",
-      "summary": "Jaguars offensive tackle Cole Van Lanen suffered a fractured ankle Sunday, sources told NFL Network's Ian Rapoport and Mike Garafolo.",
-      "publishedAt": "2026-12-21T18:46:07Z",
-      "teamIds": [
-        "30"
       ]
     }
   ]
