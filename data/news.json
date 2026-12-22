@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T04:47:26Z",
+  "updatedAt": "2026-12-22T05:47:26Z",
   "items": [
     {
       "id": "358132bdbb9d5de3",
       "source": "espn",
       "url": "https://espn.com/nfl/recap?gameId=401873139",
       "title": "Patriots beat the Chiefs 23-20 on DeVito-to-Henry TD pass with 8 seconds left in wild comeback",
-      "summary": "Tommy DeVito threw a touchdown pass to Hunter Henry with eight seconds to go, capping a wild comeback by the New England Patriots in the closing minutes to beat the Kansas City Chiefs 23-20 on Monday night and give their postseason hopes a big boost.",
+      "summary": "The Patriots were trailing the Chiefs by a touchdown with just over 2 minutes remaining Monday night when Mike Vrabel made the curious decision to kick a field goal, rather than go for it on fourth-and-long and try to reach the end zone.",
       "publishedAt": "2026-12-22T04:43:32Z",
       "teamIds": [
         "12",
@@ -19,7 +19,7 @@
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50853122/chiefs-mahomes-walker-lose-devito-patriots-mnf",
       "title": "Patriots shock Chiefs with late TD, improve playoff chances",
-      "summary": "The Chiefs have lost 3 of their last 4 as Tommy DeVito rallied New England.",
+      "summary": "The Chiefs have lost 3 of their past 4 as Tommy DeVito rallied New England.",
       "publishedAt": "2026-12-22T04:42:17Z",
       "teamIds": [
         "12",
@@ -1502,7 +1502,7 @@
       "id": "a39b0d2315228068",
       "source": "cbs",
       "url": "https://cbssports.com/nfl/news/nfl-week-15-grades-2026-bengals-panthers-steelers",
-      "title": "NFL Week 15 grades for every team: Bengals fail badly against Panthers, Steelers struggle in ugly tie with",
+      "title": "NFL Week 15 grades for every team: Patriots earn 'A' for stunning win over Chiefs, Bengals fail badly",
       "summary": "The Panthers clinched the NFC South with a stunning blowout of the Bengals, while the Jaguars and Bills also secured division titles in Week 15",
       "publishedAt": "2026-12-21T04:38:24Z",
       "teamIds": [
@@ -1510,7 +1510,8 @@
         "29",
         "4",
         "30",
-        "23"
+        "12",
+        "17"
       ]
     },
     {
