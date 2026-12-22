@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 16,
-  "updatedAt": "2026-12-22T02:47:33Z",
+  "updatedAt": "2026-12-22T04:47:22Z",
   "maxDeviations": 0,
   "tips": [
     {
@@ -385,10 +385,10 @@
       "gameId": "401873155",
       "kickoffUtc": "2026-12-29T01:15:00Z",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spreadHome": -6,
-        "overUnder": 49.5,
-        "fetchedAt": "2026-12-22T02:47:33Z"
+        "overUnder": 48.5,
+        "fetchedAt": "2026-12-22T04:47:22Z"
       },
       "pHome": 0.6716,
       "pickTeamId": "8",
@@ -418,8 +418,8 @@
     {
       "gameId": "401873155",
       "slot": "monday",
-      "homePoints": 28,
-      "awayPoints": 22,
+      "homePoints": 27,
+      "awayPoints": 21,
       "basis": "quote"
     }
   ]

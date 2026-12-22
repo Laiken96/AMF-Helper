@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "season": 2026,
+  "seasonType": 2,
+  "week": 17,
+  "updatedAt": "2026-12-22T04:47:24Z",
+  "games": [
+    {
+      "gameId": "401873156",
+      "kickoffUtc": "2027-01-01T01:15:00Z",
+      "homeId": "4",
+      "awayId": "33",
+      "pHome": 0.758,
+      "pAway": 0.24,
+      "fetchedAt": "2026-12-22T04:47:24Z",
+      "locked": false
+    },
+    {
+      "gameId": "401873157",
+      "kickoffUtc": "2027-01-03T05:00:00Z",
+      "homeId": "17",
+      "awayId": "7",
+      "pHome": 0.39,
+      "pAway": 0.606,
+      "fetchedAt": "2026-12-22T04:47:24Z",
+      "locked": false
+    },
+    {
+      "gameId": "401873158",
+      "kickoffUtc": "2027-01-03T05:00:00Z",
+      "homeId": "24",
+      "awayId": "12",
+      "pHome": 0.218,
+      "pAway": 0.78,
+      "fetchedAt": "2026-12-22T04:47:24Z",
+      "locked": false
+    },
+    {
+      "gameId": "401873159",
+      "kickoffUtc": "2027-01-03T05:00:00Z",
+      "homeId": "27",
+      "awayId": "14",
+      "pHome": 0.365,
+      "pAway": 0.633,
+      "fetchedAt": "2026-12-22T04:47:24Z",
+      "locked": false
+    },
+    {
+      "gameId": "401873160",
+      "kickoffUtc": "2027-01-03T05:00:00Z",
+      "homeId": "30",
+      "awayId": "28",
+      "pHome": 0.828,
+      "pAway": 0.171,
+      "fetchedAt": "2026-12-22T04:47:24Z",
+      "locked": false
+    },
+    {
+      "gameId": "401873161",
+      "kickoffUtc": "2027-01-03T18:00:00Z",
+      "homeId": "15",
+      "awayId": "2",
+      "pHome": 0.143,
+      "pAway": 0.855,
+      "fetchedAt": "2026-12-22T04:47:24Z",
+      "locked": false
+    },
+    {
+      "gameId": "401873162",
+      "kickoffUtc": "2027-01-03T18:00:00Z",
+      "homeId": "5",
+      "awayId": "11",
+      "pHome": 0.51,
+      "pAway": 0.486,
+      "fetchedAt": "2026-12-22T04:47:24Z",
+      "locked": false
+    },
+    {
+      "gameId": "401873163",
+      "kickoffUtc": "2027-01-03T18:00:00Z",
+      "homeId": "20",
+      "awayId": "16",
+      "pHome": 0.324,
+      "pAway": 0.673,
+      "fetchedAt": "2026-12-22T04:47:24Z",
+      "locked": false
+    },
+    {
+      "gameId": "401873164",
+      "kickoffUtc": "2027-01-03T18:00:00Z",
+      "homeId": "1",
+      "awayId": "18",
+      "pHome": 0.436,
+      "pAway": 0.561,
+      "fetchedAt": "2026-12-22T04:47:24Z",
+      "locked": false
+    },
+    {
+      "gameId": "401873165",
+      "kickoffUtc": "2027-01-03T18:00:00Z",
+      "homeId": "6",
+      "awayId": "19",
+      "pHome": 0.666,
+      "pAway": 0.331,
+      "fetchedAt": "2026-12-22T04:47:24Z",
+      "locked": false
+    },
+    {
+      "gameId": "401873166",
+      "kickoffUtc": "2027-01-03T18:00:00Z",
+      "homeId": "10",
+      "awayId": "23",
+      "pHome": 0.395,
+      "pAway": 0.602,
+      "fetchedAt": "2026-12-22T04:47:24Z",
+      "locked": false
+    },
+    {
+      "gameId": "401873167",
+      "kickoffUtc": "2027-01-03T18:00:00Z",
+      "homeId": "29",
+      "awayId": "26",
+      "pHome": 0.365,
+      "pAway": 0.632,
+      "fetchedAt": "2026-12-22T04:47:24Z",
+      "locked": false
+    },
+    {
+      "gameId": "401873168",
+      "kickoffUtc": "2027-01-03T21:05:00Z",
+      "homeId": "22",
+      "awayId": "13",
+      "pHome": 0.428,
+      "pAway": 0.568,
+      "fetchedAt": "2026-12-22T04:47:24Z",
+      "locked": false
+    },
+    {
+      "gameId": "401873169",
+      "kickoffUtc": "2027-01-03T21:25:00Z",
+      "homeId": "3",
+      "awayId": "8",
+      "pHome": 0.577,
+      "pAway": 0.419,
+      "fetchedAt": "2026-12-22T04:47:24Z",
+      "locked": false
+    },
+    {
+      "gameId": "401873170",
+      "kickoffUtc": "2027-01-04T01:20:00Z",
+      "homeId": "25",
+      "awayId": "21",
+      "pHome": 0.949,
+      "pAway": 0.05,
+      "fetchedAt": "2026-12-22T04:47:24Z",
+      "locked": false
+    },
+    {
+      "gameId": "401873171",
+      "kickoffUtc": "2027-01-05T01:15:00Z",
+      "homeId": "9",
+      "awayId": "34",
+      "pHome": 0.585,
+      "pAway": 0.412,
+      "fetchedAt": "2026-12-22T04:47:24Z",
+      "locked": false
+    }
+  ]
+}
