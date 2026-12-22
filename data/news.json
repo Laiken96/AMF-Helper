@@ -1,7 +1,16 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T09:47:23Z",
+  "updatedAt": "2026-12-22T10:47:23Z",
   "items": [
+    {
+      "id": "80c9fd37ad41a280",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/in-monday-nights-biggest-moments-tommy-devito-made-plays-and-patrick-mahomes-did-not",
+      "title": "In Monday night's biggest moments, Tommy DeVito made plays and Patrick Mahomes did not",
+      "summary": "Mahomes went 13-for-27 for 109 yards and no touchdowns. Devito went 23-for-36 for 255 yards, with two touchdowns.",
+      "publishedAt": "2026-12-22T09:58:16Z",
+      "teamIds": []
+    },
     {
       "id": "2cdcf60f2367e22b",
       "source": "cbs",
@@ -1679,18 +1688,6 @@
       "summary": "A flurry of points in the second half of two games on Saturday night had an enormous impact on sportsbooks.",
       "publishedAt": "2026-12-21T02:51:23Z",
       "teamIds": []
-    },
-    {
-      "id": "6ec4f879a85a9454",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/sunday-night-football-lions-vikings-tied-10-10-at-halftime",
-      "title": "Sunday Night Football: Lions-Vikings tied 10-10 at halftime",
-      "summary": "Detroit and Minnesota have been evenly matched through 30 minutes of Sunday night's matchup between NFC North foes.",
-      "publishedAt": "2026-12-21T02:50:23Z",
-      "teamIds": [
-        "8",
-        "16"
-      ]
     }
   ]
 }
