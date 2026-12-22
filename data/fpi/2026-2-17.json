@@ -3,16 +3,16 @@
   "season": 2026,
   "seasonType": 2,
   "week": 17,
-  "updatedAt": "2026-12-22T04:47:24Z",
+  "updatedAt": "2026-12-22T07:47:26Z",
   "games": [
     {
       "gameId": "401873156",
       "kickoffUtc": "2027-01-01T01:15:00Z",
       "homeId": "4",
       "awayId": "33",
-      "pHome": 0.758,
-      "pAway": 0.24,
-      "fetchedAt": "2026-12-22T04:47:24Z",
+      "pHome": 0.757,
+      "pAway": 0.241,
+      "fetchedAt": "2026-12-22T07:47:26Z",
       "locked": false
     },
     {
@@ -20,9 +20,9 @@
       "kickoffUtc": "2027-01-03T05:00:00Z",
       "homeId": "17",
       "awayId": "7",
-      "pHome": 0.39,
-      "pAway": 0.606,
-      "fetchedAt": "2026-12-22T04:47:24Z",
+      "pHome": 0.415,
+      "pAway": 0.581,
+      "fetchedAt": "2026-12-22T07:47:26Z",
       "locked": false
     },
     {
@@ -30,9 +30,9 @@
       "kickoffUtc": "2027-01-03T05:00:00Z",
       "homeId": "24",
       "awayId": "12",
-      "pHome": 0.218,
-      "pAway": 0.78,
-      "fetchedAt": "2026-12-22T04:47:24Z",
+      "pHome": 0.233,
+      "pAway": 0.765,
+      "fetchedAt": "2026-12-22T07:47:26Z",
       "locked": false
     },
     {
@@ -41,8 +41,8 @@
       "homeId": "27",
       "awayId": "14",
       "pHome": 0.365,
-      "pAway": 0.633,
-      "fetchedAt": "2026-12-22T04:47:24Z",
+      "pAway": 0.632,
+      "fetchedAt": "2026-12-22T07:47:26Z",
       "locked": false
     },
     {
@@ -50,9 +50,9 @@
       "kickoffUtc": "2027-01-03T05:00:00Z",
       "homeId": "30",
       "awayId": "28",
-      "pHome": 0.828,
-      "pAway": 0.171,
-      "fetchedAt": "2026-12-22T04:47:24Z",
+      "pHome": 0.831,
+      "pAway": 0.168,
+      "fetchedAt": "2026-12-22T07:47:26Z",
       "locked": false
     },
     {
@@ -60,9 +60,9 @@
       "kickoffUtc": "2027-01-03T18:00:00Z",
       "homeId": "15",
       "awayId": "2",
-      "pHome": 0.143,
-      "pAway": 0.855,
-      "fetchedAt": "2026-12-22T04:47:24Z",
+      "pHome": 0.141,
+      "pAway": 0.858,
+      "fetchedAt": "2026-12-22T07:47:26Z",
       "locked": false
     },
     {
@@ -70,9 +70,9 @@
       "kickoffUtc": "2027-01-03T18:00:00Z",
       "homeId": "5",
       "awayId": "11",
-      "pHome": 0.51,
-      "pAway": 0.486,
-      "fetchedAt": "2026-12-22T04:47:24Z",
+      "pHome": 0.499,
+      "pAway": 0.497,
+      "fetchedAt": "2026-12-22T07:47:26Z",
       "locked": false
     },
     {
@@ -80,9 +80,9 @@
       "kickoffUtc": "2027-01-03T18:00:00Z",
       "homeId": "20",
       "awayId": "16",
-      "pHome": 0.324,
-      "pAway": 0.673,
-      "fetchedAt": "2026-12-22T04:47:24Z",
+      "pHome": 0.321,
+      "pAway": 0.676,
+      "fetchedAt": "2026-12-22T07:47:26Z",
       "locked": false
     },
     {
@@ -90,9 +90,9 @@
       "kickoffUtc": "2027-01-03T18:00:00Z",
       "homeId": "1",
       "awayId": "18",
-      "pHome": 0.436,
-      "pAway": 0.561,
-      "fetchedAt": "2026-12-22T04:47:24Z",
+      "pHome": 0.427,
+      "pAway": 0.57,
+      "fetchedAt": "2026-12-22T07:47:26Z",
       "locked": false
     },
     {
@@ -110,9 +110,9 @@
       "kickoffUtc": "2027-01-03T18:00:00Z",
       "homeId": "10",
       "awayId": "23",
-      "pHome": 0.395,
-      "pAway": 0.602,
-      "fetchedAt": "2026-12-22T04:47:24Z",
+      "pHome": 0.541,
+      "pAway": 0.455,
+      "fetchedAt": "2026-12-22T07:47:26Z",
       "locked": false
     },
     {
@@ -120,9 +120,9 @@
       "kickoffUtc": "2027-01-03T18:00:00Z",
       "homeId": "29",
       "awayId": "26",
-      "pHome": 0.365,
-      "pAway": 0.632,
-      "fetchedAt": "2026-12-22T04:47:24Z",
+      "pHome": 0.363,
+      "pAway": 0.634,
+      "fetchedAt": "2026-12-22T07:47:26Z",
       "locked": false
     },
     {
@@ -130,9 +130,9 @@
       "kickoffUtc": "2027-01-03T21:05:00Z",
       "homeId": "22",
       "awayId": "13",
-      "pHome": 0.428,
-      "pAway": 0.568,
-      "fetchedAt": "2026-12-22T04:47:24Z",
+      "pHome": 0.421,
+      "pAway": 0.576,
+      "fetchedAt": "2026-12-22T07:47:26Z",
       "locked": false
     },
     {
@@ -150,9 +150,9 @@
       "kickoffUtc": "2027-01-04T01:20:00Z",
       "homeId": "25",
       "awayId": "21",
-      "pHome": 0.949,
-      "pAway": 0.05,
-      "fetchedAt": "2026-12-22T04:47:24Z",
+      "pHome": 0.948,
+      "pAway": 0.051,
+      "fetchedAt": "2026-12-22T07:47:26Z",
       "locked": false
     },
     {
@@ -161,8 +161,8 @@
       "homeId": "9",
       "awayId": "34",
       "pHome": 0.585,
-      "pAway": 0.412,
-      "fetchedAt": "2026-12-22T04:47:24Z",
+      "pAway": 0.411,
+      "fetchedAt": "2026-12-22T07:47:26Z",
       "locked": false
     }
   ]
