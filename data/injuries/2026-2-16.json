@@ -6,7 +6,7 @@
   "baselineFrom": "2026-12-24T05:00:00Z",
   "baseline": null,
   "current": {
-    "takenAt": "2026-12-22T00:47:25Z",
+    "takenAt": "2026-12-22T12:30:42Z",
     "games": [
       {
         "gameId": "401873140",
@@ -403,7 +403,7 @@
             "roles": [
               "qb"
             ],
-            "status": "Out"
+            "status": "Questionable"
           },
           {
             "athleteId": "3042519",
@@ -618,7 +618,7 @@
             "roles": [
               "rushing"
             ],
-            "status": "Out"
+            "status": "Questionable"
           }
         ]
       },
@@ -658,7 +658,7 @@
               "qb",
               "passing"
             ],
-            "status": "Questionable"
+            "status": null
           },
           {
             "athleteId": "4239996",
@@ -829,7 +829,7 @@
             "roles": [
               "rushing"
             ],
-            "status": "Out"
+            "status": "Questionable"
           },
           {
             "athleteId": "4869645",
@@ -1031,17 +1031,6 @@
             "status": null
           },
           {
-            "athleteId": "4567747",
-            "name": "Garrett Nussmeier",
-            "pos": "QB",
-            "teamId": "12",
-            "teamAbbr": "KC",
-            "roles": [
-              "qb"
-            ],
-            "status": "Out"
-          },
-          {
             "athleteId": "3040151",
             "name": "George Kittle",
             "pos": "TE",
@@ -1125,7 +1114,7 @@
               "qb",
               "passing"
             ],
-            "status": "Out"
+            "status": "Questionable"
           },
           {
             "athleteId": "4432620",
