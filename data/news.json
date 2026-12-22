@@ -1,7 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T07:47:28Z",
+  "updatedAt": "2026-12-22T09:47:23Z",
   "items": [
+    {
+      "id": "2cdcf60f2367e22b",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/priscos-nfl-week-16-power-rankings-lions-defense-playoffs",
+      "title": "Prisco's NFL Week 16 Power Rankings: Lions could make noise in playoffs thanks to improved defense",
+      "summary": "Pete Prisco shares his Week 16 Power Rankings for the 2026 NFL season, including the Panthers moving up six spots",
+      "publishedAt": "2026-12-22T09:00:20Z",
+      "teamIds": [
+        "29",
+        "8"
+      ]
+    },
     {
       "id": "6568f49aa1417df9",
       "source": "espn",
@@ -1678,17 +1690,6 @@
       "teamIds": [
         "8",
         "16"
-      ]
-    },
-    {
-      "id": "e826dbaf64055d7b",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/demeco-ryans-calls-the-texans-5-9-record-a-collective-effort-from-everybody",
-      "title": "DeMeco Ryans calls the Texans' 5-9 record \"a collective effort from everybody\"",
-      "summary": "The Texans are not mathematically eliminated from the playoffs, but their season is finished.",
-      "publishedAt": "2026-12-21T02:36:35Z",
-      "teamIds": [
-        "34"
       ]
     }
   ]
