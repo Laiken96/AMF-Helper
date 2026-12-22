@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 15,
-  "fetchedAt": "2026-12-22T01:47:48Z",
+  "fetchedAt": "2026-12-22T02:47:32Z",
   "source": "espn",
   "games": [
     {
@@ -345,9 +345,9 @@
       "homeId": "12",
       "awayId": "17",
       "status": "in_progress",
-      "statusDetail": "1:30 - 1st",
-      "homeScore": 7,
-      "awayScore": 7,
+      "statusDetail": "Halftime",
+      "homeScore": 14,
+      "awayScore": 13,
       "venue": "Arrowhead Stadium",
       "neutralSite": false,
       "venueInfo": {

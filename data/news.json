@@ -1,7 +1,27 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T01:47:52Z",
+  "updatedAt": "2026-12-22T02:47:36Z",
   "items": [
+    {
+      "id": "4879cecedd37a01f",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/chiefs-take-their-first-lead-on-kenneth-walkers-second-td",
+      "title": "Chiefs take their first lead on Kenneth Walker's second TD",
+      "summary": "Kenneth Walker scored his 10th rushing touchdown of the season, a career high.",
+      "publishedAt": "2026-12-22T02:10:10Z",
+      "teamIds": [
+        "12"
+      ]
+    },
+    {
+      "id": "56e14af729b29710",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/kenneth-walker-tops-1-000-yards-scores-tying-td",
+      "title": "Kenneth Walker tops 1,000 yards, scores tying TD",
+      "summary": "Walker is the team's first 1,000-yard rusher since Kareem Hunt in 2017, the year before Patrick Mahomes became the full-time starter.",
+      "publishedAt": "2026-12-22T01:50:34Z",
+      "teamIds": []
+    },
     {
       "id": "b9ada9d4c96c4501",
       "source": "pft",
@@ -400,6 +420,18 @@
       "teamIds": [
         "33",
         "23"
+      ]
+    },
+    {
+      "id": "abd9cf4a62b7325e",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/2027-nfl-draft-week-15-order-dolphins-chargers-top-pick",
+      "title": "2027 NFL Draft order after Week 15: Dolphins-Chargers game in Week 16 could decide No. 1 overall pick",
+      "summary": "The Dolphins and Chargers are locked in a battle for the No. 1 overall selection ahead of their Week 16 showdown",
+      "publishedAt": "2026-12-21T20:38:13Z",
+      "teamIds": [
+        "24",
+        "15"
       ]
     },
     {
@@ -1647,46 +1679,6 @@
       "summary": "Jaylen Warren said the Steelers were missing a game plan and culture after their unsettling tie Sunday against the Ravens.",
       "publishedAt": "2026-12-21T01:45:58Z",
       "teamIds": [
-        "23"
-      ]
-    },
-    {
-      "id": "e35e52bb2104d973",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/cowboys-bench-george-pickens-for-first-series-but-he-still-leads-team-in-receiving",
-      "title": "Cowboys bench George Pickens for first series, but he still leads team in receiving",
-      "summary": "Cowboys wide receiver George Pickens didn't play the first series, which was a three-and-out.",
-      "publishedAt": "2026-12-21T01:42:13Z",
-      "teamIds": [
-        "6"
-      ]
-    },
-    {
-      "id": "0ceaa9448283bbba",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50838826/week-15-overreactions-2026-graziano-panthers-mayfield-jets",
-      "title": "Judging overreactions to NFL Week 15: Panthers, Packers could get hot?",
-      "summary": "Are the Panthers set for a playoff run? Are the Jets a year away from crashing the party? Could the Bucs move on from Baker Mayfield? Let's overreact.",
-      "publishedAt": "2026-12-21T01:41:07Z",
-      "teamIds": [
-        "29",
-        "9",
-        "20",
-        "27"
-      ]
-    },
-    {
-      "id": "a39b0d2315228068",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/nfl-week-15-grades-2026-bengals-panthers-steelers",
-      "title": "NFL Week 15 grades for every team: Bengals fail badly against Panthers, Steelers struggle in ugly tie with",
-      "summary": "The Panthers clinched the NFC South with a stunning blowout of the Bengals, while the Jaguars and Bills also secured division titles in Week 15",
-      "publishedAt": "2026-12-21T01:35:34Z",
-      "teamIds": [
-        "2",
-        "29",
-        "4",
-        "30",
         "23"
       ]
     }
