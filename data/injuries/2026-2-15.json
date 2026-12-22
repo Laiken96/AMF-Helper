@@ -1216,7 +1216,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-22T01:30:41Z",
+    "takenAt": "2026-12-22T01:40:48Z",
     "games": [
       {
         "gameId": "401873124",
@@ -2390,6 +2390,17 @@
             "status": null
           },
           {
+            "athleteId": "4567048",
+            "name": "Kenneth Walker III",
+            "pos": "RB",
+            "teamId": "12",
+            "teamAbbr": "KC",
+            "roles": [
+              "rushing"
+            ],
+            "status": null
+          },
+          {
             "athleteId": "4567747",
             "name": "Garrett Nussmeier",
             "pos": "QB",
@@ -2399,17 +2410,6 @@
               "qb"
             ],
             "status": "Out"
-          },
-          {
-            "athleteId": "4912218",
-            "name": "Cyrus Allen",
-            "pos": "WR",
-            "teamId": "12",
-            "teamAbbr": "KC",
-            "roles": [
-              "rushing"
-            ],
-            "status": null
           },
           {
             "athleteId": "4240391",
