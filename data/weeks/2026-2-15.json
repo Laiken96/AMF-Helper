@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 15,
-  "fetchedAt": "2026-12-21T04:47:41Z",
+  "fetchedAt": "2026-12-22T01:47:48Z",
   "source": "espn",
   "games": [
     {
@@ -344,10 +344,10 @@
       "kickoffUtc": "2026-12-22T01:15:00Z",
       "homeId": "12",
       "awayId": "17",
-      "status": "scheduled",
-      "statusDetail": "12/21 - 8:15 PM EST",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "in_progress",
+      "statusDetail": "1:30 - 1st",
+      "homeScore": 7,
+      "awayScore": 7,
       "venue": "Arrowhead Stadium",
       "neutralSite": false,
       "venueInfo": {

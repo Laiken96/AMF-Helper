@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 15,
-  "updatedAt": "2026-12-22T00:47:24Z",
+  "updatedAt": "2026-12-22T01:47:49Z",
   "maxDeviations": 0,
   "tips": [
     {
@@ -403,8 +403,8 @@
         "fetchedAt": "2026-12-08T20:47:21Z"
       },
       "changedSinceFirst": false,
-      "locked": false,
-      "lockedAt": null
+      "locked": true,
+      "lockedAt": "2026-12-22T01:47:49Z"
     }
   ],
   "tiebreakers": [

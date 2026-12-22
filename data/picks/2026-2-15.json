@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 15,
-  "updatedAt": "2026-12-21T01:47:20Z",
+  "updatedAt": "2026-12-22T01:47:49Z",
   "source": "espn-pickem",
   "games": [
     {
@@ -180,7 +180,7 @@
       "total": 334599,
       "scoringFormatId": 1,
       "fetchedAt": "2026-12-17T03:47:19Z",
-      "locked": false
+      "locked": true
     }
   ]
 }

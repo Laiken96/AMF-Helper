@@ -1,7 +1,42 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T00:47:27Z",
+  "updatedAt": "2026-12-22T01:47:52Z",
   "items": [
+    {
+      "id": "b9ada9d4c96c4501",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-mason-rudolph-has-extensive-hamstring-injury-could-miss-rest-of-regular-season",
+      "title": "Report: Mason Rudolph has \"extensive\" hamstring injury, could miss rest of regular season",
+      "summary": "The Steelers may be without quarterback Mason Rudolph for a while.",
+      "publishedAt": "2026-12-22T01:39:25Z",
+      "teamIds": [
+        "23"
+      ]
+    },
+    {
+      "id": "f3addebda350e586",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-take-early-7-0-lead-on-chiefs",
+      "title": "Patriots take early 7-0 lead on Chiefs",
+      "summary": "The game got off on the wrong foot for the Patriots as kicker Andy Borregales booted the opening kickoff out of bounds.",
+      "publishedAt": "2026-12-22T01:32:21Z",
+      "teamIds": [
+        "12",
+        "17"
+      ]
+    },
+    {
+      "id": "6b06d1d9abe391ad",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-estimate-cb-derek-stingley-de-will-anderson-jr-as-limited-practice-participants",
+      "title": "Texans estimate CB Derek Stingley, DE Will Anderson Jr. as limited practice participants",
+      "summary": "The Texans lost several players during Sunday's loss to the Jaguars, including linebacker Henry To'oTo'o and cornerback Derek Stingley Jr.",
+      "publishedAt": "2026-12-22T01:17:52Z",
+      "teamIds": [
+        "34",
+        "30"
+      ]
+    },
     {
       "id": "ac0c0eb83874ad22",
       "source": "espn",
@@ -1653,39 +1688,6 @@
         "4",
         "30",
         "23"
-      ]
-    },
-    {
-      "id": "abd9cf4a62b7325e",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/2027-nfl-draft-week-15-order-dolphins-chargers-top-pick",
-      "title": "2027 NFL Draft order after Week 15: Dolphins-Chargers game in Week 16 could decide No. 1 overall pick",
-      "summary": "The Dolphins and Chargers are locked in a battle for the No. 1 overall selection ahead of their Week 16 showdown",
-      "publishedAt": "2026-12-21T01:01:44Z",
-      "teamIds": [
-        "24",
-        "15"
-      ]
-    },
-    {
-      "id": "8a7ffda5ec0135a9",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50843398/why-fantasy-managers-stick-parker-washington",
-      "title": "Why fantasy managers should stick with Parker Washington",
-      "summary": null,
-      "publishedAt": "2026-12-21T00:48:29Z",
-      "teamIds": []
-    },
-    {
-      "id": "13ee46e3a8ea30e2",
-      "source": "espn",
-      "url": "https://espn.com/nfl/recap?gameId=401873137",
-      "title": "Bo Nix sparks another late stunner, lifting the Broncos past the Raiders 31-30",
-      "summary": "Even Bo Nix is amazed he and his Denver Broncos teammates keep pulling off these comeback victories, but there seems to be almost an inevitably when they get the ball late and down a possession.",
-      "publishedAt": "2026-12-21T00:47:33Z",
-      "teamIds": [
-        "7",
-        "13"
       ]
     }
   ]
