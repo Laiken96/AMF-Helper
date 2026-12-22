@@ -1,7 +1,31 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T11:45:32Z",
+  "updatedAt": "2026-12-22T12:47:33Z",
   "items": [
+    {
+      "id": "b35dcf997fa40d14",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/nfc-playoff-picture-nfl-packers-rams-2026",
+      "title": "NFC playoff picture: Ranking 5 wild-card contenders as Packers, Rams fight for postseason spots",
+      "summary": "With three weeks remaining, the NFC wild-card race is heating up",
+      "publishedAt": "2026-12-22T12:30:01Z",
+      "teamIds": [
+        "9",
+        "14"
+      ]
+    },
+    {
+      "id": "6c3702a263206c19",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/six-lessons-nfl-week-15-dan-campbells-lions-steelers",
+      "title": "Six lessons from Week 15: Dan Campbell's Lions are everything the Steelers aren't under Mike McCarthy",
+      "summary": "Even without a host of stars, Dan Campbell's Lions keep finding ways to win while the Steelers are proving why avoiding losing isn't the same as building a winner",
+      "publishedAt": "2026-12-22T12:02:19Z",
+      "teamIds": [
+        "8",
+        "23"
+      ]
+    },
     {
       "id": "83314508d8bad2d2",
       "source": "pft",
@@ -1662,29 +1686,6 @@
       "title": "Lions take 24-17 lead with D.J. Reed pick-six in fourth quarter",
       "summary": "Minnesota QB Kirk Cousins has now thrown an interception in seven consecutive games, the longest streak of his career.",
       "publishedAt": "2026-12-21T03:44:21Z",
-      "teamIds": [
-        "8"
-      ]
-    },
-    {
-      "id": "80ac32520336d93c",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50844635/rams-myles-garrett-baited-cowboys-terence-steele-headbutt-fourth-down",
-      "title": "Rams' Myles Garrett: Baited Cowboys' Terence Steele into head-butt on 4th down",
-      "summary": "Myles Garrett has been around the league long enough to know when it's time to try a veteran move.",
-      "publishedAt": "2026-12-21T03:42:31Z",
-      "teamIds": [
-        "6",
-        "14"
-      ]
-    },
-    {
-      "id": "7569cc5d926059ef",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50845031/lions-amon-ra-st-brown-ribs-ruled-vs-vikings",
-      "title": "Lions' Amon-Ra St. Brown to have rib injury reevaluated Monday",
-      "summary": "Lions wide receiver Amon-Ra St. Brown was ruled out of Sunday night's win over the Vikings because of a rib injury.",
-      "publishedAt": "2026-12-21T03:41:59Z",
       "teamIds": [
         "8"
       ]
