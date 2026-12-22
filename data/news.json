@@ -1,7 +1,58 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T18:47:46Z",
+  "updatedAt": "2026-12-22T19:26:55Z",
   "items": [
+    {
+      "id": "fb8802b4969c1963",
+      "source": "espn",
+      "url": "https://espn.com/fantasy/football/story/_/id/50850356/fantasy-football-knockout-league-pickups-week-16-17",
+      "title": "Knockout league pickups for Week 16-17: Ranking the best players for the final weeks",
+      "summary": "Who are the top stars for managers to turn to for the final weeks of Knockout league campaigns?",
+      "publishedAt": "2026-12-22T19:15:45Z",
+      "teamIds": []
+    },
+    {
+      "id": "4d8a5622b995b53c",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/chris-jones-super-bowl-berth-is-so-far-fetched-for-chiefs",
+      "title": "Chris Jones: Super Bowl berth \"is so far-fetched\" for Chiefs",
+      "summary": "Earlier this season, it appeared that the Chiefs would be viable contenders to get back to the Super Bowl.",
+      "publishedAt": "2026-12-22T19:04:15Z",
+      "teamIds": [
+        "12"
+      ]
+    },
+    {
+      "id": "bfdf2525abe547b7",
+      "source": "espn",
+      "url": "https://espn.com/espn/betting/story/_/id/47809892/2026-super-bowl-lxi-odds-nfl-sports-betting-season-win-totals-playoffs",
+      "title": "Super Bowl LXI odds: All 32 teams' odds to win the championship",
+      "summary": "Every NFL team's win total, as well as odds to win the division, the conference and Super Bowl LXI.",
+      "publishedAt": "2026-12-22T19:00:29Z",
+      "teamIds": []
+    },
+    {
+      "id": "28747fe37d1e7d3a",
+      "source": "espn",
+      "url": "https://espn.com/espn/betting/story/_/id/48476156/2026-nfl-awards-betting-odds-mvp-rookie-year-offensive-defensive-player-coach",
+      "title": "2026 NFL awards tracker: Odds for MVP, Rookie of the Year and more",
+      "summary": "Who are the favorites to win seasonlong honors? Here are the odds for MVP, Rookie of the Year and more.",
+      "publishedAt": "2026-12-22T19:00:17Z",
+      "teamIds": []
+    },
+    {
+      "id": "6e645f8ea7d1e5c9",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-bills-49ers-can-clinch-no-1-seeds-in-week-16",
+      "title": "NFL Playoff Picture 2026: Bills, 49ers can clinch No. 1 seeds in Week 16",
+      "summary": "The top of the AFC could be decided largely by the Christmas Day matchup between the Broncos and Bills.",
+      "publishedAt": "2026-12-22T18:44:29Z",
+      "teamIds": [
+        "2",
+        "7",
+        "25"
+      ]
+    },
     {
       "id": "fa94c75472da7b77",
       "source": "pft",
@@ -170,7 +221,7 @@
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50859041/colts-cj-allen-grover-stewart-ir-done-season",
       "title": "Colts' CJ Allen, Grover Stewart to IR, done for season",
-      "summary": "Colts linebacker CJ Allen and nose tackle Grover Stewart are being placed on injured reserve and are done for the season.",
+      "summary": "Colts linebacker CJ Allen and nose tackle Grover Stewart have been placed on injured reserve and are done for the season.",
       "publishedAt": "2026-12-22T16:45:40Z",
       "teamIds": [
         "11"
@@ -1577,61 +1628,6 @@
       "publishedAt": "2026-12-21T18:46:07Z",
       "teamIds": [
         "30"
-      ]
-    },
-    {
-      "id": "a79e544fa5eb75a4",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/cowboys-george-pickens-responded-right-way-benching-woff-field-issues-impact-free-agency",
-      "title": "Cowboys' George Pickens 'responded the right way' to benching: Will off-field issues impact his free agency?",
-      "summary": "Coach Brian Schottenheimer disciplined Pickens for the second time in as many years",
-      "publishedAt": "2026-12-21T18:40:41Z",
-      "teamIds": [
-        "6"
-      ]
-    },
-    {
-      "id": "c904e9eea6065cb8",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/falcons-call-bijan-robinson-day-to-day-with-knee-injury",
-      "title": "Falcons call Bijan Robinson day-to-day with knee injury",
-      "summary": "After Falcons running back Bijan Robinson missed the end of Sunday's win over the Commanders with a knee injury, head coach Kevin Stefanski said that Robinson felt like he could return to the game but that the team did not want to risk further injury by leaving him on the field.",
-      "publishedAt": "2026-12-21T18:39:36Z",
-      "teamIds": [
-        "1",
-        "28"
-      ]
-    },
-    {
-      "id": "6baf7523641d04e8",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-jags-ot-cole-van-lanen-suffered-fractured-ankle",
-      "title": "Report: Jags OT Cole Van Lanen suffered fractured ankle",
-      "summary": "The Jaguars will not have a key piece of their offensive line for the stretch run.",
-      "publishedAt": "2026-12-21T18:12:58Z",
-      "teamIds": [
-        "30"
-      ]
-    },
-    {
-      "id": "76583a8b6b85b750",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50849544/super-bowl-lx-streakers-fined-banned-nfl-events",
-      "title": "Super Bowl LX field-rushing fans fined, banned from future NFL games, events",
-      "summary": "Two fans who ran on the field during Super Bowl LX have pleaded guilty for their actions, resulting in fines, community service and a ban from future games and events.",
-      "publishedAt": "2026-12-21T18:11:38Z",
-      "teamIds": []
-    },
-    {
-      "id": "4b18713b653971bb",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/pick-six-chiefs-patriots-picks-monday-night-nfl-playoff-picture-week-15-grades",
-      "title": "Pick Six: Chiefs-Patriots picks for Monday night, breaking down the NFL playoff picture, Week 15 grades",
-      "summary": "Here's everything you need to know about the NFL for Dec. 21",
-      "publishedAt": "2026-12-21T18:11:27Z",
-      "teamIds": [
-        "12",
-        "17"
       ]
     }
   ]

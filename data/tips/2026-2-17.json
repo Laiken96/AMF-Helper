@@ -1,0 +1,316 @@
+{
+  "schemaVersion": 2,
+  "season": 2026,
+  "seasonType": 2,
+  "week": 17,
+  "updatedAt": "2026-12-22T19:26:51Z",
+  "maxDeviations": 0,
+  "tips": [
+    {
+      "gameId": "401873156",
+      "kickoffUtc": "2027-01-01T01:15:00Z",
+      "odds": {
+        "provider": "DraftKings",
+        "spreadHome": -7,
+        "overUnder": 50.5,
+        "fetchedAt": "2026-12-22T19:26:51Z"
+      },
+      "pHome": 0.698,
+      "pickTeamId": "4",
+      "pickProb": 0.698,
+      "level": "favorit",
+      "deviation": false,
+      "firstPickTeamId": "4",
+      "firstOdds": {
+        "provider": "DraftKings",
+        "spreadHome": -7,
+        "overUnder": 50.5,
+        "fetchedAt": "2026-12-22T19:26:51Z"
+      },
+      "changedSinceFirst": false,
+      "locked": false,
+      "lockedAt": null
+    },
+    {
+      "gameId": "401873160",
+      "kickoffUtc": "2027-01-02T21:30:00Z",
+      "odds": {
+        "provider": "DraftKings",
+        "spreadHome": -7.5,
+        "overUnder": 46.5,
+        "fetchedAt": "2026-12-22T19:26:51Z"
+      },
+      "pHome": 0.7107,
+      "pickTeamId": "30",
+      "pickProb": 0.7107,
+      "level": "favorit",
+      "deviation": false,
+      "firstPickTeamId": "30",
+      "firstOdds": {
+        "provider": "DraftKings",
+        "spreadHome": -7.5,
+        "overUnder": 46.5,
+        "fetchedAt": "2026-12-22T19:26:51Z"
+      },
+      "changedSinceFirst": false,
+      "locked": false,
+      "lockedAt": null
+    },
+    {
+      "gameId": "401873158",
+      "kickoffUtc": "2027-01-03T01:00:00Z",
+      "odds": {
+        "provider": "DraftKings",
+        "spreadHome": 7.5,
+        "overUnder": 45.5,
+        "fetchedAt": "2026-12-22T19:26:51Z"
+      },
+      "pHome": 0.2893,
+      "pickTeamId": "12",
+      "pickProb": 0.7107,
+      "level": "favorit",
+      "deviation": false,
+      "firstPickTeamId": "12",
+      "firstOdds": {
+        "provider": "DraftKings",
+        "spreadHome": 7.5,
+        "overUnder": 45.5,
+        "fetchedAt": "2026-12-22T19:26:51Z"
+      },
+      "changedSinceFirst": false,
+      "locked": false,
+      "lockedAt": null
+    },
+    {
+      "gameId": "401873159",
+      "kickoffUtc": "2027-01-03T18:00:00Z",
+      "odds": {
+        "provider": "DraftKings",
+        "spreadHome": 4.5,
+        "overUnder": 42.5,
+        "fetchedAt": "2026-12-22T19:26:51Z"
+      },
+      "pHome": 0.3694,
+      "pickTeamId": "14",
+      "pickProb": 0.6306,
+      "level": "favorit",
+      "deviation": false,
+      "firstPickTeamId": "14",
+      "firstOdds": {
+        "provider": "DraftKings",
+        "spreadHome": 4.5,
+        "overUnder": 42.5,
+        "fetchedAt": "2026-12-22T19:26:51Z"
+      },
+      "changedSinceFirst": false,
+      "locked": false,
+      "lockedAt": null
+    },
+    {
+      "gameId": "401873161",
+      "kickoffUtc": "2027-01-03T18:00:00Z",
+      "odds": null,
+      "pHome": null,
+      "pickTeamId": null,
+      "pickProb": null,
+      "level": "offen",
+      "deviation": false,
+      "firstPickTeamId": null,
+      "firstOdds": null,
+      "changedSinceFirst": false,
+      "locked": false,
+      "lockedAt": null
+    },
+    {
+      "gameId": "401873162",
+      "kickoffUtc": "2027-01-03T18:00:00Z",
+      "odds": null,
+      "pHome": null,
+      "pickTeamId": null,
+      "pickProb": null,
+      "level": "offen",
+      "deviation": false,
+      "firstPickTeamId": null,
+      "firstOdds": null,
+      "changedSinceFirst": false,
+      "locked": false,
+      "lockedAt": null
+    },
+    {
+      "gameId": "401873163",
+      "kickoffUtc": "2027-01-03T18:00:00Z",
+      "odds": {
+        "provider": "DraftKings",
+        "spreadHome": 3.5,
+        "overUnder": 42.5,
+        "fetchedAt": "2026-12-22T19:26:51Z"
+      },
+      "pHome": 0.3977,
+      "pickTeamId": "16",
+      "pickProb": 0.6023,
+      "level": "favorit",
+      "deviation": false,
+      "firstPickTeamId": "16",
+      "firstOdds": {
+        "provider": "DraftKings",
+        "spreadHome": 3.5,
+        "overUnder": 42.5,
+        "fetchedAt": "2026-12-22T19:26:51Z"
+      },
+      "changedSinceFirst": false,
+      "locked": false,
+      "lockedAt": null
+    },
+    {
+      "gameId": "401873164",
+      "kickoffUtc": "2027-01-03T18:00:00Z",
+      "odds": null,
+      "pHome": null,
+      "pickTeamId": null,
+      "pickProb": null,
+      "level": "offen",
+      "deviation": false,
+      "firstPickTeamId": null,
+      "firstOdds": null,
+      "changedSinceFirst": false,
+      "locked": false,
+      "lockedAt": null
+    },
+    {
+      "gameId": "401873165",
+      "kickoffUtc": "2027-01-03T18:00:00Z",
+      "odds": null,
+      "pHome": null,
+      "pickTeamId": null,
+      "pickProb": null,
+      "level": "offen",
+      "deviation": false,
+      "firstPickTeamId": null,
+      "firstOdds": null,
+      "changedSinceFirst": false,
+      "locked": false,
+      "lockedAt": null
+    },
+    {
+      "gameId": "401873166",
+      "kickoffUtc": "2027-01-03T18:00:00Z",
+      "odds": null,
+      "pHome": null,
+      "pickTeamId": null,
+      "pickProb": null,
+      "level": "offen",
+      "deviation": false,
+      "firstPickTeamId": null,
+      "firstOdds": null,
+      "changedSinceFirst": false,
+      "locked": false,
+      "lockedAt": null
+    },
+    {
+      "gameId": "401873167",
+      "kickoffUtc": "2027-01-03T18:00:00Z",
+      "odds": null,
+      "pHome": null,
+      "pickTeamId": null,
+      "pickProb": null,
+      "level": "offen",
+      "deviation": false,
+      "firstPickTeamId": null,
+      "firstOdds": null,
+      "changedSinceFirst": false,
+      "locked": false,
+      "lockedAt": null
+    },
+    {
+      "gameId": "401873168",
+      "kickoffUtc": "2027-01-03T21:05:00Z",
+      "odds": null,
+      "pHome": null,
+      "pickTeamId": null,
+      "pickProb": null,
+      "level": "offen",
+      "deviation": false,
+      "firstPickTeamId": null,
+      "firstOdds": null,
+      "changedSinceFirst": false,
+      "locked": false,
+      "lockedAt": null
+    },
+    {
+      "gameId": "401873169",
+      "kickoffUtc": "2027-01-03T21:25:00Z",
+      "odds": null,
+      "pHome": null,
+      "pickTeamId": null,
+      "pickProb": null,
+      "level": "offen",
+      "deviation": false,
+      "firstPickTeamId": null,
+      "firstOdds": null,
+      "changedSinceFirst": false,
+      "locked": false,
+      "lockedAt": null
+    },
+    {
+      "gameId": "401873170",
+      "kickoffUtc": "2027-01-03T21:25:00Z",
+      "odds": null,
+      "pHome": null,
+      "pickTeamId": null,
+      "pickProb": null,
+      "level": "offen",
+      "deviation": false,
+      "firstPickTeamId": null,
+      "firstOdds": null,
+      "changedSinceFirst": false,
+      "locked": false,
+      "lockedAt": null
+    },
+    {
+      "gameId": "401873157",
+      "kickoffUtc": "2027-01-04T01:20:00Z",
+      "odds": null,
+      "pHome": null,
+      "pickTeamId": null,
+      "pickProb": null,
+      "level": "offen",
+      "deviation": false,
+      "firstPickTeamId": null,
+      "firstOdds": null,
+      "changedSinceFirst": false,
+      "locked": false,
+      "lockedAt": null
+    },
+    {
+      "gameId": "401873171",
+      "kickoffUtc": "2027-01-05T01:15:00Z",
+      "odds": null,
+      "pHome": null,
+      "pickTeamId": null,
+      "pickProb": null,
+      "level": "offen",
+      "deviation": false,
+      "firstPickTeamId": null,
+      "firstOdds": null,
+      "changedSinceFirst": false,
+      "locked": false,
+      "lockedAt": null
+    }
+  ],
+  "tiebreakers": [
+    {
+      "gameId": "401873156",
+      "slot": "thursday",
+      "homePoints": 29,
+      "awayPoints": 22,
+      "basis": "quote"
+    },
+    {
+      "gameId": "401873171",
+      "slot": "monday",
+      "homePoints": 23,
+      "awayPoints": 20,
+      "basis": "standard"
+    }
+  ]
+}
