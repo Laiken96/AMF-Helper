@@ -1,7 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T02:47:36Z",
+  "updatedAt": "2026-12-22T03:47:26Z",
   "items": [
+    {
+      "id": "4dfce2b4080cc7df",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-kenneth-walker-leads-chiefs-to-14-13-lead-at-halftime",
+      "title": "Monday Night Football: Kenneth Walker has Chiefs leading 14-13 at halftime",
+      "summary": "The Patriots outplayed the Chiefs in the first half, but had a late TD called back by offensive PI.",
+      "publishedAt": "2026-12-22T02:49:05Z",
+      "teamIds": [
+        "12",
+        "17"
+      ]
+    },
     {
       "id": "4879cecedd37a01f",
       "source": "pft",
@@ -1418,6 +1430,21 @@
       ]
     },
     {
+      "id": "a39b0d2315228068",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/nfl-week-15-grades-2026-bengals-panthers-steelers",
+      "title": "NFL Week 15 grades for every team: Bengals fail badly against Panthers, Steelers struggle in ugly tie with",
+      "summary": "The Panthers clinched the NFC South with a stunning blowout of the Bengals, while the Jaguars and Bills also secured division titles in Week 15",
+      "publishedAt": "2026-12-21T04:38:24Z",
+      "teamIds": [
+        "2",
+        "29",
+        "4",
+        "30",
+        "23"
+      ]
+    },
+    {
       "id": "245052c39ef0daf2",
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50830268/week-15-sunday-highlights-best-plays-touchdowns-2026",
@@ -1658,28 +1685,6 @@
       "teamIds": [
         "8",
         "16"
-      ]
-    },
-    {
-      "id": "b28ad07863067eca",
-      "source": "espn",
-      "url": "https://espn.com/fantasy/football/story/_/page/FFSundayHighLows-50841695/nfl-week-15-fantasy-football-winners-losers-injuries-rankings-more",
-      "title": "Fantasy winners and losers: Panthers deliver in big way; Taylor, Warren go quiet",
-      "summary": "Tetairoa McMillian, Caleb Williams and Josh Allen propelled fantasy teams in Week 15, while CeeDee Lamb, Jonathan Taylor and Jaylen Warren were among the biggest disappointments.",
-      "publishedAt": "2026-12-21T01:46:23Z",
-      "teamIds": [
-        "29"
-      ]
-    },
-    {
-      "id": "65627f3015ab67d1",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50843428/jaylen-warren-says-steelers-lacking-game-plan-culture",
-      "title": "Warren says Steelers lacking game plan, culture after tie against Ravens",
-      "summary": "Jaylen Warren said the Steelers were missing a game plan and culture after their unsettling tie Sunday against the Ravens.",
-      "publishedAt": "2026-12-21T01:45:58Z",
-      "teamIds": [
-        "23"
       ]
     }
   ]
