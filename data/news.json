@@ -1,7 +1,88 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T12:47:33Z",
+  "updatedAt": "2026-12-22T13:47:34Z",
   "items": [
+    {
+      "id": "c5ba0ba6def62c0d",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50857506/can-chiefs-trusted-playoffs",
+      "title": "Can the Chiefs be trusted in playoffs?",
+      "summary": null,
+      "publishedAt": "2026-12-22T13:44:44Z",
+      "teamIds": [
+        "12"
+      ]
+    },
+    {
+      "id": "cd4629e266b9bff9",
+      "source": "espn",
+      "url": "https://espn.com/fantasy/football/story/_/id/50851043/fantasy-football-waiver-wire-knockout-chat-week-16",
+      "title": "Fantasy football: Live Knockout, free agency, lineup advice with ESPN expert",
+      "summary": "ESPN fantasy football expert Eric Moody is here to answer your pressing questions live from noon to 1 p.m. ET.",
+      "publishedAt": "2026-12-22T13:29:30Z",
+      "teamIds": []
+    },
+    {
+      "id": "dd80f500f9f9648f",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/nfl-week-16-picks-score-predictions-jets-patriots-rams-christmas",
+      "title": "NFL Week 16 picks and score predictions: Jets shock Patriots, Rams pull of Christmas stunner over Seahawks",
+      "summary": "John Breech makes his Week 16 NFL predictions, including a Christmas Day upset in Seattle, a playoff-clinching win for Chicago and a revenge victory for Buffalo",
+      "publishedAt": "2026-12-22T13:15:10Z",
+      "teamIds": [
+        "14",
+        "17",
+        "20",
+        "26"
+      ]
+    },
+    {
+      "id": "6283029bbdaf509f",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/andy-reid-defends-final-field-goal-attempt-says-justin-tucker-made-a-70-yarder-in-warmups",
+      "title": "Andy Reid defends final field goal attempt, says Justin Tucker made a 70-yarder in warmups",
+      "summary": "The Chiefs were given one untimed down from the 50-yard line while trailing 23-20 at the end of the game on Monday night.",
+      "publishedAt": "2026-12-22T13:09:10Z",
+      "teamIds": [
+        "12"
+      ]
+    },
+    {
+      "id": "7160e6695e76d200",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-have-two-wins-as-underdogs-of-at-least-eight-points-for-first-time-since-2001",
+      "title": "Patriots have two wins as underdogs of at least eight points for first time since 2001",
+      "summary": "The Patriots came into Monday night's game against the Chiefs as double-digit underdogs, but they defied long odds for the second time in the last three weeks.",
+      "publishedAt": "2026-12-22T13:07:21Z",
+      "teamIds": [
+        "12",
+        "17"
+      ]
+    },
+    {
+      "id": "03aea538a8fd1738",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/patrick-mahomes-ive-got-to-find-a-way-to-make-a-play-on-fourth-down",
+      "title": "Patrick Mahomes: I've got to find a way to make a play on fourth down",
+      "summary": "The Chiefs had a chance to ice Monday night's game against the Patriots by converting a fourth-and-1 on the Patriots' 41-yard-line with 1:34 left to play, but quarterback Patrick Mahomes's pass to tight end Travis Kelce fell incomplete to give New England the opportunity to win the game.",
+      "publishedAt": "2026-12-22T12:51:06Z",
+      "teamIds": [
+        "12",
+        "17"
+      ]
+    },
+    {
+      "id": "aeb3f1de0cb3f418",
+      "source": "cbs",
+      "url": "https://cbssports.com/betting/news/nfl-odds-picks-predictions-week-16-2026",
+      "title": "Week 16 NFL odds, picks, predictions: Computer model backs Browns and Falcons",
+      "summary": "SportsLine's advanced model has simulated every game on the Week 16 NFL schedule 10,000 times and locked in its NFL best bets today",
+      "publishedAt": "2026-12-22T12:45:36Z",
+      "teamIds": [
+        "1",
+        "5"
+      ]
+    },
     {
       "id": "b35dcf997fa40d14",
       "source": "cbs",
@@ -1607,87 +1688,6 @@
       "teamIds": [
         "8",
         "16"
-      ]
-    },
-    {
-      "id": "15e15cc6e1af7df0",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/as-buccaneers-focus-on-supporting-bucky-irving-he-had-no-locker-at-sundays-game",
-      "title": "As Buccaneers focus on supporting Bucky Irving, he had no locker at Sunday's game",
-      "summary": "As Buccaneers running back Bucky Irving's playing career remains fluid at best, the team has one concern only — supporting Bucky Irving as a human being.",
-      "publishedAt": "2026-12-21T04:40:36Z",
-      "teamIds": [
-        "27"
-      ]
-    },
-    {
-      "id": "cf7abcf040bde155",
-      "source": "espn",
-      "url": "https://espn.com/nfl/recap?gameId=401873138",
-      "title": "Lions defense delivers a 27-24 victory over the Vikings to force a tie for first with the Bears",
-      "summary": "The Detroit Lions got yet another gritty win under coach Dan Campbell.",
-      "publishedAt": "2026-12-21T04:40:32Z",
-      "teamIds": [
-        "8",
-        "16"
-      ]
-    },
-    {
-      "id": "a39b0d2315228068",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/nfl-week-15-grades-2026-bengals-panthers-steelers",
-      "title": "NFL Week 15 grades for every team: Patriots earn 'A' for stunning win over Chiefs, Bengals fail badly",
-      "summary": "The Panthers clinched the NFC South with a stunning blowout of the Bengals, while the Jaguars and Bills also secured division titles in Week 15",
-      "publishedAt": "2026-12-21T04:38:24Z",
-      "teamIds": [
-        "2",
-        "29",
-        "4",
-        "30",
-        "12",
-        "17"
-      ]
-    },
-    {
-      "id": "245052c39ef0daf2",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50830268/week-15-sunday-highlights-best-plays-touchdowns-2026",
-      "title": "Week 15 NFL highlights: Best plays, moments, touchdowns, more",
-      "summary": "Check here for top moments and TDs from Week 15.",
-      "publishedAt": "2026-12-21T04:34:50Z",
-      "teamIds": []
-    },
-    {
-      "id": "fe41a68fbcd8137c",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/sunday-night-football-lions-defense-bullies-kirk-cousins-detroit-beats-minnesota-27-24",
-      "title": "Sunday Night Football: Lions defense bullies Kirk Cousins, Detroit beats Minnesota 27-24",
-      "summary": "Detroit sacked Cousins seven times and got a pick-six, moving to 11-3 on the season.",
-      "publishedAt": "2026-12-21T04:34:28Z",
-      "teamIds": [
-        "8"
-      ]
-    },
-    {
-      "id": "3dfe540f89389b31",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/amon-ra-st-brown-injury-lions-rib-vikings",
-      "title": "Amon-Ra St. Brown injury update: Lions star WR gets good news after tests conducted on ribs",
-      "summary": "St. Brown did not come out of the locker room with the team after halftime on Sunday",
-      "publishedAt": "2026-12-21T03:47:44Z",
-      "teamIds": [
-        "8"
-      ]
-    },
-    {
-      "id": "00c6a38d7b15f9b9",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-take-24-17-lead-with-d-j-reed-pick-six-in-fourth-quarter",
-      "title": "Lions take 24-17 lead with D.J. Reed pick-six in fourth quarter",
-      "summary": "Minnesota QB Kirk Cousins has now thrown an interception in seven consecutive games, the longest streak of his career.",
-      "publishedAt": "2026-12-21T03:44:21Z",
-      "teamIds": [
-        "8"
       ]
     }
   ]
