@@ -1216,7 +1216,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-22T00:00:49Z",
+    "takenAt": "2026-12-22T00:10:36Z",
     "games": [
       {
         "gameId": "401873124",
@@ -2412,17 +2412,6 @@
             "status": "Out"
           },
           {
-            "athleteId": "4240391",
-            "name": "Tommy DeVito",
-            "pos": "QB",
-            "teamId": "17",
-            "teamAbbr": "NE",
-            "roles": [
-              "qb"
-            ],
-            "status": "Questionable"
-          },
-          {
             "athleteId": "4427095",
             "name": "DeMario Douglas",
             "pos": "WR",
@@ -2431,7 +2420,7 @@
             "roles": [
               "receiving"
             ],
-            "status": "Questionable"
+            "status": null
           },
           {
             "athleteId": "4431452",
@@ -2443,7 +2432,7 @@
               "qb",
               "passing"
             ],
-            "status": null
+            "status": "Out"
           },
           {
             "athleteId": "4569173",
@@ -2763,13 +2752,23 @@
     },
     {
       "gameId": "401873139",
-      "athleteId": "4427095",
-      "name": "DeMario Douglas",
-      "pos": "WR",
+      "athleteId": "4240391",
+      "name": "Tommy DeVito",
+      "pos": "QB",
+      "teamAbbr": "NE",
+      "kind": "weg",
+      "from": "Questionable",
+      "to": null
+    },
+    {
+      "gameId": "401873139",
+      "athleteId": "4431452",
+      "name": "Drake Maye",
+      "pos": "QB",
       "teamAbbr": "NE",
       "kind": "neu",
       "from": null,
-      "to": "Questionable"
+      "to": "Out"
     }
   ]
 }
