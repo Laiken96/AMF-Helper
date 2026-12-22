@@ -1216,7 +1216,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-22T00:10:36Z",
+    "takenAt": "2026-12-22T01:20:56Z",
     "games": [
       {
         "gameId": "401873124",
@@ -2412,32 +2412,20 @@
             "status": "Out"
           },
           {
-            "athleteId": "4427095",
-            "name": "DeMario Douglas",
-            "pos": "WR",
-            "teamId": "17",
-            "teamAbbr": "NE",
-            "roles": [
-              "receiving"
-            ],
-            "status": null
-          },
-          {
             "athleteId": "4431452",
             "name": "Drake Maye",
             "pos": "QB",
             "teamId": "17",
             "teamAbbr": "NE",
             "roles": [
-              "qb",
-              "passing"
+              "qb"
             ],
             "status": "Out"
           },
           {
-            "athleteId": "4569173",
-            "name": "Rhamondre Stevenson",
-            "pos": "RB",
+            "athleteId": "4613202",
+            "name": "Kyle Williams",
+            "pos": "WR",
             "teamId": "17",
             "teamAbbr": "NE",
             "roles": [
