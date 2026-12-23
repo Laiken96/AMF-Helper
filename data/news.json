@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T00:33:22Z",
+  "updatedAt": "2026-12-23T00:47:45Z",
   "items": [
     {
       "id": "b2085dd6206dce53",
@@ -962,6 +962,17 @@
       ]
     },
     {
+      "id": "3dfe540f89389b31",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/amon-ra-st-brown-injury-lions-rib-vikings",
+      "title": "Amon-Ra St. Brown injury update: Lions star WR gets good news after tests conducted on ribs",
+      "summary": "St. Brown did not come out of the locker room with the team after halftime on Sunday",
+      "publishedAt": "2026-12-22T15:00:06Z",
+      "teamIds": [
+        "8"
+      ]
+    },
+    {
       "id": "a87076e256e75b81",
       "source": "espn",
       "url": "https://espn.com/fantasy/football/story/_/id/49869463/2026-fantasy-football-expected-points-xfpa-position-qb-rb-wr-te",
@@ -1633,17 +1644,6 @@
       "publishedAt": "2026-12-21T23:29:08Z",
       "teamIds": [
         "8"
-      ]
-    },
-    {
-      "id": "085fbcac5de0a466",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/demeco-ryans-on-calls-for-his-firing-it-comes-with-the-territory-and-i-get-it",
-      "title": "DeMeco Ryans on calls for his firing: It comes with the territory, and I get it",
-      "summary": "The Texans will miss the playoffs for the first time in DeMeco Ryans' four seasons.",
-      "publishedAt": "2026-12-21T23:27:23Z",
-      "teamIds": [
-        "34"
       ]
     }
   ]
