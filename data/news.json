@@ -1,7 +1,78 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T14:47:27Z",
+  "updatedAt": "2026-12-23T15:47:24Z",
   "items": [
+    {
+      "id": "109627177e7c209b",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50866993/harrison-wallace-iii-week-16-fantasy-preview",
+      "title": "Harrison Wallace III's Week 16 fantasy preview",
+      "summary": null,
+      "publishedAt": "2026-12-23T15:42:35Z",
+      "teamIds": []
+    },
+    {
+      "id": "b15a4c2a32a7c5b4",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/james-cooks-contract-becomes-more-and-more-glaring",
+      "title": "James Cook's contract becomes more and more glaring",
+      "summary": "In 2025, Bills running back James Cook III held in until he got the contract his first three seasons justified.",
+      "publishedAt": "2026-12-23T15:37:04Z",
+      "teamIds": [
+        "2"
+      ]
+    },
+    {
+      "id": "7892ad8f129d5c93",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/steelers-patriots-browns-are-all-underdogs-in-week-16-as-playoff-race-heats-up",
+      "title": "Steelers, Patriots, Browns are all underdogs in Week 16 as playoff race heats up",
+      "summary": "The three teams fighting for the final two AFC playoff berths are all expected to lose on Sunday.",
+      "publishedAt": "2026-12-23T15:33:56Z",
+      "teamIds": [
+        "5",
+        "17",
+        "23"
+      ]
+    },
+    {
+      "id": "fa3500e174342cf2",
+      "source": "cbs",
+      "url": "https://cbssports.com/betting/news/nfl-odds-picks-brinsons-best-bets-player-props-anytime-td-scorers-for-nfl-week-16-christmas-day-slate",
+      "title": "NFL odds, picks: Brinson's best bets, player props, anytime TD scorers for NFL Week 16 Christmas Day slate",
+      "summary": "CBS Sports NFL expert Will Brinson shares his top picks and props for an exciting Christmas Day NFL tripleheader",
+      "publishedAt": "2026-12-23T15:23:42Z",
+      "teamIds": []
+    },
+    {
+      "id": "0f724a1d4c40cfc1",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50866710/rashee-rice-week-16-fantasy-preview",
+      "title": "Rashee Rice's Week 16 fantasy preview",
+      "summary": null,
+      "publishedAt": "2026-12-23T15:08:27Z",
+      "teamIds": []
+    },
+    {
+      "id": "d326a4667dbf7d02",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50866768/juwan-johnson-week-16-fantasy-preview",
+      "title": "Juwan Johnson's Week 16 fantasy preview",
+      "summary": null,
+      "publishedAt": "2026-12-23T15:07:22Z",
+      "teamIds": []
+    },
+    {
+      "id": "f168225302a0f638",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-eagles-dl-byron-young-out-for-season-with-pectoral-injury",
+      "title": "Report: Eagles DL Byron Young out for season with pectoral injury",
+      "summary": "The Eagles will not have one of their defensive linemen for the rest of the season.",
+      "publishedAt": "2026-12-23T15:04:03Z",
+      "teamIds": [
+        "21"
+      ]
+    },
     {
       "id": "74cfd749961805bb",
       "source": "espn",
@@ -23,6 +94,32 @@
       "publishedAt": "2026-12-23T14:42:39Z",
       "teamIds": [
         "12"
+      ]
+    },
+    {
+      "id": "2082e7da9c274f69",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/nfl-playoff-picturepredicting-full-14-team-nfl-playoff-field-week-16",
+      "title": "Predicting full 14-team NFL playoff field heading into Week 16: Patriots sneak in, Lions win NFC North",
+      "summary": "With three weeks remaining in the regular season, our computer model projects all 14 playoff teams, every postseason matchup and the winner of Super Bowl LXI",
+      "publishedAt": "2026-12-23T14:41:31Z",
+      "teamIds": [
+        "8",
+        "17"
+      ]
+    },
+    {
+      "id": "98b80147134977e5",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/nfl-week-16-picks-jaguars-steamroll-cowboys-vikings-browns-bounce-back",
+      "title": "NFL Week 16 picks, best bets: Jaguars steamroll Cowboys, Vikings and Browns bounce back",
+      "summary": "Tyler Sullivan picks every game on the Week 16 schedule, including five locks against the spread",
+      "publishedAt": "2026-12-23T14:41:07Z",
+      "teamIds": [
+        "5",
+        "6",
+        "30",
+        "16"
       ]
     },
     {
@@ -1328,6 +1425,18 @@
       ]
     },
     {
+      "id": "b35dcf997fa40d14",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/nfc-playoff-picture-nfl-packers-rams-2026",
+      "title": "NFC playoff picture: Ranking 5 wild-card contenders as Packers, Rams fight for postseason spots",
+      "summary": "With three weeks remaining, the NFC wild-card race is heating up",
+      "publishedAt": "2026-12-22T15:25:41Z",
+      "teamIds": [
+        "9",
+        "14"
+      ]
+    },
+    {
       "id": "50fb2ac669f1b92a",
       "source": "pft",
       "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-vikings-to-sign-darius-slayton",
@@ -1519,116 +1628,6 @@
       "summary": "Some NFL teams routinely reach the postseason, while others aren't so lucky. Here's a look at the longest postseason droughts in history.",
       "publishedAt": "2026-12-22T14:32:50Z",
       "teamIds": []
-    },
-    {
-      "id": "0665f8af429238c4",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50857826/steve-smith-sr-believes-pickens-needs-leave-dallas",
-      "title": "Steve Smith Sr. believes Pickens needs to leave Dallas",
-      "summary": null,
-      "publishedAt": "2026-12-22T14:25:53Z",
-      "teamIds": [
-        "6"
-      ]
-    },
-    {
-      "id": "5c8cab594ca579f3",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-16-2026-nfl-power-rankings",
-      "title": "PFT's Week 16 2026 NFL power rankings",
-      "summary": "There's a new No. 2.",
-      "publishedAt": "2026-12-22T14:16:00Z",
-      "teamIds": []
-    },
-    {
-      "id": "43f7b10108c22010",
-      "source": "espn",
-      "url": "https://espn.com/fantasy/football/story/_/id/50117108/fantasy-football-2026-strength-schedule-rest-season",
-      "title": "Strength of schedule (SOS): Every team's year-to-date and rest-of-season ratings",
-      "summary": "Ranking each team's remaining schedule and how it might impact every position's fantasy performance.",
-      "publishedAt": "2026-12-22T14:09:12Z",
-      "teamIds": []
-    },
-    {
-      "id": "bab1732d702862de",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/how-patriots-stunned-chiefs-to-regain-playoff-position-michigan-qb-bryce-underwood-to-enter-transfer-portal",
-      "title": "How Patriots stunned Chiefs to regain playoff position; Michigan QB Bryce Underwood to enter transfer portal",
-      "summary": "Plus, we reseed the College Football Playoff field prior to the quarterfinals",
-      "publishedAt": "2026-12-22T13:58:15Z",
-      "teamIds": [
-        "12",
-        "17"
-      ]
-    },
-    {
-      "id": "c68077d39f023f9f",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/steelers-starting-qb-will-howard-what-to-know-first-nfl-start",
-      "title": "Steelers turn to Will Howard: What to know about former Ohio State star ahead of first NFL start",
-      "summary": "Will Howard will make his first NFL start against the Panthers after Mason Rudolph's injury",
-      "publishedAt": "2026-12-22T13:54:13Z",
-      "teamIds": [
-        "29",
-        "23"
-      ]
-    },
-    {
-      "id": "c5ba0ba6def62c0d",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50857506/can-chiefs-trusted-playoffs",
-      "title": "Can the Chiefs be trusted in playoffs?",
-      "summary": null,
-      "publishedAt": "2026-12-22T13:44:44Z",
-      "teamIds": [
-        "12"
-      ]
-    },
-    {
-      "id": "cd4629e266b9bff9",
-      "source": "espn",
-      "url": "https://espn.com/fantasy/football/story/_/id/50851043/fantasy-football-waiver-wire-knockout-chat-week-16",
-      "title": "Fantasy football: Live Knockout, free agency, lineup advice with ESPN expert",
-      "summary": "ESPN fantasy football expert Eric Moody is here to answer your pressing questions live from noon to 1 p.m. ET.",
-      "publishedAt": "2026-12-22T13:29:30Z",
-      "teamIds": []
-    },
-    {
-      "id": "dd80f500f9f9648f",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/nfl-week-16-picks-score-predictions-jets-patriots-rams-christmas",
-      "title": "NFL Week 16 picks and score predictions: Jets shock Patriots, Rams pull off Christmas stunner over Seahawks",
-      "summary": "John Breech makes his Week 16 NFL predictions, including a Christmas Day upset in Seattle, a playoff-clinching win for Chicago and a revenge victory for Buffalo",
-      "publishedAt": "2026-12-22T13:15:10Z",
-      "teamIds": [
-        "14",
-        "17",
-        "20",
-        "26"
-      ]
-    },
-    {
-      "id": "6283029bbdaf509f",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/andy-reid-defends-final-field-goal-attempt-says-justin-tucker-made-a-70-yarder-in-warmups",
-      "title": "Andy Reid defends final field goal attempt, says Justin Tucker made a 70-yarder in warmups",
-      "summary": "The Chiefs were given one untimed down from the 50-yard line while trailing 23-20 at the end of the game on Monday night.",
-      "publishedAt": "2026-12-22T13:09:10Z",
-      "teamIds": [
-        "12"
-      ]
-    },
-    {
-      "id": "7160e6695e76d200",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-have-two-wins-as-underdogs-of-at-least-eight-points-for-first-time-since-2001",
-      "title": "Patriots have two wins as underdogs of at least eight points for first time since 2001",
-      "summary": "The Patriots came into Monday night's game against the Chiefs as double-digit underdogs, but they defied long odds for the second time in the last three weeks.",
-      "publishedAt": "2026-12-22T13:07:21Z",
-      "teamIds": [
-        "12",
-        "17"
-      ]
     }
   ]
 }
