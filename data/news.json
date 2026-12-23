@@ -1,7 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T08:47:29Z",
+  "updatedAt": "2026-12-23T09:47:29Z",
   "items": [
+    {
+      "id": "cc131bbcab7d617c",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-have-lost-an-nfl-high-eight-games-they-were-favored-to-win",
+      "title": "Texans have lost an NFL-high eight games they were favored to win",
+      "summary": "Sunday's loss to the Jaguars was the latest game the Texans lost when they were favored to win.",
+      "publishedAt": "2026-12-23T09:16:14Z",
+      "teamIds": [
+        "34",
+        "30"
+      ]
+    },
     {
       "id": "fff1e9776b99fb54",
       "source": "espn",
@@ -1632,17 +1644,6 @@
       "summary": "Walker is the team's first 1,000-yard rusher since Kareem Hunt in 2017, the year before Patrick Mahomes became the full-time starter.",
       "publishedAt": "2026-12-22T01:50:34Z",
       "teamIds": []
-    },
-    {
-      "id": "b9ada9d4c96c4501",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-mason-rudolph-has-extensive-hamstring-injury-could-miss-rest-of-regular-season",
-      "title": "Report: Mason Rudolph has \"extensive\" hamstring injury, could miss rest of regular season",
-      "summary": "The Steelers may be without quarterback Mason Rudolph for a while.",
-      "publishedAt": "2026-12-22T01:39:25Z",
-      "teamIds": [
-        "23"
-      ]
     }
   ]
 }
