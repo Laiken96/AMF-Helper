@@ -6,7 +6,7 @@
   "baselineFrom": "2026-12-31T05:00:00Z",
   "baseline": null,
   "current": {
-    "takenAt": "2026-12-23T21:23:21Z",
+    "takenAt": "2026-12-23T21:47:43Z",
     "games": [
       {
         "gameId": "401873156",
@@ -118,7 +118,18 @@
             "roles": [
               "rushing"
             ],
-            "status": null
+            "status": "Questionable"
+          },
+          {
+            "athleteId": "4889929",
+            "name": "Quinn Ewers",
+            "pos": "QB",
+            "teamId": "30",
+            "teamAbbr": "JAX",
+            "roles": [
+              "qb"
+            ],
+            "status": "Questionable"
           },
           {
             "athleteId": "2976212",
@@ -1039,7 +1050,7 @@
               "qb",
               "passing"
             ],
-            "status": "Out"
+            "status": null
           },
           {
             "athleteId": "3040151",
@@ -1116,6 +1127,17 @@
             "status": null
           },
           {
+            "athleteId": "4240391",
+            "name": "Tommy DeVito",
+            "pos": "QB",
+            "teamId": "17",
+            "teamAbbr": "NE",
+            "roles": [
+              "qb"
+            ],
+            "status": "Questionable"
+          },
+          {
             "athleteId": "4427095",
             "name": "DeMario Douglas",
             "pos": "WR",
@@ -1136,7 +1158,7 @@
               "qb",
               "passing"
             ],
-            "status": "Out"
+            "status": null
           },
           {
             "athleteId": "4569173",
@@ -1147,7 +1169,7 @@
             "roles": [
               "rushing"
             ],
-            "status": null
+            "status": "Questionable"
           }
         ]
       },

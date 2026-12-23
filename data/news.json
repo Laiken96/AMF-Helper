@@ -1,7 +1,41 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T21:23:23Z",
+  "updatedAt": "2026-12-23T21:47:45Z",
   "items": [
+    {
+      "id": "ae1406f75f6105b7",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/trevor-lawrence-listed-as-full-participant-in-wednesdays-practice",
+      "title": "Trevor Lawrence listed as full participant in Wednesday's practice",
+      "summary": "Jaguars quarterback Trevor Lawrence appears on track to return for Sunday’s game against the Cowboys.",
+      "publishedAt": "2026-12-23T21:31:41Z",
+      "teamIds": [
+        "6",
+        "30"
+      ]
+    },
+    {
+      "id": "36f48af2e1ed9e2c",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/eagles-place-qb-joe-milton-on-injured-reserve",
+      "title": "Eagles place QB Joe Milton on injured reserve",
+      "summary": "The Eagles officially placed running back Saquon Barkley on injured reserve Wednesday, the team announced.",
+      "publishedAt": "2026-12-23T21:31:28Z",
+      "teamIds": [
+        "21"
+      ]
+    },
+    {
+      "id": "66b78fb1e6861f32",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/eagles-saquon-barkley-out-for-season-injury-2026",
+      "title": "Eagles' Saquon Barkley out for season as injury-plagued year comes to disappointing end",
+      "summary": "The Eagles are shutting down their star running back after multiple stingers derailed what became one of the least productive seasons of his career",
+      "publishedAt": "2026-12-23T21:28:40Z",
+      "teamIds": [
+        "21"
+      ]
+    },
     {
       "id": "cc21f7a54a8f708a",
       "source": "espn",
@@ -1618,39 +1652,6 @@
         "2",
         "7",
         "25"
-      ]
-    },
-    {
-      "id": "fa94c75472da7b77",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/zac-taylor-joe-burrow-will-be-limited-with-soreness-but-will-play-saturday-vs-colts",
-      "title": "Zac Taylor: Joe Burrow will be limited with \"soreness,\" but will play Saturday vs. Colts",
-      "summary": "While Joe Burrow is slated to be on the injury report this week, he should still be fine to play in Saturday's game against the Colts.",
-      "publishedAt": "2026-12-22T18:23:16Z",
-      "teamIds": [
-        "11"
-      ]
-    },
-    {
-      "id": "c77daa7e48532354",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/49742016/2026-win-rates-team-player-rankings-pass-rush-run-stop-blocking",
-      "title": "2026 NFL pass rush, run stop, blocking win rate rankings",
-      "summary": "Our win rate metrics stack the NFL's top teams and players in run blocking, run stopping, pass protection and pass rushing.",
-      "publishedAt": "2026-12-22T18:02:48Z",
-      "teamIds": []
-    },
-    {
-      "id": "8d10e510482780ac",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-are-out-of-contention-but-in-prime-time-next-two-weeks-vs-eagles-and-packers",
-      "title": "Texans are out of contention, but in prime time next two weeks vs. Eagles and Packers",
-      "summary": "The NFL tries to schedule late-season, prime time games that feature playoff contenders.",
-      "publishedAt": "2026-12-22T18:01:31Z",
-      "teamIds": [
-        "9",
-        "34",
-        "21"
       ]
     }
   ]
