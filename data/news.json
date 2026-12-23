@@ -1,7 +1,28 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T02:47:27Z",
+  "updatedAt": "2026-12-23T03:47:43Z",
   "items": [
+    {
+      "id": "6a17da0e9638ccf3",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/free-ebooks-are-coming-your-way-for-christmas",
+      "title": "Free ebooks are coming your way for Christmas",
+      "summary": "Contrary to those who may regard me as a Grinch or a no-days-off Scrooge, I love Christmas.",
+      "publishedAt": "2026-12-23T03:11:15Z",
+      "teamIds": []
+    },
+    {
+      "id": "5d23b05ddf507d3a",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-estimate-rb-zach-charbonnet-cb-josh-jobe-as-non-participants",
+      "title": "Seahawks estimate RB Zach Charbonnet, CB Josh Jobe as non-participants",
+      "summary": "The Seahawks began preparations for Friday's game against the Rams with a walkthrough Tuesday.",
+      "publishedAt": "2026-12-23T02:49:56Z",
+      "teamIds": [
+        "14",
+        "26"
+      ]
+    },
     {
       "id": "624fde1dc8222ec9",
       "source": "pft",
@@ -1614,35 +1635,15 @@
       ]
     },
     {
-      "id": "ac0c0eb83874ad22",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50849204/football-brought-chiefs-fans-happiness-hardships",
-      "title": "Football brought these Chiefs fans happiness during hardships",
-      "summary": null,
-      "publishedAt": "2026-12-22T00:32:52Z",
+      "id": "a493b982f24546d0",
+      "source": "cbs",
+      "url": "https://cbssports.com/betting/news/patriots-vs-chiefs-prediction-odds-betting-preview-start-time-monday-night-football-picks-best-bets",
+      "title": "Patriots vs. Chiefs prediction, odds, betting preview, start time: Monday Night Football picks, best bets",
+      "summary": "Best bets and betting preview for Chiefs vs. Patriots on Monday Night Football",
+      "publishedAt": "2026-12-22T00:52:17Z",
       "teamIds": [
-        "12"
-      ]
-    },
-    {
-      "id": "88fc58c70ebf32de",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50813336/nfl-fashion-arrivals-week-15",
-      "title": "Denim and Santa suits: Kelce brothers headline NFL Week 15 arrivals",
-      "summary": "NFL players set the tone in Week 15 by arriving in style.",
-      "publishedAt": "2026-12-22T00:29:11Z",
-      "teamIds": []
-    },
-    {
-      "id": "e5bf6ab5aa039de3",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/eagles-rb-saquon-barkley-dt-jalen-carter-estimated-as-non-participants-monday",
-      "title": "Eagles RB Saquon Barkley, DT Jalen Carter estimated as non-participants Monday",
-      "summary": "Eagles running back Saquon Barkley left Saturday's loss to the Seahawks with a stinger.",
-      "publishedAt": "2026-12-22T00:24:55Z",
-      "teamIds": [
-        "21",
-        "26"
+        "12",
+        "17"
       ]
     }
   ]
