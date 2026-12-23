@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T15:47:24Z",
+  "updatedAt": "2026-12-23T15:51:42Z",
   "items": [
     {
       "id": "109627177e7c209b",
@@ -448,6 +448,20 @@
       "publishedAt": "2026-12-23T02:49:56Z",
       "teamIds": [
         "14",
+        "26"
+      ]
+    },
+    {
+      "id": "dd80f500f9f9648f",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/nfl-week-16-picks-score-predictions-jets-patriots-rams-christmas",
+      "title": "NFL Week 16 picks and score predictions: Jets shock Patriots, Rams pull off Christmas stunner over Seahawks",
+      "summary": "John Breech makes his Week 16 NFL predictions, including a Christmas Day upset in Seattle, a playoff-clinching win for Chicago and a revenge victory for Buffalo",
+      "publishedAt": "2026-12-23T02:34:15Z",
+      "teamIds": [
+        "14",
+        "17",
+        "20",
         "26"
       ]
     },
@@ -1619,15 +1633,6 @@
         "5",
         "17"
       ]
-    },
-    {
-      "id": "b4a318fdbd0dcb35",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/41965450/what-longest-nfl-postseason-droughts",
-      "title": "What are the longest NFL postseason droughts?",
-      "summary": "Some NFL teams routinely reach the postseason, while others aren't so lucky. Here's a look at the longest postseason droughts in history.",
-      "publishedAt": "2026-12-22T14:32:50Z",
-      "teamIds": []
     }
   ]
 }
