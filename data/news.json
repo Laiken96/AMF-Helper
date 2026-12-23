@@ -1,7 +1,127 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T13:47:23Z",
+  "updatedAt": "2026-12-23T14:47:27Z",
   "items": [
+    {
+      "id": "74cfd749961805bb",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50866711/why-peter-schrager-see-packers-bears-getting-little-chippy",
+      "title": "Why Peter Schrager could see Packers-Bears getting a little chippy",
+      "summary": null,
+      "publishedAt": "2026-12-23T14:46:11Z",
+      "teamIds": [
+        "3",
+        "9"
+      ]
+    },
+    {
+      "id": "63491d98170bb8b7",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50866576/do-chiefs-andy-reid-problem",
+      "title": "Do the Chiefs have an Andy Reid problem?",
+      "summary": null,
+      "publishedAt": "2026-12-23T14:42:39Z",
+      "teamIds": [
+        "12"
+      ]
+    },
+    {
+      "id": "27d4010ac018ceba",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50866590/omarion-hampton-week-16-fantasy-preview",
+      "title": "Omarion Hampton's Week 16 fantasy preview",
+      "summary": null,
+      "publishedAt": "2026-12-23T14:27:48Z",
+      "teamIds": []
+    },
+    {
+      "id": "154c73af1cadd578",
+      "source": "cbs",
+      "url": "https://cbssports.com/betting/news/nfl-odds-picks-predictions-best-bets-week-16-2026",
+      "title": "Week 16 NFL odds, picks, predictions: Computer model backs Browns and Falcons",
+      "summary": "SportsLine's advanced model has simulated every game on the Week 16 NFL schedule 10,000 times and locked in its NFL best bets today",
+      "publishedAt": "2026-12-23T14:25:34Z",
+      "teamIds": [
+        "1",
+        "5"
+      ]
+    },
+    {
+      "id": "1a671e9fe5cc12fa",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/nfl-week-16-upset-picks-best-bets-broncos-patriots",
+      "title": "NFL Week 16 upset picks: Broncos defend Mile High as home dogs, Patriots stay hot",
+      "summary": "Plus, Cleveland and Arizona are ripe to pick up surprising road wins",
+      "publishedAt": "2026-12-23T14:20:51Z",
+      "teamIds": [
+        "7",
+        "17"
+      ]
+    },
+    {
+      "id": "54e4e23db19f698e",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50866469/bhayshul-tuten-week-16-fantasy-preview",
+      "title": "Bhayshul Tuten's Week 16 fantasy preview",
+      "summary": null,
+      "publishedAt": "2026-12-23T14:14:39Z",
+      "teamIds": []
+    },
+    {
+      "id": "420e23eb3da76287",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50866534/what-key-bills-broncos-showdown",
+      "title": "What will be the key in the Bills-Broncos showdown?",
+      "summary": null,
+      "publishedAt": "2026-12-23T14:07:45Z",
+      "teamIds": [
+        "2",
+        "7"
+      ]
+    },
+    {
+      "id": "764714cdb86d1462",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/nfl-week-16-qb-power-rankings-bryce-young-patrick-mahomes",
+      "title": "Week 16 QB Power Rankings: Bryce Young climbs into top five, Patrick Mahomes continues slump",
+      "summary": "Plus, where does Will Howard enter the rankings ahead of his first start for the Steelers?",
+      "publishedAt": "2026-12-23T14:03:10Z",
+      "teamIds": [
+        "23"
+      ]
+    },
+    {
+      "id": "41cdc37bb5025f9a",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50866472/can-seahawks-finish-rams-playoff-hopes",
+      "title": "Can the Seahawks finish off the Rams' playoff hopes?",
+      "summary": null,
+      "publishedAt": "2026-12-23T14:01:23Z",
+      "teamIds": [
+        "14",
+        "26"
+      ]
+    },
+    {
+      "id": "e7b32f48b87259f5",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jayden-daniels-no-excuse-for-how-ive-played-i-hold-myself-to-a-higher-standard",
+      "title": "Jayden Daniels: No excuse for how I've played, I hold myself to a higher standard",
+      "summary": "The Commanders changed offensive coordinators heading into this season, but the change to David Blough has not resulted in the kind of production that the team hoped to see to this point in the season.",
+      "publishedAt": "2026-12-23T14:00:10Z",
+      "teamIds": [
+        "28"
+      ]
+    },
+    {
+      "id": "95fc10a563aa833c",
+      "source": "cbs",
+      "url": "https://cbssports.com/nba/news/nba-13b-las-vegas-expansion-cfb-transfer-portal-qbs-schottenheimer-cowboys-nfl",
+      "title": "Inside NBA's $13B Las Vegas expansion; top transfer portal QBs; Brian Schottenheimer on hot seat?",
+      "summary": "Plus, Pete Prisco's Week 16 NFL Power Rankings",
+      "publishedAt": "2026-12-23T13:37:15Z",
+      "teamIds": []
+    },
     {
       "id": "6e9d978fd027bee8",
       "source": "pft",
@@ -1228,6 +1348,18 @@
       "teamIds": []
     },
     {
+      "id": "2cdcf60f2367e22b",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/priscos-nfl-week-16-power-rankings-lions-defense-playoffs",
+      "title": "Prisco's NFL Week 16 Power Rankings: Lions could make noise in playoffs thanks to improved defense",
+      "summary": "Pete Prisco shares his Week 16 Power Rankings for the 2026 NFL season, including the Panthers moving up six spots",
+      "publishedAt": "2026-12-22T15:13:06Z",
+      "teamIds": [
+        "29",
+        "8"
+      ]
+    },
+    {
       "id": "b0ae53c0449db437",
       "source": "espn",
       "url": "https://espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks",
@@ -1497,140 +1629,6 @@
         "12",
         "17"
       ]
-    },
-    {
-      "id": "03aea538a8fd1738",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/patrick-mahomes-ive-got-to-find-a-way-to-make-a-play-on-fourth-down",
-      "title": "Patrick Mahomes: I've got to find a way to make a play on fourth down",
-      "summary": "The Chiefs had a chance to ice Monday night's game against the Patriots by converting a fourth-and-one on the Patriots' 41-yard line with 1:34 left to play, but quarterback Patrick Mahomes's pass to tight end Travis Kelce fell incomplete to give New England the opportunity to win the game.",
-      "publishedAt": "2026-12-22T12:51:06Z",
-      "teamIds": [
-        "12",
-        "17"
-      ]
-    },
-    {
-      "id": "aeb3f1de0cb3f418",
-      "source": "cbs",
-      "url": "https://cbssports.com/betting/news/nfl-odds-picks-predictions-week-16-2026",
-      "title": "Week 16 NFL odds, picks, predictions: Computer model backs Browns and Falcons",
-      "summary": "SportsLine's advanced model has simulated every game on the Week 16 NFL schedule 10,000 times and locked in its NFL best bets today",
-      "publishedAt": "2026-12-22T12:45:36Z",
-      "teamIds": [
-        "1",
-        "5"
-      ]
-    },
-    {
-      "id": "b35dcf997fa40d14",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/nfc-playoff-picture-nfl-packers-rams-2026",
-      "title": "NFC playoff picture: Ranking 5 wild-card contenders as Packers, Rams fight for postseason spots",
-      "summary": "With three weeks remaining, the NFC wild-card race is heating up",
-      "publishedAt": "2026-12-22T12:30:01Z",
-      "teamIds": [
-        "9",
-        "14"
-      ]
-    },
-    {
-      "id": "6c3702a263206c19",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/six-lessons-nfl-week-15-dan-campbells-lions-steelers",
-      "title": "Six lessons from Week 15: Dan Campbell's Lions are everything the Steelers aren't under Mike McCarthy",
-      "summary": "Even without a host of stars, Dan Campbell's Lions keep finding ways to win while the Steelers are proving why avoiding losing isn't the same as building a winner",
-      "publishedAt": "2026-12-22T12:02:19Z",
-      "teamIds": [
-        "8",
-        "23"
-      ]
-    },
-    {
-      "id": "83314508d8bad2d2",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/big-hit-on-patrick-mahomes-gave-chiefs-a-last-ditch-field-goal-attampt",
-      "title": "Big hit on Patrick Mahomes gave Chiefs a last-ditch field-goal attampt",
-      "summary": "After the Patriots took a late lead over the Chiefs on Monday night, Kansas City had a chance (but not much of one) to get the ball in range for a field goal that would have forced overtime.",
-      "publishedAt": "2026-12-22T11:39:41Z",
-      "teamIds": [
-        "12",
-        "17"
-      ]
-    },
-    {
-      "id": "4a2974b198d286c7",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50849837/week-16-seven-things-solak-thinks-mvp-purdy-broncos-steelers",
-      "title": "Seven things Solak thinks for NFL Week 16: Takes on MVP, Steelers, Broncos, more",
-      "summary": "Let's kick off Week 16 with takes on Brock Purdy's MVP case, the Broncos' late-game heroics, Mike McCarthy's latest snafu and the No. 1 pick race.",
-      "publishedAt": "2026-12-22T11:39:06Z",
-      "teamIds": [
-        "7",
-        "23"
-      ]
-    },
-    {
-      "id": "9090433e24bfe579",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50850166/nfl-power-rankings-week-16-offseason-signings-trades-draft",
-      "title": "NFL Power Rankings: Stacking 32 teams for Week 16, plus offseason wish lists",
-      "summary": "How does every NFL team stack up heading into Week 16? We made our 1-32 ranking and picked the No. 1 thing on each team's offseason wish list.",
-      "publishedAt": "2026-12-22T11:30:12Z",
-      "teamIds": []
-    },
-    {
-      "id": "0b13f7918ecc50d4",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50852811/carolina-panthers-nfl-bryce-young-potent-offense-poison",
-      "title": "Panthers' potent offense leaves defenses picking their poison",
-      "summary": "One of the NFL's most well-rounded offenses is leaning into its multitude of options behind Bryce Young & Co.",
-      "publishedAt": "2026-12-22T11:00:17Z",
-      "teamIds": [
-        "29"
-      ]
-    },
-    {
-      "id": "32824aa55b3e31bb",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50851510/jets-winning-ways-momentum-aaron-glenn",
-      "title": "Can the Jets carry momentum from recent winning ways into final 3 games?",
-      "summary": "After wining three of its last four, New York is hoping it can continue its winning ways.",
-      "publishedAt": "2026-12-22T11:00:03Z",
-      "teamIds": [
-        "20"
-      ]
-    },
-    {
-      "id": "b2c3b2988a55f3cc",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50850330/broncos-dt-zach-allen-all-pro-underrated-quarterback-hits",
-      "title": "The underrated All-Pro: No one torments quarterbacks like Broncos DT Zach Allen",
-      "summary": "Zach Allen doesn't get the same spotlight that many of the NFL's top pass rushers do, but no one hits QBs more often than the star Broncos defensive tackle.",
-      "publishedAt": "2026-12-22T11:00:03Z",
-      "teamIds": [
-        "7"
-      ]
-    },
-    {
-      "id": "dcd4ef6093bdaf86",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50849159/san-francisco-49ers-christian-mccaffrey-kaelon-black-rotation",
-      "title": "Has Kaelon Black solved the 49ers' RB2 spot behind Christian McCaffrey?",
-      "summary": "For years, the 49ers struggled to keep the run game going when Christian McCaffrey was on the sideline. But they might have found an answer in Kaelon Black.",
-      "publishedAt": "2026-12-22T11:00:02Z",
-      "teamIds": [
-        "25"
-      ]
-    },
-    {
-      "id": "80c9fd37ad41a280",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/in-monday-nights-biggest-moments-tommy-devito-made-plays-and-patrick-mahomes-did-not",
-      "title": "In Monday night's biggest moments, Tommy DeVito made plays and Patrick Mahomes did not",
-      "summary": "Mahomes went 13-for-27 for 109 yards and no touchdowns. Devito went 23-for-36 for 255 yards, with two touchdowns.",
-      "publishedAt": "2026-12-22T09:58:16Z",
-      "teamIds": []
     }
   ]
 }
