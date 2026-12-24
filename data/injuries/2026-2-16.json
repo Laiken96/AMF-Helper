@@ -1227,7 +1227,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-24T18:20:37Z",
+    "takenAt": "2026-12-24T19:00:56Z",
     "games": [
       {
         "gameId": "401873140",
@@ -1362,7 +1362,7 @@
             "roles": [
               "rushing"
             ],
-            "status": "Questionable"
+            "status": null
           },
           {
             "athleteId": "4248528",
@@ -1373,7 +1373,7 @@
             "roles": [
               "receiving"
             ],
-            "status": "Questionable"
+            "status": null
           }
         ]
       },
@@ -2438,6 +2438,26 @@
     ]
   },
   "changes": [
+    {
+      "gameId": "401873141",
+      "athleteId": "4047365",
+      "name": "Josh Jacobs",
+      "pos": "RB",
+      "teamAbbr": "GB",
+      "kind": "weg",
+      "from": "Questionable",
+      "to": null
+    },
+    {
+      "gameId": "401873141",
+      "athleteId": "4248528",
+      "name": "Christian Watson",
+      "pos": "WR",
+      "teamAbbr": "GB",
+      "kind": "weg",
+      "from": "Questionable",
+      "to": null
+    },
     {
       "gameId": "401873146",
       "athleteId": "4426502",
