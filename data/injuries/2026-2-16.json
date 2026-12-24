@@ -1227,7 +1227,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-24T19:00:56Z",
+    "takenAt": "2026-12-24T20:10:40Z",
     "games": [
       {
         "gameId": "401873140",
@@ -1539,7 +1539,7 @@
               "qb",
               "passing"
             ],
-            "status": "Questionable"
+            "status": null
           },
           {
             "athleteId": "4362238",
@@ -2454,6 +2454,16 @@
       "name": "Christian Watson",
       "pos": "WR",
       "teamAbbr": "GB",
+      "kind": "weg",
+      "from": "Questionable",
+      "to": null
+    },
+    {
+      "gameId": "401873145",
+      "athleteId": "3915511",
+      "name": "Joe Burrow",
+      "pos": "QB",
+      "teamAbbr": "CIN",
       "kind": "weg",
       "from": "Questionable",
       "to": null
