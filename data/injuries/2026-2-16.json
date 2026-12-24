@@ -1227,7 +1227,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-24T17:30:42Z",
+    "takenAt": "2026-12-24T17:50:39Z",
     "games": [
       {
         "gameId": "401873140",
@@ -2347,17 +2347,6 @@
               "rushing"
             ],
             "status": "Questionable"
-          },
-          {
-            "athleteId": "4889929",
-            "name": "Quinn Ewers",
-            "pos": "QB",
-            "teamId": "30",
-            "teamAbbr": "JAX",
-            "roles": [
-              "qb"
-            ],
-            "status": "Questionable"
           }
         ]
       },
@@ -2458,6 +2447,16 @@
       "kind": "neu",
       "from": null,
       "to": "Questionable"
+    },
+    {
+      "gameId": "401873154",
+      "athleteId": "4889929",
+      "name": "Quinn Ewers",
+      "pos": "QB",
+      "teamAbbr": "JAX",
+      "kind": "weg",
+      "from": "Questionable",
+      "to": null
     }
   ]
 }
