@@ -1227,7 +1227,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-24T05:00:50Z",
+    "takenAt": "2026-12-24T17:30:42Z",
     "games": [
       {
         "gameId": "401873140",
@@ -1783,7 +1783,7 @@
             "roles": [
               "rushing"
             ],
-            "status": null
+            "status": "Questionable"
           },
           {
             "athleteId": "3052587",
@@ -2448,5 +2448,16 @@
       }
     ]
   },
-  "changes": []
+  "changes": [
+    {
+      "gameId": "401873146",
+      "athleteId": "4430807",
+      "name": "Bijan Robinson",
+      "pos": "RB",
+      "teamAbbr": "ATL",
+      "kind": "neu",
+      "from": null,
+      "to": "Questionable"
+    }
+  ]
 }
