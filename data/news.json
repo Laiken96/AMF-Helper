@@ -1,7 +1,50 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T14:47:24Z",
+  "updatedAt": "2026-12-24T15:47:27Z",
   "items": [
+    {
+      "id": "a20d3f96e6e8dfb1",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/patrick-mahomes-you-cant-use-injuries-as-an-excuse-at-this-time-of-year",
+      "title": "Patrick Mahomes: You can't use injuries as an excuse at this time of year",
+      "summary": "Chiefs quarterback Patrick Mahomes was a full participant in Wednesday's practice, but his continued presence on the team's injury report was a topic of conversation during his weekly press conference.",
+      "publishedAt": "2026-12-24T15:36:40Z",
+      "teamIds": [
+        "12"
+      ]
+    },
+    {
+      "id": "9739d99df5f095d8",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50873742/why-peter-schrager-expects-bears-throttle-packers",
+      "title": "Why Peter Schrager expects Bears to 'throttle' the Packers",
+      "summary": null,
+      "publishedAt": "2026-12-24T15:32:32Z",
+      "teamIds": [
+        "3",
+        "9"
+      ]
+    },
+    {
+      "id": "14caace42ff80333",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-saturday-games-once-again-beat-cfp-in-viewership",
+      "title": "NFL Saturday games once again beat CFP in viewership",
+      "summary": "For the third straight year, the first Saturday of College Football Playoff games overlapped with a pair of NFL games.",
+      "publishedAt": "2026-12-24T15:04:10Z",
+      "teamIds": []
+    },
+    {
+      "id": "d8ab72c0b9085b84",
+      "source": "espn",
+      "url": "https://espn.com/fantasy/football/story/_/id/50868827/fantasy-football-hall-fame-tim-hightower",
+      "title": "Tim Hightower final inductee of the Fantasy Football Hall of Fame class of 2026",
+      "summary": "Tim Hightower went three years between NFL games but made up for lost time with a historic stretch for the fantasy football playoffs in 2015.",
+      "publishedAt": "2026-12-24T15:03:16Z",
+      "teamIds": [
+        "18"
+      ]
+    },
     {
       "id": "3cc4a690e47a1806",
       "source": "espn",
@@ -10,6 +53,18 @@
       "summary": "An all-encompassing look at the matchups to exploit or avoid and lineup locks in fantasy, as well as projected scores for all NFL games.",
       "publishedAt": "2026-12-24T14:42:11Z",
       "teamIds": []
+    },
+    {
+      "id": "5785c25d17e74b7a",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/eagles-vs-texans-prediction-how-to-watch-preview-odds-spread",
+      "title": "Eagles vs. Texans prediction: Will Houston or Philly snap three-game skid on Christmas Eve?",
+      "summary": "One team will end its losing streak on the Christmas edition of \"Thursday Night Football\"",
+      "publishedAt": "2026-12-24T14:39:38Z",
+      "teamIds": [
+        "34",
+        "21"
+      ]
     },
     {
       "id": "a9d2bca30537434a",
@@ -61,6 +116,18 @@
       ]
     },
     {
+      "id": "efb654f1c765382e",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/seahawks-vs-rams-where-to-watch-tv-channel-streaming-prediction-christmas",
+      "title": "Seahawks vs. Rams where to watch: TV channel, streaming, prediction for Christmas showdown",
+      "summary": "Seattle looks to protect its hold on the NFC's final playoff spot as Los Angeles arrives on Christmas Day with a chance to shake up the postseason race",
+      "publishedAt": "2026-12-24T14:16:13Z",
+      "teamIds": [
+        "14",
+        "26"
+      ]
+    },
+    {
       "id": "0dc08b6006e39811",
       "source": "cbs",
       "url": "https://cbssports.com/betting/news/nfl-odds-picks-spread-predictions-best-bets-today-week-16-2026",
@@ -88,7 +155,7 @@
       "id": "2a66f7ae045a8689",
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50869839/mr-irrelevant-new-york-giants-movie",
-      "title": "'Mr. Irrelevant': John Tuggle's story delivers as a Giant tear-jerker",
+      "title": "'Mr. Irrelevant': John Tuggle's story delivers as a Giants tear-jerker",
       "summary": "Onetime New York Giants fullback and special-teamer John Tuggle is the subject of a new movie being released in theaters nationwide on Christmas Day.",
       "publishedAt": "2026-12-24T14:06:19Z",
       "teamIds": [
@@ -126,7 +193,9 @@
       "summary": null,
       "publishedAt": "2026-12-24T13:43:17Z",
       "teamIds": [
-        "2"
+        "2",
+        "6",
+        "23"
       ]
     },
     {
@@ -1325,6 +1394,18 @@
       "teamIds": []
     },
     {
+      "id": "2b86b8baea5d4874",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/naughty-or-nice-projected-playoff-teams-super-bowl-chances",
+      "title": "Naughty or Nice? Sorting projected playoff teams by Super Bowl chances, with tough call on Chiefs and Lions",
+      "summary": "Kansas City and Detroit are seemingly headed in opposite directions, but where do they land on these lists?",
+      "publishedAt": "2026-12-23T16:17:51Z",
+      "teamIds": [
+        "8",
+        "12"
+      ]
+    },
+    {
       "id": "924fe4a3a82218be",
       "source": "espn",
       "url": "https://espn.com/video/clip/_/id/50867130/why-jaylen-warren-no-longer-fantasy-starter",
@@ -1561,82 +1642,6 @@
       "teamIds": [
         "14",
         "26"
-      ]
-    },
-    {
-      "id": "e7b32f48b87259f5",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jayden-daniels-no-excuse-for-how-ive-played-i-hold-myself-to-a-higher-standard",
-      "title": "Jayden Daniels: No excuse for how I've played, I hold myself to a higher standard",
-      "summary": "The Commanders changed offensive coordinators heading into this season, but the change to David Blough has not resulted in the kind of production that the team hoped to see to this point in the season.",
-      "publishedAt": "2026-12-23T14:00:10Z",
-      "teamIds": [
-        "28"
-      ]
-    },
-    {
-      "id": "95fc10a563aa833c",
-      "source": "cbs",
-      "url": "https://cbssports.com/nba/news/nba-13b-las-vegas-expansion-cfb-transfer-portal-qbs-schottenheimer-cowboys-nfl",
-      "title": "Inside NBA's $13B Las Vegas expansion; top transfer portal QBs; Brian Schottenheimer on hot seat?",
-      "summary": "Plus, Pete Prisco's Week 16 NFL Power Rankings",
-      "publishedAt": "2026-12-23T13:37:15Z",
-      "teamIds": []
-    },
-    {
-      "id": "6e9d978fd027bee8",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/trent-mcduffie-on-jaxon-smith-njigba-ive-seen-it-from-a-distance-excited-for-the-challenge",
-      "title": "Trent McDuffie on Jaxon Smith-Njigba: I've seen it from a distance, excited for the challenge",
-      "summary": "The Rams traded for Trent McDuffie in the offseason to give themselves a No. 1 cornerback to pit against the top opposing receivers from other teams and the most imposing player on that list will be on the other side of the field on Friday night.",
-      "publishedAt": "2026-12-23T13:15:45Z",
-      "teamIds": [
-        "14"
-      ]
-    },
-    {
-      "id": "b9c08e1fedf41355",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/colston-loveland-on-playing-friday-could-be-a-christmas-miracle",
-      "title": "Colston Loveland on playing Friday: Could be a Christmas miracle",
-      "summary": "Bears tight end Colston Loveland has been out since hurting his knee in the team's Thanksgiving Day win over the Lions, but the prospect of a holiday return is on the table.",
-      "publishedAt": "2026-12-23T13:00:11Z",
-      "teamIds": [
-        "3",
-        "8"
-      ]
-    },
-    {
-      "id": "b3891cb33d9e4531",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/chase-young-cam-jordan-taught-me-to-work-like-a-pro-in-washington-they-just-gave-it-to-me",
-      "title": "Chase Young: Cam Jordan taught me to work like a pro, in Washington they just gave it to me",
-      "summary": "\"Cam doesn't realize how much I've learned from him, just watching him, observing him,\" Young said. \"He taught me how to be a pro at the highest level.\"",
-      "publishedAt": "2026-12-23T12:49:17Z",
-      "teamIds": []
-    },
-    {
-      "id": "9051894ce67610d8",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/afc-playoff-picture-ranking-wild-card-contenders-week-16",
-      "title": "AFC playoff picture: Ranking wild card contenders in Week 16 after Patriots stun Chiefs",
-      "summary": "The difference between the No. 5 seed and the first team out is minuscule",
-      "publishedAt": "2026-12-23T12:42:10Z",
-      "teamIds": [
-        "12",
-        "17"
-      ]
-    },
-    {
-      "id": "a3e24a306ea02634",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/nfl-week-16-super-bowl-stock-report-lions-bengals-division-races",
-      "title": "Week 16 Super Bowl stock report: Lions become complete team, Bengals go cold in tight division races",
-      "summary": "We assess the NFL title race after Week 15 and identify four upcoming games that could reshape the Super Bowl picture",
-      "publishedAt": "2026-12-23T12:40:04Z",
-      "teamIds": [
-        "4",
-        "8"
       ]
     }
   ]
