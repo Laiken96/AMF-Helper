@@ -1,7 +1,40 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T23:04:26Z",
+  "updatedAt": "2026-12-24T23:47:23Z",
   "items": [
+    {
+      "id": "a0d280be2b8b8bd9",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-s-dillon-thieneman-clears-concussion-protocol-set-to-play-friday",
+      "title": "Bears S Dillon Thieneman clears concussion protocol, set to play Friday",
+      "summary": "The Bears updated their injury report for Friday's game against the Packers on Thursday evening.",
+      "publishedAt": "2026-12-24T23:35:47Z",
+      "teamIds": [
+        "3",
+        "9"
+      ]
+    },
+    {
+      "id": "699d59d3c55fba5c",
+      "source": "espn",
+      "url": "https://espn.com/fantasy/football/story/_/page/FFSundayInactives-50858086/fantasy-football-injuries-nfl-week-16-inactive-active",
+      "title": "Fantasy football Week 16 inactives: Who's in and who's out?",
+      "summary": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
+      "publishedAt": "2026-12-24T23:19:40Z",
+      "teamIds": []
+    },
+    {
+      "id": "2e7b9dc482a8146b",
+      "source": "espn",
+      "url": "https://espn.com/nfl/preview?gameId=401873152",
+      "title": "Titans' Cam Ward faces Raiders' Fernando Mendoza in a rare matchup of No. 1 pick QBs",
+      "summary": "If their college history is any indication, Sunday's meeting involving quarterbacks Cam Ward of Tennessee and Fernando Mendoza of Las Vegas should make for quite an offensive show.",
+      "publishedAt": "2026-12-24T23:05:33Z",
+      "teamIds": [
+        "13",
+        "10"
+      ]
+    },
     {
       "id": "cfd1ee44a5ba50ec",
       "source": "espn",
@@ -32,6 +65,18 @@
       "title": "Seahawks and Rams set for Christmas Day showdown with playoff implications",
       "summary": "The Los Angeles Rams and Seattle Seahawks will face each other twice in the final three games of the regular season — beginning on Christmas Day — in matchups with major playoff implications.",
       "publishedAt": "2026-12-24T22:47:33Z",
+      "teamIds": [
+        "14",
+        "26"
+      ]
+    },
+    {
+      "id": "19d99265e5ff282b",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/zach-charbonnet-concussion-ruled-out-joe-mixon-seahawks-debut-christmas-rams",
+      "title": "Zach Charbonnet (concussion) ruled out, Joe Mixon likely to make Seahawks debut on Christmas vs. Rams",
+      "summary": "Mixon has not played since the end of the 2024 season",
+      "publishedAt": "2026-12-24T22:45:40Z",
       "teamIds": [
         "14",
         "26"
@@ -1637,51 +1682,6 @@
       "publishedAt": "2026-12-23T21:22:28Z",
       "teamIds": [
         "23"
-      ]
-    },
-    {
-      "id": "6ab38587ce5fbc5f",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50868781/sources-eagles-put-saquon-barkley-season-ending-ir",
-      "title": "Eagles place Saquon Barkley on IR, ending RB's injury-plagued season",
-      "summary": "The Eagles placed Saquon Barkley on IR, bringing the star RB's injury-plagued season to an end.",
-      "publishedAt": "2026-12-23T21:21:38Z",
-      "teamIds": [
-        "21"
-      ]
-    },
-    {
-      "id": "308571a269aaf0b7",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/shane-day-i-told-quentin-johnston-to-catch-1-000-balls-a-day-its-on-you-to-change",
-      "title": "Shane Day: I told Quentin Johnston to catch 1,000 balls a day, it's on you to change",
-      "summary": "Since entering the league as the No. 21 overall pick in the 2023 draft, Chargers receiver Quentin Johnston has had issues with drops.",
-      "publishedAt": "2026-12-23T21:18:10Z",
-      "teamIds": [
-        "24"
-      ]
-    },
-    {
-      "id": "e3b747d64cf3c41a",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/saquon-barkley-headed-to-ir-jalen-carter-questionable-for-thursday",
-      "title": "Saquon Barkley headed to IR; Jalen Carter questionable for Thursday",
-      "summary": "The Eagles ruled out running back Saquon Barkley with a stinger.",
-      "publishedAt": "2026-12-23T21:17:50Z",
-      "teamIds": [
-        "21"
-      ]
-    },
-    {
-      "id": "826a900b3c39be9e",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-eagles-draws-only-14-711-million-on-saturday",
-      "title": "Seahawks-Eagles draws only 14.711 million on Saturday",
-      "summary": "The NFL realizes the value of peeling games away from the cluster of Sunday afternoon games and dropping them into standalone windows.",
-      "publishedAt": "2026-12-23T21:09:54Z",
-      "teamIds": [
-        "21",
-        "26"
       ]
     }
   ]
