@@ -1,12 +1,48 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T23:47:47Z",
+  "updatedAt": "2026-12-24T00:47:28Z",
   "items": [
+    {
+      "id": "658bedb6680d640f",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50869763/denver-broncos-illness-ahead-christmas-day-buffalo-bills",
+      "title": "Five Broncos hit with illness ahead of Christmas Day game against Bills",
+      "summary": "As a Christmas Day showdown against the Buffalo Bills approaches, the Denver Broncos have had five players miss practice over the past two days because of illness.",
+      "publishedAt": "2026-12-24T00:26:37Z",
+      "teamIds": [
+        "2",
+        "7"
+      ]
+    },
+    {
+      "id": "3e49f63f79c71d17",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-rule-out-four-wr-tank-dell-is-questionable",
+      "title": "Texans rule out four; WR Tank Dell is questionable",
+      "summary": "The Texans ruled out four players for Thursday's game against the Eagles.",
+      "publishedAt": "2026-12-24T00:04:11Z",
+      "teamIds": [
+        "34",
+        "21"
+      ]
+    },
+    {
+      "id": "9fb7430330ea59f2",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/nfl-week-16-injuries-rams-davante-adams-ruled-out-2026",
+      "title": "NFL Week 16 injuries: Rams' Davante Adams ruled out, Bijan Robinson misses practice for Falcons",
+      "summary": "Several stars are dealing with injuries ahead of the NFL's Christmas slate, with key absences confirmed and playoff contenders monitoring important players",
+      "publishedAt": "2026-12-23T23:52:28Z",
+      "teamIds": [
+        "1",
+        "14"
+      ]
+    },
     {
       "id": "9c93249e90aa2523",
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50869470/packers-micah-parsons-santa-christmas-explanation",
-      "title": "Packers' Micah Parsons on Santa Claus: 'Daddy got you these gifts':",
+      "title": "Packers' Micah Parsons on Santa Claus: 'Daddy got you these gifts'",
       "summary": "Ahead of the Packers' Christmas Day matchup against the Bears, Parsons explains why he doesn't let his kids believe in Santa Claus.",
       "publishedAt": "2026-12-23T23:44:44Z",
       "teamIds": [
@@ -52,7 +88,7 @@
       "id": "e37893db16f43452",
       "source": "pft",
       "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/myles-garrett-remains-out-of-practice-davante-adams-limited-again",
-      "title": "Myles Garrett remains out of practice",
+      "title": "Myles Garrett remains out of practice; Davante Adams limited but won't play Friday",
       "summary": "Rams wide receiver Davante Adams remained limited in Wednesday's practice.",
       "publishedAt": "2026-12-23T23:16:22Z",
       "teamIds": [
@@ -1617,41 +1653,6 @@
       "teamIds": [
         "7",
         "13"
-      ]
-    },
-    {
-      "id": "510285fbdb221de7",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/zac-taylor-defends-keeping-bengals-starters-in-game-late-in-blowout-loss-to-the-panthers",
-      "title": "Zac Taylor defends keeping Bengals starters in game late in blowout loss to the Panthers",
-      "summary": "Bengals running back Chase Brown's status for Week 16 is in question due to an ankle injury and quarterback Joe Burrow is going to be limited in practice this week due to soreness, but neither situation has head coach Zac Taylor second-guessing his decisions to keep them in last Sunday's blowout loss to the Panthers in the fourth quarter.",
-      "publishedAt": "2026-12-22T21:21:00Z",
-      "teamIds": [
-        "29",
-        "4"
-      ]
-    },
-    {
-      "id": "31f6e57049f46074",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jacoby-brissett-will-start-at-qb-for-ravens-against-browns-in-week-16",
-      "title": "Jacoby Brissett will start at QB for Ravens against Browns in Week 16",
-      "summary": "On Monday, Ravens head coach Jesse Minter did not rule out moving quarterback Joe Fagnano up to start at quarterback now that the team has been officially eliminated from postseason contention.",
-      "publishedAt": "2026-12-22T21:17:51Z",
-      "teamIds": [
-        "33",
-        "5"
-      ]
-    },
-    {
-      "id": "d439b4391840095f",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-sign-dt-jaden-crumedy-from-practice-squad",
-      "title": "Texans sign DT Jaden Crumedy from practice squad",
-      "summary": "The Texans signed defensive tackle from their practice squad to the 53-player roster, the team announced Tuesday.",
-      "publishedAt": "2026-12-22T21:11:23Z",
-      "teamIds": [
-        "34"
       ]
     }
   ]
