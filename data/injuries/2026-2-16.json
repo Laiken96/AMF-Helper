@@ -1227,7 +1227,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-24T21:20:31Z",
+    "takenAt": "2026-12-24T21:30:37Z",
     "games": [
       {
         "gameId": "401873140",
@@ -1965,7 +1965,7 @@
             "roles": [
               "rushing"
             ],
-            "status": null
+            "status": "Questionable"
           },
           {
             "athleteId": "5083076",
@@ -2536,6 +2536,16 @@
       "name": "Bijan Robinson",
       "pos": "RB",
       "teamAbbr": "ATL",
+      "kind": "neu",
+      "from": null,
+      "to": "Questionable"
+    },
+    {
+      "gameId": "401873149",
+      "athleteId": "4685702",
+      "name": "Quinshon Judkins",
+      "pos": "RB",
+      "teamAbbr": "CLE",
       "kind": "neu",
       "from": null,
       "to": "Questionable"
