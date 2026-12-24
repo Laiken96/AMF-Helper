@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "season": 2026,
+  "seasonType": 2,
+  "week": 16,
+  "updatedAt": "2026-12-24T19:20:49Z",
+  "model": "claude-haiku-5-5",
+  "opinions": [
+    {
+      "gameId": "401873140",
+      "createdAt": "2026-12-24T19:20:49Z",
+      "winnerTeamId": "34",
+      "pWinner": 0.6,
+      "marketPickTeamId": "34",
+      "marketProb": 0.6849,
+      "reasoning": "Die Eagles fehlen mit Jalen Hurts (Blutgerinnsel, Saison beendet), Joe Milton III, Saquon Barkley und Riq Woolen, und Tanner McKee startet mit einer schwachen Bilanz aus drei Spielen als Quarterback. Die Texans haben zwar auch vier Ausfälle in der Startformation, aber mit Tank Dell nur einen fraglichen Spieler im Receiving-Bereich, was die Gesamtlage für Houston etwas besser erscheinen lässt.",
+      "sources": [
+        {
+          "title": "Eagles-Texans Final Injury Report: Saquon Barkley among 6 players ruled OUT",
+          "url": "https://www.bleedinggreennation.com/philadelphia-eagles-injuries/194869/eagles-texans-final-injury-report-saquon-barkley-among-6-players-ruled-out"
+        },
+        {
+          "title": "Eagles injury tracker for the Texans game",
+          "url": "https://eaglesnews.org/eagles-injury-tracker/"
+        },
+        {
+          "title": "Eagles to start QB Tanner McKee vs. Texans on Thursday",
+          "url": "https://www.yardbarker.com/nfl/articles/eagles_to_start_qb_tanner_mckee_vs_texans_on_thursday/s1_17049_44748018"
+        },
+        {
+          "title": "Eagles Confirm QB Decision Ahead of Christmas Eve Texans Game",
+          "url": "https://athlonsports.com/nfl/philadelphia-eagles/philadelphia-eagles-tanner-mckee-joe-milton-injury-cole-payton-christmas-eve-houston-texans"
+        }
+      ]
+    }
+  ]
+}
