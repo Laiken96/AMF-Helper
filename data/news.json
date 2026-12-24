@@ -1,7 +1,62 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T01:47:24Z",
+  "updatedAt": "2026-12-24T02:44:12Z",
   "items": [
+    {
+      "id": "6e5f0c00d24259db",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50870457/oc-shane-day-says-chargers-need-fix-turnover-issue",
+      "title": "Shane Day says Chargers 'need to fix' turnover issue",
+      "summary": "Chargers interim offensive coordinator Shane Day issued a straightforward challenge to the offense after several mishaps in their Week 15 loss to the 49ers.",
+      "publishedAt": "2026-12-24T02:43:16Z",
+      "teamIds": [
+        "24"
+      ]
+    },
+    {
+      "id": "5c04316b98ecea68",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/kelvin-sheppard-jack-campbell-has-his-eyes-set-on-a-certain-goal",
+      "title": "Kelvin Sheppard: Jack Campbell has his eyes set on a certain goal",
+      "summary": "Mike Tirico, NBC's play-by-play announcer for Sunday Night Football, updated Jack Campbell's recovery during the Lions-Vikings game.",
+      "publishedAt": "2026-12-24T02:30:23Z",
+      "teamIds": [
+        "8",
+        "16"
+      ]
+    },
+    {
+      "id": "05e691e7dc55f527",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/pft-live-takes-a-break-but-multiple-episodes-of-pftpm-are-coming",
+      "title": "PFT Live takes a break, but multiple episodes of PFTPM are coming",
+      "summary": "The Christmas holiday has arrived.",
+      "publishedAt": "2026-12-24T02:21:35Z",
+      "teamIds": []
+    },
+    {
+      "id": "a538fec67e886a9f",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/carson-beck-ready-for-a-second-chance-to-start",
+      "title": "Carson Beck ready for a second chance to start",
+      "summary": "Carson Beck was named the Cardinals' starter in Week 10 and was expected to start the team's final eight games.",
+      "publishedAt": "2026-12-24T02:05:45Z",
+      "teamIds": [
+        "22"
+      ]
+    },
+    {
+      "id": "a9de40bc95e1afc2",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-chiefs-delivers-a-season-high-23-4-million-viewers-for-monday-night-football",
+      "title": "Patriots-Chiefs delivers a season-high 23.4 million viewers for Monday Night Football",
+      "summary": "Monday night's upset of the Chiefs by the Patriots delivered for the umpteen Disney networks that televised the game.",
+      "publishedAt": "2026-12-24T01:57:35Z",
+      "teamIds": [
+        "12",
+        "17"
+      ]
+    },
     {
       "id": "b53bafc5a50bff1b",
       "source": "espn",
@@ -1589,67 +1644,6 @@
       "publishedAt": "2026-12-22T22:45:58Z",
       "teamIds": [
         "12"
-      ]
-    },
-    {
-      "id": "16d1504fbe132dc9",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/dolphins-sign-ot-alan-herron-off-saints-practice-squad",
-      "title": "Dolphins sign OT Alan Herron off Saints' practice squad",
-      "summary": "The Dolphins signed offensive tackle Alan Herron off the Saints' practice squad, the team announced Tuesday.",
-      "publishedAt": "2026-12-22T22:42:59Z",
-      "teamIds": [
-        "15",
-        "18"
-      ]
-    },
-    {
-      "id": "f6b0e9c93d0a9fd0",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/colts-put-lb-c-j-allen-dl-grover-stewart-on-ir",
-      "title": "Colts put LB C.J. Allen, DL Grover Stewart on IR",
-      "summary": "The Colts announced on Tuesday that a pair of defensive players will miss the rest of the season.",
-      "publishedAt": "2026-12-22T22:38:32Z",
-      "teamIds": [
-        "11"
-      ]
-    },
-    {
-      "id": "8115541d2e3c2e4c",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/cowboys-rams-draws-much-larger-audience-for-cbs-than-bears-bills",
-      "title": "Cowboys-Rams draws much larger audience for CBS than Bears-Bills",
-      "summary": "When it comes to TV audiences for NFL games, matchups matter.",
-      "publishedAt": "2026-12-22T22:15:14Z",
-      "teamIds": [
-        "2",
-        "3",
-        "6",
-        "14"
-      ]
-    },
-    {
-      "id": "42a5def90330d911",
-      "source": "cbs",
-      "url": "https://cbssports.com/betting/news/nfl-odds-picks-predictions-bets-week-16-2026",
-      "title": "Week 16 NFL odds, picks, predictions: Computer model backs Browns and Falcons",
-      "summary": "SportsLine's advanced model has simulated every game on the Week 16 NFL schedule 10,000 times and locked in its NFL best bets today",
-      "publishedAt": "2026-12-22T22:15:07Z",
-      "teamIds": [
-        "1",
-        "5"
-      ]
-    },
-    {
-      "id": "29c1f73ca1a62870",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-mike-mcglinchey-has-high-ankle-sprain-but-not-ruled-out-for-christmas-vs-bills",
-      "title": "Report: Mike McGlinchey has high-ankle sprain, but not ruled out for Christmas vs. Bills",
-      "summary": "There is some more clarity on the ankle injury to Broncos offensive tackle Mike McGlinchey.",
-      "publishedAt": "2026-12-22T21:58:10Z",
-      "teamIds": [
-        "2",
-        "7"
       ]
     }
   ]
