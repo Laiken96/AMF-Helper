@@ -1,7 +1,16 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T17:47:26Z",
+  "updatedAt": "2026-12-24T17:49:05Z",
   "items": [
+    {
+      "id": "cc989cdd67d6818f",
+      "source": "espn",
+      "url": "https://espn.com/fantasy/football/story/_/id/50874333/draftkings-nfl-dfs-values-week-16",
+      "title": "DraftKings DFS cheat sheet: Best values for Sunday's main slate",
+      "summary": "Build a winning DFS lineup with our DraftKings NFL Week 16 cheat sheet identifying the best stacks and values",
+      "publishedAt": "2026-12-24T17:48:23Z",
+      "teamIds": []
+    },
     {
       "id": "e7804e838213b7f4",
       "source": "pft",
@@ -1491,6 +1500,15 @@
       ]
     },
     {
+      "id": "fa3500e174342cf2",
+      "source": "cbs",
+      "url": "https://cbssports.com/betting/news/nfl-odds-picks-brinsons-best-bets-player-props-anytime-td-scorers-for-nfl-week-16-christmas-day-slate",
+      "title": "NFL odds, picks: Brinson's best bets, player props, anytime TD scorers for NFL Week 16 Christmas Day slate",
+      "summary": "CBS Sports NFL expert Will Brinson shares his top picks and props for an exciting Christmas Day NFL tripleheader",
+      "publishedAt": "2026-12-23T16:42:03Z",
+      "teamIds": []
+    },
+    {
       "id": "f39687e9d4fdd270",
       "source": "espn",
       "url": "https://espn.com/video/clip/_/id/50867278/cowboys-shortcomings-jerry-jones-fault",
@@ -1627,30 +1645,6 @@
       "summary": null,
       "publishedAt": "2026-12-23T15:42:35Z",
       "teamIds": []
-    },
-    {
-      "id": "b15a4c2a32a7c5b4",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/james-cooks-contract-becomes-more-and-more-glaring",
-      "title": "James Cook's contract becomes more and more glaring",
-      "summary": "In 2025, Bills running back James Cook III held in until he got the contract his first three seasons justified.",
-      "publishedAt": "2026-12-23T15:37:04Z",
-      "teamIds": [
-        "2"
-      ]
-    },
-    {
-      "id": "7892ad8f129d5c93",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/steelers-patriots-browns-are-all-underdogs-in-week-16-as-playoff-race-heats-up",
-      "title": "Steelers, Patriots, Browns are all underdogs in Week 16 as playoff race heats up",
-      "summary": "The three teams fighting for the final two AFC playoff berths are all expected to lose on Sunday.",
-      "publishedAt": "2026-12-23T15:33:56Z",
-      "teamIds": [
-        "5",
-        "17",
-        "23"
-      ]
     }
   ]
 }
