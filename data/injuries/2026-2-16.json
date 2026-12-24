@@ -1227,7 +1227,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-24T21:30:37Z",
+    "takenAt": "2026-12-24T22:00:49Z",
     "games": [
       {
         "gameId": "401873140",
@@ -2152,7 +2152,7 @@
             "roles": [
               "receiving"
             ],
-            "status": "Questionable"
+            "status": null
           },
           {
             "athleteId": "4837248",
@@ -2556,6 +2556,16 @@
       "name": "DeMario Douglas",
       "pos": "WR",
       "teamAbbr": "NE",
+      "kind": "weg",
+      "from": "Questionable",
+      "to": null
+    },
+    {
+      "gameId": "401873152",
+      "athleteId": "4432665",
+      "name": "Brock Bowers",
+      "pos": "TE",
+      "teamAbbr": "LV",
       "kind": "weg",
       "from": "Questionable",
       "to": null
