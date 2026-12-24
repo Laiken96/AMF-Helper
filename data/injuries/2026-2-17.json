@@ -6,7 +6,7 @@
   "baselineFrom": "2026-12-31T05:00:00Z",
   "baseline": null,
   "current": {
-    "takenAt": "2026-12-24T20:47:21Z",
+    "takenAt": "2026-12-24T21:47:40Z",
     "games": [
       {
         "gameId": "401873156",
@@ -121,6 +121,17 @@
             "status": "Questionable"
           },
           {
+            "athleteId": "4889929",
+            "name": "Quinn Ewers",
+            "pos": "QB",
+            "teamId": "30",
+            "teamAbbr": "JAX",
+            "roles": [
+              "qb"
+            ],
+            "status": "Questionable"
+          },
+          {
             "athleteId": "2976212",
             "name": "Stefon Diggs",
             "pos": "WR",
@@ -129,7 +140,7 @@
             "roles": [
               "receiving"
             ],
-            "status": "Questionable"
+            "status": null
           },
           {
             "athleteId": "4426348",
@@ -403,7 +414,7 @@
             "roles": [
               "rushing"
             ],
-            "status": null
+            "status": "Questionable"
           },
           {
             "athleteId": "5083076",
@@ -477,7 +488,7 @@
             "roles": [
               "rushing"
             ],
-            "status": "Questionable"
+            "status": null
           },
           {
             "athleteId": "4262921",
@@ -1124,7 +1135,7 @@
             "roles": [
               "receiving"
             ],
-            "status": "Questionable"
+            "status": null
           },
           {
             "athleteId": "4431452",
