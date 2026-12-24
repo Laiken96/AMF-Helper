@@ -1227,7 +1227,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-24T20:50:28Z",
+    "takenAt": "2026-12-24T21:10:29Z",
     "games": [
       {
         "gameId": "401873140",
@@ -1624,7 +1624,7 @@
             "roles": [
               "rushing"
             ],
-            "status": "Questionable"
+            "status": null
           },
           {
             "athleteId": "4262921",
@@ -2475,6 +2475,16 @@
       "name": "Joe Burrow",
       "pos": "QB",
       "teamAbbr": "CIN",
+      "kind": "weg",
+      "from": "Questionable",
+      "to": null
+    },
+    {
+      "gameId": "401873147",
+      "athleteId": "3042519",
+      "name": "Aaron Jones Sr.",
+      "pos": "RB",
+      "teamAbbr": "MIN",
       "kind": "weg",
       "from": "Questionable",
       "to": null
