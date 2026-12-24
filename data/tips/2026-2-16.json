@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 16,
-  "updatedAt": "2026-12-24T00:47:25Z",
+  "updatedAt": "2026-12-24T01:47:21Z",
   "maxDeviations": 0,
   "tips": [
     {
@@ -35,10 +35,10 @@
       "gameId": "401873141",
       "kickoffUtc": "2026-12-25T18:00:00Z",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spreadHome": -3.5,
-        "overUnder": 47.5,
-        "fetchedAt": "2026-12-23T23:47:37Z"
+        "overUnder": 48.5,
+        "fetchedAt": "2026-12-24T01:47:21Z"
       },
       "pHome": 0.6023,
       "pickTeamId": "3",
@@ -211,13 +211,13 @@
       "kickoffUtc": "2026-12-27T18:00:00Z",
       "odds": {
         "provider": "DraftKings",
-        "spreadHome": -6,
+        "spreadHome": -6.5,
         "overUnder": 44.5,
-        "fetchedAt": "2026-12-23T04:47:26Z"
+        "fetchedAt": "2026-12-24T01:47:21Z"
       },
-      "pHome": 0.6716,
+      "pHome": 0.6849,
       "pickTeamId": "18",
-      "pickProb": 0.6716,
+      "pickProb": 0.6849,
       "level": "favorit",
       "deviation": false,
       "firstPickTeamId": "18",
@@ -285,10 +285,10 @@
       "gameId": "401873151",
       "kickoffUtc": "2026-12-27T18:00:00Z",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spreadHome": -2.5,
-        "overUnder": 40.5,
-        "fetchedAt": "2026-12-23T19:47:23Z"
+        "overUnder": 41.5,
+        "fetchedAt": "2026-12-24T01:47:21Z"
       },
       "pHome": 0.5735,
       "pickTeamId": "20",
@@ -386,13 +386,13 @@
       "kickoffUtc": "2026-12-29T01:15:00Z",
       "odds": {
         "provider": "DraftKings",
-        "spreadHome": -5.5,
+        "spreadHome": -6,
         "overUnder": 50.5,
-        "fetchedAt": "2026-12-23T20:47:37Z"
+        "fetchedAt": "2026-12-24T01:47:21Z"
       },
-      "pHome": 0.6581,
+      "pHome": 0.6716,
       "pickTeamId": "8",
-      "pickProb": 0.6581,
+      "pickProb": 0.6716,
       "level": "favorit",
       "deviation": false,
       "firstPickTeamId": "8",
@@ -419,7 +419,7 @@
       "gameId": "401873155",
       "slot": "monday",
       "homePoints": 28,
-      "awayPoints": 23,
+      "awayPoints": 22,
       "basis": "quote"
     }
   ]
