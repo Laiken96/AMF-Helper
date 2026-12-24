@@ -1,7 +1,100 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T13:47:30Z",
+  "updatedAt": "2026-12-24T14:47:24Z",
   "items": [
+    {
+      "id": "3cc4a690e47a1806",
+      "source": "espn",
+      "url": "https://espn.com/fantasy/football/story/_/id/50857690/fantasy-playbook-projections-lineup-locks-week-16-shadow",
+      "title": "Fantasy playbook: Week 16's lineup locks and projected scores for each game",
+      "summary": "An all-encompassing look at the matchups to exploit or avoid and lineup locks in fantasy, as well as projected scores for all NFL games.",
+      "publishedAt": "2026-12-24T14:42:11Z",
+      "teamIds": []
+    },
+    {
+      "id": "a9d2bca30537434a",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/the-rams-and-commanders-fact-elimination-this-weekend",
+      "title": "The Rams and Commanders face elimination this weekend",
+      "summary": "The Dream Team could soon achieve nightmare status.",
+      "publishedAt": "2026-12-24T14:37:58Z",
+      "teamIds": [
+        "14",
+        "28"
+      ]
+    },
+    {
+      "id": "db956258be6810f7",
+      "source": "espn",
+      "url": "https://espn.com/espn/betting/story/_/id/50865388/nfl-bets-nfc-north-playoff-race-bears-lions-vikings",
+      "title": "Who will win the NFC North? Best bets to take the division",
+      "summary": "Three weeks remain in the NFL regular season. Who will come out on top in the hotly contested NFC North?",
+      "publishedAt": "2026-12-24T14:37:34Z",
+      "teamIds": [
+        "3",
+        "8",
+        "9",
+        "16"
+      ]
+    },
+    {
+      "id": "5f688b6a3ca8ed2e",
+      "source": "espn",
+      "url": "https://espn.com/espn/betting/story/_/id/50444161/nfl-week-16-odds-texans-eagles-betting-preview-props",
+      "title": "Best bets for Texans-Eagles on Christmas Eve: Tips, analysis and prop plays",
+      "summary": "Odds, analysis and recommended plays to help you bet Thursday night's game between the Texans and Eagles.",
+      "publishedAt": "2026-12-24T14:36:20Z",
+      "teamIds": [
+        "34",
+        "21"
+      ]
+    },
+    {
+      "id": "e919c443faef30b9",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50872930/how-shedeur-sanders-secure-browns-qb-job-moving-forward",
+      "title": "How Shedeur Sanders can secure Browns' QB job moving forward",
+      "summary": null,
+      "publishedAt": "2026-12-24T14:30:01Z",
+      "teamIds": [
+        "5"
+      ]
+    },
+    {
+      "id": "0dc08b6006e39811",
+      "source": "cbs",
+      "url": "https://cbssports.com/betting/news/nfl-odds-picks-spread-predictions-best-bets-today-week-16-2026",
+      "title": "Week 16 NFL odds, picks, predictions: Computer model backs Browns and Falcons",
+      "summary": "SportsLine's advanced model has simulated every game on the Week 16 NFL schedule 10,000 times and locked in its NFL best bets today",
+      "publishedAt": "2026-12-24T14:14:13Z",
+      "teamIds": [
+        "1",
+        "5"
+      ]
+    },
+    {
+      "id": "04a4f14bc2a46f5f",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/nfl-expert-picks-for-49ers-chiefs-loaded-week-16-christmas-wish-lists-for-nba-mlb-teams",
+      "title": "NFL expert picks for 49ers-Chiefs, loaded Week 16; Christmas wish lists for NBA, MLB teams",
+      "summary": "Plus, Tom Fornelli knows who's been naughty or nice in the sports world",
+      "publishedAt": "2026-12-24T14:13:22Z",
+      "teamIds": [
+        "12",
+        "25"
+      ]
+    },
+    {
+      "id": "2a66f7ae045a8689",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50869839/mr-irrelevant-new-york-giants-movie",
+      "title": "'Mr. Irrelevant': John Tuggle's story delivers as a Giant tear-jerker",
+      "summary": "Onetime New York Giants fullback and special-teamer John Tuggle is the subject of a new movie being released in theaters nationwide on Christmas Day.",
+      "publishedAt": "2026-12-24T14:06:19Z",
+      "teamIds": [
+        "19"
+      ]
+    },
     {
       "id": "9d56a509429ce4c7",
       "source": "pft",
@@ -11,6 +104,18 @@
       "publishedAt": "2026-12-24T13:43:53Z",
       "teamIds": [
         "15"
+      ]
+    },
+    {
+      "id": "9b93b6b4a10591ed",
+      "source": "cbs",
+      "url": "https://cbssports.com/betting/news/eagles-vs-texans-odds-prediction-betting-preview-start-time-thursday-night-football-picks-best-bets",
+      "title": "Eagles vs. Texans odds, prediction, betting preview, start time: Thursday Night Football picks, best bets",
+      "summary": "Best bets and betting preview for Philadelphia Eagles vs. Houston Texans on Thursday Night Football",
+      "publishedAt": "2026-12-24T13:43:20Z",
+      "teamIds": [
+        "34",
+        "21"
       ]
     },
     {
@@ -1532,104 +1637,6 @@
       "teamIds": [
         "4",
         "8"
-      ]
-    },
-    {
-      "id": "2b86b8baea5d4874",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/naughty-or-nice-projected-playoff-teams-super-bowl-chances",
-      "title": "Naughty or Nice? Sorting projected playoff teams by Super Bowl chances, with tough call on Chiefs and Lions",
-      "summary": "Kansas City and Detroit are seemingly headed in opposite directions, but where do they land on these lists?",
-      "publishedAt": "2026-12-23T12:38:11Z",
-      "teamIds": [
-        "8",
-        "12"
-      ]
-    },
-    {
-      "id": "783de23b0d3b3dc3",
-      "source": "espn",
-      "url": "https://espn.com/fantasy/football/story/_/id/50861209/fantasy-football-rankings-start-sit-matchup-qb-rb-wr-te",
-      "title": "Fantasy football matchup ranks: Tucker in favorable spot; Corum faces tough test",
-      "summary": "The most and least favorable matchups in the NFL for this week's games at the four key fantasy positions.",
-      "publishedAt": "2026-12-23T12:10:23Z",
-      "teamIds": []
-    },
-    {
-      "id": "4500024d932111c5",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50858076/week-16-buzz-predictions-coaching-graziano-fowler-2026",
-      "title": "NFL Week 16 latest intel, buzz questions, news, fantasy tips: What we're hearing",
-      "summary": "Do the Denver comebacks point to clutchness or playoff concern? Will Drake Maye return for the Pats -- and when? And what's the latest on the coaching carousel?",
-      "publishedAt": "2026-12-23T11:41:58Z",
-      "teamIds": [
-        "17"
-      ]
-    },
-    {
-      "id": "f88e12b9d438bc84",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50861825/nfl-seattle-seahawks-sam-darnold-offense-rams-week-16",
-      "title": "Can Sam Darnold, Seahawks' offense stay hot in pivotal matchup vs. the Rams?",
-      "summary": "Darnold has played some of the best turnover-free football of his career. And on Christmas Day, he faces a big test with playoff implications.",
-      "publishedAt": "2026-12-23T11:23:06Z",
-      "teamIds": [
-        "26"
-      ]
-    },
-    {
-      "id": "c1378edb5b9b1300",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50860461/best-nfl-players-107-different-skills-top-traits-stats-2026",
-      "title": "Best NFL players at 107 different skills: Top QB, WR, CB, more in specific traits",
-      "summary": "We named the NFL's best players in 107 specific skill areas. Where do Jordan Love, Darnell Washington, Fred Warner and others really stand out?",
-      "publishedAt": "2026-12-23T11:16:29Z",
-      "teamIds": []
-    },
-    {
-      "id": "5bc2cc389dfa610d",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/kirk-cousins-andre-cisco-and-josh-downs-on-pace-to-play-18-games-this-season",
-      "title": "Kirk Cousins, Andre Cisco and Josh Downs on pace to play 18 games this season",
-      "summary": "Three NFL players are set to do what the league might some day ask every player to do, and play 18 games in the regular season.",
-      "publishedAt": "2026-12-23T11:10:17Z",
-      "teamIds": []
-    },
-    {
-      "id": "b5ba72ae08338aa7",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/priscos-week-16-nfl-picks-odds-predictions",
-      "title": "Prisco's Week 16 NFL picks: Bears, Bills and Seahawks all win close games on Christmas",
-      "summary": "Pete Prisco reveals all of his Week 16 picks, including the Patriots to top the Jets on the road",
-      "publishedAt": "2026-12-23T11:00:18Z",
-      "teamIds": [
-        "2",
-        "3",
-        "17",
-        "20",
-        "26"
-      ]
-    },
-    {
-      "id": "115323d125cc47a7",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50861731/packers-bears-soldier-field-loss-nfc-north-playoffs",
-      "title": "Can Packers avoid another embarrassing loss to Bears at Soldier Field?",
-      "summary": "Green Bay hopes to flip the script after suffering a pair of soul-crushing losses in Chicago late last season.",
-      "publishedAt": "2026-12-23T11:00:13Z",
-      "teamIds": [
-        "9"
-      ]
-    },
-    {
-      "id": "e7a3cf17f63d543e",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50851504/bills-broncos-matchup-afc-no-1-seed",
-      "title": "Revenge game? No. 1 seed? Bills aren't feeding into Broncos hype",
-      "summary": "With a Christmas showdown in Denver looming, Buffalo is downplaying a game with a ton of playoff implications.",
-      "publishedAt": "2026-12-23T11:00:12Z",
-      "teamIds": [
-        "2"
       ]
     }
   ]
