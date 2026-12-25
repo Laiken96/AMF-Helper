@@ -1227,7 +1227,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-24T22:00:49Z",
+    "takenAt": "2026-12-25T00:00:50Z",
     "games": [
       {
         "gameId": "401873140",
@@ -1299,7 +1299,7 @@
               "qb",
               "passing"
             ],
-            "status": "Injured Reserve"
+            "status": null
           }
         ]
       },
@@ -2460,6 +2460,16 @@
     ]
   },
   "changes": [
+    {
+      "gameId": "401873140",
+      "athleteId": "4360698",
+      "name": "Joe Milton III",
+      "pos": "QB",
+      "teamAbbr": "PHI",
+      "kind": "weg",
+      "from": "Injured Reserve",
+      "to": null
+    },
     {
       "gameId": "401873141",
       "athleteId": "4047365",
