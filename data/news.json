@@ -1,7 +1,51 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T23:47:23Z",
+  "updatedAt": "2026-12-25T00:47:26Z",
   "items": [
+    {
+      "id": "9d2bc2075cfdbc5e",
+      "source": "cbs",
+      "url": "https://cbssports.com/betting/news/texans-vs-eagles-odds-prediction-betting-preview-start-time-thursday-night-football-picks-best-bets",
+      "title": "Texans vs. Eagles odds, prediction, betting preview, start time: Thursday Night Football picks, best bets",
+      "summary": "Best bets and betting preview for Philadelphia Eagles vs. Houston Texans on Thursday Night Football",
+      "publishedAt": "2026-12-24T23:59:08Z",
+      "teamIds": [
+        "34",
+        "21"
+      ]
+    },
+    {
+      "id": "0af08e6a6fe4c197",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50875482/nfl-fashion-arrivals-week-16",
+      "title": "Cold weather, bold fashion: Will Anderson Jr. leads NFL Week 16 arrivals",
+      "summary": "NFL players set the tone in Week 16 by arriving in style.",
+      "publishedAt": "2026-12-24T23:59:07Z",
+      "teamIds": []
+    },
+    {
+      "id": "8503585d7d5303ff",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/tank-dell-is-inactive-on-thursday-night",
+      "title": "Tank Dell is inactive on Thursday night",
+      "summary": "The Texans will be missing wide receiver Tank Dell on Thursday night.",
+      "publishedAt": "2026-12-24T23:55:25Z",
+      "teamIds": [
+        "34"
+      ]
+    },
+    {
+      "id": "c02f55417b65dc4b",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-evans-deebo-samuel-remain-out-of-49ers-practice",
+      "title": "Mike Evans, Deebo Samuel remain out of 49ers practice",
+      "summary": "The two wideouts could miss Sunday's game against the Chiefs.",
+      "publishedAt": "2026-12-24T23:43:29Z",
+      "teamIds": [
+        "12",
+        "25"
+      ]
+    },
     {
       "id": "a0d280be2b8b8bd9",
       "source": "pft",
@@ -18,7 +62,7 @@
       "id": "699d59d3c55fba5c",
       "source": "espn",
       "url": "https://espn.com/fantasy/football/story/_/page/FFSundayInactives-50858086/fantasy-football-injuries-nfl-week-16-inactive-active",
-      "title": "Fantasy football Week 16 inactives: Who's in and who's out?",
+      "title": "Fantasy football Week 16 inactives: Who is playing, who is out for Friday's games",
       "summary": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
       "publishedAt": "2026-12-24T23:19:40Z",
       "teamIds": []
@@ -1637,51 +1681,6 @@
       "publishedAt": "2026-12-23T21:49:14Z",
       "teamIds": [
         "6"
-      ]
-    },
-    {
-      "id": "ae1406f75f6105b7",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/trevor-lawrence-listed-as-full-participant-in-wednesdays-practice",
-      "title": "Trevor Lawrence listed as full participant in Wednesday's practice",
-      "summary": "Jaguars quarterback Trevor Lawrence appears on track to return for Sunday’s game against the Cowboys.",
-      "publishedAt": "2026-12-23T21:31:41Z",
-      "teamIds": [
-        "6",
-        "30"
-      ]
-    },
-    {
-      "id": "36f48af2e1ed9e2c",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/eagles-place-qb-joe-milton-on-injured-reserve",
-      "title": "Eagles place QB Joe Milton on injured reserve",
-      "summary": "The Eagles officially placed running back Saquon Barkley on injured reserve Wednesday, the team announced.",
-      "publishedAt": "2026-12-23T21:31:28Z",
-      "teamIds": [
-        "21"
-      ]
-    },
-    {
-      "id": "66b78fb1e6861f32",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/eagles-saquon-barkley-out-for-season-injury-2026",
-      "title": "Eagles' Saquon Barkley out for season as injury-plagued year comes to disappointing end",
-      "summary": "The Eagles are shutting down their star running back after multiple stingers derailed what became one of the least productive seasons of his career",
-      "publishedAt": "2026-12-23T21:28:40Z",
-      "teamIds": [
-        "21"
-      ]
-    },
-    {
-      "id": "cc21f7a54a8f708a",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50868826/steelers-sign-veteran-qb-rush-place-dl-benton-ir",
-      "title": "Steelers sign veteran QB Rush to practice squad, place DL Benton on IR",
-      "summary": "The Steelers signed well-traveled quarterback Cooper Rush to the practice squad Wednesday, giving the team veteran depth behind new starter Will Howard.",
-      "publishedAt": "2026-12-23T21:22:28Z",
-      "teamIds": [
-        "23"
       ]
     }
   ]
