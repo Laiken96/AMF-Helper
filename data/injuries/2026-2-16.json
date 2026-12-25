@@ -1227,7 +1227,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-25T01:40:30Z",
+    "takenAt": "2026-12-25T16:40:41Z",
     "games": [
       {
         "gameId": "401873140",
@@ -1307,6 +1307,17 @@
         "gameId": "401873141",
         "kickoffUtc": "2026-12-25T18:00:00Z",
         "players": [
+          {
+            "athleteId": "15168",
+            "name": "Case Keenum",
+            "pos": "QB",
+            "teamId": "3",
+            "teamAbbr": "CHI",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
+          },
           {
             "athleteId": "4259545",
             "name": "D'Andre Swift",
@@ -2469,6 +2480,16 @@
       "kind": "weg",
       "from": "Injured Reserve",
       "to": null
+    },
+    {
+      "gameId": "401873141",
+      "athleteId": "15168",
+      "name": "Case Keenum",
+      "pos": "QB",
+      "teamAbbr": "CHI",
+      "kind": "neu",
+      "from": null,
+      "to": "Out"
     },
     {
       "gameId": "401873141",
