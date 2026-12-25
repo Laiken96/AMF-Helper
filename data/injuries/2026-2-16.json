@@ -1227,7 +1227,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-25T18:10:30Z",
+    "takenAt": "2026-12-25T18:20:30Z",
     "games": [
       {
         "gameId": "401873140",
@@ -1317,6 +1317,40 @@
               "qb"
             ],
             "status": "Out"
+          },
+          {
+            "athleteId": "4259545",
+            "name": "D'Andre Swift",
+            "pos": "RB",
+            "teamId": "3",
+            "teamAbbr": "CHI",
+            "roles": [
+              "rushing"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4431611",
+            "name": "Caleb Williams",
+            "pos": "QB",
+            "teamId": "3",
+            "teamAbbr": "CHI",
+            "roles": [
+              "qb",
+              "passing"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4723086",
+            "name": "Colston Loveland",
+            "pos": "TE",
+            "teamId": "3",
+            "teamAbbr": "CHI",
+            "roles": [
+              "receiving"
+            ],
+            "status": null
           },
           {
             "athleteId": "3054212",
