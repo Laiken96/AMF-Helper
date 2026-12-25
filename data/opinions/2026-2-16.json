@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 16,
-  "updatedAt": "2026-12-24T19:20:49Z",
+  "updatedAt": "2026-12-25T12:01:00Z",
   "model": "claude-haiku-5-5",
   "opinions": [
     {
@@ -30,6 +30,33 @@
         {
           "title": "Eagles Confirm QB Decision Ahead of Christmas Eve Texans Game",
           "url": "https://athlonsports.com/nfl/philadelphia-eagles/philadelphia-eagles-tanner-mckee-joe-milton-injury-cole-payton-christmas-eve-houston-texans"
+        }
+      ]
+    },
+    {
+      "gameId": "401873141",
+      "createdAt": "2026-12-25T12:01:00Z",
+      "winnerTeamId": "3",
+      "pWinner": 0.66,
+      "marketPickTeamId": "3",
+      "marketProb": 0.6023,
+      "reasoning": "Die Bears sind mit 11-3 klar besser platziert als die Packers mit 8-6 und spielen zu Hause, während bei Green Bay der Cornerback Brandon Cisse fehlt und DT Warren Brinson fraglich ist. Bei den Bears fallen mehrere Defensive Backs aus, und Colston Loveland kehrt zurück, was die Offensive stärkt. Kaltes, windiges Wetter dürfte die Partie etwas konservativer machen, ändert aber wenig am Vorteil der Bears.",
+      "sources": [
+        {
+          "title": "Packers rule out three, list one questionable vs. Bears",
+          "url": "https://www.packers.com/news/packers-rule-out-three-list-one-questionable-vs-bears-week-16-injury-report"
+        },
+        {
+          "title": "Bears Final Injury Report vs. Packers: Loveland Clears; 4 Ruled Out",
+          "url": "https://www.bleachernation.com/bears/2026/12/24/bears-injury-report-122426/"
+        },
+        {
+          "title": "Bears vs. Packers: How to Watch, Odds, Previews, Milestones and More",
+          "url": "https://www.windycitygridiron.com/chicago-bears-game-information/130604/bears-vs-packers-how-to-watch-odds-previews-milestones-and-more"
+        },
+        {
+          "title": "Packers At Bears Weather Forecast",
+          "url": "https://www.nflweather.com/games/2026/week-16/packers-at-bears"
         }
       ]
     }
