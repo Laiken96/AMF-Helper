@@ -1227,7 +1227,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-25T01:20:34Z",
+    "takenAt": "2026-12-25T01:30:43Z",
     "games": [
       {
         "gameId": "401873140",
@@ -1245,14 +1245,36 @@
             "status": null
           },
           {
+            "athleteId": "4432577",
+            "name": "C.J. Stroud",
+            "pos": "QB",
+            "teamId": "34",
+            "teamAbbr": "HOU",
+            "roles": [
+              "qb",
+              "passing"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4432708",
+            "name": "Marvin Harrison Jr.",
+            "pos": "WR",
+            "teamId": "34",
+            "teamAbbr": "HOU",
+            "roles": [
+              "receiving"
+            ],
+            "status": null
+          },
+          {
             "athleteId": "4429013",
             "name": "Tank Bigsby",
             "pos": "RB",
             "teamId": "21",
             "teamAbbr": "PHI",
             "roles": [
-              "rushing",
-              "receiving"
+              "rushing"
             ],
             "status": null
           },
@@ -1265,6 +1287,17 @@
             "roles": [
               "qb",
               "passing"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4870795",
+            "name": "Makai Lemon",
+            "pos": "WR",
+            "teamId": "21",
+            "teamAbbr": "PHI",
+            "roles": [
+              "receiving"
             ],
             "status": null
           }
