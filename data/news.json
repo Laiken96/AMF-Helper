@@ -1,7 +1,29 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T01:47:30Z",
+  "updatedAt": "2026-12-25T02:47:28Z",
   "items": [
+    {
+      "id": "f1af51ecf72604df",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50876393/eagles-lb-jeremiah-trotter-carted-knee-injury-vs-texans",
+      "title": "Eagles LB Jeremiah Trotter Jr. carted off with knee injury, ruled out vs. Texans",
+      "summary": "Eagles linebacker Jeremiah Trotter Jr. was carted off after injuring his knee in the second quarter of Thursday night's game against the Texans.",
+      "publishedAt": "2026-12-25T02:41:25Z",
+      "teamIds": [
+        "21"
+      ]
+    },
+    {
+      "id": "573e4cec21711c54",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/eagles-lb-jeremiah-trotter-jr-ruled-out-with-knee-injury",
+      "title": "Eagles LB Jeremiah Trotter Jr. ruled out with knee injury",
+      "summary": "Eagles linebacker Jeremiah Trotter Jr. was carted to the training room in the second quarter.",
+      "publishedAt": "2026-12-25T02:16:07Z",
+      "teamIds": [
+        "21"
+      ]
+    },
     {
       "id": "c8a0fee33c4f4350",
       "source": "espn",
@@ -1660,28 +1682,6 @@
       "teamIds": [
         "12",
         "25"
-      ]
-    },
-    {
-      "id": "dab13469cf13b5aa",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50868121/taylor-swift-100-bills-chiefs",
-      "title": "Chiefs workers reportedly receive holiday bonus from Taylor Swift",
-      "summary": "The pop superstar was in attendance for the Kansas City Chiefs' loss to the New England Patriots on \"Monday Night Football.\"",
-      "publishedAt": "2026-12-23T22:02:09Z",
-      "teamIds": [
-        "12"
-      ]
-    },
-    {
-      "id": "2c61f78027379a90",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-dont-expect-cade-mays-back-this-season-unsure-on-penei-sewell",
-      "title": "Lions don't expect Cade Mays back this season, unsure on Penei Sewell",
-      "summary": "Lions head coach Dan Campbell shared updates on a couple of injured offensive linemen on Wednesday.",
-      "publishedAt": "2026-12-23T22:01:20Z",
-      "teamIds": [
-        "8"
       ]
     }
   ]

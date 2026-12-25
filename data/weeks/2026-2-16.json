@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 16,
-  "fetchedAt": "2026-12-25T01:47:24Z",
+  "fetchedAt": "2026-12-25T02:47:24Z",
   "source": "espn",
   "games": [
     {
@@ -15,9 +15,9 @@
       "homeId": "21",
       "awayId": "34",
       "status": "in_progress",
-      "statusDetail": "0:34 - 1st",
-      "homeScore": 0,
-      "awayScore": 7,
+      "statusDetail": "Halftime",
+      "homeScore": 7,
+      "awayScore": 10,
       "venue": "Lincoln Financial Field",
       "neutralSite": false,
       "venueInfo": {
