@@ -1,7 +1,28 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T17:47:27Z",
+  "updatedAt": "2026-12-25T18:47:28Z",
   "items": [
+    {
+      "id": "5397a10a6c0fd8ef",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/refs-give-the-bears-some-christmas-gifts-on-17-play-94-yard-opening-touchdown-drive",
+      "title": "Refs give the Bears some Christmas gifts on 17-play, 94-yard opening touchdown drive",
+      "summary": "The officiating will be scrutinized after the Bears jumped out to a 7-0 lead over the Packers.",
+      "publishedAt": "2026-12-25T18:37:42Z",
+      "teamIds": [
+        "3",
+        "9"
+      ]
+    },
+    {
+      "id": "61a8043e245be9c9",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/troy-aikman-has-gotten-calls-from-commissioner-roger-goodell-over-in-game-commentary",
+      "title": "Troy Aikman has gotten calls from Commissioner Roger Goodell over in-game commentary",
+      "summary": "During his many years of calling NFL games, ESPN's Troy Aikman hasn't bitten his tongue when it comes to making critical comments about officiating.",
+      "publishedAt": "2026-12-25T17:56:14Z",
+      "teamIds": []
+    },
     {
       "id": "3d5b48b91e29b8e4",
       "source": "espn",
@@ -1507,14 +1528,9 @@
       "source": "cbs",
       "url": "https://cbssports.com/nfl/news/nfl-christmas-betting-guide-best-bets-player-props-anytime-td-scorers",
       "title": "NFL Christmas betting guide: Best bets, player props, anytime TD scorers for holiday games",
-      "summary": "Best bets, player props and anytime touchdown scorer picks for the holiday slate, featuring Texans-Eagles on Christmas Eve and a massive Christmas Day triple-header led by Packers-Bears",
+      "summary": "Best bets, player props and anytime touchdown scorer picks for the holiday slate",
       "publishedAt": "2026-12-24T13:11:57Z",
-      "teamIds": [
-        "3",
-        "9",
-        "34",
-        "21"
-      ]
+      "teamIds": []
     },
     {
       "id": "e4f72bbb554318cb",
@@ -1670,26 +1686,6 @@
       "publishedAt": "2026-12-24T11:13:49Z",
       "teamIds": [
         "3"
-      ]
-    },
-    {
-      "id": "0e35b756a020f34f",
-      "source": "espn",
-      "url": "https://espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances",
-      "title": "Live tracking 2026 NFL playoff picture in Week 16: Bracket, seeds, draft order",
-      "summary": "We're following the NFL playoff picture and tight races in Weeks 16-18, plus the projected draft order. Which teams will make the postseason field?",
-      "publishedAt": "2026-12-24T11:10:04Z",
-      "teamIds": []
-    },
-    {
-      "id": "e2f7f092bffa536b",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50851069/texans-losing-season-demeco-ryans-cj-stroud",
-      "title": "Losses continue to pile up for Texans' inexplicable season",
-      "summary": "Houston has been eliminated from the playoffs and will have its first losing season under coach DeMeco Ryans.",
-      "publishedAt": "2026-12-24T11:00:29Z",
-      "teamIds": [
-        "34"
       ]
     }
   ]
