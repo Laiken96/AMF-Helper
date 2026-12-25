@@ -1,7 +1,41 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T16:47:26Z",
+  "updatedAt": "2026-12-25T17:47:27Z",
   "items": [
+    {
+      "id": "3d5b48b91e29b8e4",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50878816/packers-micah-parsons-goes-grinch-reaffirms-anti-santa",
+      "title": "Packers' Micah Parsons in Grinch mode for Bears game, affirms anti-Santa stance",
+      "summary": "The Packers' Micah Parsons seemed to reaffirm his anti-Santa stance when he arrived for the Christmas Day game against the Chicago Bears wearing a Grinch mask.",
+      "publishedAt": "2026-12-25T17:25:32Z",
+      "teamIds": [
+        "9"
+      ]
+    },
+    {
+      "id": "8e6d06e6939aaf62",
+      "source": "cbs",
+      "url": "https://cbssports.com/betting/news/packers-vs-bears-picks-odds-prediction-time-betting-preview-best-bets-for-christmas-day-nfl-week-16",
+      "title": "Packers vs. Bears picks, odds, prediction, time: Betting preview, best bets for Christmas Day NFL Week 16",
+      "summary": "Here's everything bettors need to know for Packers vs. Bears on Christmas Day in NFL Week 16",
+      "publishedAt": "2026-12-25T16:55:08Z",
+      "teamIds": [
+        "3",
+        "9"
+      ]
+    },
+    {
+      "id": "37d8daddb4f080bc",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50878745/micah-parsons-arrives-grinch-pivotal-packers-matchup-chicago",
+      "title": "Micah Parsons arrives as the Grinch to pivotal Packers' matchup in Chicago",
+      "summary": null,
+      "publishedAt": "2026-12-25T16:49:27Z",
+      "teamIds": [
+        "9"
+      ]
+    },
     {
       "id": "f590f8974d12f123",
       "source": "pft",
@@ -378,9 +412,11 @@
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50876017/week-16-highlights-best-plays-touchdowns-2026",
       "title": "Week 16 NFL highlights: Best plays, moments, touchdowns, more",
-      "summary": "Check here for top moments and TDs from Week 16, starting with Thursday's Houston at Philadelphia game.",
+      "summary": "Check here for top moments and TDs from Week 16.",
       "publishedAt": "2026-12-25T01:41:58Z",
       "teamIds": [
+        "3",
+        "9",
         "34",
         "21"
       ]
@@ -1498,16 +1534,14 @@
       "id": "b9762a4f03859a29",
       "source": "cbs",
       "url": "https://cbssports.com/nfl/news/nfl-week-16-picks-expert-picks-packers-bears-bills-broncos-more",
-      "title": "NFL Week 16 picks: Our experts face off on Texans at Eagles, Packers at Bears, Bills and Broncos and more",
+      "title": "NFL Week 16 picks: Our experts face off on Packers at Bears, Bills at Broncos and more",
       "summary": "CBS Sports writers Jordan Dajani and Jared Dubin predict this weekend's top games",
       "publishedAt": "2026-12-24T12:53:37Z",
       "teamIds": [
         "2",
         "3",
         "7",
-        "9",
-        "34",
-        "21"
+        "9"
       ]
     },
     {
@@ -1657,38 +1691,6 @@
       "teamIds": [
         "34"
       ]
-    },
-    {
-      "id": "ae3d53d484c6a3cd",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50857703/eagles-coach-nick-sirianni-most-tumultuous-season-2026",
-      "title": "What awaits Nick Sirianni after most tumultuous season under his watch?",
-      "summary": "The coach's fate hangs in the balance as the Eagles sit at 4-10 ahead of Thursday's game against the Texans.",
-      "publishedAt": "2026-12-24T11:00:09Z",
-      "teamIds": [
-        "21"
-      ]
-    },
-    {
-      "id": "02e9f4813ec45b92",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/dan-campbell-cam-skattebo-has-a-style-of-running-that-you-dont-see-anymore",
-      "title": "Dan Campbell: Cam Skattebo has a style of running that you don't see anymore",
-      "summary": "\"He'll run over you, run through you, step on top of you,\" the Lions' head coach said of the Giants' running back.",
-      "publishedAt": "2026-12-24T10:21:16Z",
-      "teamIds": [
-        "8",
-        "19"
-      ]
-    },
-    {
-      "id": "262f16f103445545",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/josh-allen-closing-in-on-6-000-career-rushing-yards",
-      "title": "Josh Allen closing in on 6,000 career rushing yards",
-      "summary": "If Allen runs for 13 yards on Christmas in Denver, he'll have 6,000 yards in his career, counting both the regular season and the playoffs.",
-      "publishedAt": "2026-12-24T09:11:57Z",
-      "teamIds": []
     }
   ]
 }

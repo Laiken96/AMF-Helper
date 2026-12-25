@@ -6,7 +6,7 @@
   "baselineFrom": "2026-12-31T05:00:00Z",
   "baseline": null,
   "current": {
-    "takenAt": "2026-12-25T03:47:25Z",
+    "takenAt": "2026-12-25T17:47:24Z",
     "games": [
       {
         "gameId": "401873156",
@@ -934,6 +934,17 @@
         "kickoffUtc": "2027-01-03T21:25:00Z",
         "players": [
           {
+            "athleteId": "15168",
+            "name": "Case Keenum",
+            "pos": "QB",
+            "teamId": "3",
+            "teamAbbr": "CHI",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
+          },
+          {
             "athleteId": "4259545",
             "name": "D'Andre Swift",
             "pos": "RB",
@@ -1147,7 +1158,7 @@
               "qb",
               "passing"
             ],
-            "status": null
+            "status": "Out"
           },
           {
             "athleteId": "4569173",
