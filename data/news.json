@@ -1,7 +1,41 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T03:12:37Z",
+  "updatedAt": "2026-12-25T03:47:27Z",
   "items": [
+    {
+      "id": "cb9eecf8900d01f8",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-mcdaniel-will-participate-in-netflixs-christmas-day-broadcast",
+      "title": "Mike McDaniel will participate in Netflix's Christmas Day broadcast",
+      "summary": "Former Dolphins head coach and Chargers offensive coordinator Mike McDaniel doesn't currently have a job with an NFL team.",
+      "publishedAt": "2026-12-25T03:32:07Z",
+      "teamIds": [
+        "24",
+        "15"
+      ]
+    },
+    {
+      "id": "d36e33960e2a8cec",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/university-of-new-mexico-finds-cowboys-game-plan-before-bowl-game-at-the-ford-center",
+      "title": "University of New Mexico finds Cowboys' game plan before bowl game at The Ford Center",
+      "summary": "The University of New Mexico beat Liberty 34-20 in the Frisco Bowl on Wednesday night.",
+      "publishedAt": "2026-12-25T03:18:33Z",
+      "teamIds": [
+        "6"
+      ]
+    },
+    {
+      "id": "2a2333a4bf7f2a02",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/george-kittle-takes-over-as-comeback-player-of-the-year-favorite",
+      "title": "George Kittle takes over as Comeback Player of the Year favorite",
+      "summary": "For most of the season, Chiefs quarterback Patrick Mahomes was the clear favorite to win the NFL's Comeback Player of the Year award.",
+      "publishedAt": "2026-12-25T03:09:19Z",
+      "teamIds": [
+        "12"
+      ]
+    },
     {
       "id": "f1af51ecf72604df",
       "source": "espn",
@@ -1648,40 +1682,6 @@
       "publishedAt": "2026-12-23T22:21:04Z",
       "teamIds": [
         "23"
-      ]
-    },
-    {
-      "id": "3469d7f5d6163a5f",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50869082/daniel-jones-takes-falcons-qb1-eye-future",
-      "title": "Daniel Jones takes reins as Falcons' QB1 with focus on Sunday vs. Bucs, future",
-      "summary": "Daniel Jones will make his debut as the starting quarterback of the Falcons on Sunday with an eye toward the future.",
-      "publishedAt": "2026-12-23T22:19:50Z",
-      "teamIds": [
-        "1"
-      ]
-    },
-    {
-      "id": "d1e7f0f56a7882a5",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/cardinals-make-several-moves-but-none-involve-jeremiyah-love",
-      "title": "Cardinals make several moves, but none involve Jeremiyah Love",
-      "summary": "The Cardinals announced a handful of moves Wednesday, but they did not activate running back Jeremiyah Love from injured reserve.",
-      "publishedAt": "2026-12-23T22:15:27Z",
-      "teamIds": [
-        "22"
-      ]
-    },
-    {
-      "id": "61c0d91334eec59d",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/chiefs-c-creed-humphrey-did-not-practice-on-wednesday",
-      "title": "Chiefs C Creed Humphrey did not practice on Wednesday",
-      "summary": "Chiefs center Creed Humphrey did not practice on Wednesday, but the team is hopeful that he'll be ready to go for Sunday's game against the 49ers.",
-      "publishedAt": "2026-12-23T22:09:55Z",
-      "teamIds": [
-        "12",
-        "25"
       ]
     }
   ]
