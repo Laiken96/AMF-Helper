@@ -1227,7 +1227,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-25T20:20:32Z",
+    "takenAt": "2026-12-25T20:40:31Z",
     "games": [
       {
         "gameId": "401873140",
@@ -1805,7 +1805,7 @@
             "roles": [
               "receiving"
             ],
-            "status": "Questionable"
+            "status": "Out"
           },
           {
             "athleteId": "4430807",
@@ -1816,7 +1816,7 @@
             "roles": [
               "rushing"
             ],
-            "status": "Questionable"
+            "status": "Out"
           },
           {
             "athleteId": "3052587",
@@ -2580,7 +2580,7 @@
       "teamAbbr": "ATL",
       "kind": "neu",
       "from": null,
-      "to": "Questionable"
+      "to": "Out"
     },
     {
       "gameId": "401873146",
@@ -2590,7 +2590,7 @@
       "teamAbbr": "ATL",
       "kind": "neu",
       "from": null,
-      "to": "Questionable"
+      "to": "Out"
     },
     {
       "gameId": "401873148",
