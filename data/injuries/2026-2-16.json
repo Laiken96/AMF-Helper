@@ -1227,7 +1227,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-25T18:40:40Z",
+    "takenAt": "2026-12-25T19:40:36Z",
     "games": [
       {
         "gameId": "401873140",
@@ -1879,7 +1879,7 @@
               "qb",
               "passing"
             ],
-            "status": null
+            "status": "Out"
           },
           {
             "athleteId": "4239996",
@@ -1976,7 +1976,7 @@
             "roles": [
               "rushing"
             ],
-            "status": "Questionable"
+            "status": null
           },
           {
             "athleteId": "5083076",
@@ -2572,14 +2572,14 @@
       "to": "Questionable"
     },
     {
-      "gameId": "401873149",
-      "athleteId": "4685702",
-      "name": "Quinshon Judkins",
-      "pos": "RB",
-      "teamAbbr": "CLE",
+      "gameId": "401873148",
+      "athleteId": "4428512",
+      "name": "Kedon Slovis",
+      "pos": "QB",
+      "teamAbbr": "ARI",
       "kind": "neu",
       "from": null,
-      "to": "Questionable"
+      "to": "Out"
     },
     {
       "gameId": "401873151",
