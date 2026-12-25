@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 16,
-  "fetchedAt": "2026-12-25T21:47:17Z",
+  "fetchedAt": "2026-12-25T22:47:18Z",
   "source": "espn",
   "games": [
     {
@@ -59,9 +59,9 @@
       "homeId": "7",
       "awayId": "2",
       "status": "in_progress",
-      "statusDetail": "10:32 - 1st",
-      "homeScore": 0,
-      "awayScore": 0,
+      "statusDetail": "2:44 - 2nd",
+      "homeScore": 3,
+      "awayScore": 10,
       "venue": "Empower Field at Mile High",
       "neutralSite": false,
       "venueInfo": {
