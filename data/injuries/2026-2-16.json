@@ -1227,12 +1227,23 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-25T01:30:43Z",
+    "takenAt": "2026-12-25T01:40:30Z",
     "games": [
       {
         "gameId": "401873140",
         "kickoffUtc": "2026-12-25T01:15:00Z",
         "players": [
+          {
+            "athleteId": "3843945",
+            "name": "Foster Moreau",
+            "pos": "TE",
+            "teamId": "34",
+            "teamAbbr": "HOU",
+            "roles": [
+              "receiving"
+            ],
+            "status": null
+          },
           {
             "athleteId": "4429059",
             "name": "Woody Marks",
@@ -1253,17 +1264,6 @@
             "roles": [
               "qb",
               "passing"
-            ],
-            "status": null
-          },
-          {
-            "athleteId": "4432708",
-            "name": "Marvin Harrison Jr.",
-            "pos": "WR",
-            "teamId": "34",
-            "teamAbbr": "HOU",
-            "roles": [
-              "receiving"
             ],
             "status": null
           },
