@@ -1227,7 +1227,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-25T20:40:31Z",
+    "takenAt": "2026-12-25T21:00:54Z",
     "games": [
       {
         "gameId": "401873140",
@@ -1850,7 +1850,7 @@
             "roles": [
               "rushing"
             ],
-            "status": "Doubtful"
+            "status": "Out"
           }
         ]
       },
@@ -2590,6 +2590,16 @@
       "teamAbbr": "ATL",
       "kind": "neu",
       "from": null,
+      "to": "Out"
+    },
+    {
+      "gameId": "401873146",
+      "athleteId": "4596448",
+      "name": "Bucky Irving",
+      "pos": "RB",
+      "teamAbbr": "TB",
+      "kind": "wechsel",
+      "from": "Doubtful",
       "to": "Out"
     },
     {
