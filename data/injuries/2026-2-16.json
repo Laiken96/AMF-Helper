@@ -1227,7 +1227,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-25T21:00:54Z",
+    "takenAt": "2026-12-25T21:50:34Z",
     "games": [
       {
         "gameId": "401873140",
@@ -1794,7 +1794,7 @@
               "qb",
               "passing"
             ],
-            "status": null
+            "status": "Injured Reserve"
           },
           {
             "athleteId": "4426502",
@@ -2061,7 +2061,7 @@
             "roles": [
               "rushing"
             ],
-            "status": "Questionable"
+            "status": null
           },
           {
             "athleteId": "4869645",
@@ -2574,6 +2574,16 @@
     },
     {
       "gameId": "401873146",
+      "athleteId": "4360423",
+      "name": "Michael Penix Jr.",
+      "pos": "QB",
+      "teamAbbr": "ATL",
+      "kind": "neu",
+      "from": null,
+      "to": "Injured Reserve"
+    },
+    {
+      "gameId": "401873146",
       "athleteId": "4426502",
       "name": "Drake London",
       "pos": "WR",
@@ -2611,6 +2621,16 @@
       "kind": "neu",
       "from": null,
       "to": "Out"
+    },
+    {
+      "gameId": "401873150",
+      "athleteId": "4711533",
+      "name": "Ollie Gordon II",
+      "pos": "RB",
+      "teamAbbr": "MIA",
+      "kind": "weg",
+      "from": "Questionable",
+      "to": null
     },
     {
       "gameId": "401873151",
