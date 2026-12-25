@@ -1,7 +1,66 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T03:47:27Z",
+  "updatedAt": "2026-12-25T04:47:39Z",
   "items": [
+    {
+      "id": "b28dbbb57822aba6",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50874851/2026-nfl-philadelphia-eagles-houston-texans-christmas-eve",
+      "title": "Texans score late to beat Eagles in sloppy Christmas Eve game",
+      "summary": "The Texans snapped a three-game losing streak in a comeback win over the Eagles. Here's what we learned.",
+      "publishedAt": "2026-12-25T04:45:29Z",
+      "teamIds": [
+        "34",
+        "21"
+      ]
+    },
+    {
+      "id": "6d2eed10597b4310",
+      "source": "espn",
+      "url": "https://espn.com/nfl/recap?gameId=401873140",
+      "title": "Stroud connects with Harrison to rally Texans past Eagles 17-13 in rainy Philly",
+      "summary": "C.J Stroud threw a 29-yard touchdown pass to Marvin Harrison Jr. with 46 seconds left and the Houston Texans batted down Tanner McKee's last-gasp pass in the end zone to beat the Philadelphia Eagles 17-13 on a rainy Thursday night.",
+      "publishedAt": "2026-12-25T04:42:32Z",
+      "teamIds": [
+        "34",
+        "21"
+      ]
+    },
+    {
+      "id": "5a5d6cf9e957c407",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jerry-jones-defends-his-willingness-to-pay-coaches-while-also-floating-a-performance-based-system",
+      "title": "Jerry Jones defends his willingness to pay coaches, while also floating a performance-based system",
+      "summary": "The fact that Cowboys owner and G.M.",
+      "publishedAt": "2026-12-25T04:38:01Z",
+      "teamIds": [
+        "6"
+      ]
+    },
+    {
+      "id": "a7d883a7495a3567",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/thursday-night-football-texans-score-late-to-beat-eagles-17-13",
+      "title": "Thursday Night Football: Texans score late to beat Eagles 17-13",
+      "summary": "C.J. Stroud threw a 29-yard touchdown to Marvin Harrison Jr. with 46 seconds left.",
+      "publishedAt": "2026-12-25T04:34:35Z",
+      "teamIds": [
+        "34",
+        "21"
+      ]
+    },
+    {
+      "id": "76e7b2e79169c3e2",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50876954/game-highlights",
+      "title": "Houston Texans vs. Philadelphia Eagles: Game Highlights",
+      "summary": null,
+      "publishedAt": "2026-12-25T04:30:07Z",
+      "teamIds": [
+        "34",
+        "21"
+      ]
+    },
     {
       "id": "cb9eecf8900d01f8",
       "source": "pft",
@@ -1628,60 +1687,6 @@
       "publishedAt": "2026-12-23T22:45:23Z",
       "teamIds": [
         "7"
-      ]
-    },
-    {
-      "id": "e8010afe6d06acf1",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50869338/rams-rule-davante-adams-game-vs-seahawks",
-      "title": "Rams rule star WR Davante Adams out for Christmas showdown vs. Seahawks",
-      "summary": "Rams wide receiver Davante Adams will not be activated from injured reserve this week, sidelining him for Friday's game against the Seahawks.",
-      "publishedAt": "2026-12-23T22:45:12Z",
-      "teamIds": [
-        "14",
-        "26"
-      ]
-    },
-    {
-      "id": "86554f59af2d5ffe",
-      "source": "espn",
-      "url": "https://espn.com/nfl/draft2027/story/_/id/50068479/2027-nfl-draft-rankings-jordan-reid-top-prospects-players-positions",
-      "title": "2027 NFL draft rankings: Jordan Reid's top 50 prospects, scouting reports",
-      "summary": "Now that the playoffs and bowl season are in full swing, Jordan Reid is updating his top 50 list. How does the class look heading into the New Year?",
-      "publishedAt": "2026-12-23T22:39:09Z",
-      "teamIds": []
-    },
-    {
-      "id": "d90075c10a547cc9",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/t-j-hockenson-up-to-full-practice-kyle-van-noy-remains-out",
-      "title": "T.J. Hockenson up to full practice, Kyle Van Noy remains out",
-      "summary": "Vikings tight end T.J.",
-      "publishedAt": "2026-12-23T22:30:53Z",
-      "teamIds": [
-        "16"
-      ]
-    },
-    {
-      "id": "3e01d3679966df98",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50869139/packers-tyron-hopper-gets-new-teeth-vows-use-mouthguard",
-      "title": "Packers' Ty'Ron Hopper gets new teeth, vows to use mouthguard",
-      "summary": "Packers linebacker Ty'Ron Hopper, who had his front teeth knocked out in Sunday's win over the Dolphins, said he'll never play without a mouthguard again.",
-      "publishedAt": "2026-12-23T22:30:16Z",
-      "teamIds": [
-        "9"
-      ]
-    },
-    {
-      "id": "e72ea29d650a52c4",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/will-howard-i-want-to-lead-the-steelers-to-the-playoffs-and-make-a-run",
-      "title": "Will Howard: I want to lead the Steelers to the playoffs and make a run",
-      "summary": "Steelers quarterback Will Howard is set to make the first start of his career on Sunday, and he believes he can keep starting for the Steelers deep into the playoffs.",
-      "publishedAt": "2026-12-23T22:21:04Z",
-      "teamIds": [
-        "23"
       ]
     }
   ]
