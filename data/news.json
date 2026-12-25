@@ -1,7 +1,31 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T00:47:26Z",
+  "updatedAt": "2026-12-25T01:47:30Z",
   "items": [
+    {
+      "id": "c8a0fee33c4f4350",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50876017/week-16-highlights-best-plays-touchdowns-2026",
+      "title": "Week 16 NFL highlights: Best plays, moments, touchdowns, more",
+      "summary": "Check here for top moments and TDs from Week 16, starting with Thursday's Houston at Philadelphia game.",
+      "publishedAt": "2026-12-25T01:41:58Z",
+      "teamIds": [
+        "34",
+        "21"
+      ]
+    },
+    {
+      "id": "5aaf121c588b80bf",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/bills-vs-broncos-prediction-odds-where-to-watch-christmas-nfl-schedule",
+      "title": "Bills vs. Broncos prediction, odds, where to watch: AFC's top seed on the line in Christmas Day showdown",
+      "summary": "Josh Allen and the Bills look to maintain their grip on the AFC's top seed against Bo Nix and a surging Broncos team on Christmas Day",
+      "publishedAt": "2026-12-25T00:42:40Z",
+      "teamIds": [
+        "2",
+        "7"
+      ]
+    },
     {
       "id": "9d2bc2075cfdbc5e",
       "source": "cbs",
@@ -1658,29 +1682,6 @@
       "publishedAt": "2026-12-23T22:01:20Z",
       "teamIds": [
         "8"
-      ]
-    },
-    {
-      "id": "206bbd59a60fa43a",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/tommy-devito-rhamondre-stevenson-listed-as-limited-on-wednesday-injury-report",
-      "title": "Tommy DeVito, Rhamondre Stevenson listed as limited on Wednesday injury report",
-      "summary": "Coming off Monday night's big victory over the Chiefs, the Patriots have some key players who are listed as limited in practice to start Week 16.",
-      "publishedAt": "2026-12-23T21:54:24Z",
-      "teamIds": [
-        "12",
-        "17"
-      ]
-    },
-    {
-      "id": "1603c4b17708026d",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-bill-belichick-would-consider-cowboys-job-if-dallas-reached-out",
-      "title": "Report: Bill Belichick would \"consider\" Cowboys job, \"if Dallas reached out\"",
-      "summary": "The recent chatter linking North Carolina coach Bill Belichick to potential NFL vacancies that have yet to emerge seems to be a media creation, possibly stoked by Belichick himself.",
-      "publishedAt": "2026-12-23T21:49:14Z",
-      "teamIds": [
-        "6"
       ]
     }
   ]

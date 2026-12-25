@@ -1,0 +1,204 @@
+{
+  "schemaVersion": 2,
+  "season": 2026,
+  "seasonType": 2,
+  "week": 16,
+  "updatedAt": "2026-12-25T01:47:29Z",
+  "complete": false,
+  "games": [
+    {
+      "gameId": "401873140",
+      "pickTeamId": "34",
+      "favoriteTeamId": "34",
+      "winnerTeamId": null,
+      "final": false,
+      "correct": null,
+      "deviation": false,
+      "deviationEffect": null
+    },
+    {
+      "gameId": "401873141",
+      "pickTeamId": "3",
+      "favoriteTeamId": "3",
+      "winnerTeamId": null,
+      "final": false,
+      "correct": null,
+      "deviation": false,
+      "deviationEffect": null
+    },
+    {
+      "gameId": "401873142",
+      "pickTeamId": "2",
+      "favoriteTeamId": "2",
+      "winnerTeamId": null,
+      "final": false,
+      "correct": null,
+      "deviation": false,
+      "deviationEffect": null
+    },
+    {
+      "gameId": "401873143",
+      "pickTeamId": "26",
+      "favoriteTeamId": "26",
+      "winnerTeamId": null,
+      "final": false,
+      "correct": null,
+      "deviation": false,
+      "deviationEffect": null
+    },
+    {
+      "gameId": "401873145",
+      "pickTeamId": "4",
+      "favoriteTeamId": "4",
+      "winnerTeamId": null,
+      "final": false,
+      "correct": null,
+      "deviation": false,
+      "deviationEffect": null
+    },
+    {
+      "gameId": "401873147",
+      "pickTeamId": "16",
+      "favoriteTeamId": "16",
+      "winnerTeamId": null,
+      "final": false,
+      "correct": null,
+      "deviation": false,
+      "deviationEffect": null
+    },
+    {
+      "gameId": "401873144",
+      "pickTeamId": "29",
+      "favoriteTeamId": "23",
+      "winnerTeamId": null,
+      "final": false,
+      "correct": null,
+      "deviation": false,
+      "deviationEffect": null
+    },
+    {
+      "gameId": "401873146",
+      "pickTeamId": "27",
+      "favoriteTeamId": "27",
+      "winnerTeamId": null,
+      "final": false,
+      "correct": null,
+      "deviation": false,
+      "deviationEffect": null
+    },
+    {
+      "gameId": "401873148",
+      "pickTeamId": "18",
+      "favoriteTeamId": "18",
+      "winnerTeamId": null,
+      "final": false,
+      "correct": null,
+      "deviation": false,
+      "deviationEffect": null
+    },
+    {
+      "gameId": "401873149",
+      "pickTeamId": "33",
+      "favoriteTeamId": "33",
+      "winnerTeamId": null,
+      "final": false,
+      "correct": null,
+      "deviation": false,
+      "deviationEffect": null
+    },
+    {
+      "gameId": "401873150",
+      "pickTeamId": "24",
+      "favoriteTeamId": "24",
+      "winnerTeamId": null,
+      "final": false,
+      "correct": null,
+      "deviation": false,
+      "deviationEffect": null
+    },
+    {
+      "gameId": "401873151",
+      "pickTeamId": "20",
+      "favoriteTeamId": "20",
+      "winnerTeamId": null,
+      "final": false,
+      "correct": null,
+      "deviation": false,
+      "deviationEffect": null
+    },
+    {
+      "gameId": "401873152",
+      "pickTeamId": "13",
+      "favoriteTeamId": "13",
+      "winnerTeamId": null,
+      "final": false,
+      "correct": null,
+      "deviation": false,
+      "deviationEffect": null
+    },
+    {
+      "gameId": "401873153",
+      "pickTeamId": "25",
+      "favoriteTeamId": "25",
+      "winnerTeamId": null,
+      "final": false,
+      "correct": null,
+      "deviation": false,
+      "deviationEffect": null
+    },
+    {
+      "gameId": "401873154",
+      "pickTeamId": "30",
+      "favoriteTeamId": "30",
+      "winnerTeamId": null,
+      "final": false,
+      "correct": null,
+      "deviation": false,
+      "deviationEffect": null
+    },
+    {
+      "gameId": "401873155",
+      "pickTeamId": "8",
+      "favoriteTeamId": "8",
+      "winnerTeamId": null,
+      "final": false,
+      "correct": null,
+      "deviation": false,
+      "deviationEffect": null
+    }
+  ],
+  "points": 0,
+  "tipped": 16,
+  "deviationNet": 0,
+  "tiebreakers": [
+    {
+      "gameId": "401873140",
+      "slot": "thursday",
+      "predictedHome": 15,
+      "predictedAway": 21,
+      "actualHome": null,
+      "actualAway": null,
+      "diff": null
+    },
+    {
+      "gameId": "401873155",
+      "slot": "monday",
+      "predictedHome": 28,
+      "predictedAway": 22,
+      "actualHome": null,
+      "actualAway": null,
+      "diff": null
+    }
+  ],
+  "opinionCompare": {
+    "opinions": 1,
+    "scored": 0,
+    "marketHits": 0,
+    "aiHits": 0,
+    "marketHitRate": null,
+    "aiHitRate": null,
+    "marketBrier": null,
+    "aiBrier": null,
+    "disagreements": []
+  }
+}
