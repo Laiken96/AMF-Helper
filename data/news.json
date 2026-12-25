@@ -1,7 +1,54 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T23:02:56Z",
+  "updatedAt": "2026-12-25T23:47:24Z",
   "items": [
+    {
+      "id": "f6bd21bc626c496a",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50880467/packers-franklin-adamant-did-not-try-injure-monangai",
+      "title": "Packers' Zaire Franklin adamant he did not try to injure Kyle Monangai",
+      "summary": "Packers LB Zaire Franklin was adamant he did not twist injured RB Kyle Monangai's leg in a play many Bears players called dirty.",
+      "publishedAt": "2026-12-25T23:42:42Z",
+      "teamIds": [
+        "3",
+        "9"
+      ]
+    },
+    {
+      "id": "8b7efad81a2606fb",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50880331/schottenheimer-cowboys-scout-team-cards-found-not-game-plan",
+      "title": "Schottenheimer: Cowboys' scout team cards found, not game plan",
+      "summary": "Cowboys coach Brian Schottenheimer said the team left a packet of scout team cards inside Ford Field, not their game plan, as had been previously reported.",
+      "publishedAt": "2026-12-25T23:40:43Z",
+      "teamIds": [
+        "6"
+      ]
+    },
+    {
+      "id": "6cd09f3b4676c77f",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-bears-concerned-about-possible-mcl-meniscus-injuries-for-kyle-monangai",
+      "title": "Report: Bears concerned about possible MCL, meniscus injuries for Kyle Monangai",
+      "summary": "The Bears saw running back Kyle Monangai leave Friday's win over the Packers on a cart after having his left leg twisted by Packers linebacker Zaire Franklin after a catch and the team is reportedly concerned about two possible injuries to his knee.",
+      "publishedAt": "2026-12-25T23:18:53Z",
+      "teamIds": [
+        "3",
+        "9"
+      ]
+    },
+    {
+      "id": "a77109c236636b67",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-lead-broncos-10-6-at-halftime",
+      "title": "Bills lead Broncos 10-6 at halftime",
+      "summary": "Bills TE Dalton Kincaid had the only touchdown of the first half.",
+      "publishedAt": "2026-12-25T23:11:43Z",
+      "teamIds": [
+        "2",
+        "7"
+      ]
+    },
     {
       "id": "47d2002a0fc2aec4",
       "source": "pft",
@@ -54,7 +101,7 @@
       "source": "cbs",
       "url": "https://cbssports.com/nfl/news/kyle-monangai-injury-bears-rb-carted-off-zaire-franklin-yanks-leg-tackle",
       "title": "Kyle Monangai injury: Bears RB carted off after Zaire Franklin yanks his leg following tackle",
-      "summary": "Chicago quickly ruled Monangai out with a knee injury",
+      "summary": "Chicago is reportedly worried about Monangai's MCL but believe his ACL is intact.",
       "publishedAt": "2026-12-25T22:18:00Z",
       "teamIds": [
         "3"
@@ -1640,53 +1687,6 @@
       "teamIds": [
         "16",
         "28"
-      ]
-    },
-    {
-      "id": "ea3def4116ce64b1",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/bucky-irving-update-retirement-instagram-buccaneers-hints-at-possible-return",
-      "title": "Bucky Irving update: Bucs RB hints at possible return on Instagram after deleting several posts",
-      "summary": "The Bucs have been more optimistic this week about a possible return as the team works to support his mental health",
-      "publishedAt": "2026-12-24T17:32:52Z",
-      "teamIds": [
-        "27"
-      ]
-    },
-    {
-      "id": "bc4012ce3bdeb916",
-      "source": "espn",
-      "url": "https://espn.com/espn/betting/story/_/id/50871581/nfl-week-16-odds-rams-seahawks-christmas-preview-bets",
-      "title": "Best bets and top prop plays for Rams-Seahawks on Christmas Day",
-      "summary": "Odds, analysis and picks to help you bet Rams-Seahawks on Friday night.",
-      "publishedAt": "2026-12-24T17:10:43Z",
-      "teamIds": [
-        "14",
-        "26"
-      ]
-    },
-    {
-      "id": "70c48f662f6e3887",
-      "source": "espn",
-      "url": "https://espn.com/espn/betting/story/_/id/50871444/nfl-week-16-odds-bills-broncos-christmas-preview-bets",
-      "title": "Best bets and top prop plays for Bills-Broncos on Christmas Day",
-      "summary": "Odds, analysis and picks to help you bet Bills-Broncos on Friday afternoon.",
-      "publishedAt": "2026-12-24T17:10:29Z",
-      "teamIds": [
-        "2",
-        "7"
-      ]
-    },
-    {
-      "id": "2d25e8172d2d2541",
-      "source": "espn",
-      "url": "https://espn.com/nfl/preview?gameId=401873142",
-      "title": "A year after wild OT playoff finish, Broncos' Bo Nix and Bills' Josh Allen hit their stride again",
-      "summary": "Heading into the Christmas Day showdown with Josh Allen and the Buffalo Bills, Denver Broncos quarterback Bo Nix finally looks like he's all the...",
-      "publishedAt": "2026-12-24T17:06:33Z",
-      "teamIds": [
-        "2",
-        "7"
       ]
     }
   ]
