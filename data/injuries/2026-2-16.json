@@ -1227,23 +1227,12 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-25T00:00:50Z",
+    "takenAt": "2026-12-25T01:20:34Z",
     "games": [
       {
         "gameId": "401873140",
         "kickoffUtc": "2026-12-25T01:15:00Z",
         "players": [
-          {
-            "athleteId": "4258173",
-            "name": "Nico Collins",
-            "pos": "WR",
-            "teamId": "34",
-            "teamAbbr": "HOU",
-            "roles": [
-              "receiving"
-            ],
-            "status": null
-          },
           {
             "athleteId": "4429059",
             "name": "Woody Marks",
@@ -1256,42 +1245,20 @@
             "status": null
           },
           {
-            "athleteId": "4432577",
-            "name": "C.J. Stroud",
-            "pos": "QB",
-            "teamId": "34",
-            "teamAbbr": "HOU",
-            "roles": [
-              "qb",
-              "passing"
-            ],
-            "status": null
-          },
-          {
-            "athleteId": "3929630",
-            "name": "Saquon Barkley",
+            "athleteId": "4429013",
+            "name": "Tank Bigsby",
             "pos": "RB",
             "teamId": "21",
             "teamAbbr": "PHI",
             "roles": [
-              "rushing"
-            ],
-            "status": null
-          },
-          {
-            "athleteId": "4241478",
-            "name": "DeVonta Smith",
-            "pos": "WR",
-            "teamId": "21",
-            "teamAbbr": "PHI",
-            "roles": [
+              "rushing",
               "receiving"
             ],
             "status": null
           },
           {
-            "athleteId": "4360698",
-            "name": "Joe Milton III",
+            "athleteId": "4685201",
+            "name": "Tanner McKee",
             "pos": "QB",
             "teamId": "21",
             "teamAbbr": "PHI",
