@@ -1,7 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T05:47:40Z",
+  "updatedAt": "2026-12-25T06:47:26Z",
   "items": [
+    {
+      "id": "52e6094fa4249965",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50877228/zach-ertz-gets-no-targets-stays-one-catch-shy-eagles-mark",
+      "title": "Zach Ertz gets no targets, denied shot at Eagles record in likely home finale",
+      "summary": "Eagles coach Nick Sirianni took the heat after tight end Zach Ertz, who needed one catch to set the franchise career receptions record, was inexplicably blanked in Thursday's 17-13 loss to the Texans.",
+      "publishedAt": "2026-12-25T06:38:07Z",
+      "teamIds": [
+        "21"
+      ]
+    },
     {
       "id": "b28dbbb57822aba6",
       "source": "espn",
@@ -19,7 +30,7 @@
       "source": "espn",
       "url": "https://espn.com/nfl/recap?gameId=401873140",
       "title": "Stroud connects with Harrison to rally Texans past Eagles 17-13 in rainy Philly",
-      "summary": "C.J Stroud threw a 29-yard touchdown pass to Marvin Harrison Jr. with 46 seconds left and the Houston Texans batted down Tanner McKee's last-gasp pass in the end zone to beat the Philadelphia Eagles 17-13 on a rainy Thursday night.",
+      "summary": "A chance to win on the road in a dreary, sloppy game in front of not much more than a few thousand fans was there for the Texans.",
       "publishedAt": "2026-12-25T04:42:32Z",
       "teamIds": [
         "34",
@@ -1676,17 +1687,6 @@
       "publishedAt": "2026-12-23T22:45:59Z",
       "teamIds": [
         "19"
-      ]
-    },
-    {
-      "id": "a4bea6bca72511a0",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/alex-singleton-jonathon-cooper-remain-out-of-broncos-practice",
-      "title": "Alex Singleton, Jonathon Cooper remain out of Broncos practice",
-      "summary": "The Broncos were missing a number of defensive players at Wednesday's practice.",
-      "publishedAt": "2026-12-23T22:45:23Z",
-      "teamIds": [
-        "7"
       ]
     }
   ]
