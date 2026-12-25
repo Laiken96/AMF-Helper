@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 16,
-  "updatedAt": "2026-12-25T15:31:04Z",
+  "updatedAt": "2026-12-25T19:20:48Z",
   "model": "claude-haiku-5-5",
   "opinions": [
     {
@@ -80,6 +80,33 @@
         {
           "title": "Broncos Week 16 injury report vs. Bills: Alex Singleton injury leaves major impact",
           "url": "https://clutchpoints.com/nfl/denver-broncos/broncos-week-16-injury-report-bills-alex-singleton-injury-leaves-denver-thin-linebacker"
+        }
+      ]
+    },
+    {
+      "gameId": "401873143",
+      "createdAt": "2026-12-25T19:20:48Z",
+      "winnerTeamId": "26",
+      "pWinner": 0.62,
+      "marketPickTeamId": "26",
+      "marketProb": 0.6023,
+      "reasoning": "Die Seahawks spielen zuhause und bekommen mit Pritchett, Lawrence und Okada wichtige Defensivspieler zurück, während die Rams ohne Davante Adams und Omar Speights auskommen müssen und Puka Nacua laut ESPN auf Injured Reserve steht. Seattle fehlen mit Zach Charbonnet und Josh Jobe allerdings zwei Starter, weshalb ich die Quote nicht übertrieben hoch ansetze.",
+      "sources": [
+        {
+          "title": "Rams Injury Report: Davante Adams, Omar Speights Out vs. Seahawks - BVM Sports",
+          "url": "https://bvmsports.com/2026/12/24/rams-injury-report-davante-adams-omar-speights-out-vs-seahawks/"
+        },
+        {
+          "title": "Injury Report: Seattle Seahawks rule 3 out vs Rams; Okada to return - Seattle Sports",
+          "url": "https://sports.mynorthwest.com/nfl/seattle-seahawks/injury-report-seattle-seahawks-los-angeles-rams-3-out"
+        },
+        {
+          "title": "Seahawks Week 16 injury report vs. Rams: Zach Charbonnet concussion leaves Seattle in RB purgatory again - ClutchPoints",
+          "url": "https://clutchpoints.com/nfl/seattle-seahawks/seahawks-week-16-injury-report-vs-rams-zach-charbonnet-concussion-leaves-seattle-in-rb-purgatory-again"
+        },
+        {
+          "title": "Seattle Weather: Morning showers to sunbreaks Christmas Day, gusty PM winds - FOX 13 Seattle",
+          "url": "https://www.fox13seattle.com/weather/seattle-weather-morning-showers-sunbreaks-christmas-day"
         }
       ]
     }
