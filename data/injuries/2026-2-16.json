@@ -1227,7 +1227,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-25T22:00:58Z",
+    "takenAt": "2026-12-25T22:40:35Z",
     "games": [
       {
         "gameId": "401873140",
@@ -1902,7 +1902,7 @@
               "qb",
               "passing"
             ],
-            "status": null
+            "status": "Out"
           },
           {
             "athleteId": "4361370",
@@ -2589,6 +2589,16 @@
       "teamAbbr": "TB",
       "kind": "wechsel",
       "from": "Doubtful",
+      "to": "Out"
+    },
+    {
+      "gameId": "401873148",
+      "athleteId": "4360689",
+      "name": "Tyler Shough",
+      "pos": "QB",
+      "teamAbbr": "NO",
+      "kind": "neu",
+      "from": null,
       "to": "Out"
     },
     {
