@@ -1227,7 +1227,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-25T17:40:37Z",
+    "takenAt": "2026-12-25T18:10:30Z",
     "games": [
       {
         "gameId": "401873140",
@@ -1319,36 +1319,13 @@
             "status": "Out"
           },
           {
-            "athleteId": "4259545",
-            "name": "D'Andre Swift",
-            "pos": "RB",
-            "teamId": "3",
-            "teamAbbr": "CHI",
-            "roles": [
-              "rushing"
-            ],
-            "status": null
-          },
-          {
-            "athleteId": "4431299",
-            "name": "Rome Odunze",
-            "pos": "WR",
-            "teamId": "3",
-            "teamAbbr": "CHI",
+            "athleteId": "3054212",
+            "name": "Jonnu Smith",
+            "pos": "TE",
+            "teamId": "9",
+            "teamAbbr": "GB",
             "roles": [
               "receiving"
-            ],
-            "status": null
-          },
-          {
-            "athleteId": "4431611",
-            "name": "Caleb Williams",
-            "pos": "QB",
-            "teamId": "3",
-            "teamAbbr": "CHI",
-            "roles": [
-              "qb",
-              "passing"
             ],
             "status": null
           },
@@ -1372,17 +1349,6 @@
             "teamAbbr": "GB",
             "roles": [
               "rushing"
-            ],
-            "status": null
-          },
-          {
-            "athleteId": "4248528",
-            "name": "Christian Watson",
-            "pos": "WR",
-            "teamId": "9",
-            "teamAbbr": "GB",
-            "roles": [
-              "receiving"
             ],
             "status": null
           }
