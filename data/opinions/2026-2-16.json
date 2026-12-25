@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 16,
-  "updatedAt": "2026-12-25T12:01:00Z",
+  "updatedAt": "2026-12-25T15:31:04Z",
   "model": "claude-haiku-5-5",
   "opinions": [
     {
@@ -57,6 +57,29 @@
         {
           "title": "Packers At Bears Weather Forecast",
           "url": "https://www.nflweather.com/games/2026/week-16/packers-at-bears"
+        }
+      ]
+    },
+    {
+      "gameId": "401873142",
+      "createdAt": "2026-12-25T15:31:04Z",
+      "winnerTeamId": "2",
+      "pWinner": 0.6,
+      "marketPickTeamId": "2",
+      "marketProb": 0.5879,
+      "reasoning": "Die Bills (12-2) gehen trotz dünner Defensivline mit Ausfällen wie Gaines, Jackson und Durant als Favorit ins Spiel, und Rousseau ist nur fraglich. Denver verliert zwei Starter in Singleton und Cooper sowie mehrere Defensivspieler durch eine Krankheitswelle, während die Bills offensiv rund 30 Punkte pro Spiel erzielen. Der Heimvorteil in Denver und die Höhenlage halten die Wahrscheinlichkeit für Buffalo nur moderat bei 60 Prozent. Hinweis: Die Ausfallmeldungen widersprechen der Angabe \"keine bekannt\" von ESPN, sie stammen aus Berichten vom 24. und 25. Dezember.",
+      "sources": [
+        {
+          "title": "Broncos injury report: ILB Alex Singleton and OLB Jonathon Cooper ruled out",
+          "url": "https://www.denverbroncos.com/news/injuryreport/injury-report-ilb-alex-singleton-and-olb-jonathon-cooper-ruled-out-2-players-questionable-for-christmas-day-game-vs-bills"
+        },
+        {
+          "title": "Buffalo Bills injury report and practice squad elevations vs. Broncos",
+          "url": "https://www.buffalobills.com/news/buffalo-bills-injury-report-and-practice-squad-elevations-vs-broncos-week-16"
+        },
+        {
+          "title": "Broncos Week 16 injury report vs. Bills: Alex Singleton injury leaves major impact",
+          "url": "https://clutchpoints.com/nfl/denver-broncos/broncos-week-16-injury-report-bills-alex-singleton-injury-leaves-denver-thin-linebacker"
         }
       ]
     }
