@@ -1227,7 +1227,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-25T18:20:30Z",
+    "takenAt": "2026-12-25T18:40:40Z",
     "games": [
       {
         "gameId": "401873140",
@@ -1353,17 +1353,6 @@
             "status": null
           },
           {
-            "athleteId": "3054212",
-            "name": "Jonnu Smith",
-            "pos": "TE",
-            "teamId": "9",
-            "teamAbbr": "GB",
-            "roles": [
-              "receiving"
-            ],
-            "status": null
-          },
-          {
             "athleteId": "4036378",
             "name": "Jordan Love",
             "pos": "QB",
@@ -1383,6 +1372,17 @@
             "teamAbbr": "GB",
             "roles": [
               "rushing"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4248528",
+            "name": "Christian Watson",
+            "pos": "WR",
+            "teamId": "9",
+            "teamAbbr": "GB",
+            "roles": [
+              "receiving"
             ],
             "status": null
           }
