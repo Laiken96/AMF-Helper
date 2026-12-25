@@ -1,7 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T14:47:23Z",
+  "updatedAt": "2026-12-25T15:47:26Z",
   "items": [
+    {
+      "id": "6eebc0171f84aeb0",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50878404/why-tannenbaum-whitner-expect-chiefs-one-done-playoffs",
+      "title": "Why Tannenbaum, Whitner expect Chiefs to be one-and-done in playoffs",
+      "summary": null,
+      "publishedAt": "2026-12-25T14:57:02Z",
+      "teamIds": [
+        "12"
+      ]
+    },
     {
       "id": "e94d00c2d07cc97b",
       "source": "pft",
@@ -1673,15 +1684,6 @@
         "8",
         "16"
       ]
-    },
-    {
-      "id": "05e691e7dc55f527",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/pft-live-takes-a-break-but-multiple-episodes-of-pftpm-are-coming",
-      "title": "PFT Live takes a break, but multiple episodes of PFTPM are coming",
-      "summary": "The Christmas holiday has arrived.",
-      "publishedAt": "2026-12-24T02:21:35Z",
-      "teamIds": []
     }
   ]
 }
