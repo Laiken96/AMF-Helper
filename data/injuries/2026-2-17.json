@@ -6,7 +6,7 @@
   "baselineFrom": "2026-12-31T05:00:00Z",
   "baseline": null,
   "current": {
-    "takenAt": "2026-12-25T19:47:27Z",
+    "takenAt": "2026-12-25T20:47:27Z",
     "games": [
       {
         "gameId": "401873156",
@@ -562,7 +562,7 @@
             "roles": [
               "receiving"
             ],
-            "status": "Questionable"
+            "status": "Out"
           },
           {
             "athleteId": "4430807",
@@ -573,7 +573,7 @@
             "roles": [
               "rushing"
             ],
-            "status": "Questionable"
+            "status": "Out"
           },
           {
             "athleteId": "4239996",
@@ -777,7 +777,7 @@
             "roles": [
               "receiving"
             ],
-            "status": "Questionable"
+            "status": "Out"
           }
         ]
       },
@@ -1092,6 +1092,17 @@
         "gameId": "401873157",
         "kickoffUtc": "2027-01-04T01:20:00Z",
         "players": [
+          {
+            "athleteId": "4241820",
+            "name": "Sam Ehlinger",
+            "pos": "QB",
+            "teamId": "7",
+            "teamAbbr": "DEN",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
+          },
           {
             "athleteId": "4372016",
             "name": "Jaylen Waddle",

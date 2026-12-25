@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 16,
-  "fetchedAt": "2026-12-25T19:47:25Z",
+  "fetchedAt": "2026-12-25T20:47:24Z",
   "source": "espn",
   "games": [
     {
@@ -37,9 +37,9 @@
       "homeId": "3",
       "awayId": "9",
       "status": "in_progress",
-      "statusDetail": "11:37 - 3rd",
-      "homeScore": 7,
-      "awayScore": 10,
+      "statusDetail": "3:45 - 4th",
+      "homeScore": 21,
+      "awayScore": 13,
       "venue": "Soldier Field",
       "neutralSite": false,
       "venueInfo": {
