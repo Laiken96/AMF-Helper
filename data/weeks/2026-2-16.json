@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 16,
-  "fetchedAt": "2026-12-25T20:47:24Z",
+  "fetchedAt": "2026-12-25T21:47:17Z",
   "source": "espn",
   "games": [
     {
@@ -36,10 +36,10 @@
       "kickoffUtc": "2026-12-25T18:00:00Z",
       "homeId": "3",
       "awayId": "9",
-      "status": "in_progress",
-      "statusDetail": "3:45 - 4th",
+      "status": "final",
+      "statusDetail": "Final",
       "homeScore": 21,
-      "awayScore": 13,
+      "awayScore": 19,
       "venue": "Soldier Field",
       "neutralSite": false,
       "venueInfo": {
@@ -58,10 +58,10 @@
       "kickoffUtc": "2026-12-25T21:30:00Z",
       "homeId": "7",
       "awayId": "2",
-      "status": "scheduled",
-      "statusDetail": "12/25 - 4:30 PM EST",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "in_progress",
+      "statusDetail": "10:32 - 1st",
+      "homeScore": 0,
+      "awayScore": 0,
       "venue": "Empower Field at Mile High",
       "neutralSite": false,
       "venueInfo": {
