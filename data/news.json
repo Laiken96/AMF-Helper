@@ -1,7 +1,30 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T20:58:01Z",
+  "updatedAt": "2026-12-26T21:47:28Z",
   "items": [
+    {
+      "id": "263ff4bbba4e13f4",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/bengals-strike-quickly-lead-colts-7-0",
+      "title": "Bengals strike quickly, lead Colts 7-0",
+      "summary": "The Bengals don't have running back Chase Brown in the lineup in Indianapolis on Saturday afternoon, but they didn't miss him on their first offensive possession.",
+      "publishedAt": "2026-12-26T21:42:13Z",
+      "teamIds": [
+        "4",
+        "11"
+      ]
+    },
+    {
+      "id": "c5c6c02881c7f774",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-list-amon-ra-st-brown-as-questionable-for-monday-night",
+      "title": "Lions list Amon-Ra St. Brown as questionable for Monday night",
+      "summary": "St. Brown is trying to play through a broken rib.",
+      "publishedAt": "2026-12-26T21:32:26Z",
+      "teamIds": [
+        "8"
+      ]
+    },
     {
       "id": "e7bffe64f5c80672",
       "source": "espn",
@@ -35,6 +58,18 @@
       "teamIds": [
         "33",
         "5"
+      ]
+    },
+    {
+      "id": "630bf45622371aa1",
+      "source": "cbs",
+      "url": "https://cbssports.com/betting/news/bengals-vs-colts-picks-nfl-odds-prediction-start-time-betting-preview-best-bets-for-saturday-dec-26",
+      "title": "Bengals vs. Colts picks, NFL odds, prediction, start time: Betting preview, best bets for Saturday, Dec. 26",
+      "summary": "Best bets and betting preview for Indianapolis Colts vs. Cincinnati Bengals on Saturday",
+      "publishedAt": "2026-12-26T20:26:06Z",
+      "teamIds": [
+        "4",
+        "11"
       ]
     },
     {
@@ -1657,38 +1692,6 @@
       "summary": "We're following the NFL playoff picture and tight races in Weeks 16-18, plus the projected draft order. Which teams will make the postseason field?",
       "publishedAt": "2026-12-25T11:38:18Z",
       "teamIds": []
-    },
-    {
-      "id": "ffe783ca8a429215",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50867345/week-16-predictions-upsets-touchdowns-stats-2026",
-      "title": "NFL Christmas Day, Week 16 predictions: Upsets, stat lines, TD scorers, more",
-      "summary": "Touchdowns for T.J. Hockenson and Isaiah Likely? An upset for the Steelers? Let's predict 12 things for Week 16.",
-      "publishedAt": "2026-12-25T11:36:28Z",
-      "teamIds": [
-        "23"
-      ]
-    },
-    {
-      "id": "8114c3acce1a269e",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50860995/nfl-holiday-gift-exchanges-christmas-presents",
-      "title": "NFL holiday gift exchanges: The rules, best gifts and quarterbacks who spend big",
-      "summary": "Whether playing it for fun or sentiment, NFL gift exchanges can mean a lot to a locker room.",
-      "publishedAt": "2026-12-25T11:00:08Z",
-      "teamIds": []
-    },
-    {
-      "id": "93820528456d5208",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-16",
-      "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 16",
-      "summary": "The Seahawks' win over the Rams puts the defending Super Bowl champions in Seattle in great shape to return to the playoffs, and leaves the preseason Super Bowl favorites in Los Angeles with almost no chance of making the playoffs.",
-      "publishedAt": "2026-12-25T10:48:04Z",
-      "teamIds": [
-        "14",
-        "26"
-      ]
     }
   ]
 }
