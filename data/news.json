@@ -1,7 +1,29 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T10:16:51Z",
+  "updatedAt": "2026-12-26T11:47:29Z",
   "items": [
+    {
+      "id": "21e800dd9acb95bd",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50866874/titans-anthony-hill-impressive-rookie-season-2026",
+      "title": "Titans' Anthony Hill Jr. having impressive rookie campaign",
+      "summary": "The middle linebacker is being groomed to be the quarterback of Robert Saleh's defense.",
+      "publishedAt": "2026-12-26T11:00:13Z",
+      "teamIds": [
+        "10"
+      ]
+    },
+    {
+      "id": "0c7bc2e1e0cc3687",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50871065/las-vegas-raiders-nakobe-dean-leader-defense",
+      "title": "Nakobe Dean on the state of the Raiders' defense, his health in 2026",
+      "summary": "We spoke with Nakobe Dean about his return to health and his first season in Las Vegas.",
+      "publishedAt": "2026-12-26T11:00:03Z",
+      "teamIds": [
+        "13"
+      ]
+    },
     {
       "id": "22b8cac7d9898aae",
       "source": "pft",
@@ -1667,30 +1689,6 @@
       "teamIds": [
         "3",
         "9"
-      ]
-    },
-    {
-      "id": "59abafb8b1391216",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-rule-out-rb-zach-charbonnet",
-      "title": "Seahawks rule out RB Zach Charbonnet",
-      "summary": "The Seahawks ruled out running back Zach Charbonnet, who was diagnosed with a concussion during Saturday's victory over the Eagles.",
-      "publishedAt": "2026-12-24T21:08:04Z",
-      "teamIds": [
-        "21",
-        "26"
-      ]
-    },
-    {
-      "id": "515b7c48b744099a",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-list-greg-rousseau-as-questionable-to-play-on-christmas",
-      "title": "Bills list Greg Rousseau as questionable to play on Christmas",
-      "summary": "The Bills are hoping to get linebacker Greg Rousseau back on the field for their Christmas Day game against the Broncos.",
-      "publishedAt": "2026-12-24T21:06:56Z",
-      "teamIds": [
-        "2",
-        "7"
       ]
     }
   ]
