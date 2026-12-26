@@ -6,7 +6,7 @@
   "baselineFrom": "2026-12-31T05:00:00Z",
   "baseline": null,
   "current": {
-    "takenAt": "2026-12-26T18:47:25Z",
+    "takenAt": "2026-12-26T20:47:24Z",
     "games": [
       {
         "gameId": "401873156",
@@ -67,7 +67,7 @@
             "roles": [
               "rushing"
             ],
-            "status": "Questionable"
+            "status": "Out"
           },
           {
             "athleteId": "4362628",
@@ -426,6 +426,17 @@
               "receiving"
             ],
             "status": null
+          },
+          {
+            "athleteId": "4039034",
+            "name": "Shane Buechele",
+            "pos": "QB",
+            "teamId": "11",
+            "teamAbbr": "IND",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
           },
           {
             "athleteId": "4242335",
