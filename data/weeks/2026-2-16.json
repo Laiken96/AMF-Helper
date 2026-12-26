@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 16,
-  "fetchedAt": "2026-12-26T01:47:20Z",
+  "fetchedAt": "2026-12-26T02:47:25Z",
   "source": "espn",
   "games": [
     {
@@ -81,9 +81,9 @@
       "homeId": "26",
       "awayId": "14",
       "status": "in_progress",
-      "statusDetail": "1:09 - 1st",
-      "homeScore": 3,
-      "awayScore": 7,
+      "statusDetail": "Halftime",
+      "homeScore": 10,
+      "awayScore": 10,
       "venue": "Lumen Field",
       "neutralSite": false,
       "venueInfo": {
