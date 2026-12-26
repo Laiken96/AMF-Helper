@@ -1,7 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T20:47:27Z",
+  "updatedAt": "2026-12-26T20:58:01Z",
   "items": [
+    {
+      "id": "e7bffe64f5c80672",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50886237/bengals-chase-brown-vs-colts-samaje-perine-rb1",
+      "title": "Bengals' Chase Brown out vs. Colts; Samaje Perine to be RB1",
+      "summary": "Bengals running back Chase Brown is inactive for Saturday's game against the Colts, and Samaje Perine will serve as the primary option in the backfield.",
+      "publishedAt": "2026-12-26T20:46:42Z",
+      "teamIds": [
+        "4"
+      ]
+    },
     {
       "id": "c3b8a268c69be9cd",
       "source": "pft",
@@ -557,6 +568,15 @@
         "14",
         "26"
       ]
+    },
+    {
+      "id": "c8a0fee33c4f4350",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50876017/week-16-highlights-best-plays-touchdowns-2026",
+      "title": "Week 16 NFL highlights: Best plays, moments, touchdowns, more",
+      "summary": "Check here for top moments and TDs from Week 16.",
+      "publishedAt": "2026-12-26T04:34:52Z",
+      "teamIds": []
     },
     {
       "id": "310d5017a427998f",
@@ -1668,28 +1688,6 @@
       "teamIds": [
         "14",
         "26"
-      ]
-    },
-    {
-      "id": "257ef0b9a192018b",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/nick-sirianni-i-take-responsibility-for-zach-ertz-not-getting-the-eagles-receptions-record",
-      "title": "Nick Sirianni: I take responsibility for Zach Ertz not getting the Eagles receptions record",
-      "summary": "Ertz needs one catch to break the Eagles' career record. He got no targets in Thursday night's home finale.",
-      "publishedAt": "2026-12-25T09:56:06Z",
-      "teamIds": [
-        "21"
-      ]
-    },
-    {
-      "id": "52e6094fa4249965",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50877228/zach-ertz-gets-no-targets-stays-one-catch-shy-eagles-mark",
-      "title": "Zach Ertz gets no targets, denied shot at Eagles record in likely home finale",
-      "summary": "Eagles coach Nick Sirianni took the heat after tight end Zach Ertz, who needed one catch to set the franchise career receptions record, was inexplicably blanked in Thursday's 17-13 loss to the Texans.",
-      "publishedAt": "2026-12-25T06:38:07Z",
-      "teamIds": [
-        "21"
       ]
     }
   ]
