@@ -1,7 +1,30 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T02:47:32Z",
+  "updatedAt": "2026-12-26T03:07:19Z",
   "items": [
+    {
+      "id": "0d8da19f060d1521",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50881668/bills-wr-dj-moore-returns-injury-scare-catch-key-td",
+      "title": "Bills' DJ Moore returns from injury scare to catch game-winning TD",
+      "summary": "DJ Moore bounced back from what looked like could be a season-ending injury to catch the game-deciding TD off a 46-yard heave from Josh Allen.",
+      "publishedAt": "2026-12-26T02:54:34Z",
+      "teamIds": [
+        "2"
+      ]
+    },
+    {
+      "id": "26cd2967b325e170",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/rams-seahawks-tied-10-10-at-halftime-on-christmas-night",
+      "title": "Rams, Seahawks tied 10-10 at halftime on Christmas night",
+      "summary": "Los Angeles got a 31-yard field goal as time expired in the second quarter to tie the game.",
+      "publishedAt": "2026-12-26T02:47:17Z",
+      "teamIds": [
+        "14",
+        "26"
+      ]
+    },
     {
       "id": "50ace56a05cd36c2",
       "source": "espn",
@@ -112,7 +135,7 @@
       "source": "espn",
       "url": "https://espn.com/nfl/recap?gameId=401873142",
       "title": "Josh Allen’s late 46-yard TD stuns the Broncos, snapping Denver’s 18-game one-score streak",
-      "summary": "Josh Allen threw a 46-yard touchdown pass to DJ Moore with 1:10 remaining, sending the Buffalo Bills to a 24-20 Christmas Day victory over the Broncos and ending Denver's NFL record run of 18 consecutive wins in one-score games.",
+      "summary": "Bo Nix and the Denver Broncos don't own the fourth-quarter magic anymore and neither do they have the inside track at the AFC's top playoff seed, which belongs to Josh Allen and the Buffalo Bills, who rallied for a 24-20 Christmas Day win in the...",
       "publishedAt": "2026-12-26T01:06:32Z",
       "teamIds": [
         "2",
@@ -1669,29 +1692,6 @@
       "publishedAt": "2026-12-24T19:58:48Z",
       "teamIds": [
         "23"
-      ]
-    },
-    {
-      "id": "fa2287dacbe6dc4d",
-      "source": "espn",
-      "url": "https://espn.com/nfl/preview?gameId=401873144",
-      "title": "Steelers turn to rookie QB Will Howard as the surging Panthers visit Pittsburgh",
-      "summary": "The hangover effect in the NFL is real. The Pittsburgh Steelers know they can't afford one when they host newly minted NFC South champion...",
-      "publishedAt": "2026-12-24T19:50:33Z",
-      "teamIds": [
-        "29",
-        "23"
-      ]
-    },
-    {
-      "id": "5529d1386c972844",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/trevor-lawrence-clears-concussion-protocol-set-to-start-vs-cowboys",
-      "title": "Trevor Lawrence clears concussion protocol, set to start vs. Cowboys",
-      "summary": "After missing last week's win over Houston, Lawrence is going to play on Sunday.",
-      "publishedAt": "2026-12-24T19:45:18Z",
-      "teamIds": [
-        "6"
       ]
     }
   ]
