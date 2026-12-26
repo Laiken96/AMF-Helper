@@ -1227,7 +1227,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-26T20:10:34Z",
+    "takenAt": "2026-12-26T20:19:05Z",
     "games": [
       {
         "gameId": "401873140",
@@ -1594,7 +1594,7 @@
             "roles": [
               "rushing"
             ],
-            "status": "Questionable"
+            "status": null
           },
           {
             "athleteId": "4362628",
@@ -2577,6 +2577,16 @@
       "athleteId": "3915511",
       "name": "Joe Burrow",
       "pos": "QB",
+      "teamAbbr": "CIN",
+      "kind": "weg",
+      "from": "Questionable",
+      "to": null
+    },
+    {
+      "gameId": "401873145",
+      "athleteId": "4362238",
+      "name": "Chase Brown",
+      "pos": "RB",
       "teamAbbr": "CIN",
       "kind": "weg",
       "from": "Questionable",
