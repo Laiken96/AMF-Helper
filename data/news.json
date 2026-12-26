@@ -1,13 +1,48 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T03:07:19Z",
+  "updatedAt": "2026-12-26T03:47:29Z",
   "items": [
+    {
+      "id": "330586bc9d0e74ce",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/packers-clinch-last-place-in-nfc-north-for-the-first-time-since-2005",
+      "title": "Packers clinch last place in NFC North for the first time since 2005",
+      "summary": "The Packers could still finish the 2026 season with a playoff berth.",
+      "publishedAt": "2026-12-26T03:43:50Z",
+      "teamIds": [
+        "9"
+      ]
+    },
+    {
+      "id": "2f39fa56d9711cd8",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/after-rams-failed-qb-sneak-jaxon-smith-njigba-scores-to-give-seahawks-17-10-lead",
+      "title": "After Rams failed QB sneak, Jaxon Smith-Njigba scores to give Seahawks 17-10 lead",
+      "summary": "Rams HC Sean McVay made a poor decision to sneak it with Matthew stafford deep in Rams territory and Los Angeles paid the price.",
+      "publishedAt": "2026-12-26T03:40:31Z",
+      "teamIds": [
+        "14",
+        "26"
+      ]
+    },
+    {
+      "id": "888693f5db1cc3ae",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/micah-parsons-didnt-talk-to-reporters-after-loss-to-bears",
+      "title": "Micah Parsons didn't talk to reporters after loss to Bears",
+      "summary": "Packers linebacker Micah Parsons made plenty of noise during Friday's game against the Bears, with two sacks and a forced fumble by quarterback Caleb Williams.",
+      "publishedAt": "2026-12-26T03:07:57Z",
+      "teamIds": [
+        "3",
+        "9"
+      ]
+    },
     {
       "id": "0d8da19f060d1521",
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50881668/bills-wr-dj-moore-returns-injury-scare-catch-key-td",
       "title": "Bills' DJ Moore returns from injury scare to catch game-winning TD",
-      "summary": "DJ Moore bounced back from what looked like could be a season-ending injury to catch the game-deciding TD off a 46-yard heave from Josh Allen.",
+      "summary": "DJ Moore bounced back from what looked like a terrible injury to catch the game-deciding TD off a 46-yard heave from Josh Allen.",
       "publishedAt": "2026-12-26T02:54:34Z",
       "teamIds": [
         "2"
@@ -946,13 +981,15 @@
       "id": "9aab1669c0e5d869",
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50849746/week-16-picks-predictions-schedule-fantasy-odds-2026",
-      "title": "NFL Week 16, Christmas games preview: Picks, predictions, schedule, betting odds",
-      "summary": "Get ready for Bills-Broncos, 49ers-Chiefs and more. We have picks, predictions and more for 15 remaining games this week -- including three Christmas Day matchups.",
+      "title": "NFL Week 16 preview: Picks, predictions, schedule, betting odds, fantasy tips",
+      "summary": "Get ready for 49ers-Chiefs, Giants-Lions, Panthers-Steelers and more. We have picks, predictions and more for 12 remaining games this week.",
       "publishedAt": "2026-12-25T11:46:47Z",
       "teamIds": [
-        "2",
-        "7",
+        "29",
+        "8",
         "12",
+        "19",
+        "23",
         "25"
       ]
     },
@@ -991,10 +1028,9 @@
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50867345/week-16-predictions-upsets-touchdowns-stats-2026",
       "title": "NFL Christmas Day, Week 16 predictions: Upsets, stat lines, TD scorers, more",
-      "summary": "Four sacks for the Bills? Touchdowns for T.J. Hockenson and Isaiah Likely? An upset for the Steelers? Let's predict 12 things for Week 16.",
+      "summary": "Touchdowns for T.J. Hockenson and Isaiah Likely? An upset for the Steelers? Let's predict 12 things for Week 16.",
       "publishedAt": "2026-12-25T11:36:28Z",
       "teamIds": [
-        "2",
         "23"
       ]
     },
@@ -1658,40 +1694,6 @@
       "teamIds": [
         "3",
         "16"
-      ]
-    },
-    {
-      "id": "7f29f9c935ddf761",
-      "source": "cbs",
-      "url": "https://cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-texans-at-eagles-nfl-week-16-tnf-hawaii-bowl-and-more",
-      "title": "Today's top games to watch, best bets, odds: Texans at Eagles NFL Week 16 TNF, Hawaii Bowl and more",
-      "summary": "Find best bets and props for the biggest games in sports on Christmas Eve from the SportsLine Projection Model and top CBS Sports experts",
-      "publishedAt": "2026-12-24T20:30:13Z",
-      "teamIds": [
-        "34",
-        "21"
-      ]
-    },
-    {
-      "id": "04fae233f370be64",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/colts-waive-dt-jerry-tillery",
-      "title": "Colts waive DT Jerry Tillery",
-      "summary": "The Colts waived defensive tackle Jerry Tillery, the team announced Thursday.",
-      "publishedAt": "2026-12-24T20:18:31Z",
-      "teamIds": [
-        "11"
-      ]
-    },
-    {
-      "id": "068201553ab12a17",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/dk-metcalf-on-will-howard-the-adjustment-has-been-seamless",
-      "title": "DK Metcalf on Will Howard: The adjustment has been seamless",
-      "summary": "Steelers quarterback Will Howard will make his first career start on Sunday when Pittsburgh plays Carolina.",
-      "publishedAt": "2026-12-24T19:58:48Z",
-      "teamIds": [
-        "23"
       ]
     }
   ]
