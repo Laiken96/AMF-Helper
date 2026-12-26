@@ -6,7 +6,7 @@
   "baselineFrom": "2026-12-31T05:00:00Z",
   "baseline": null,
   "current": {
-    "takenAt": "2026-12-26T01:47:22Z",
+    "takenAt": "2026-12-26T18:47:25Z",
     "games": [
       {
         "gameId": "401873156",
@@ -403,7 +403,7 @@
               "qb",
               "passing"
             ],
-            "status": null
+            "status": "Injured Reserve"
           },
           {
             "athleteId": "4685702",
@@ -1136,17 +1136,6 @@
               "rushing"
             ],
             "status": null
-          },
-          {
-            "athleteId": "4240391",
-            "name": "Tommy DeVito",
-            "pos": "QB",
-            "teamId": "17",
-            "teamAbbr": "NE",
-            "roles": [
-              "qb"
-            ],
-            "status": "Questionable"
           },
           {
             "athleteId": "4427095",

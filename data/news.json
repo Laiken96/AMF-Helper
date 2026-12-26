@@ -1,7 +1,64 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T17:47:23Z",
+  "updatedAt": "2026-12-26T18:47:27Z",
   "items": [
+    {
+      "id": "7fdb20a91ed07875",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50885422/kearse-rooting-jets-bailey-break-rookie-sack-record",
+      "title": "Jevon Kearse rooting for Jets' David Bailey to break his rookie sack record",
+      "summary": "Jevon Kearse is amazed that his single-season sack record for rookies has stood for 26 seasons, and now he's ready to hand it off. His message to Jets edge rusher David Bailey: Come get it, kid.",
+      "publishedAt": "2026-12-26T18:44:32Z",
+      "teamIds": [
+        "20"
+      ]
+    },
+    {
+      "id": "134669a6f6904641",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50885262/steelers-rule-te-pat-freiermuth-knee-hamstring",
+      "title": "Steelers rule out TE Pat Freiermuth (knee, hamstring)",
+      "summary": "Steelers tight end Pat Freiermuth has been downgraded to out for Sunday's game against the Panthers with knee and hamstring injuries.",
+      "publishedAt": "2026-12-26T18:29:56Z",
+      "teamIds": [
+        "23"
+      ]
+    },
+    {
+      "id": "b27ad952af66eff1",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/steelers-downgrade-te-pat-freiermuth-to-out-for-sunday-vs-panthers",
+      "title": "Steelers downgrade TE Pat Freiermuth to out for Sunday vs. Panthers",
+      "summary": "The Steelers will be without another key starting member of the offense for Sunday's game against the Panthers.",
+      "publishedAt": "2026-12-26T18:26:06Z",
+      "teamIds": [
+        "29",
+        "23"
+      ]
+    },
+    {
+      "id": "455d4668b4075267",
+      "source": "espn",
+      "url": "https://espn.com/espn/betting/story/_/id/50845192/2026-nfl-week-16-schedule-odds-point-spreads-totals",
+      "title": "Week 16 odds for every game: 49ers favored at Chiefs, Broncos home 'dogs to Bills",
+      "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 16.",
+      "publishedAt": "2026-12-26T17:55:41Z",
+      "teamIds": [
+        "2",
+        "7",
+        "12",
+        "25"
+      ]
+    },
+    {
+      "id": "cc989cdd67d6818f",
+      "source": "espn",
+      "url": "https://espn.com/fantasy/football/story/_/id/50874333/draftkings-nfl-dfs-values-week-16",
+      "title": "DraftKings DFS cheat sheet: Best values for Sunday's main slate",
+      "summary": "Build a winning DFS lineup with our DraftKings NFL Week 16 cheat sheet identifying the best stacks and values",
+      "publishedAt": "2026-12-26T17:47:50Z",
+      "teamIds": []
+    },
     {
       "id": "60e69a13ff1f120b",
       "source": "cbs",
@@ -1633,62 +1690,6 @@
       "teamIds": [
         "12",
         "25"
-      ]
-    },
-    {
-      "id": "a0d280be2b8b8bd9",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-s-dillon-thieneman-clears-concussion-protocol-set-to-play-friday",
-      "title": "Bears S Dillon Thieneman clears concussion protocol, set to play Friday",
-      "summary": "The Bears updated their injury report for Friday's game against the Packers on Thursday evening.",
-      "publishedAt": "2026-12-24T23:35:47Z",
-      "teamIds": [
-        "3",
-        "9"
-      ]
-    },
-    {
-      "id": "699d59d3c55fba5c",
-      "source": "espn",
-      "url": "https://espn.com/fantasy/football/story/_/page/FFSundayInactives-50858086/fantasy-football-injuries-nfl-week-16-inactive-active",
-      "title": "Fantasy football Week 16 inactives: Who is playing, who is out for Saturday's games",
-      "summary": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
-      "publishedAt": "2026-12-24T23:19:40Z",
-      "teamIds": []
-    },
-    {
-      "id": "2e7b9dc482a8146b",
-      "source": "espn",
-      "url": "https://espn.com/nfl/preview?gameId=401873152",
-      "title": "Titans' Cam Ward faces Raiders' Fernando Mendoza in a rare matchup of No. 1 pick QBs",
-      "summary": "If their college history is any indication, Sunday's meeting involving quarterbacks Cam Ward of Tennessee and Fernando Mendoza of Las Vegas should make for quite an offensive show.",
-      "publishedAt": "2026-12-24T23:05:33Z",
-      "teamIds": [
-        "13",
-        "10"
-      ]
-    },
-    {
-      "id": "cfd1ee44a5ba50ec",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50875333/cardinals-jeremiyah-love-activated-ir-return-vs-saints",
-      "title": "Cardinals' Jeremiyah Love activated from IR, might return Sunday vs. Saints",
-      "summary": "Cardinals running back Jeremiyah Love was a limited participant at Thursday's practice and could return from a six-game absence Sunday against the Saints.",
-      "publishedAt": "2026-12-24T23:02:17Z",
-      "teamIds": [
-        "22"
-      ]
-    },
-    {
-      "id": "df6b692495f9cd30",
-      "source": "espn",
-      "url": "https://espn.com/nfl/preview?gameId=401873146",
-      "title": "Buccaneers are looking to complete sweep as Falcons turn to QB Daniel Jones with an eye on 2027",
-      "summary": "An Atlanta Falcons team with four wins will unveil its fourth starting quarterback of the season when Daniel...",
-      "publishedAt": "2026-12-24T22:56:32Z",
-      "teamIds": [
-        "1",
-        "27"
       ]
     }
   ]
