@@ -1227,7 +1227,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-26T18:10:31Z",
+    "takenAt": "2026-12-26T18:30:43Z",
     "games": [
       {
         "gameId": "401873140",
@@ -2092,17 +2092,6 @@
         "kickoffUtc": "2026-12-27T18:00:00Z",
         "players": [
           {
-            "athleteId": "4240391",
-            "name": "Tommy DeVito",
-            "pos": "QB",
-            "teamId": "17",
-            "teamAbbr": "NE",
-            "roles": [
-              "qb"
-            ],
-            "status": "Questionable"
-          },
-          {
             "athleteId": "4427095",
             "name": "DeMario Douglas",
             "pos": "WR",
@@ -2668,6 +2657,16 @@
       "name": "Ollie Gordon II",
       "pos": "RB",
       "teamAbbr": "MIA",
+      "kind": "weg",
+      "from": "Questionable",
+      "to": null
+    },
+    {
+      "gameId": "401873151",
+      "athleteId": "4240391",
+      "name": "Tommy DeVito",
+      "pos": "QB",
+      "teamAbbr": "NE",
       "kind": "weg",
       "from": "Questionable",
       "to": null
