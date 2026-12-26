@@ -1227,7 +1227,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-26T00:10:46Z",
+    "takenAt": "2026-12-26T00:20:48Z",
     "games": [
       {
         "gameId": "401873140",
@@ -2390,18 +2390,7 @@
             "roles": [
               "rushing"
             ],
-            "status": "Questionable"
-          },
-          {
-            "athleteId": "4889929",
-            "name": "Quinn Ewers",
-            "pos": "QB",
-            "teamId": "30",
-            "teamAbbr": "JAX",
-            "roles": [
-              "qb"
-            ],
-            "status": "Questionable"
+            "status": null
           }
         ]
       },
@@ -2709,6 +2698,26 @@
       "name": "Brock Bowers",
       "pos": "TE",
       "teamAbbr": "LV",
+      "kind": "weg",
+      "from": "Questionable",
+      "to": null
+    },
+    {
+      "gameId": "401873154",
+      "athleteId": "4882093",
+      "name": "Bhayshul Tuten",
+      "pos": "RB",
+      "teamAbbr": "JAX",
+      "kind": "weg",
+      "from": "Questionable",
+      "to": null
+    },
+    {
+      "gameId": "401873154",
+      "athleteId": "4889929",
+      "name": "Quinn Ewers",
+      "pos": "QB",
+      "teamAbbr": "JAX",
       "kind": "weg",
       "from": "Questionable",
       "to": null
