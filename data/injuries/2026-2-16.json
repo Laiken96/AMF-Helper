@@ -1227,7 +1227,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-26T21:40:34Z",
+    "takenAt": "2026-12-26T23:50:27Z",
     "games": [
       {
         "gameId": "401873140",
@@ -1635,6 +1635,17 @@
               "passing"
             ],
             "status": null
+          },
+          {
+            "athleteId": "2573079",
+            "name": "Carson Wentz",
+            "pos": "QB",
+            "teamId": "16",
+            "teamAbbr": "MIN",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
           },
           {
             "athleteId": "3042519",
@@ -2557,6 +2568,16 @@
       "kind": "weg",
       "from": "Questionable",
       "to": null
+    },
+    {
+      "gameId": "401873147",
+      "athleteId": "2573079",
+      "name": "Carson Wentz",
+      "pos": "QB",
+      "teamAbbr": "MIN",
+      "kind": "neu",
+      "from": null,
+      "to": "Out"
     },
     {
       "gameId": "401873147",
