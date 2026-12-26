@@ -1,7 +1,31 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T04:47:30Z",
+  "updatedAt": "2026-12-26T05:47:28Z",
   "items": [
+    {
+      "id": "6b773c9af41e7701",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50882023/rams-seahawks-christmas-playoffs-darnold-jsn-stafford",
+      "title": "JSN's performance helps lift Seahawks to win, hurting Rams' playoff hopes",
+      "summary": "Can the Rams still make the playoffs? Has Seattle found its winning formula? What to know after Friday night's game.",
+      "publishedAt": "2026-12-26T05:42:09Z",
+      "teamIds": [
+        "14",
+        "26"
+      ]
+    },
+    {
+      "id": "f248d4d398d70ab2",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50882069/seahawks-troll-rams-christmas",
+      "title": "Seahawks gift coal to Rams, troll rivals multiple times after Christmas win",
+      "summary": "The Seattle Seahawks made sure to rub salt in the Los Angeles Rams' wounds after a Christmas victory.",
+      "publishedAt": "2026-12-26T05:40:50Z",
+      "teamIds": [
+        "14",
+        "26"
+      ]
+    },
     {
       "id": "326d5ec9f389e9a1",
       "source": "espn",
@@ -150,6 +174,18 @@
       "teamIds": [
         "6",
         "30"
+      ]
+    },
+    {
+      "id": "ae0464b3e98db736",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50860890/nfl-week-16-uniforms",
+      "title": "NFL Week 16 uniforms: Bears debut Rivalries, Vikings rock 'Winter Warrior' look",
+      "summary": "Here's a look at what each NFL team is wearing in Week 16, led by the Chicago Bears debuting their Rivalries look.",
+      "publishedAt": "2026-12-26T01:58:35Z",
+      "teamIds": [
+        "3",
+        "16"
       ]
     },
     {
@@ -1660,39 +1696,6 @@
       "publishedAt": "2026-12-24T20:55:28Z",
       "teamIds": [
         "22"
-      ]
-    },
-    {
-      "id": "874127b06a61fc70",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jalen-coker-added-to-panthers-injury-report-does-not-practice-due-to-a-quad-injury",
-      "title": "Jalen Coker added to Panthers injury report, does not practice due to a quad injury",
-      "summary": "Wide receiver Jalen Coker was added to the Panthers' injury report on Thursday.",
-      "publishedAt": "2026-12-24T20:54:17Z",
-      "teamIds": [
-        "29"
-      ]
-    },
-    {
-      "id": "e93c95da0b05cc00",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50874908/lawrence-details-importance-reporting-concussions",
-      "title": "'You only get one brain': Lawrence details importance of reporting concussions",
-      "summary": null,
-      "publishedAt": "2026-12-24T20:46:06Z",
-      "teamIds": [
-        "30"
-      ]
-    },
-    {
-      "id": "753a2d4bcf99ffd0",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50874917/bengals-rb-chase-brown-ankle-questionable-vs-colts",
-      "title": "Bengals' Chase Brown (ankle) questionable but trending toward playing vs. Colts",
-      "summary": "Bengals running back Chase Brown (ankle) is questionable but trending toward playing Sunday vs. the Colts after being a full participant at practice on Wednesday.",
-      "publishedAt": "2026-12-24T20:43:37Z",
-      "teamIds": [
-        "4"
       ]
     }
   ]
