@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 16,
-  "updatedAt": "2026-12-25T19:20:48Z",
+  "updatedAt": "2026-12-26T15:30:53Z",
   "model": "claude-haiku-5-5",
   "opinions": [
     {
@@ -107,6 +107,33 @@
         {
           "title": "Seattle Weather: Morning showers to sunbreaks Christmas Day, gusty PM winds - FOX 13 Seattle",
           "url": "https://www.fox13seattle.com/weather/seattle-weather-morning-showers-sunbreaks-christmas-day"
+        }
+      ]
+    },
+    {
+      "gameId": "401873145",
+      "createdAt": "2026-12-26T15:30:53Z",
+      "winnerTeamId": "4",
+      "pWinner": 0.72,
+      "marketPickTeamId": "4",
+      "marketProb": 0.7592,
+      "reasoning": "Die Bengals sind mit 9-5 deutlich besser als die Colts (4-10, bereits aus den Playoffs raus), und Joe Burrow steht nicht im finalen Verletzungsbericht. Bei den Colts fehlen mit Justin Walley und Grover Stewart wichtige Defensivkräfte, während bei Cincinnati Chase Brown nur fraglich ist und mehrere Verteidiger ausfallen; zudem sind die Colts im Passspiel schwach. Die Bengals gehen nach einer enttäuschenden Niederlage mit Playoff-Druck in die Partie, weshalb ich sie klar, aber nicht übermässig favorisiere.",
+      "sources": [
+        {
+          "title": "Bengals vs. Colts Injury Report: Joe Burrow will play; Chase Brown, Jonathan Allen questionable",
+          "url": "https://www.cincyjungle.com/cincinnati-bengals-injuries/209544/bengals-vs-colts-injury-report-joe-burrow-chase-brown-jonathan-allen"
+        },
+        {
+          "title": "Cincinnati Bengals at Indianapolis Colts 2026 REG 16 - Game Center",
+          "url": "https://www.nfl.com/games/bengals-at-colts-2026-reg-16"
+        },
+        {
+          "title": "Bengals vs Colts Prediction & Preview",
+          "url": "https://ats.io/nfl/bengals-vs-colts-prediction-preview-12-26-2026/"
+        },
+        {
+          "title": "Bengals at Colts Prediction: NFL Week 16 Saturday Preview",
+          "url": "https://www.predictem.com/nfl/bengals-at-colts-prediction-nfl-week-16-saturday-preview/"
         }
       ]
     }
