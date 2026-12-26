@@ -1,7 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T07:47:24Z",
+  "updatedAt": "2026-12-26T09:47:26Z",
   "items": [
+    {
+      "id": "700372b92d15ecb5",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/sean-mcvay-rams-loss-is-on-me-no-excuse-for-the-fourth-down-quarterback-sneak-i-called",
+      "title": "Sean McVay: Rams' loss is on me, no excuse for the fourth down quarterback sneak I called",
+      "summary": "McVay said the players were good enough to win on Christmas night, but he wasn't.",
+      "publishedAt": "2026-12-26T09:17:02Z",
+      "teamIds": [
+        "14"
+      ]
+    },
     {
       "id": "8f0500421319767a",
       "source": "espn",
@@ -1164,11 +1175,11 @@
       "source": "pft",
       "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-16",
       "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 16",
-      "summary": "The Bills' last-minute win over the Broncos put Buffalo in a commanding position to earn the No. 1 seed in the AFC.",
+      "summary": "The Seahawks' win over the Rams puts the defending Super Bowl champions in Seattle in great shape to return to the playoffs, and leaves the preseason Super Bowl favorites in Los Angeles with almost no chance of making the playoffs.",
       "publishedAt": "2026-12-25T10:48:04Z",
       "teamIds": [
-        "2",
-        "7"
+        "14",
+        "26"
       ]
     },
     {
@@ -1683,18 +1694,6 @@
       "teamIds": [
         "22",
         "18"
-      ]
-    },
-    {
-      "id": "9f695b4e9c2d9fa3",
-      "source": "espn",
-      "url": "https://espn.com/nfl/preview?gameId=401873153",
-      "title": "49ers can make their postseason path easier by finally beating their nemesis, the Chiefs",
-      "summary": "The San Francisco 49ers have lost five straight games to the Kansas City Chiefs, including two Super Bowls in heartbreaking fashion.",
-      "publishedAt": "2026-12-24T21:02:33Z",
-      "teamIds": [
-        "12",
-        "25"
       ]
     }
   ]
