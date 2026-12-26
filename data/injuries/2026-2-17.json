@@ -6,7 +6,7 @@
   "baselineFrom": "2026-12-31T05:00:00Z",
   "baseline": null,
   "current": {
-    "takenAt": "2026-12-26T00:47:33Z",
+    "takenAt": "2026-12-26T01:47:22Z",
     "games": [
       {
         "gameId": "401873156",
@@ -1104,17 +1104,6 @@
             "status": "Out"
           },
           {
-            "athleteId": "4372016",
-            "name": "Jaylen Waddle",
-            "pos": "WR",
-            "teamId": "7",
-            "teamAbbr": "DEN",
-            "roles": [
-              "receiving"
-            ],
-            "status": null
-          },
-          {
             "athleteId": "4426338",
             "name": "Bo Nix",
             "pos": "QB",
@@ -1123,6 +1112,17 @@
             "roles": [
               "qb",
               "passing"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4600981",
+            "name": "Pat Bryant",
+            "pos": "WR",
+            "teamId": "7",
+            "teamAbbr": "DEN",
+            "roles": [
+              "receiving"
             ],
             "status": null
           },

@@ -1,7 +1,79 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T00:47:35Z",
+  "updatedAt": "2026-12-26T01:47:24Z",
   "items": [
+    {
+      "id": "0b70d31da85e7dd9",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50880329/broncos-bills-christmas-day-afc-top-seed",
+      "title": "Bills clear path to No. 1 seed with thrilling win over Broncos",
+      "summary": "Buffalo just needs one win or a Denver loss in the final two games to wrap up the No. 1 seed.",
+      "publishedAt": "2026-12-26T01:44:41Z",
+      "teamIds": [
+        "2",
+        "7"
+      ]
+    },
+    {
+      "id": "202aed4a5d62c4e0",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/rams-take-advantage-of-seahawks-penalties-score-for-early-7-0-lead",
+      "title": "Rams take advantage of Seahawks penalties, score for early 7-0 lead",
+      "summary": "For the first time in 19 games, the Rams have scored a touchdown on their opening possession.",
+      "publishedAt": "2026-12-26T01:32:13Z",
+      "teamIds": [
+        "14",
+        "26"
+      ]
+    },
+    {
+      "id": "52a0760dd4d1d66f",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50880864/packers-bears-referees-calls-xavier-mckinney",
+      "title": "Packers not happy with calls, mistakes after loss to Bears",
+      "summary": "The loss put the Packers at the brink of being eliminated from the playoffs, and it gave them a lot to lament.",
+      "publishedAt": "2026-12-26T01:12:41Z",
+      "teamIds": [
+        "3",
+        "9"
+      ]
+    },
+    {
+      "id": "12a009737516b468",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50881136/buffalo-bills-vs-denver-broncos-game-highlights",
+      "title": "Buffalo Bills vs. Denver Broncos Game Highlights",
+      "summary": null,
+      "publishedAt": "2026-12-26T01:11:39Z",
+      "teamIds": [
+        "2",
+        "7"
+      ]
+    },
+    {
+      "id": "7fdb3c141186e87c",
+      "source": "espn",
+      "url": "https://espn.com/nfl/recap?gameId=401873142",
+      "title": "Josh Allen’s late 46-yard TD stuns the Broncos, snapping Denver’s 18-game one-score streak",
+      "summary": "Josh Allen threw a 46-yard touchdown pass to DJ Moore with 1:10 remaining, sending the Buffalo Bills to a 24-20 Christmas Day victory over the Broncos and ending Denver's NFL record run of 18 consecutive wins in one-score games.",
+      "publishedAt": "2026-12-26T01:06:32Z",
+      "teamIds": [
+        "2",
+        "7"
+      ]
+    },
+    {
+      "id": "b4a09020fc315798",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-come-through-late-beat-broncos-24-20",
+      "title": "Bills come through late, beat Broncos 24-20",
+      "summary": "The Broncos' run of success in one-score games came to an end on Christmas.",
+      "publishedAt": "2026-12-26T00:54:00Z",
+      "teamIds": [
+        "2",
+        "7"
+      ]
+    },
     {
       "id": "06df618d0f01a9c8",
       "source": "pft",
@@ -213,7 +285,7 @@
       "source": "espn",
       "url": "https://espn.com/nfl/recap?gameId=401873141",
       "title": "Swift scores 2 TDs as the Bears beat the Packers 21-19 to clinch playoff spot",
-      "summary": "D’Andre Swift rushed for two touchdowns in the second half, and Chicago held off Jordan Love and the Green Bay Packers for a 21-19 victory on Friday that clinched a playoff spot for the Bears for the second straight season.",
+      "summary": "Caleb Williams and the Chicago Bears are going to the playoffs for the second straight year. And they want more.",
       "publishedAt": "2026-12-25T21:32:32Z",
       "teamIds": [
         "3",
@@ -860,11 +932,11 @@
       "source": "pft",
       "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-16",
       "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 16",
-      "summary": "The Bears have clinched a playoff berth by beating the Packers, and the other two Christmas Day NFL games have major playoff implications for both teams as well.",
+      "summary": "The Bills' last-minute win over the Broncos put Buffalo in a commanding position to earn the No. 1 seed in the AFC.",
       "publishedAt": "2026-12-25T10:48:04Z",
       "teamIds": [
-        "3",
-        "9"
+        "2",
+        "7"
       ]
     },
     {
@@ -1011,12 +1083,7 @@
       "title": "Week 16 NFL highlights: Best plays, moments, touchdowns, more",
       "summary": "Check here for top moments and TDs from Week 16.",
       "publishedAt": "2026-12-25T01:41:58Z",
-      "teamIds": [
-        "3",
-        "9",
-        "34",
-        "21"
-      ]
+      "teamIds": []
     },
     {
       "id": "5aaf121c588b80bf",
@@ -1090,7 +1157,7 @@
       "id": "699d59d3c55fba5c",
       "source": "espn",
       "url": "https://espn.com/fantasy/football/story/_/page/FFSundayInactives-50858086/fantasy-football-injuries-nfl-week-16-inactive-active",
-      "title": "Fantasy football Week 16 inactives: Who is playing, who is out for Friday's games",
+      "title": "Fantasy football Week 16 inactives: Who is playing, who is out for Saturday's games",
       "summary": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
       "publishedAt": "2026-12-24T23:19:40Z",
       "teamIds": []
@@ -1624,71 +1691,6 @@
       "teamIds": [
         "3",
         "9"
-      ]
-    },
-    {
-      "id": "5e50ef343dd4c1d8",
-      "source": "espn",
-      "url": "https://espn.com/nfl/preview?gameId=401873145",
-      "title": "Bengals see Week 16 matchup against Colts as the start of their playoff drive",
-      "summary": "The Cincinnati Bengals certainly understand how critical this week's game at Indianapolis could be.",
-      "publishedAt": "2026-12-24T19:01:33Z",
-      "teamIds": [
-        "4",
-        "11"
-      ]
-    },
-    {
-      "id": "a9710542e213a915",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/nfl-christmas-picks-playoff-clinching-scenarios-week-16-picks",
-      "title": "NFL Christmas predictions for all 3 games, plus playoff clinching scenarios and Week 16 picks",
-      "summary": "Here's everything you need to know about the NFL for Dec. 24",
-      "publishedAt": "2026-12-24T18:56:29Z",
-      "teamIds": []
-    },
-    {
-      "id": "8b0925a035470664",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/bijan-robinson-remains-out-of-practice-thursday",
-      "title": "Bijan Robinson remains out of practice Thursday",
-      "summary": "Falcons head coach Kevin Stefanski said earlier this week that running back Bijan Robinson avoided a serious injury to his knee in last Sunday's win over the Commanders, but he has yet to get on the practice field this week.",
-      "publishedAt": "2026-12-24T18:33:43Z",
-      "teamIds": [
-        "1",
-        "28"
-      ]
-    },
-    {
-      "id": "3170663e9ad56bf8",
-      "source": "espn",
-      "url": "https://espn.com/espn/betting/story/_/id/50874239/nfl-week-16-touchdown-betting-odds-scoring-predictions",
-      "title": "Who will find the end zone? Top predicted TD scorers for Week 16",
-      "summary": "Mike Clay reveals his top predicted Week 16 TD scorers, including Derrick Henry, Kenneth Walker III and more.",
-      "publishedAt": "2026-12-24T18:31:21Z",
-      "teamIds": []
-    },
-    {
-      "id": "f42329534f3db663",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50873723/cowboys-ceedee-lamb-upset-fined-well-200k",
-      "title": "Cowboys' CeeDee Lamb upset he has been fined 'well over' $200K",
-      "summary": "Cowboys wide receiver CeeDee Lamb voiced his frustration about continually being fined by the NFL this season, saying, \"If you don't want me here just say dat.\"",
-      "publishedAt": "2026-12-24T18:26:58Z",
-      "teamIds": [
-        "6"
-      ]
-    },
-    {
-      "id": "0bf0611c787ed79f",
-      "source": "espn",
-      "url": "https://espn.com/nfl/preview?gameId=401873147",
-      "title": "Cousins and the Vikings have a turnover problem that will be tested by the ball-hawking Commanders",
-      "summary": "The 15th-year veteran version of Kirk Cousins the Minnesota Vikings welcomed back in an emergency midseason trade has revived their foundational downfield passing attack with more outward...",
-      "publishedAt": "2026-12-24T18:22:39Z",
-      "teamIds": [
-        "16",
-        "28"
       ]
     }
   ]
