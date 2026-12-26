@@ -1,7 +1,21 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T16:30:55Z",
+  "updatedAt": "2026-12-26T17:47:23Z",
   "items": [
+    {
+      "id": "60e69a13ff1f120b",
+      "source": "cbs",
+      "url": "https://cbssports.com/betting/news/week-16-nfl-betting-lines-odds-spreads-totals",
+      "title": "Week 16 NFL odds, lines, totals, spreads for every game, including Bengals-Colts, Commanders-Vikings, and more",
+      "summary": "Check out the latest Week 16 NFL odds, spreads, moneylines and totals for every game",
+      "publishedAt": "2026-12-26T17:19:23Z",
+      "teamIds": [
+        "4",
+        "11",
+        "16",
+        "28"
+      ]
+    },
     {
       "id": "7e1c417289838186",
       "source": "espn",
@@ -1675,18 +1689,6 @@
       "teamIds": [
         "1",
         "27"
-      ]
-    },
-    {
-      "id": "7e86cc4844703f4e",
-      "source": "espn",
-      "url": "https://espn.com/nfl/preview?gameId=401873143",
-      "title": "Seahawks and Rams set for Christmas Day showdown with playoff implications",
-      "summary": "The Los Angeles Rams and Seattle Seahawks will face each other twice in the final three games of the regular season — beginning on Christmas Day — in matchups with major playoff implications.",
-      "publishedAt": "2026-12-24T22:47:33Z",
-      "teamIds": [
-        "14",
-        "26"
       ]
     }
   ]
