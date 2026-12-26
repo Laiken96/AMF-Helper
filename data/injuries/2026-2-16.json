@@ -1227,7 +1227,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-26T20:30:53Z",
+    "takenAt": "2026-12-26T21:40:34Z",
     "games": [
       {
         "gameId": "401873140",
@@ -1574,6 +1574,28 @@
         "kickoffUtc": "2026-12-26T21:30:00Z",
         "players": [
           {
+            "athleteId": "3116164",
+            "name": "Mike Gesicki",
+            "pos": "TE",
+            "teamId": "4",
+            "teamAbbr": "CIN",
+            "roles": [
+              "receiving"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "3116389",
+            "name": "Samaje Perine",
+            "pos": "RB",
+            "teamId": "4",
+            "teamAbbr": "CIN",
+            "roles": [
+              "rushing"
+            ],
+            "status": null
+          },
+          {
             "athleteId": "3915511",
             "name": "Joe Burrow",
             "pos": "QB",
@@ -1582,28 +1604,6 @@
             "roles": [
               "qb",
               "passing"
-            ],
-            "status": null
-          },
-          {
-            "athleteId": "4362238",
-            "name": "Chase Brown",
-            "pos": "RB",
-            "teamId": "4",
-            "teamAbbr": "CIN",
-            "roles": [
-              "rushing"
-            ],
-            "status": "Out"
-          },
-          {
-            "athleteId": "4362628",
-            "name": "Ja'Marr Chase",
-            "pos": "WR",
-            "teamId": "4",
-            "teamAbbr": "CIN",
-            "roles": [
-              "receiving"
             ],
             "status": null
           },
@@ -1617,40 +1617,6 @@
               "qb"
             ],
             "status": "Out"
-          },
-          {
-            "athleteId": "4242335",
-            "name": "Jonathan Taylor",
-            "pos": "RB",
-            "teamId": "11",
-            "teamAbbr": "IND",
-            "roles": [
-              "rushing"
-            ],
-            "status": null
-          },
-          {
-            "athleteId": "4429084",
-            "name": "Anthony Richardson Sr.",
-            "pos": "QB",
-            "teamId": "11",
-            "teamAbbr": "IND",
-            "roles": [
-              "qb",
-              "passing"
-            ],
-            "status": null
-          },
-          {
-            "athleteId": "4431459",
-            "name": "Tyler Warren",
-            "pos": "TE",
-            "teamId": "11",
-            "teamAbbr": "IND",
-            "roles": [
-              "receiving"
-            ],
-            "status": null
           }
         ]
       },
@@ -2588,9 +2554,9 @@
       "name": "Chase Brown",
       "pos": "RB",
       "teamAbbr": "CIN",
-      "kind": "wechsel",
+      "kind": "weg",
       "from": "Questionable",
-      "to": "Out"
+      "to": null
     },
     {
       "gameId": "401873147",
