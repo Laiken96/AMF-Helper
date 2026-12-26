@@ -6,7 +6,7 @@
   "baselineFrom": "2026-12-31T05:00:00Z",
   "baseline": null,
   "current": {
-    "takenAt": "2026-12-25T22:47:20Z",
+    "takenAt": "2026-12-26T00:47:33Z",
     "games": [
       {
         "gameId": "401873156",
@@ -118,18 +118,7 @@
             "roles": [
               "rushing"
             ],
-            "status": "Questionable"
-          },
-          {
-            "athleteId": "4889929",
-            "name": "Quinn Ewers",
-            "pos": "QB",
-            "teamId": "30",
-            "teamAbbr": "JAX",
-            "roles": [
-              "qb"
-            ],
-            "status": "Questionable"
+            "status": null
           },
           {
             "athleteId": "2976212",
@@ -266,7 +255,7 @@
             "roles": [
               "receiving"
             ],
-            "status": "Injured Reserve"
+            "status": null
           },
           {
             "athleteId": "4429096",
@@ -278,6 +267,17 @@
               "rushing"
             ],
             "status": null
+          },
+          {
+            "athleteId": "4685522",
+            "name": "Ty Simpson",
+            "pos": "QB",
+            "teamId": "14",
+            "teamAbbr": "LAR",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
           },
           {
             "athleteId": "3052587",
@@ -807,6 +807,17 @@
               "passing"
             ],
             "status": null
+          },
+          {
+            "athleteId": "3059989",
+            "name": "Nick Mullens",
+            "pos": "QB",
+            "teamId": "26",
+            "teamAbbr": "SEA",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
           },
           {
             "athleteId": "3912547",
