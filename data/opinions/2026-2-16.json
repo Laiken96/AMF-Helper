@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 16,
-  "updatedAt": "2026-12-26T15:30:53Z",
+  "updatedAt": "2026-12-26T19:01:12Z",
   "model": "claude-haiku-5-5",
   "opinions": [
     {
@@ -134,6 +134,29 @@
         {
           "title": "Bengals at Colts Prediction: NFL Week 16 Saturday Preview",
           "url": "https://www.predictem.com/nfl/bengals-at-colts-prediction-nfl-week-16-saturday-preview/"
+        }
+      ]
+    },
+    {
+      "gameId": "401873147",
+      "createdAt": "2026-12-26T19:01:12Z",
+      "winnerTeamId": "16",
+      "pWinner": 0.68,
+      "marketPickTeamId": "16",
+      "marketProb": 0.698,
+      "reasoning": "Die Vikings (10-4) spielen zu Hause und sind klar besser als die Commanders (6-7-1). Washington fehlt im Angriff Treylon Burks, in der Defensive Charles Omenihu und Quan Martin, während Jayden Daniels voll mitwirkt; bei Minnesota fallen Kyle Van Noy und Josh Oliver aus, James Pierre ist fraglich. Entgegen der ESPN-Meldung ohne bekannte Ausfälle sind die Commanders also deutlich geschwächt, weshalb ich die Vikings favorisiere.",
+      "sources": [
+        {
+          "title": "Final Vikings vs. Commanders Injury Report for Week 16 of 2026",
+          "url": "https://www.vikings.com/news/injury-report-commanders-week-16-2026-nfl-season"
+        },
+        {
+          "title": "Commanders vs. Vikings Week 16 injury report",
+          "url": "https://www.commanders.com/news/commanders-vs-vikings-week-16-injury-report-2026"
+        },
+        {
+          "title": "Jayden Daniels, Commanders Get Less Respect From Vikings Line After Injuries Pile Up - Athlon",
+          "url": "https://athlonsports.com/nfl/commanders-vikings-line-read-week-16-injuries"
         }
       ]
     }
