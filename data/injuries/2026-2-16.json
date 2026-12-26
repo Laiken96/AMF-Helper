@@ -1227,7 +1227,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-26T01:30:40Z",
+    "takenAt": "2026-12-26T01:40:50Z",
     "games": [
       {
         "gameId": "401873140",
@@ -1532,6 +1532,40 @@
               "qb"
             ],
             "status": "Out"
+          },
+          {
+            "athleteId": "3912547",
+            "name": "Sam Darnold",
+            "pos": "QB",
+            "teamId": "26",
+            "teamAbbr": "SEA",
+            "roles": [
+              "qb",
+              "passing"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4430878",
+            "name": "Jaxon Smith-Njigba",
+            "pos": "WR",
+            "teamId": "26",
+            "teamAbbr": "SEA",
+            "roles": [
+              "receiving"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4887558",
+            "name": "Emanuel Wilson",
+            "pos": "RB",
+            "teamId": "26",
+            "teamAbbr": "SEA",
+            "roles": [
+              "rushing"
+            ],
+            "status": null
           }
         ]
       },
