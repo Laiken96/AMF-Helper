@@ -1227,7 +1227,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-26T18:30:43Z",
+    "takenAt": "2026-12-26T20:10:34Z",
     "games": [
       {
         "gameId": "401873140",
@@ -1606,6 +1606,17 @@
               "receiving"
             ],
             "status": null
+          },
+          {
+            "athleteId": "4039034",
+            "name": "Shane Buechele",
+            "pos": "QB",
+            "teamId": "11",
+            "teamAbbr": "IND",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
           },
           {
             "athleteId": "4242335",
@@ -2547,6 +2558,16 @@
       "name": "Nick Mullens",
       "pos": "QB",
       "teamAbbr": "SEA",
+      "kind": "neu",
+      "from": null,
+      "to": "Out"
+    },
+    {
+      "gameId": "401873145",
+      "athleteId": "4039034",
+      "name": "Shane Buechele",
+      "pos": "QB",
+      "teamAbbr": "IND",
       "kind": "neu",
       "from": null,
       "to": "Out"
