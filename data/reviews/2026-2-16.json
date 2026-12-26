@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 16,
-  "updatedAt": "2026-12-26T01:47:24Z",
+  "updatedAt": "2026-12-26T04:47:29Z",
   "complete": false,
   "games": [
     {
@@ -40,9 +40,9 @@
       "gameId": "401873143",
       "pickTeamId": "26",
       "favoriteTeamId": "26",
-      "winnerTeamId": null,
-      "final": false,
-      "correct": null,
+      "winnerTeamId": "26",
+      "final": true,
+      "correct": true,
       "deviation": false,
       "deviationEffect": null
     },
@@ -167,7 +167,7 @@
       "deviationEffect": null
     }
   ],
-  "points": 3,
+  "points": 4,
   "tipped": 16,
   "deviationNet": 0,
   "tiebreakers": [
@@ -192,13 +192,13 @@
   ],
   "opinionCompare": {
     "opinions": 4,
-    "scored": 3,
-    "marketHits": 3,
-    "aiHits": 3,
+    "scored": 4,
+    "marketHits": 4,
+    "aiHits": 4,
     "marketHitRate": 1,
     "aiHitRate": 1,
-    "marketBrier": 0.1424,
-    "aiBrier": 0.1452,
+    "marketBrier": 0.1464,
+    "aiBrier": 0.145,
     "disagreements": []
   }
 }
