@@ -1,7 +1,50 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T15:47:44Z",
+  "updatedAt": "2026-12-26T16:30:55Z",
   "items": [
+    {
+      "id": "7e1c417289838186",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50884613/this-young-fan-stoked-get-amon-ra-st-brown-jersey-christmas",
+      "title": "This young fan is stoked to get an Amon-Ra St. Brown jersey for Christmas",
+      "summary": null,
+      "publishedAt": "2026-12-26T16:04:49Z",
+      "teamIds": [
+        "8"
+      ]
+    },
+    {
+      "id": "270f1d364b1d9b8a",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/matt-lafleur-penalties-were-killer-for-us-on-friday",
+      "title": "Matt LaFleur: Penalties were killer for us on Friday",
+      "summary": "Penalties have been a problem for the Packers throughout the 2026 season and that remained the case in Friday's loss to the Bears.",
+      "publishedAt": "2026-12-26T15:53:44Z",
+      "teamIds": [
+        "3",
+        "9"
+      ]
+    },
+    {
+      "id": "60b64536a971ca90",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/stefon-diggs-goes-for-first-win-over-vikings",
+      "title": "Stefon Diggs goes for first win over Vikings",
+      "summary": "Stefon Diggs spent only five years with the Vikings.",
+      "publishedAt": "2026-12-26T15:47:33Z",
+      "teamIds": [
+        "16"
+      ]
+    },
+    {
+      "id": "b62b6a0761f85e42",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/the-rewritten-quarterback-of-the-future-is-fully-posted-and-free",
+      "title": "The rewritten Quarterback of the Future is fully posted, and free",
+      "summary": "Quarterback of the Future is officially in the past.",
+      "publishedAt": "2026-12-26T15:43:00Z",
+      "teamIds": []
+    },
     {
       "id": "6a548dda9e544478",
       "source": "pft",
@@ -12,6 +55,18 @@
       "teamIds": [
         "3",
         "9"
+      ]
+    },
+    {
+      "id": "e277db142b502067",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/nfl-week-16-last-minute-picks-predictions-best-bets",
+      "title": "NFL Week 16 last-minute picks, predictions, best bets: Chiefs continue to tumble, Browns pick up key victory",
+      "summary": "Need some last-minute advice on how to bet the Week 16 slate? Allow us to be of assistance",
+      "publishedAt": "2026-12-26T15:05:27Z",
+      "teamIds": [
+        "5",
+        "12"
       ]
     },
     {
@@ -1631,62 +1686,6 @@
       "publishedAt": "2026-12-24T22:47:33Z",
       "teamIds": [
         "14",
-        "26"
-      ]
-    },
-    {
-      "id": "19d99265e5ff282b",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/zach-charbonnet-concussion-ruled-out-joe-mixon-seahawks-debut-christmas-rams",
-      "title": "Zach Charbonnet (concussion) ruled out, Joe Mixon likely to make Seahawks debut on Christmas vs. Rams",
-      "summary": "Mixon has not played since the end of the 2024 season",
-      "publishedAt": "2026-12-24T22:45:40Z",
-      "teamIds": [
-        "14",
-        "26"
-      ]
-    },
-    {
-      "id": "a6524edf4f473e8f",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50875230/lions-amon-ra-st-brown-hopes-play-broken-rib-vs-giants",
-      "title": "Lions' Amon-Ra St. Brown hopes to play through broken rib against Giants",
-      "summary": "Lions receiver Amon-Ra St. Brown said he suffered a broken rib last week against the Vikings but will \"do everything I can to be out there\" Monday night against the Giants.",
-      "publishedAt": "2026-12-24T22:41:50Z",
-      "teamIds": [
-        "8"
-      ]
-    },
-    {
-      "id": "2b0a5e5fb82f767a",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/chiefs-c-creed-humphrey-remains-out-of-practice",
-      "title": "Chiefs C Creed Humphrey remains out of practice",
-      "summary": "The Chiefs' injury report remained unchanged Thursday.",
-      "publishedAt": "2026-12-24T22:33:45Z",
-      "teamIds": [
-        "12"
-      ]
-    },
-    {
-      "id": "fe039ca023f24a4f",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/broncos-elevate-ilb-red-murdock-olb-johnny-walker-jr-from-practice-squad",
-      "title": "Broncos elevate ILB Red Murdock, OLB Johnny Walker Jr. from practice squad",
-      "summary": "The Broncos elevated inside linebacker Red Murdock and outside linebacker Johnny Walker Jr. from the practice squad to the active roster for Friday's game, the team announced Thursday.",
-      "publishedAt": "2026-12-24T22:19:32Z",
-      "teamIds": [
-        "7"
-      ]
-    },
-    {
-      "id": "a92bf36b74b0c3f6",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50875170/seahawks-rule-charbonnet-jobe-christmas-game-rams",
-      "title": "Charbonnet out for Seahawks vs. Rams; Wilson set to lead backfield",
-      "summary": "The Seattle Seahawks ruled out running back Zach Charbonnet on Thursday for their Christmas Day matchup against the Los Angeles Rams because of a concussion.",
-      "publishedAt": "2026-12-24T22:17:21Z",
-      "teamIds": [
         "26"
       ]
     }
