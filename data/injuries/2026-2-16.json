@@ -1227,7 +1227,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-25T22:40:35Z",
+    "takenAt": "2026-12-26T00:10:46Z",
     "games": [
       {
         "gameId": "401873140",
@@ -1498,7 +1498,7 @@
             "roles": [
               "receiving"
             ],
-            "status": "Injured Reserve"
+            "status": null
           },
           {
             "athleteId": "4429096",
@@ -1510,6 +1510,28 @@
               "rushing"
             ],
             "status": null
+          },
+          {
+            "athleteId": "4685522",
+            "name": "Ty Simpson",
+            "pos": "QB",
+            "teamId": "14",
+            "teamAbbr": "LAR",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
+          },
+          {
+            "athleteId": "3059989",
+            "name": "Nick Mullens",
+            "pos": "QB",
+            "teamId": "26",
+            "teamAbbr": "SEA",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
           },
           {
             "athleteId": "3912547",
@@ -2517,6 +2539,36 @@
       "name": "Sam Ehlinger",
       "pos": "QB",
       "teamAbbr": "DEN",
+      "kind": "neu",
+      "from": null,
+      "to": "Out"
+    },
+    {
+      "gameId": "401873143",
+      "athleteId": "4426515",
+      "name": "Puka Nacua",
+      "pos": "WR",
+      "teamAbbr": "LAR",
+      "kind": "weg",
+      "from": "Injured Reserve",
+      "to": null
+    },
+    {
+      "gameId": "401873143",
+      "athleteId": "4685522",
+      "name": "Ty Simpson",
+      "pos": "QB",
+      "teamAbbr": "LAR",
+      "kind": "neu",
+      "from": null,
+      "to": "Out"
+    },
+    {
+      "gameId": "401873143",
+      "athleteId": "3059989",
+      "name": "Nick Mullens",
+      "pos": "QB",
+      "teamAbbr": "SEA",
       "kind": "neu",
       "from": null,
       "to": "Out"
