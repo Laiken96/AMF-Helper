@@ -1,7 +1,55 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T21:47:28Z",
+  "updatedAt": "2026-12-26T22:48:07Z",
   "items": [
+    {
+      "id": "6963327f840e5b0b",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50886865/giants-banks-adebo-lions-mnf",
+      "title": "First-place Giants will be without Deonte Banks, Paulson Adebo against Lions",
+      "summary": "The New York Giants, who are closing in on an NFC East title, will be without their three top cornerbacks Monday night against the potent Detroit Lions after Deonte Banks and Paulson Adebo were ruled out because of injuries.",
+      "publishedAt": "2026-12-26T22:45:53Z",
+      "teamIds": [
+        "8",
+        "19"
+      ]
+    },
+    {
+      "id": "79600d075d7a1185",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/falcons-elevate-daniel-jones-from-the-practice-squad-and-he-will-start-sunday",
+      "title": "Falcons elevate Daniel Jones from the practice squad, and he will start Sunday",
+      "summary": "The Falcons elevated quarterback Daniel Jones and wide receiver Antwane Wells Jr. for Sunday's game against the Buccaneers.",
+      "publishedAt": "2026-12-26T22:30:48Z",
+      "teamIds": [
+        "1",
+        "27"
+      ]
+    },
+    {
+      "id": "11381c29f3f97ec1",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/colts-answer-bengals-with-a-td-of-their-own-but-trail-7-6",
+      "title": "Colts answer Bengals with a TD of their own, but trail 7-6",
+      "summary": "There could be a shootout brewing in Indianapolis.",
+      "publishedAt": "2026-12-26T21:56:48Z",
+      "teamIds": [
+        "4",
+        "11"
+      ]
+    },
+    {
+      "id": "cc5739a4dbc64f72",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-rule-out-cbs-deonte-banks-paulson-adebo",
+      "title": "Giants rule out CBs Deonte Banks, Paulson Adebo",
+      "summary": "The Giants are going to be very thin at cornerback against the Lions on Monday night.",
+      "publishedAt": "2026-12-26T21:44:01Z",
+      "teamIds": [
+        "8",
+        "19"
+      ]
+    },
     {
       "id": "263ff4bbba4e13f4",
       "source": "pft",
@@ -555,6 +603,18 @@
       "publishedAt": "2026-12-26T06:46:10Z",
       "teamIds": [
         "14"
+      ]
+    },
+    {
+      "id": "93820528456d5208",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-16",
+      "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 16",
+      "summary": "The Seahawks' win over the Rams puts the defending Super Bowl champions in Seattle in great shape to return to the playoffs, and leaves the preseason Super Bowl favorites in Los Angeles with almost no chance of making the playoffs.",
+      "publishedAt": "2026-12-26T05:50:00Z",
+      "teamIds": [
+        "14",
+        "26"
       ]
     },
     {
@@ -1635,63 +1695,6 @@
         "34",
         "21"
       ]
-    },
-    {
-      "id": "5a105f919aefd0e2",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50877980/texans-snap-3-game-skid-stroud-late-td-toss-harrison",
-      "title": "Texans snap 3-game skid on Stroud's late TD toss to ex-Buckeyes buddy Harrison",
-      "summary": "On a gloomy wet night, C.J. Stroud saved his best for last, throwing the game-winning touchdown pass in the Texans' 17-13 win over the Eagles, snapping a three-game losing streak.",
-      "publishedAt": "2026-12-25T12:23:43Z",
-      "teamIds": [
-        "34"
-      ]
-    },
-    {
-      "id": "9aab1669c0e5d869",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50849746/week-16-picks-predictions-schedule-fantasy-odds-2026",
-      "title": "NFL Week 16 preview: Picks, predictions, schedule, betting odds, fantasy tips",
-      "summary": "Get ready for 49ers-Chiefs, Giants-Lions, Panthers-Steelers and more. We have picks, predictions and more for 12 remaining games this week.",
-      "publishedAt": "2026-12-25T11:46:47Z",
-      "teamIds": [
-        "29",
-        "8",
-        "12",
-        "19",
-        "23",
-        "25"
-      ]
-    },
-    {
-      "id": "be80023b52272fef",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/49745176/2026-nfl-playoff-predictions-afc-nfc-odds-super-bowl",
-      "title": "2026 NFL playoff picture: Chances to make it, risers and fallers in Week 16",
-      "summary": "We're looking at how the 14-team playoff picture could line up en route to the Super Bowl. Which teams can still make the field?",
-      "publishedAt": "2026-12-25T11:40:48Z",
-      "teamIds": []
-    },
-    {
-      "id": "b0ae53c0449db437",
-      "source": "espn",
-      "url": "https://espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks",
-      "title": "2027 NFL draft order projections for Round 1, chances for top pick in Week 16",
-      "summary": "ESPN's Football Power Index is projecting the full draft order for Round 1 throughout Week 16, and Chargers-Dolphins will impact the No. 1 pick race.",
-      "publishedAt": "2026-12-25T11:39:26Z",
-      "teamIds": [
-        "24",
-        "15"
-      ]
-    },
-    {
-      "id": "0e35b756a020f34f",
-      "source": "espn",
-      "url": "https://espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances",
-      "title": "Live tracking 2026 NFL playoff picture in Week 16: Bracket, seeds, draft order",
-      "summary": "We're following the NFL playoff picture and tight races in Weeks 16-18, plus the projected draft order. Which teams will make the postseason field?",
-      "publishedAt": "2026-12-25T11:38:18Z",
-      "teamIds": []
     }
   ]
 }
