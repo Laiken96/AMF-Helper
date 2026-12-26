@@ -1227,7 +1227,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-26T20:19:05Z",
+    "takenAt": "2026-12-26T20:30:53Z",
     "games": [
       {
         "gameId": "401873140",
@@ -1594,7 +1594,7 @@
             "roles": [
               "rushing"
             ],
-            "status": null
+            "status": "Out"
           },
           {
             "athleteId": "4362628",
@@ -2588,9 +2588,9 @@
       "name": "Chase Brown",
       "pos": "RB",
       "teamAbbr": "CIN",
-      "kind": "weg",
+      "kind": "wechsel",
       "from": "Questionable",
-      "to": null
+      "to": "Out"
     },
     {
       "gameId": "401873147",
