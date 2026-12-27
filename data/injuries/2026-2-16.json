@@ -1227,7 +1227,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-27T18:20:30Z",
+    "takenAt": "2026-12-27T18:30:40Z",
     "games": [
       {
         "gameId": "401873140",
@@ -1788,28 +1788,6 @@
             "status": "Out"
           },
           {
-            "athleteId": "4035687",
-            "name": "Michael Pittman Jr.",
-            "pos": "WR",
-            "teamId": "23",
-            "teamAbbr": "PIT",
-            "roles": [
-              "receiving"
-            ],
-            "status": null
-          },
-          {
-            "athleteId": "4428119",
-            "name": "Lew Nichols",
-            "pos": "RB",
-            "teamId": "23",
-            "teamAbbr": "PIT",
-            "roles": [
-              "rushing"
-            ],
-            "status": null
-          },
-          {
             "athleteId": "4429955",
             "name": "Will Howard",
             "pos": "QB",
@@ -1818,6 +1796,18 @@
             "roles": [
               "qb",
               "passing"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4569987",
+            "name": "Jaylen Warren",
+            "pos": "RB",
+            "teamId": "23",
+            "teamAbbr": "PIT",
+            "roles": [
+              "rushing",
+              "receiving"
             ],
             "status": null
           }
@@ -1975,8 +1965,7 @@
             "teamId": "18",
             "teamAbbr": "NO",
             "roles": [
-              "rushing",
-              "receiving"
+              "rushing"
             ],
             "status": null
           },
@@ -2000,6 +1989,17 @@
             "roles": [
               "qb",
               "passing"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4880281",
+            "name": "Jordyn Tyson",
+            "pos": "WR",
+            "teamId": "18",
+            "teamAbbr": "NO",
+            "roles": [
+              "receiving"
             ],
             "status": null
           }
@@ -2073,7 +2073,17 @@
             "teamId": "5",
             "teamAbbr": "CLE",
             "roles": [
-              "rushing",
+              "rushing"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4832800",
+            "name": "Denzel Boston",
+            "pos": "WR",
+            "teamId": "5",
+            "teamAbbr": "CLE",
+            "roles": [
               "receiving"
             ],
             "status": null
@@ -2159,17 +2169,7 @@
             "teamId": "15",
             "teamAbbr": "MIA",
             "roles": [
-              "rushing"
-            ],
-            "status": null
-          },
-          {
-            "athleteId": "4869961",
-            "name": "Chris Bell",
-            "pos": "WR",
-            "teamId": "15",
-            "teamAbbr": "MIA",
-            "roles": [
+              "rushing",
               "receiving"
             ],
             "status": null
@@ -2180,6 +2180,29 @@
         "gameId": "401873151",
         "kickoffUtc": "2026-12-27T18:00:00Z",
         "players": [
+          {
+            "athleteId": "3046439",
+            "name": "Hunter Henry",
+            "pos": "TE",
+            "teamId": "17",
+            "teamAbbr": "NE",
+            "roles": [
+              "receiving"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4240391",
+            "name": "Tommy DeVito",
+            "pos": "QB",
+            "teamId": "17",
+            "teamAbbr": "NE",
+            "roles": [
+              "qb",
+              "passing"
+            ],
+            "status": null
+          },
           {
             "athleteId": "4431452",
             "name": "Drake Maye",
