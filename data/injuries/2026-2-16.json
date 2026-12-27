@@ -1227,7 +1227,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-27T13:20:41Z",
+    "takenAt": "2026-12-27T15:30:39Z",
     "games": [
       {
         "gameId": "401873140",
@@ -2418,7 +2418,7 @@
             "roles": [
               "receiving"
             ],
-            "status": "Questionable"
+            "status": null
           },
           {
             "athleteId": "4429795",
@@ -2787,6 +2787,16 @@
       "name": "Quinn Ewers",
       "pos": "QB",
       "teamAbbr": "JAX",
+      "kind": "weg",
+      "from": "Questionable",
+      "to": null
+    },
+    {
+      "gameId": "401873155",
+      "athleteId": "4374302",
+      "name": "Amon-Ra St. Brown",
+      "pos": "WR",
+      "teamAbbr": "DET",
       "kind": "weg",
       "from": "Questionable",
       "to": null
