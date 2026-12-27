@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 16,
-  "fetchedAt": "2026-12-27T22:47:33Z",
+  "fetchedAt": "2026-12-27T23:47:44Z",
   "source": "espn",
   "games": [
     {
@@ -279,9 +279,9 @@
       "homeId": "13",
       "awayId": "10",
       "status": "in_progress",
-      "statusDetail": "10:49 - 3rd",
-      "homeScore": 13,
-      "awayScore": 0,
+      "statusDetail": "4:38 - 4th",
+      "homeScore": 16,
+      "awayScore": 10,
       "venue": "Allegiant Stadium",
       "neutralSite": false,
       "venueInfo": {
@@ -301,9 +301,9 @@
       "homeId": "12",
       "awayId": "25",
       "status": "in_progress",
-      "statusDetail": "Halftime",
-      "homeScore": 6,
-      "awayScore": 6,
+      "statusDetail": "6:11 - 4th",
+      "homeScore": 13,
+      "awayScore": 9,
       "venue": "Arrowhead Stadium",
       "neutralSite": false,
       "venueInfo": {
