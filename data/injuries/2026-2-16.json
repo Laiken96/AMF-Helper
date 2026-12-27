@@ -1227,7 +1227,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-27T17:00:53Z",
+    "takenAt": "2026-12-27T17:10:37Z",
     "games": [
       {
         "gameId": "401873140",
@@ -2072,6 +2072,17 @@
         "kickoffUtc": "2026-12-27T18:00:00Z",
         "players": [
           {
+            "athleteId": "3886812",
+            "name": "Jake Browning",
+            "pos": "QB",
+            "teamId": "24",
+            "teamAbbr": "LAC",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
+          },
+          {
             "athleteId": "4038941",
             "name": "Justin Herbert",
             "pos": "QB",
@@ -2805,6 +2816,16 @@
       "kind": "weg",
       "from": "Questionable",
       "to": null
+    },
+    {
+      "gameId": "401873150",
+      "athleteId": "3886812",
+      "name": "Jake Browning",
+      "pos": "QB",
+      "teamAbbr": "LAC",
+      "kind": "neu",
+      "from": null,
+      "to": "Out"
     },
     {
       "gameId": "401873151",
