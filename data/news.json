@@ -1,7 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T06:47:44Z",
+  "updatedAt": "2026-12-27T07:22:59Z",
   "items": [
+    {
+      "id": "eb1d838e26530f33",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50889784/commanders-laud-sonny-styles-fueling-upset-vikings",
+      "title": "Sonny Styles sparks another victory, as Commanders stay alive in NFC East",
+      "summary": "For the second time in three weeks, Washington linebacker Sonny Styles made significant plays that impacted a win -- this time resulting in a 17-10 victory over the Minnesota Vikings that kept the 7-7-1 Commanders' playoff hopes alive.",
+      "publishedAt": "2026-12-27T07:12:36Z",
+      "teamIds": [
+        "16",
+        "28"
+      ]
+    },
     {
       "id": "a224bddb2c1e43ce",
       "source": "espn",
@@ -1684,18 +1696,6 @@
       "publishedAt": "2026-12-25T21:19:04Z",
       "teamIds": [
         "1"
-      ]
-    },
-    {
-      "id": "1f0b54ecf87c3321",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-evans-deebo-samuel-ruled-out-for-sunday",
-      "title": "Mike Evans, Deebo Samuel ruled out for Sunday",
-      "summary": "The 49ers will be without both wideouts against the Chiefs",
-      "publishedAt": "2026-12-25T21:16:27Z",
-      "teamIds": [
-        "12",
-        "25"
       ]
     }
   ]
