@@ -1,7 +1,69 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T03:47:31Z",
+  "updatedAt": "2026-12-27T04:47:22Z",
   "items": [
+    {
+      "id": "7fffce402eacf698",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50888793/colts-qb-richardson-keep-trying-turnover-laced-loss",
+      "title": "Anthony Richardson's progress stalls in Colts' turnover-filled loss to Bengals",
+      "summary": "Indianapolis quarterback Anthony Richardson Sr., making his fourth start of the season, authored a five-turnover game in a 41-23 loss to the Cincinnati Bengals on Saturday, but he told reporters afterward he does not plan to back down and change his game.",
+      "publishedAt": "2026-12-27T04:31:52Z",
+      "teamIds": [
+        "4",
+        "11"
+      ]
+    },
+    {
+      "id": "8aaf5e3ec4ad03f6",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/rams-slim-postseason-hopes-still-alive-with-vikings-loss-to-commanders",
+      "title": "Rams slim postseason hopes still alive with Vikings loss to Commanders",
+      "summary": "After Friday night’s loss to the Seahawks, it looked like the Rams season was effectively over.",
+      "publishedAt": "2026-12-27T04:30:36Z",
+      "teamIds": [
+        "14",
+        "16",
+        "26",
+        "28"
+      ]
+    },
+    {
+      "id": "2c5f7fe74193f2ab",
+      "source": "espn",
+      "url": "https://espn.com/nfl/recap?gameId=401873147",
+      "title": "Commanders defense keeps Vikings from clinching in 17-10 win after Daniels TD pass breaks tie in 4th",
+      "summary": "Jayden Daniels threw the tiebreaking 22-yard touchdown pass to Antonio Williams with 6:25 left, as the Washington Commanders bounced back from a crushing loss to beat the",
+      "publishedAt": "2026-12-27T04:29:33Z",
+      "teamIds": [
+        "16",
+        "28"
+      ]
+    },
+    {
+      "id": "bfe0b8a36e04f326",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50888941/commanders-score-17-unanswered-points-stun-vikings17-10",
+      "title": "Commanders score 17 unanswered points to stun Vikings 17-10",
+      "summary": null,
+      "publishedAt": "2026-12-27T04:28:36Z",
+      "teamIds": [
+        "16",
+        "28"
+      ]
+    },
+    {
+      "id": "b1de8035d4245ebd",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/kirk-cousins-throws-back-breaking-interception-commanders-beat-vikings-17-10",
+      "title": "Kirk Cousins throws back-breaking interception, Commanders beat Vikings 17-10",
+      "summary": "Minnesota had a chance to at least tie the game late in the fourth quarter, but Cousins' poor pass allowed Washington to come away with a victory.",
+      "publishedAt": "2026-12-27T04:21:48Z",
+      "teamIds": [
+        "16",
+        "28"
+      ]
+    },
     {
       "id": "44c9378cede17749",
       "source": "espn",
@@ -113,7 +175,9 @@
       "publishedAt": "2026-12-27T00:45:14Z",
       "teamIds": [
         "4",
-        "11"
+        "11",
+        "16",
+        "28"
       ]
     },
     {
@@ -442,13 +506,13 @@
       "id": "0b1d670b610a6b66",
       "source": "cbs",
       "url": "https://cbssports.com/nfl/news/nfl-playoff-picture-standings-scenarios-week-16-2026",
-      "title": "NFL playoff picture, standings: Bills inch closer to No. 1 seed, Bears and Lions punch tickets",
+      "title": "NFL playoff picture, standings: Commanders keep NFC East title hopes alive, Bears and Lions punch tickets",
       "summary": "A comprehensive look at all seven seeds in the AFC and NFC and the teams on the outside looking in",
       "publishedAt": "2026-12-26T20:19:45Z",
       "teamIds": [
-        "2",
         "3",
-        "8"
+        "8",
+        "28"
       ]
     },
     {
@@ -871,16 +935,16 @@
       "id": "b5ba72ae08338aa7",
       "source": "cbs",
       "url": "https://cbssports.com/nfl/news/priscos-week-16-nfl-picks-odds-predictions",
-      "title": "Prisco's Week 16 NFL picks: Vikings edge Commanders, Colts scare Bengals",
+      "title": "Prisco's Week 16 NFL picks: Chargers edge Dolphins, Browns over Ravens",
       "summary": "Pete Prisco reveals all of his Week 16 picks, including the Patriots to top the Jets on the road",
       "publishedAt": "2026-12-26T14:06:19Z",
       "teamIds": [
-        "4",
-        "11",
-        "16",
+        "33",
+        "5",
+        "24",
+        "15",
         "17",
-        "20",
-        "28"
+        "20"
       ]
     },
     {
@@ -1636,65 +1700,6 @@
       "teamIds": [
         "3",
         "9"
-      ]
-    },
-    {
-      "id": "3a91e58aa58ade63",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50879568/titans-rookie-wr-carnell-tate-ruled-ankle-injury",
-      "title": "Titans rookie WR Carnell Tate ruled out vs. Raiders with ankle injury",
-      "summary": "The Titans will be without rookie wide receiver Carnell Tate when they face the Raiders on Sunday. Tate was ruled out after missing practice this week due to an ankle injury.",
-      "publishedAt": "2026-12-25T20:35:55Z",
-      "teamIds": [
-        "10"
-      ]
-    },
-    {
-      "id": "672f555be422e151",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-convert-two-more-fourth-downs-score-another-touchdown-to-lead-21-10",
-      "title": "Bears convert two more fourth downs, score another touchdown to lead 21-10",
-      "summary": "The Bears are now 4-for-4 on fourth downs today against the Packers.",
-      "publishedAt": "2026-12-25T20:32:59Z",
-      "teamIds": [
-        "3",
-        "9"
-      ]
-    },
-    {
-      "id": "484c795185a0932f",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jeremiyah-love-will-play-for-the-cardinals-on-sunday",
-      "title": "Jeremiyah Love will play for the Cardinals on Sunday",
-      "summary": "When the Cardinals activated running back Jeremiyah Love from injured reserve on Thursday, they did not commit to playing him in Sunday's game against the Saints.",
-      "publishedAt": "2026-12-25T20:31:46Z",
-      "teamIds": [
-        "22",
-        "18"
-      ]
-    },
-    {
-      "id": "171f5808f109f5ab",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-green-ruled-out-kyle-hamilton-listed-as-questionable-for-ravens",
-      "title": "Mike Green ruled out, Kyle Hamilton listed as questionable for Ravens",
-      "summary": "The Ravens are banged up on defense heading into Sunday's game against the Browns.",
-      "publishedAt": "2026-12-25T20:23:39Z",
-      "teamIds": [
-        "33",
-        "5"
-      ]
-    },
-    {
-      "id": "287bda3be1b1d968",
-      "source": "cbs",
-      "url": "https://cbssports.com/betting/news/bills-broncos-picks-odds-prediction-time-betting-preview-best-bets-nfl-christmas-day-week-16",
-      "title": "Bills vs. Broncos picks, odds, prediction, time: Betting preview, best bets for NFL Christmas Day, Week 16",
-      "summary": "Here's everything bettors need to know for a big AFC Bills vs. Broncos battle on Christmas Day in NFL Week 16",
-      "publishedAt": "2026-12-25T20:18:34Z",
-      "teamIds": [
-        "2",
-        "7"
       ]
     }
   ]
