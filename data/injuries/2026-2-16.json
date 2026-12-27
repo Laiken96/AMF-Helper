@@ -1227,7 +1227,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-27T20:20:36Z",
+    "takenAt": "2026-12-27T21:10:32Z",
     "games": [
       {
         "gameId": "401873140",
@@ -2287,40 +2287,6 @@
               "rushing"
             ],
             "status": null
-          },
-          {
-            "athleteId": "3916148",
-            "name": "Tony Pollard",
-            "pos": "RB",
-            "teamId": "10",
-            "teamAbbr": "TEN",
-            "roles": [
-              "rushing"
-            ],
-            "status": null
-          },
-          {
-            "athleteId": "4688380",
-            "name": "Cam Ward",
-            "pos": "QB",
-            "teamId": "10",
-            "teamAbbr": "TEN",
-            "roles": [
-              "qb",
-              "passing"
-            ],
-            "status": null
-          },
-          {
-            "athleteId": "4871023",
-            "name": "Carnell Tate",
-            "pos": "WR",
-            "teamId": "10",
-            "teamAbbr": "TEN",
-            "roles": [
-              "receiving"
-            ],
-            "status": "Out"
           }
         ]
       },
@@ -2888,9 +2854,9 @@
       "name": "Carnell Tate",
       "pos": "WR",
       "teamAbbr": "TEN",
-      "kind": "wechsel",
+      "kind": "weg",
       "from": "Questionable",
-      "to": "Out"
+      "to": null
     },
     {
       "gameId": "401873152",
