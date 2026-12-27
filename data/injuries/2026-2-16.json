@@ -1227,7 +1227,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-27T17:30:59Z",
+    "takenAt": "2026-12-27T17:40:31Z",
     "games": [
       {
         "gameId": "401873140",
@@ -1848,7 +1848,7 @@
             "roles": [
               "receiving"
             ],
-            "status": "Out"
+            "status": null
           },
           {
             "athleteId": "4430807",
@@ -2734,16 +2734,6 @@
       "name": "Haynes King",
       "pos": "QB",
       "teamAbbr": "CAR",
-      "kind": "neu",
-      "from": null,
-      "to": "Out"
-    },
-    {
-      "gameId": "401873146",
-      "athleteId": "4426502",
-      "name": "Drake London",
-      "pos": "WR",
-      "teamAbbr": "ATL",
       "kind": "neu",
       "from": null,
       "to": "Out"
