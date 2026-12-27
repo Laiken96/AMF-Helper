@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 16,
-  "updatedAt": "2026-12-27T12:10:55Z",
+  "updatedAt": "2026-12-27T15:10:41Z",
   "model": "claude-haiku-5-5",
   "opinions": [
     {
@@ -319,6 +319,33 @@
         {
           "title": "Jets Share Bad Dylan Parham Injury Update Ahead of Pats Game",
           "url": "https://heavy.com/sports/nfl/new-york-jets/dylan-parham-injury-pats-rematch/"
+        }
+      ]
+    },
+    {
+      "gameId": "401873152",
+      "createdAt": "2026-12-27T15:10:41Z",
+      "winnerTeamId": "13",
+      "pWinner": 0.6,
+      "marketPickTeamId": "13",
+      "marketProb": 0.5879,
+      "reasoning": "Die Raiders (5-9) empfangen die Titans (3-11) im letzten Heimspiel der Saison und haben Vorteile bei der Verfügbarkeit, weil Tennessee WR Carnell Tate und DL John Franklin-Myers fehlen, während Las Vegas nur TE Michael Mayer und S Jeremy Chinn sicher verliert und DE Maxx Crosby fraglich ist. Die Titans-Defensive hat gegen den Pass zuletzt viel zugelassen, was Fernando Mendoza Chancen gibt, allerdings haben die Raiders auch sechs Heimniederlagen in Folge und eine schwache Defensive, weshalb die Partie offen bleibt.",
+      "sources": [
+        {
+          "title": "Tennessee Titans vs Las Vegas Raiders Preview und Startzeit",
+          "url": "https://www.si.com/nfl/scoreboard/titans-vs-raiders-12-27-2026-616"
+        },
+        {
+          "title": "Las Vegas Raiders vs. Tennessee Titans preview: How they match up, injuries, bold predictions",
+          "url": "https://www.reviewjournal.com/sports/raiders/raiders-vs-titans-preview-qb-battle-of-no-1-overall-nfl-draft-picks-3931597/"
+        },
+        {
+          "title": "Final Injury Report: Titans Reveal Status of Carnell Tate vs. Raiders",
+          "url": "https://roundtable.io/sports/nfl/titans/players/final-injury-report-titans-reveal-status-of-carnell-tate-vs-raiders"
+        },
+        {
+          "title": "Raiders-Titans Week 16 Injury Report",
+          "url": "https://www.raiders.com/news/raiders-titans-week-16-injury-report"
         }
       ]
     }
