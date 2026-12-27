@@ -1,7 +1,27 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T12:47:28Z",
+  "updatedAt": "2026-12-27T13:47:32Z",
   "items": [
+    {
+      "id": "f3e0822cb2787b8d",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50888676/sources-lions-star-lt-penei-sewell-needs-knee-surgery",
+      "title": "Sources: Lions LT Penei Sewell needs knee surgery, wants to return this season",
+      "summary": "Penei Sewell's knee injury will require surgery, but the Lions star LT is insisting on returning to the field this season, sources told NFL Network.",
+      "publishedAt": "2026-12-27T13:01:24Z",
+      "teamIds": [
+        "8"
+      ]
+    },
+    {
+      "id": "b7d9cf0192662a64",
+      "source": "cbs",
+      "url": "https://cbssports.com/betting/news/nfl-picks-against-the-spread-week-16-2026-expert-ats-picks-predictions-best-bets-player-props-for-dec-27",
+      "title": "NFL picks against the spread, Week 16 2026: Expert ATS picks, predictions, best bets, player props for Dec. 27",
+      "summary": "The SportsLine experts have locked in their top Week 16 picks from this week's NFL schedule. See who they are backing and fading here",
+      "publishedAt": "2026-12-27T12:48:16Z",
+      "teamIds": []
+    },
     {
       "id": "ad546b89f18fddc9",
       "source": "espn",
@@ -1384,7 +1404,7 @@
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50849746/week-16-picks-predictions-schedule-fantasy-odds-2026",
       "title": "NFL Week 16 preview: Picks, predictions, schedule, betting odds, fantasy tips",
-      "summary": "Get ready for 49ers-Chiefs, Giants-Lions, Panthers-Steelers and more. We have picks, predictions and more for 12 remaining games this week.",
+      "summary": "Get ready for 49ers-Chiefs, Giants-Lions, Panthers-Steelers and more. We have picks, predictions and more for 10 remaining games this week.",
       "publishedAt": "2026-12-26T03:38:28Z",
       "teamIds": [
         "29",
@@ -1560,6 +1580,15 @@
       ]
     },
     {
+      "id": "d89089ce8fe061c6",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/nfl-week-16-injuries-jeremiyah-love-return-cleveland-defense-injuries-playoff-push",
+      "title": "NFL Week 16 injuries: Jeremiyah Love to return, Cleveland defense facing injuries amid playoff push",
+      "summary": "After some Christmas Eve and Christmas Day action, teams are gearing up for another full weekend of NFL action.",
+      "publishedAt": "2026-12-26T00:59:37Z",
+      "teamIds": []
+    },
+    {
       "id": "b4a09020fc315798",
       "source": "pft",
       "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-come-through-late-beat-broncos-24-20",
@@ -1650,50 +1679,14 @@
       ]
     },
     {
-      "id": "a77109c236636b67",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-lead-broncos-10-6-at-halftime",
-      "title": "Bills lead Broncos 10-6 at halftime",
-      "summary": "Bills TE Dalton Kincaid had the only touchdown of the first half.",
-      "publishedAt": "2026-12-25T23:11:43Z",
+      "id": "4276378a708eaf00",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/kyle-monangai-injury-bears-rb-carted-off-zaire-franklin-yanks-leg-tackle",
+      "title": "Kyle Monangai injury: Bears RB carted off after Zaire Franklin yanks his leg following tackle",
+      "summary": "Chicago is reportedly worried about Monangai's MCL but believe his ACL is intact.",
+      "publishedAt": "2026-12-25T23:13:17Z",
       "teamIds": [
-        "2",
-        "7"
-      ]
-    },
-    {
-      "id": "47d2002a0fc2aec4",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/josh-allen-hits-dalton-kincaid-to-give-bills-10-3-lead",
-      "title": "Josh Allen hits Dalton Kincaid to give Bills 10-3 lead",
-      "summary": "Neither the Bills nor the Broncos found the end zone in the first quarter and it looked like the entire first half might pass before anyone scored a touchdown, but the Bills were able to put that thought to rest late in the second quarter.",
-      "publishedAt": "2026-12-25T22:47:54Z",
-      "teamIds": [
-        "2",
-        "7"
-      ]
-    },
-    {
-      "id": "db71819103a5449b",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50880246/zaire-franklin-defends-kyle-monangai-injury",
-      "title": "Zaire Franklin defends himself after Kyle Monangai's injury",
-      "summary": null,
-      "publishedAt": "2026-12-25T22:47:15Z",
-      "teamIds": [
-        "3",
-        "9"
-      ]
-    },
-    {
-      "id": "11326166259a3c09",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50880005/seahawks-elevate-mixon-practice-squad-play-vs-rams",
-      "title": "Seahawks elevate RB Joe Mixon off practice squad, plays vs. Rams",
-      "summary": "Seahawks elevated RB Joe Mixon off their practice squad, and he played against the Rams on Friday night.",
-      "publishedAt": "2026-12-25T22:43:33Z",
-      "teamIds": [
-        "26"
+        "3"
       ]
     }
   ]
