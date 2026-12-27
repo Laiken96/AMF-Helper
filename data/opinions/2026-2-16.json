@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 16,
-  "updatedAt": "2026-12-27T15:10:41Z",
+  "updatedAt": "2026-12-27T15:30:57Z",
   "model": "claude-haiku-5-5",
   "opinions": [
     {
@@ -346,6 +346,33 @@
         {
           "title": "Raiders-Titans Week 16 Injury Report",
           "url": "https://www.raiders.com/news/raiders-titans-week-16-injury-report"
+        }
+      ]
+    },
+    {
+      "gameId": "401873153",
+      "createdAt": "2026-12-27T15:30:57Z",
+      "winnerTeamId": "25",
+      "pWinner": 0.6,
+      "marketPickTeamId": "25",
+      "marketProb": 0.5735,
+      "reasoning": "Die 49ers (13-1, Liga-Bestwert bei den Punkten pro Spiel und fünf Siege in Serie) haben trotz der Ausfälle von Evans, Samuel, Lenoir und Puni die stärkere Bilanz. Bei den Chiefs fehlen Norman-Lott und Anudike-Uzomah, Mahomes ist laut ESPN fraglich und Humphrey ist ungewiss, während die Berichte zu Mahomes uneinheitlich sind. Das milde, trockene Wetter ändert wenig, und der Heimvorteil der Chiefs hält die Partie offen, daher bleibt die Sicherheit moderat.",
+      "sources": [
+        {
+          "title": "49ers vs. Chiefs (Dec 27, 2026) Live Score - ESPN",
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873153/49ers-chiefs"
+        },
+        {
+          "title": "49ers vs. Chiefs final injury report: Mike Evans, Deebo Samuel among 4 ruled out for Sunday",
+          "url": "https://www.yardbarker.com/nfl/articles/49ers_vs_chiefs_final_injury_report_mike_evans_deebo_samuel_among_4_ruled_out_for_sunday/s1_17111_44760168"
+        },
+        {
+          "title": "Chiefs News and Rumors Today, December 26, 2026",
+          "url": "https://thesportscast.net/2026/12/26/chiefs-news-rumors-december-26-2026/"
+        },
+        {
+          "title": "What fans should know before going to Arrowhead for Chiefs vs. 49ers",
+          "url": "https://www.ksn.com/top-stories/what-fans-should-know-before-going-to-arrowhead-for-chiefs-vs-49ers"
         }
       ]
     }
