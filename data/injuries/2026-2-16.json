@@ -1227,7 +1227,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-27T16:00:45Z",
+    "takenAt": "2026-12-27T16:40:31Z",
     "games": [
       {
         "gameId": "401873140",
@@ -1966,17 +1966,6 @@
             "status": null
           },
           {
-            "athleteId": "3916387",
-            "name": "Lamar Jackson",
-            "pos": "QB",
-            "teamId": "33",
-            "teamAbbr": "BAL",
-            "roles": [
-              "qb"
-            ],
-            "status": "Injured Reserve"
-          },
-          {
             "athleteId": "4429615",
             "name": "Zay Flowers",
             "pos": "WR",
@@ -2102,17 +2091,6 @@
         "kickoffUtc": "2026-12-27T18:00:00Z",
         "players": [
           {
-            "athleteId": "4240391",
-            "name": "Tommy DeVito",
-            "pos": "QB",
-            "teamId": "17",
-            "teamAbbr": "NE",
-            "roles": [
-              "qb"
-            ],
-            "status": "Questionable"
-          },
-          {
             "athleteId": "4427095",
             "name": "DeMario Douglas",
             "pos": "WR",
@@ -2144,7 +2122,7 @@
             "roles": [
               "rushing"
             ],
-            "status": "Questionable"
+            "status": null
           },
           {
             "athleteId": "15864",
@@ -2704,16 +2682,6 @@
     },
     {
       "gameId": "401873149",
-      "athleteId": "3916387",
-      "name": "Lamar Jackson",
-      "pos": "QB",
-      "teamAbbr": "BAL",
-      "kind": "neu",
-      "from": null,
-      "to": "Injured Reserve"
-    },
-    {
-      "gameId": "401873149",
       "athleteId": "3122840",
       "name": "Deshaun Watson",
       "pos": "QB",
@@ -2728,6 +2696,16 @@
       "name": "Ollie Gordon II",
       "pos": "RB",
       "teamAbbr": "MIA",
+      "kind": "weg",
+      "from": "Questionable",
+      "to": null
+    },
+    {
+      "gameId": "401873151",
+      "athleteId": "4240391",
+      "name": "Tommy DeVito",
+      "pos": "QB",
+      "teamAbbr": "NE",
       "kind": "weg",
       "from": "Questionable",
       "to": null
@@ -2751,6 +2729,16 @@
       "kind": "neu",
       "from": null,
       "to": "Out"
+    },
+    {
+      "gameId": "401873151",
+      "athleteId": "4569173",
+      "name": "Rhamondre Stevenson",
+      "pos": "RB",
+      "teamAbbr": "NE",
+      "kind": "weg",
+      "from": "Questionable",
+      "to": null
     },
     {
       "gameId": "401873152",
