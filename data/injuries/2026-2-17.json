@@ -6,7 +6,7 @@
   "baselineFrom": "2026-12-31T05:00:00Z",
   "baseline": null,
   "current": {
-    "takenAt": "2026-12-27T16:47:20Z",
+    "takenAt": "2026-12-27T17:47:27Z",
     "games": [
       {
         "gameId": "401873156",
@@ -204,6 +204,17 @@
               "rushing"
             ],
             "status": null
+          },
+          {
+            "athleteId": "3886812",
+            "name": "Jake Browning",
+            "pos": "QB",
+            "teamId": "24",
+            "teamAbbr": "LAC",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
           },
           {
             "athleteId": "4038941",
@@ -617,7 +628,7 @@
               "qb",
               "passing"
             ],
-            "status": "Injured Reserve"
+            "status": null
           },
           {
             "athleteId": "4426502",
@@ -628,7 +639,7 @@
             "roles": [
               "receiving"
             ],
-            "status": "Out"
+            "status": null
           },
           {
             "athleteId": "4430807",
@@ -638,6 +649,17 @@
             "teamAbbr": "ATL",
             "roles": [
               "rushing"
+            ],
+            "status": "Out"
+          },
+          {
+            "athleteId": "5344782",
+            "name": "Jack Strand",
+            "pos": "QB",
+            "teamId": "1",
+            "teamAbbr": "ATL",
+            "roles": [
+              "qb"
             ],
             "status": "Out"
           },
@@ -779,6 +801,17 @@
             "status": null
           },
           {
+            "athleteId": "2972515",
+            "name": "Cooper Rush",
+            "pos": "QB",
+            "teamId": "23",
+            "teamAbbr": "PIT",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
+          },
+          {
             "athleteId": "3116407",
             "name": "Mason Rudolph",
             "pos": "QB",
@@ -861,6 +894,17 @@
               "rushing"
             ],
             "status": null
+          },
+          {
+            "athleteId": "4428993",
+            "name": "Haynes King",
+            "pos": "QB",
+            "teamId": "29",
+            "teamAbbr": "CAR",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
           },
           {
             "athleteId": "4685472",
