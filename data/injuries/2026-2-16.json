@@ -1227,7 +1227,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-27T01:31:02Z",
+    "takenAt": "2026-12-27T13:20:41Z",
     "games": [
       {
         "gameId": "401873140",
@@ -1966,6 +1966,17 @@
             "status": null
           },
           {
+            "athleteId": "3916387",
+            "name": "Lamar Jackson",
+            "pos": "QB",
+            "teamId": "33",
+            "teamAbbr": "BAL",
+            "roles": [
+              "qb"
+            ],
+            "status": "Injured Reserve"
+          },
+          {
             "athleteId": "4429615",
             "name": "Zay Flowers",
             "pos": "WR",
@@ -2679,6 +2690,16 @@
       "kind": "neu",
       "from": null,
       "to": "Out"
+    },
+    {
+      "gameId": "401873149",
+      "athleteId": "3916387",
+      "name": "Lamar Jackson",
+      "pos": "QB",
+      "teamAbbr": "BAL",
+      "kind": "neu",
+      "from": null,
+      "to": "Injured Reserve"
     },
     {
       "gameId": "401873149",
