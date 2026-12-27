@@ -1,7 +1,31 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T00:55:51Z",
+  "updatedAt": "2026-12-27T01:47:39Z",
   "items": [
+    {
+      "id": "b33fb016845535e1",
+      "source": "espn",
+      "url": "https://espn.com/nfl/recap?gameId=401873145",
+      "title": "Perine's strong running gives AFC North-leading Bengals boost in crucial 41-23 victory over Colts",
+      "summary": "When the Cincinnati Bengals needed a boost Saturday night, Samaje Perine provided a jolt of energy.",
+      "publishedAt": "2026-12-27T01:42:32Z",
+      "teamIds": [
+        "4",
+        "11"
+      ]
+    },
+    {
+      "id": "ca220dca464186c6",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/kirk-cousins-puts-in-qb-sneak-for-1-yard-touchdown-vikings-up-7-0",
+      "title": "Kirk Cousins puts in QB sneak for 1-yard touchdown, Vikings up 7-0",
+      "summary": "The Vikings can clinch a playoff berth with a victory over the Commanders.",
+      "publishedAt": "2026-12-27T01:24:02Z",
+      "teamIds": [
+        "16",
+        "28"
+      ]
+    },
     {
       "id": "4862b4d1f9612d97",
       "source": "espn",
@@ -64,13 +88,14 @@
       "id": "2c5b564959aa40fa",
       "source": "cbs",
       "url": "https://cbssports.com/nfl/news/nfl-week-16-odds-predictions-expert-picks-chiefs-upset-49ers-giants-clinch-nfc-east",
-      "title": "NFL Week 16 odds, predictions, expert picks: Can Commanders pull off upset? Can Chiefs beat 49ers?",
+      "title": "NFL Week 16 odds, predictions, expert picks: Can Chiefs beat 49ers? Panthers over Steelers?",
       "summary": "CBSSports.com and SportsLine break down every single NFL game in Week 16",
       "publishedAt": "2026-12-27T00:02:16Z",
       "teamIds": [
+        "29",
         "12",
-        "25",
-        "28"
+        "23",
+        "25"
       ]
     },
     {
@@ -937,11 +962,11 @@
       "source": "pft",
       "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-16",
       "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 16",
-      "summary": "The Seahawks' win over the Rams puts the defending Super Bowl champions in Seattle in great shape to return to the playoffs, and leaves the preseason Super Bowl favorites in Los Angeles with almost no chance of making the playoffs.",
+      "summary": "The Bengals remained in first place in the AFC North with their win over the Colts on Saturday..",
       "publishedAt": "2026-12-26T05:50:00Z",
       "teamIds": [
-        "14",
-        "26"
+        "4",
+        "11"
       ]
     },
     {
@@ -1674,24 +1699,6 @@
         "3",
         "9"
       ]
-    },
-    {
-      "id": "61a8043e245be9c9",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/troy-aikman-has-gotten-calls-from-commissioner-roger-goodell-over-in-game-commentary",
-      "title": "Troy Aikman has gotten calls from Commissioner Roger Goodell over in-game commentary",
-      "summary": "During his many years of calling NFL games, ESPN's Troy Aikman hasn't bitten his tongue when it comes to making critical comments about officiating.",
-      "publishedAt": "2026-12-25T17:56:14Z",
-      "teamIds": []
-    },
-    {
-      "id": "3e0ef1399cb55614",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/nfl-christmas-betting-guide-best-bets-player-props-anytime-td-scorers",
-      "title": "NFL Christmas betting guide: Best bets, player props, anytime TD scorers for holiday games",
-      "summary": "Best bets, player props and anytime touchdown scorer picks for the holiday slate",
-      "publishedAt": "2026-12-25T17:48:36Z",
-      "teamIds": []
     }
   ]
 }

@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 16,
-  "fetchedAt": "2026-12-27T00:47:43Z",
+  "fetchedAt": "2026-12-27T01:47:34Z",
   "source": "espn",
   "games": [
     {
@@ -124,10 +124,10 @@
       "kickoffUtc": "2026-12-27T01:00:00Z",
       "homeId": "16",
       "awayId": "28",
-      "status": "scheduled",
-      "statusDetail": "12/26 - 8:00 PM EST",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "in_progress",
+      "statusDetail": "13:01 - 2nd",
+      "homeScore": 7,
+      "awayScore": 0,
       "venue": "U.S. Bank Stadium",
       "neutralSite": false,
       "venueInfo": {
