@@ -1,7 +1,49 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T11:47:31Z",
+  "updatedAt": "2026-12-27T12:47:28Z",
   "items": [
+    {
+      "id": "ad546b89f18fddc9",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50885832/nfl-braces-historically-busy-offseason-qbs",
+      "title": "Star QBs face looming questions as NFL braces for potentially historic offseason",
+      "summary": "The upcoming offseason could potentially be the busiest in NFL history in terms of quarterback movement.",
+      "publishedAt": "2026-12-27T12:45:17Z",
+      "teamIds": []
+    },
+    {
+      "id": "9f2dca1a2eeda919",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50885553/sources-patriots-drake-maye-likely-practice-next-week",
+      "title": "Sources: Drake Maye likely to practice next week, could play for Pats in Week 18",
+      "summary": "Patriots QB Drake Maye is likely to begin practicing next week and could return to play in Week 18, sources told NFL Network.",
+      "publishedAt": "2026-12-27T12:30:09Z",
+      "teamIds": [
+        "17"
+      ]
+    },
+    {
+      "id": "fa2d338717ac34d1",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50888493/sources-shed-light-mike-mccarthy-late-game-sequence",
+      "title": "Sources shed light on embattled Mike McCarthy's clock management sequence",
+      "summary": "Sources described to NFL Network the thought process behind Mike McCarthy's late-game clock management sequence that led to frustration among Steelers players.",
+      "publishedAt": "2026-12-27T12:08:37Z",
+      "teamIds": [
+        "23"
+      ]
+    },
+    {
+      "id": "6de21cf5e97bb99f",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50890541/sources-bucky-irving-not-expected-play-again-season",
+      "title": "Buccaneers RB Bucky Irving not expected to play again this season, sources say",
+      "summary": "Buccaneers running back Bucky Irving is not expected to play again this season, league sources told ESPN.",
+      "publishedAt": "2026-12-27T11:56:24Z",
+      "teamIds": [
+        "27"
+      ]
+    },
     {
       "id": "4fff5d2ca5a8a1e1",
       "source": "espn",
@@ -820,7 +862,7 @@
       "id": "699d59d3c55fba5c",
       "source": "espn",
       "url": "https://espn.com/fantasy/football/story/_/page/FFSundayInactives-50858086/fantasy-football-injuries-nfl-week-16-inactive-active",
-      "title": "Fantasy football Week 16 inactives: Who is playing, who is out for Saturday's games",
+      "title": "Fantasy football Week 16 inactives: Who is playing, who is out?",
       "summary": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
       "publishedAt": "2026-12-26T17:29:30Z",
       "teamIds": []
@@ -1652,49 +1694,6 @@
       "publishedAt": "2026-12-25T22:43:33Z",
       "teamIds": [
         "26"
-      ]
-    },
-    {
-      "id": "fd736e51a489e718",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/steelers-list-chris-boswell-pat-freiermuth-as-questionable",
-      "title": "Steelers list Chris Boswell, Pat Freiermuth as questionable",
-      "summary": "Steelers kicker Chris Boswell did not play in Week 15 and his status for Sunday's game against the Panthers remains uncertain.",
-      "publishedAt": "2026-12-25T22:18:37Z",
-      "teamIds": [
-        "29",
-        "23"
-      ]
-    },
-    {
-      "id": "4276378a708eaf00",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/kyle-monangai-injury-bears-rb-carted-off-zaire-franklin-yanks-leg-tackle",
-      "title": "Kyle Monangai injury: Bears RB carted off after Zaire Franklin yanks his leg following tackle",
-      "summary": "Chicago is reportedly worried about Monangai's MCL but believe his ACL is intact.",
-      "publishedAt": "2026-12-25T22:18:00Z",
-      "teamIds": [
-        "3"
-      ]
-    },
-    {
-      "id": "d89089ce8fe061c6",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/nfl-week-16-injuries-jeremiyah-love-return-cleveland-defense-injuries-playoff-push",
-      "title": "NFL Week 16 injuries: Jeremiyah Love to return, Cleveland defense facing injuries amid playoff push",
-      "summary": "After some Christmas Eve and Christmas Day action, teams are gearing up for another full weekend of NFL action.",
-      "publishedAt": "2026-12-25T22:16:58Z",
-      "teamIds": []
-    },
-    {
-      "id": "3a0db00881df23c6",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50879937/receivers-evans-samuel-four-49ers-ruled-sunday",
-      "title": "Receivers Evans, Samuel among four 49ers ruled out Sunday",
-      "summary": "The 49ers will be without four key starters for Sunday afternoon's game against the Chiefs, including receivers Mike Evans and Deebo Samuel.",
-      "publishedAt": "2026-12-25T22:01:51Z",
-      "teamIds": [
-        "25"
       ]
     }
   ]
