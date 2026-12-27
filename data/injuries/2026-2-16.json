@@ -1227,7 +1227,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-27T20:10:34Z",
+    "takenAt": "2026-12-27T20:20:36Z",
     "games": [
       {
         "gameId": "401873140",
@@ -2406,6 +2406,17 @@
               "passing"
             ],
             "status": null
+          },
+          {
+            "athleteId": "4430431",
+            "name": "Kurtis Rourke",
+            "pos": "QB",
+            "teamId": "25",
+            "teamAbbr": "SF",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
           }
         ]
       },
@@ -2897,6 +2908,16 @@
       "name": "Garrett Nussmeier",
       "pos": "QB",
       "teamAbbr": "KC",
+      "kind": "neu",
+      "from": null,
+      "to": "Out"
+    },
+    {
+      "gameId": "401873153",
+      "athleteId": "4430431",
+      "name": "Kurtis Rourke",
+      "pos": "QB",
+      "teamAbbr": "SF",
       "kind": "neu",
       "from": null,
       "to": "Out"
