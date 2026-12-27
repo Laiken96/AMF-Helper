@@ -1227,7 +1227,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-27T17:10:37Z",
+    "takenAt": "2026-12-27T17:30:59Z",
     "games": [
       {
         "gameId": "401873140",
@@ -1776,6 +1776,17 @@
               "passing"
             ],
             "status": null
+          },
+          {
+            "athleteId": "2972515",
+            "name": "Cooper Rush",
+            "pos": "QB",
+            "teamId": "23",
+            "teamAbbr": "PIT",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
           },
           {
             "athleteId": "3116407",
@@ -2693,6 +2704,16 @@
       "name": "Athan Kaliakmanis",
       "pos": "QB",
       "teamAbbr": "WSH",
+      "kind": "neu",
+      "from": null,
+      "to": "Out"
+    },
+    {
+      "gameId": "401873144",
+      "athleteId": "2972515",
+      "name": "Cooper Rush",
+      "pos": "QB",
+      "teamAbbr": "PIT",
       "kind": "neu",
       "from": null,
       "to": "Out"
