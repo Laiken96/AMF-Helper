@@ -1227,7 +1227,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-27T16:50:44Z",
+    "takenAt": "2026-12-27T17:00:53Z",
     "games": [
       {
         "gameId": "401873140",
@@ -2118,6 +2118,17 @@
             "status": null
           },
           {
+            "athleteId": "4429435",
+            "name": "Brady Cook",
+            "pos": "QB",
+            "teamId": "15",
+            "teamAbbr": "MIA",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
+          },
+          {
             "athleteId": "4711533",
             "name": "Ollie Gordon II",
             "pos": "RB",
@@ -2146,17 +2157,6 @@
         "kickoffUtc": "2026-12-27T18:00:00Z",
         "players": [
           {
-            "athleteId": "4240391",
-            "name": "Tommy DeVito",
-            "pos": "QB",
-            "teamId": "17",
-            "teamAbbr": "NE",
-            "roles": [
-              "qb"
-            ],
-            "status": "Questionable"
-          },
-          {
             "athleteId": "4427095",
             "name": "DeMario Douglas",
             "pos": "WR",
@@ -2177,7 +2177,7 @@
               "qb",
               "passing"
             ],
-            "status": null
+            "status": "Out"
           },
           {
             "athleteId": "4569173",
@@ -2788,10 +2788,30 @@
     },
     {
       "gameId": "401873150",
+      "athleteId": "4429435",
+      "name": "Brady Cook",
+      "pos": "QB",
+      "teamAbbr": "MIA",
+      "kind": "neu",
+      "from": null,
+      "to": "Out"
+    },
+    {
+      "gameId": "401873150",
       "athleteId": "4711533",
       "name": "Ollie Gordon II",
       "pos": "RB",
       "teamAbbr": "MIA",
+      "kind": "weg",
+      "from": "Questionable",
+      "to": null
+    },
+    {
+      "gameId": "401873151",
+      "athleteId": "4240391",
+      "name": "Tommy DeVito",
+      "pos": "QB",
+      "teamAbbr": "NE",
       "kind": "weg",
       "from": "Questionable",
       "to": null
@@ -2805,6 +2825,16 @@
       "kind": "weg",
       "from": "Questionable",
       "to": null
+    },
+    {
+      "gameId": "401873151",
+      "athleteId": "4431452",
+      "name": "Drake Maye",
+      "pos": "QB",
+      "teamAbbr": "NE",
+      "kind": "neu",
+      "from": null,
+      "to": "Out"
     },
     {
       "gameId": "401873151",
