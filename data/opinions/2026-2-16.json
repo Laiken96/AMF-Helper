@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 16,
-  "updatedAt": "2026-12-26T19:01:12Z",
+  "updatedAt": "2026-12-27T12:01:32Z",
   "model": "claude-haiku-5-5",
   "opinions": [
     {
@@ -157,6 +157,114 @@
         {
           "title": "Jayden Daniels, Commanders Get Less Respect From Vikings Line After Injuries Pile Up - Athlon",
           "url": "https://athlonsports.com/nfl/commanders-vikings-line-read-week-16-injuries"
+        }
+      ]
+    },
+    {
+      "gameId": "401873144",
+      "createdAt": "2026-12-27T12:01:06Z",
+      "winnerTeamId": "23",
+      "pWinner": 0.6,
+      "marketPickTeamId": "29",
+      "marketProb": 0.5735,
+      "reasoning": "Die Steelers spielen zuhause, haben aber mit Mason Rudolph und Tight End Pat Freiermuth zwei wichtige Spieler verloren, und Rookie Will Howard startet sein erstes NFL-Spiel. Kicker Chris Boswell und Edge Nick Herbig sind wieder fit, und die Panthers fehlen Linebacker Patrick Jones II sowie wahrscheinlich Darren Waller, während Quarterback Bryce Young gesund ist. Daher sehe ich Pittsburgh knapp vorne.",
+      "sources": [
+        {
+          "title": "Steelers Announce Several Injury Updates Ahead Of Panthers Game - Steelers Depot",
+          "url": "https://steelersdepot.com/2026/12/steelers-announce-several-injury-updates-ahead-of-panthers-game/"
+        },
+        {
+          "title": "Updated: Week 16 Injury Report (Panthers) - Steelers.com",
+          "url": "https://www.steelers.com/news/week-16-injury-report-panthers"
+        },
+        {
+          "title": "Panthers news: Carolina gets multiple injury updates for Steelers - ClutchPoints",
+          "url": "https://clutchpoints.com/nfl/carolina-panthers/panthers-news-carolina-gets-multiple-injury-updates-for-steelers"
+        },
+        {
+          "title": "Steelers Rule Out Pat Freiermuth In Damaging Blow To Will Howard's First Start - SteelerNation",
+          "url": "https://www.steelernation.com/2026/12/26/steelers-pat-freiermuth-damaging-blow"
+        }
+      ]
+    },
+    {
+      "gameId": "401873146",
+      "createdAt": "2026-12-27T12:01:14Z",
+      "winnerTeamId": "27",
+      "pWinner": 0.62,
+      "marketPickTeamId": "27",
+      "marketProb": 0.6023,
+      "reasoning": "Atlanta (4-10) startet mit Daniel Jones, dem vierten Quarterback der Saison, und verliert Bijan Robinson und Drake London sowie Billy Bowman, was den Angriff stark schwächt. Tampa Bay hat zwar ebenfalls Ausfälle (Bucky Irving, Wirfs und Vea auf IR, Winfield Jr.), aber Anzalone und Skule sind wieder einsatzfähig, und das Spiel findet in einem Dome statt, sodass das Wetter keine Rolle spielt.",
+      "sources": [
+        {
+          "title": "Falcons to start Daniel Jones at quarterback vs. Buccaneers in Week 16",
+          "url": "https://www.nfl.com/news/report-falcons-plan-to-start-daniel-jones-at-quarterback-vs-buccaneers-in-week-16"
+        },
+        {
+          "title": "Buccaneers vs. Falcons final injury report: Bucky Irving, Antoine Winfield Jr. ruled out",
+          "url": "https://bucsnation.com/tampa-bay-buccaneers-injuries/70575/buccaneers-vs-falcons-final-injury-report-bucky-irving-antoine-winfield-jr-ruled-out"
+        },
+        {
+          "title": "Buccaneers-Falcons Injury Report Dec.25: Winfield Jr. and Irving Ruled Out",
+          "url": "https://www.buccaneers.com/news/buccaneers-falcons-injury-report-dec-25-winfield-jr-and-irving-ruled-out"
+        },
+        {
+          "title": "Falcons turning to Jones to be team's fourth starting QB this season",
+          "url": "https://www.espn.com/nfl/story/_/id/50859032/falcons-start-daniel-jones-vs-bucs-sources-say"
+        }
+      ]
+    },
+    {
+      "gameId": "401873148",
+      "createdAt": "2026-12-27T12:01:22Z",
+      "winnerTeamId": "18",
+      "pWinner": 0.66,
+      "marketPickTeamId": "18",
+      "marketProb": 0.698,
+      "reasoning": "Die Saints spielen zu Hause in der geschlossenen Superdome und setzen mit Spencer Rattler auf einen Quarterback, der zuletzt stabil auftrat, während die Cardinals mit dem Rookie Carson Beck ihren fünften Startquarterback der Saison bringen. Die Abwehr der Cardinals gibt laut Statistik die meisten Punkte in der NFL ab, weshalb ich New Orleans klar vorne sehe, trotz der schwachen Verteidigung der Saints und ihrer vielen Ballverluste.",
+      "sources": [
+        {
+          "title": "Saints injury report: QB Tyler Shough out for 4th straight game - Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/saints-injury-report-qb-tyler-225101772.html"
+        },
+        {
+          "title": "Saints host the Arizona Cardinals on Sunday - WDAM",
+          "url": "https://www.wdam.com/2026/12/27/saints-host-arizona-cardinals-sunday/"
+        },
+        {
+          "title": "Cardinals vs Saints Prediction, Picks & Odds - Squawka",
+          "url": "https://www.squawka.com/us/nfl/nfl-news/cardinals-vs-saints-prediction-picks-week-16/"
+        },
+        {
+          "title": "Saints vs Cardinals Week 16: 4-10 Teams Compete for Top 10 NFL Draft Position - Archysport",
+          "url": "https://www.archysport.com/2026/12/saints-cardinals-week-16-4-10-teams-compete-top-10/"
+        }
+      ]
+    },
+    {
+      "gameId": "401873149",
+      "createdAt": "2026-12-27T12:01:32Z",
+      "winnerTeamId": "5",
+      "pWinner": 0.62,
+      "marketPickTeamId": "33",
+      "marketProb": 0.5879,
+      "reasoning": "Die Browns (8-6) kämpfen um die Playoffs und haben mit Shedeur Sanders zuletzt zwei Siege aus drei Spielen geholt, während die bereits ausgeschiedenen Ravens (4-9-1) ohne Lamar Jackson auskommen müssen und mit Jacoby Brissett spielen. Bei Baltimore fehlen mehrere Defensivspieler der Secondary, zudem stehen bei beiden Teams etliche Spieler auf dem Injury Report, sodass die Browns als etwas stabiler und motivierter eingeschätzt werden.",
+      "sources": [
+        {
+          "title": "Browns vs. Ravens (Dec 27, 2026) Pregame - ESPN",
+          "url": "https://www.espn.com/nfl/preview/_/gameId/401873149"
+        },
+        {
+          "title": "Browns vs. Ravens (Dec 27, 2026) Live Score - ESPN",
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873149/browns-ravens"
+        },
+        {
+          "title": "Cleveland Browns vs. Baltimore Ravens Live Score and Stats - CBS Sports",
+          "url": "https://www.cbssports.com/nfl/gametracker/preview/NFL_20261227_CLE@BAL/"
+        },
+        {
+          "title": "Ravens Make QB Decision Ahead of Pivotal Browns Showdown - Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/ravens-qb-decision-ahead-pivotal-165649153.html"
         }
       ]
     }
