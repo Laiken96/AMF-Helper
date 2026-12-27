@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 16,
-  "updatedAt": "2026-12-27T15:30:57Z",
+  "updatedAt": "2026-12-27T19:20:43Z",
   "model": "claude-haiku-5-5",
   "opinions": [
     {
@@ -373,6 +373,33 @@
         {
           "title": "What fans should know before going to Arrowhead for Chiefs vs. 49ers",
           "url": "https://www.ksn.com/top-stories/what-fans-should-know-before-going-to-arrowhead-for-chiefs-vs-49ers"
+        }
+      ]
+    },
+    {
+      "gameId": "401873154",
+      "createdAt": "2026-12-27T19:20:43Z",
+      "winnerTeamId": "30",
+      "pWinner": 0.66,
+      "marketPickTeamId": "30",
+      "marketProb": 0.5879,
+      "reasoning": "Die Jaguars gehen als AFC-Süd-Meister mit Quarterback Trevor Lawrence zurück aus der Concussion-Protokoll-Pause in das Spiel, während die Cowboys bereits aus den Playoffs sind und mit Camden Brown einen weiteren Receiver verloren haben. Bei den Jaguars sind mit Running Back LeQuint Allen und mehreren fraglichen Spielern (u. a. Bhayshul Tuten) Einschränkungen gemeldet, doch die Defensive von Jacksonville trifft auf eine Dallas-Abwehr, die laut Statistik sehr viele Punkte zulässt. Wetterdaten habe ich nicht geprüft, daher bleibt die Einschätzung ohne diesen Faktor.",
+      "sources": [
+        {
+          "title": "Week 16 Preview: Jaguars vs. Cowboys - Yahoo Sports",
+          "url": "https://sports.yahoo.com/general/videos/week-16-preview-jaguars-vs-184103741.html"
+        },
+        {
+          "title": "Cowboys' Rookie receiver dealt unfortunate season-ending injury update - Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/cowboys-rookie-receiver-dealt-unfortunate-055122672.html"
+        },
+        {
+          "title": "Jacksonville Jaguars Injury Report This Week (2026): out, doubtful, questionable",
+          "url": "https://pigskinnightly.com/teams/jaguars/injuries"
+        },
+        {
+          "title": "Jaguars vs Cowboys Prediction & Preview",
+          "url": "https://ats.io/nfl/jaguars-vs-cowboys-prediction-preview-12-27-2026/"
         }
       ]
     }
