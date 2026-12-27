@@ -1,7 +1,29 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T05:47:25Z",
+  "updatedAt": "2026-12-27T06:47:44Z",
   "items": [
+    {
+      "id": "a224bddb2c1e43ce",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50889752/kirk-cousins-late-int-costs-vikings-shot-clinch-playoff-berth",
+      "title": "Kirk Cousins hears boos after late INT costs Vikings shot to clinch playoff spot",
+      "summary": "Vikings fans booed Kirk Cousins and the offense after his late interception cost Minnesota a second straight chance to clinch a playoff berth in the 17-10 loss.",
+      "publishedAt": "2026-12-27T06:44:36Z",
+      "teamIds": [
+        "16"
+      ]
+    },
+    {
+      "id": "4b6c79e8a6665624",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/kevin-oconnell-on-getting-booed-at-home-totally-understand-it",
+      "title": "Kevin O'Connell on getting booed at home: \"Totally understand it\"",
+      "summary": "The offense is broken, and the Vikings do not feel like true contenders.",
+      "publishedAt": "2026-12-27T06:13:12Z",
+      "teamIds": [
+        "16"
+      ]
+    },
     {
       "id": "e10638e4e6d1859a",
       "source": "pft",
@@ -41,8 +63,8 @@
       "id": "2c5f7fe74193f2ab",
       "source": "espn",
       "url": "https://espn.com/nfl/recap?gameId=401873147",
-      "title": "Commanders defense keeps Vikings from clinching in 17-10 win after Daniels TD pass breaks tie in 4th",
-      "summary": "Jayden Daniels threw the tiebreaking 22-yard touchdown pass to Antonio Williams with 6:25 left, as the Washington Commanders bounced back from a crushing loss to beat the",
+      "title": "Commanders get late stop in 17-10 win to keep Vikings from clinching",
+      "summary": "The Washington Commanders added two more takeaways to their NFL -leading total, and this time their defense got the late stop they needed.",
       "publishedAt": "2026-12-27T04:29:33Z",
       "teamIds": [
         "16",
@@ -1674,29 +1696,6 @@
       "teamIds": [
         "12",
         "25"
-      ]
-    },
-    {
-      "id": "c99bd0fe65f85571",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-remain-in-control-of-the-nfc-north-with-christmas-day-win-over-packers",
-      "title": "Bears remain in control of the NFC North with Christmas Day win over Packers",
-      "summary": "In a hard-fought game in Chicago, the Bears beat their rivals to stay on top of the division with two games to go.",
-      "publishedAt": "2026-12-25T21:10:32Z",
-      "teamIds": [
-        "3",
-        "9"
-      ]
-    },
-    {
-      "id": "91e629d269b9288e",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50879594/ravens-sack-leader-green-ruled-vs-browns-foot-injury",
-      "title": "Ravens sack leader Green ruled out vs. Browns with foot injury",
-      "summary": "Ravens sacks leader Mike Green has been ruled out for Sunday's game against the Browns.",
-      "publishedAt": "2026-12-25T21:08:31Z",
-      "teamIds": [
-        "33"
       ]
     }
   ]
