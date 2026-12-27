@@ -1,12 +1,35 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T15:26:44Z",
+  "updatedAt": "2026-12-27T15:47:22Z",
   "items": [
+    {
+      "id": "7be5aac0fdc50fdd",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50891495/bears-cautiously-optimistic-kyle-monangai-return-playoffs",
+      "title": "Rapoport: Bears cautiously optimistic Kyle Monangai will return for playoffs",
+      "summary": null,
+      "publishedAt": "2026-12-27T15:39:31Z",
+      "teamIds": [
+        "3"
+      ]
+    },
+    {
+      "id": "14a01adde07f50e4",
+      "source": "cbs",
+      "url": "https://cbssports.com/betting/news/patriots-jets-odds-picks-prediction-spread-nfl-week-16-betting-preview-best-bets",
+      "title": "Patriots vs. Jets odds, picks, prediction, spread: NFL Week 16 betting preview, best bets for Sunday",
+      "summary": "Here's everything bettors need to know for Patriots vs. Jets in NFL Week 16",
+      "publishedAt": "2026-12-27T15:34:28Z",
+      "teamIds": [
+        "17",
+        "20"
+      ]
+    },
     {
       "id": "b49ea79a468cfdc8",
       "source": "pft",
       "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-drake-make-is-likely-to-practice-next-week",
-      "title": "Report: Drake Make is likely to practice next week",
+      "title": "Report: Drake Maye is likely to practice next week",
       "summary": "Drake Maye will miss his fifth straight game on Sunday, but he is reportedly moving closer to a return to action.",
       "publishedAt": "2026-12-27T15:20:44Z",
       "teamIds": []
@@ -1665,30 +1688,6 @@
       "teamIds": [
         "14",
         "26"
-      ]
-    },
-    {
-      "id": "52a0760dd4d1d66f",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50880864/packers-bears-referees-calls-xavier-mckinney",
-      "title": "Packers not happy with calls, mistakes after loss to Bears",
-      "summary": "The loss put the Packers on the brink of being eliminated from the playoffs, and it gave them a lot to lament.",
-      "publishedAt": "2026-12-26T01:12:41Z",
-      "teamIds": [
-        "3",
-        "9"
-      ]
-    },
-    {
-      "id": "12a009737516b468",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50881136/buffalo-bills-vs-denver-broncos-game-highlights",
-      "title": "Buffalo Bills vs. Denver Broncos Game Highlights",
-      "summary": null,
-      "publishedAt": "2026-12-26T01:11:39Z",
-      "teamIds": [
-        "2",
-        "7"
       ]
     }
   ]
