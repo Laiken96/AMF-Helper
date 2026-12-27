@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 16,
-  "fetchedAt": "2026-12-26T23:47:19Z",
+  "fetchedAt": "2026-12-27T00:47:43Z",
   "source": "espn",
   "games": [
     {
@@ -102,10 +102,10 @@
       "kickoffUtc": "2026-12-26T21:30:00Z",
       "homeId": "11",
       "awayId": "4",
-      "status": "in_progress",
-      "statusDetail": "2:20 - 3rd",
-      "homeScore": 16,
-      "awayScore": 27,
+      "status": "final",
+      "statusDetail": "Final",
+      "homeScore": 23,
+      "awayScore": 41,
       "venue": "Lucas Oil Stadium",
       "neutralSite": false,
       "venueInfo": {

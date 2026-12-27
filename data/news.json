@@ -1,7 +1,112 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T23:47:23Z",
+  "updatedAt": "2026-12-27T00:47:47Z",
   "items": [
+    {
+      "id": "4862b4d1f9612d97",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50887739/game-highlights",
+      "title": "Cincinnati Bengals vs. Indianapolis Colts: Game Highlights",
+      "summary": null,
+      "publishedAt": "2026-12-27T00:46:53Z",
+      "teamIds": [
+        "4",
+        "11"
+      ]
+    },
+    {
+      "id": "2cfc24ab65d89dfe",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50867730/week-16-games-takeaways-questions-2026",
+      "title": "NFL Week 16: Big takeaways, questions and fantasy spin from Saturday games",
+      "summary": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each game on Saturday.",
+      "publishedAt": "2026-12-27T00:45:14Z",
+      "teamIds": [
+        "4",
+        "11"
+      ]
+    },
+    {
+      "id": "f31e35abe8b2ee44",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/bengals-rout-colts-41-23-take-another-step-toward-afc-north-title",
+      "title": "Bengals rout Colts 41-23, take another step toward AFC North title",
+      "summary": "Joe Burrow threw four touchdowns while Anthony Richardson had five turnovers.",
+      "publishedAt": "2026-12-27T00:36:26Z",
+      "teamIds": [
+        "4",
+        "11"
+      ]
+    },
+    {
+      "id": "4b64984f3022d712",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50887446/bengals-shemar-stewart-exits-colts-left-knee-injury",
+      "title": "Bengals lose Shemar Stewart, Dax Hill to injuries in Saturday's game vs. Colt",
+      "summary": "Bengals defensive end Shemar Stewart went down with a left knee injury and cornerback Dax Hill left with a concussion in Saturday's game against the Colts.",
+      "publishedAt": "2026-12-27T00:32:51Z",
+      "teamIds": [
+        "4"
+      ]
+    },
+    {
+      "id": "6af4d30a081ffb2f",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/anthony-richardson-returns-but-colts-still-trail-34-16",
+      "title": "Anthony Richardson returns, but Colts still trail 34-16",
+      "summary": "It looked like Colts quarterback Anthony Richardson was done for the day when he went to the locker room with an apparent left elbow injury late in the third quarter, but he has returned to Saturday's game against the Colts.",
+      "publishedAt": "2026-12-27T00:09:39Z",
+      "teamIds": [
+        "11"
+      ]
+    },
+    {
+      "id": "48bb8207f90b0026",
+      "source": "cbs",
+      "url": "https://cbssports.com/betting/news/week-16-nfl-betting-promos-get-almost-4000-in-bonuses-from-betting-apps-sportsbooks-for-commanders-vikings",
+      "title": "Week 16 NFL betting promos: Get almost $4,000 in bonuses from betting apps, sportsbooks for Commanders-Vikings",
+      "summary": "Top Week 16 NFL betting apps include DraftKings, FanDuel, BetMGM, bet365, Caesars, Fanatics Sportsbook and Hard Rock Bet",
+      "publishedAt": "2026-12-27T00:01:32Z",
+      "teamIds": [
+        "16",
+        "28"
+      ]
+    },
+    {
+      "id": "17e7bd7983c1330f",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/anthony-richardson-out-for-colts-after-fourth-turnover-bengals-lead-34-16",
+      "title": "Anthony Richardson goes to locker room after fourth turnover, Bengals lead 34-16",
+      "summary": "Richardson appeared to hurt his left elbow while losing a fumble.",
+      "publishedAt": "2026-12-26T23:55:40Z",
+      "teamIds": [
+        "4"
+      ]
+    },
+    {
+      "id": "8fd39cef806a1cc9",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/frankie-luvu-is-active-for-commanders-vikings",
+      "title": "Frankie Luvu is active for Commanders-Vikings",
+      "summary": "The Commanders will have one of their key defenders available as they try to prevent the Vikings from clinching a postseason berth on Saturday night.",
+      "publishedAt": "2026-12-26T23:54:05Z",
+      "teamIds": [
+        "16",
+        "28"
+      ]
+    },
+    {
+      "id": "be12ea71f70b3a46",
+      "source": "cbs",
+      "url": "https://cbssports.com/betting/news/commanders-vs-vikings-picks-nfl-odds-prediction-start-time-betting-preview-best-bets-for-saturday",
+      "title": "Commanders vs. Vikings picks, NFL odds, prediction, start time: Betting preview, best bets for Saturday",
+      "summary": "Best bets and betting preview for Minnesota Vikings vs. Washington Commanders on Saturday",
+      "publishedAt": "2026-12-26T23:49:16Z",
+      "teamIds": [
+        "16",
+        "28"
+      ]
+    },
     {
       "id": "6fc85fe7b81416a9",
       "source": "cbs",
@@ -40,7 +145,7 @@
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50887067/photo-shows-bryant-knee-fumble-broncos-loss",
       "title": "Photo appears to show Bryant's left knee down in critical play of Broncos' loss",
-      "summary": "A photo published by The Denver Post appears to show Broncos veteran Pat Bryant's left knee was down, as Buffalo Bills safety Cole Bishop grabbed the receiver's left arm, leading to a fumble in his team's 24-20 loss to the Buffalo Bills on Friday.",
+      "summary": "A photo published by The Denver Post appears to show Broncos veteran Pat Bryant's left knee was down, as Buffalo Bills safety Cole Bishop grabbed the receiver's left arm, before a fumble in his team's 24-20 loss to the Buffalo Bills on Friday.",
       "publishedAt": "2026-12-26T23:39:59Z",
       "teamIds": [
         "2",
@@ -402,6 +507,15 @@
       "teamIds": []
     },
     {
+      "id": "3cc4a690e47a1806",
+      "source": "espn",
+      "url": "https://espn.com/fantasy/football/story/_/id/50857690/fantasy-playbook-projections-lineup-locks-week-16-shadow",
+      "title": "Fantasy playbook: Week 16's lineup locks and projected scores for each game",
+      "summary": "An all-encompassing look at the matchups to exploit or avoid and lineup locks in fantasy, as well as projected scores for all NFL games.",
+      "publishedAt": "2026-12-26T17:44:28Z",
+      "teamIds": []
+    },
+    {
       "id": "699d59d3c55fba5c",
       "source": "espn",
       "url": "https://espn.com/fantasy/football/story/_/page/FFSundayInactives-50858086/fantasy-football-injuries-nfl-week-16-inactive-active",
@@ -423,6 +537,51 @@
         "16",
         "28"
       ]
+    },
+    {
+      "id": "6b444d0b38d195bd",
+      "source": "espn",
+      "url": "https://espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50850131/nfl-fantasy-football-rankings-2026-qb-quarterback",
+      "title": "Fantasy football rankings for Week 16: Quarterback",
+      "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+      "publishedAt": "2026-12-26T17:06:41Z",
+      "teamIds": []
+    },
+    {
+      "id": "2ab0e89861ddf0d2",
+      "source": "espn",
+      "url": "https://espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26main-49797082/fantasy-football-rankings-2026-qb-rb-wr-te-dst",
+      "title": "Fantasy football rankings Week 16: PPR and superflex",
+      "summary": "Weekly composite ranks for each position in PPR and IDP formats, as well as Eric Karabell's superflex ranks.",
+      "publishedAt": "2026-12-26T17:06:07Z",
+      "teamIds": []
+    },
+    {
+      "id": "573d06d41ca0fa2f",
+      "source": "espn",
+      "url": "https://espn.com/fantasy/football/story/_/id/50850544/fantasy-football-superflex-rankings-2026-qb-rb-wr-te",
+      "title": "Fantasy football flex and superflex rankings for Week 16",
+      "summary": "Trying to decide between a couple of closely ranked players this week? Eric Karabell's ranks are here to help.",
+      "publishedAt": "2026-12-26T17:05:21Z",
+      "teamIds": []
+    },
+    {
+      "id": "f710c7a05366ac65",
+      "source": "espn",
+      "url": "https://espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50855167/nfl-fantasy-football-rankings-2026-dst-defense",
+      "title": "Fantasy football rankings for Week 16: D/ST",
+      "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+      "publishedAt": "2026-12-26T17:01:09Z",
+      "teamIds": []
+    },
+    {
+      "id": "6edea47ff3714ad8",
+      "source": "espn",
+      "url": "https://espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50855070/nfl-fantasy-football-rankings-2026-k-kicker",
+      "title": "Fantasy football rankings for Week 16: Kicker",
+      "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+      "publishedAt": "2026-12-26T16:59:56Z",
+      "teamIds": []
     },
     {
       "id": "7e1c417289838186",
@@ -1544,169 +1703,6 @@
         "3",
         "9"
       ]
-    },
-    {
-      "id": "bc9409a9ed5ec395",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50878577/first-take-crew-criticizes-sirianni-ertz-get-eagles-record",
-      "title": "'First Take' crew criticizes Sirianni after Ertz doesn't get Eagles' record",
-      "summary": null,
-      "publishedAt": "2026-12-25T16:01:50Z",
-      "teamIds": [
-        "21"
-      ]
-    },
-    {
-      "id": "656256ce5f12ede5",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/buyout-complicates-potential-coaching-change-in-pittsburgh",
-      "title": "Buyout complicates potential coaching change in Pittsburgh",
-      "summary": "For the first time in the modern era of the NFL, the Steelers face the prospect of owing a coach millions.",
-      "publishedAt": "2026-12-25T15:56:08Z",
-      "teamIds": [
-        "23"
-      ]
-    },
-    {
-      "id": "5d450aad63cdd975",
-      "source": "cbs",
-      "url": "https://cbssports.com/betting/news/week-16-nfl-betting-lines-odds-totals-spreads",
-      "title": "Week 16 NFL odds, lines, totals, spreads for every game, including Bears-Packers, Seahawks-Rams, and more",
-      "summary": "Check out the latest Week 16 NFL odds, spreads, moneylines and totals for every game",
-      "publishedAt": "2026-12-25T15:41:09Z",
-      "teamIds": [
-        "3",
-        "9",
-        "14",
-        "26"
-      ]
-    },
-    {
-      "id": "6eebc0171f84aeb0",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50878404/why-tannenbaum-whitner-expect-chiefs-one-done-playoffs",
-      "title": "Why Tannenbaum, Whitner expect Chiefs to be one-and-done in playoffs",
-      "summary": null,
-      "publishedAt": "2026-12-25T14:57:02Z",
-      "teamIds": [
-        "12"
-      ]
-    },
-    {
-      "id": "efb654f1c765382e",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/seahawks-vs-rams-where-to-watch-tv-channel-streaming-prediction-christmas",
-      "title": "Seahawks vs. Rams prediction: Can Los Angeles stay alive in NFC playoff race?",
-      "summary": "Seattle looks to protect its hold on the NFC's final playoff spot as Los Angeles arrives on Christmas Day with a chance to shake up the postseason race",
-      "publishedAt": "2026-12-25T14:30:47Z",
-      "teamIds": [
-        "14",
-        "26"
-      ]
-    },
-    {
-      "id": "5aaf121c588b80bf",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/bills-vs-broncos-prediction-odds-where-to-watch-christmas-nfl-schedule",
-      "title": "Bills vs. Broncos prediction: AFC's top seed on the line in Christmas Day showdown",
-      "summary": "Josh Allen and the Bills look to maintain their grip on the AFC's top seed against Bo Nix and a surging Broncos team on Christmas Day",
-      "publishedAt": "2026-12-25T14:28:57Z",
-      "teamIds": [
-        "2",
-        "7"
-      ]
-    },
-    {
-      "id": "e94d00c2d07cc97b",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/source-seahawks-currently-plan-to-start-rb-joe-mixon-vs-rams",
-      "title": "Source: Seahawks currently plan to start RB Joe Mixon vs. Rams",
-      "summary": "Running back Joe Mixon has 113 career starts, including the postseason.",
-      "publishedAt": "2026-12-25T14:18:23Z",
-      "teamIds": [
-        "14",
-        "26"
-      ]
-    },
-    {
-      "id": "2c5b564959aa40fa",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/nfl-week-16-odds-predictions-expert-picks-chiefs-upset-49ers-giants-clinch-nfc-east",
-      "title": "NFL Week 16 odds, predictions, expert picks: Can Commanders pull off upset? Can Chiefs beat 49ers?",
-      "summary": "CBSSports.com and SportsLine break down every single NFL game in Week 16",
-      "publishedAt": "2026-12-25T14:04:23Z",
-      "teamIds": [
-        "12",
-        "25",
-        "28"
-      ]
-    },
-    {
-      "id": "866d86e8ea4887e8",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/week-16-nfl-best-bets-christian-watson-james-cook-deliver-touchdowns-christmas",
-      "title": "Week 16 NFL best bets: Christian Watson, James Cook will deliver touchdowns on Christmas",
-      "summary": "These are Zach Pereles' five best bets as well as game picks for Week 16",
-      "publishedAt": "2026-12-25T14:02:59Z",
-      "teamIds": []
-    },
-    {
-      "id": "adf51e5fabee433d",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/nfl-week-16-picks-odds-best-best-christmas",
-      "title": "NFL Week 16 picks, odds: Best best for Christmas, including Josh Allen's revenge game",
-      "summary": "Josh Allen and the Bills look to avenge last year's playoff heartbreak against Denver, while the Seahawks and Rams clash in another Christmas showdown",
-      "publishedAt": "2026-12-25T13:57:46Z",
-      "teamIds": [
-        "2",
-        "14",
-        "26"
-      ]
-    },
-    {
-      "id": "34745b274edc6f03",
-      "source": "espn",
-      "url": "https://espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50855235/nfl-fantasy-football-rankings-2026-idp",
-      "title": "Fantasy football rankings for Week 16: IDP",
-      "summary": "Weekly fantasy football draft rankings for IDP leagues from Mike Clay, Tristan H. Cockcroft and Eric Moody.",
-      "publishedAt": "2026-12-25T13:53:02Z",
-      "teamIds": []
-    },
-    {
-      "id": "4e4da4fd3263da19",
-      "source": "espn",
-      "url": "https://espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50854954/nfl-fantasy-football-rankings-2026-te-tight-end",
-      "title": "Fantasy football rankings for Week 16: Tight end",
-      "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-      "publishedAt": "2026-12-25T13:50:41Z",
-      "teamIds": []
-    },
-    {
-      "id": "f855e79713743192",
-      "source": "cbs",
-      "url": "https://cbssports.com/betting/news/week-16-nfl-betting-promos-get-almost-4000-in-bonuses-from-betting-apps-sportsbooks-for-nfl-christmas-day",
-      "title": "Week 16 NFL betting promos: Get almost $4,000 in bonuses from betting apps, sportsbooks for NFL Christmas Day",
-      "summary": "Top Week 16 NFL betting apps include DraftKings, FanDuel, BetMGM, bet365, Caesars, Fanatics Sportsbook and Hard Rock Bet",
-      "publishedAt": "2026-12-25T13:50:19Z",
-      "teamIds": []
-    },
-    {
-      "id": "3969eb93578df3ed",
-      "source": "espn",
-      "url": "https://espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50850471/nfl-fantasy-football-rankings-2026-wr-wide-receiver",
-      "title": "Fantasy football rankings for Week 16: Wide receiver",
-      "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-      "publishedAt": "2026-12-25T13:49:53Z",
-      "teamIds": []
-    },
-    {
-      "id": "ff4bbcdd54fb3aed",
-      "source": "espn",
-      "url": "https://espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50850321/nfl-fantasy-football-rankings-2026-rb-running-back",
-      "title": "Fantasy football rankings for Week 16: Running back",
-      "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-      "publishedAt": "2026-12-25T13:48:57Z",
-      "teamIds": []
     }
   ]
 }
