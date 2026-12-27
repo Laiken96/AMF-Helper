@@ -1,7 +1,41 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T02:47:29Z",
+  "updatedAt": "2026-12-27T03:47:31Z",
   "items": [
+    {
+      "id": "44c9378cede17749",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50888491/samaje-perine-sparks-bengals-win-career-performance",
+      "title": "Samaje Perine sparks Bengals' win with career performance",
+      "summary": "Samaje Perine rushed for a career-high 137 yards and had two total touchdowns to help key the Bengals' 41-23 win over the Colts on Saturday.",
+      "publishedAt": "2026-12-27T03:46:05Z",
+      "teamIds": [
+        "4"
+      ]
+    },
+    {
+      "id": "2d82340f95f18ba2",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/justin-jefferson-sets-nfl-record-for-receiving-yards-in-first-seven-seasons",
+      "title": "Justin Jefferson sets NFL record for receiving yards in first seven seasons",
+      "summary": "Jefferson passed Torry Holt on the list in the third quarter of Saturday's game against the Commanders.",
+      "publishedAt": "2026-12-27T03:16:10Z",
+      "teamIds": [
+        "28"
+      ]
+    },
+    {
+      "id": "37d22a01cd4b06be",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jacory-croskey-merritt-scores-1-yard-td-ties-commanders-vikings-at-10-10",
+      "title": "Jacory Croskey-Merritt scores 1-yard TD, ties Commanders-Vikings at 10-10",
+      "summary": "Croskey-Merritt led the charge on Washington's opening possession of the third quarter.",
+      "publishedAt": "2026-12-27T02:56:51Z",
+      "teamIds": [
+        "16",
+        "28"
+      ]
+    },
     {
       "id": "e62b08aec05880e0",
       "source": "pft",
@@ -1661,41 +1695,6 @@
       "teamIds": [
         "2",
         "7"
-      ]
-    },
-    {
-      "id": "cb1b6f8c90cb29bb",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/greg-rousseau-is-active-for-the-bills-against-the-broncos",
-      "title": "Greg Rousseau is active for the Bills against the Broncos",
-      "summary": "Rousseau missed the last two games with a knee injury, but is back on Christmas.",
-      "publishedAt": "2026-12-25T20:16:25Z",
-      "teamIds": [
-        "2",
-        "7"
-      ]
-    },
-    {
-      "id": "0955a2abc028d531",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/ben-johnson-takes-points-off-the-board-converts-two-fourth-downs-to-take-14-10-lead",
-      "title": "Ben Johnson takes points off the board, converts two fourth downs to take 14-10 lead",
-      "summary": "Johnson took a risk but made the right call when the Packers were offside on a Bears field goal.",
-      "publishedAt": "2026-12-25T20:04:00Z",
-      "teamIds": [
-        "3",
-        "9"
-      ]
-    },
-    {
-      "id": "96e04e69d4bd2b9c",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50879280/bears-center-jones-replaces-bradbury-makes-first-nfl-start",
-      "title": "Bears center Logan Jones draws praise after first NFL start",
-      "summary": "Bears rookie center Logan Jones replaced veteran Garrett Bradbury in the lineup and started his first NFL game against the Packers on Friday.",
-      "publishedAt": "2026-12-25T19:46:17Z",
-      "teamIds": [
-        "3"
       ]
     }
   ]
