@@ -1227,7 +1227,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-27T18:10:33Z",
+    "takenAt": "2026-12-27T18:20:30Z",
     "games": [
       {
         "gameId": "401873140",
@@ -1799,6 +1799,17 @@
             "status": null
           },
           {
+            "athleteId": "4428119",
+            "name": "Lew Nichols",
+            "pos": "RB",
+            "teamId": "23",
+            "teamAbbr": "PIT",
+            "roles": [
+              "rushing"
+            ],
+            "status": null
+          },
+          {
             "athleteId": "4429955",
             "name": "Will Howard",
             "pos": "QB",
@@ -1809,17 +1820,6 @@
               "passing"
             ],
             "status": null
-          },
-          {
-            "athleteId": "4569987",
-            "name": "Jaylen Warren",
-            "pos": "RB",
-            "teamId": "23",
-            "teamAbbr": "PIT",
-            "roles": [
-              "rushing"
-            ],
-            "status": null
           }
         ]
       },
@@ -1827,6 +1827,40 @@
         "gameId": "401873146",
         "kickoffUtc": "2026-12-27T18:00:00Z",
         "players": [
+          {
+            "athleteId": "3917792",
+            "name": "Daniel Jones",
+            "pos": "QB",
+            "teamId": "1",
+            "teamAbbr": "ATL",
+            "roles": [
+              "qb",
+              "passing"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4241474",
+            "name": "Brian Robinson Jr.",
+            "pos": "RB",
+            "teamId": "1",
+            "teamAbbr": "ATL",
+            "roles": [
+              "rushing"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4870612",
+            "name": "Zachariah Branch",
+            "pos": "WR",
+            "teamId": "1",
+            "teamAbbr": "ATL",
+            "roles": [
+              "receiving"
+            ],
+            "status": null
+          },
           {
             "athleteId": "5344782",
             "name": "Jack Strand",
@@ -1988,8 +2022,8 @@
             "status": null
           },
           {
-            "athleteId": "3043078",
-            "name": "Derrick Henry",
+            "athleteId": "4038441",
+            "name": "Justice Hill",
             "pos": "RB",
             "teamId": "33",
             "teamAbbr": "BAL",
@@ -2039,6 +2073,7 @@
             "teamId": "5",
             "teamAbbr": "CLE",
             "roles": [
+              "rushing",
               "receiving"
             ],
             "status": null
@@ -2095,6 +2130,18 @@
             "status": null
           },
           {
+            "athleteId": "4242512",
+            "name": "Malik Willis",
+            "pos": "QB",
+            "teamId": "15",
+            "teamAbbr": "MIA",
+            "roles": [
+              "qb",
+              "passing"
+            ],
+            "status": null
+          },
+          {
             "athleteId": "4429435",
             "name": "Brady Cook",
             "pos": "QB",
@@ -2104,6 +2151,28 @@
               "qb"
             ],
             "status": "Out"
+          },
+          {
+            "athleteId": "4711533",
+            "name": "Ollie Gordon II",
+            "pos": "RB",
+            "teamId": "15",
+            "teamAbbr": "MIA",
+            "roles": [
+              "rushing"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4869961",
+            "name": "Chris Bell",
+            "pos": "WR",
+            "teamId": "15",
+            "teamAbbr": "MIA",
+            "roles": [
+              "receiving"
+            ],
+            "status": null
           }
         ]
       },
@@ -2146,9 +2215,20 @@
             "status": null
           },
           {
-            "athleteId": "5083315",
-            "name": "Kenyon Sadiq",
-            "pos": "TE",
+            "athleteId": "4427366",
+            "name": "Breece Hall",
+            "pos": "RB",
+            "teamId": "20",
+            "teamAbbr": "NYJ",
+            "roles": [
+              "rushing"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4569371",
+            "name": "Isaiah Williams",
+            "pos": "WR",
             "teamId": "20",
             "teamAbbr": "NYJ",
             "roles": [
