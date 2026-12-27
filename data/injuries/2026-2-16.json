@@ -1227,7 +1227,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-27T01:20:33Z",
+    "takenAt": "2026-12-27T01:31:02Z",
     "games": [
       {
         "gameId": "401873140",
@@ -1670,6 +1670,18 @@
             "status": null
           },
           {
+            "athleteId": "4426348",
+            "name": "Jayden Daniels",
+            "pos": "QB",
+            "teamId": "28",
+            "teamAbbr": "WSH",
+            "roles": [
+              "qb",
+              "passing"
+            ],
+            "status": null
+          },
+          {
             "athleteId": "4432722",
             "name": "Athan Kaliakmanis",
             "pos": "QB",
@@ -1679,6 +1691,28 @@
               "qb"
             ],
             "status": "Out"
+          },
+          {
+            "athleteId": "4575131",
+            "name": "Jacory Croskey-Merritt",
+            "pos": "RB",
+            "teamId": "28",
+            "teamAbbr": "WSH",
+            "roles": [
+              "rushing"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "5081432",
+            "name": "Antonio Williams",
+            "pos": "WR",
+            "teamId": "28",
+            "teamAbbr": "WSH",
+            "roles": [
+              "receiving"
+            ],
+            "status": null
           }
         ]
       },
