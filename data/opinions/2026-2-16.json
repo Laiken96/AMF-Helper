@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 16,
-  "updatedAt": "2026-12-27T12:01:32Z",
+  "updatedAt": "2026-12-27T12:10:55Z",
   "model": "claude-haiku-5-5",
   "opinions": [
     {
@@ -265,6 +265,60 @@
         {
           "title": "Ravens Make QB Decision Ahead of Pivotal Browns Showdown - Yahoo Sports",
           "url": "https://sports.yahoo.com/nfl/articles/ravens-qb-decision-ahead-pivotal-165649153.html"
+        }
+      ]
+    },
+    {
+      "gameId": "401873150",
+      "createdAt": "2026-12-27T12:10:46Z",
+      "winnerTeamId": "24",
+      "pWinner": 0.56,
+      "marketPickTeamId": "24",
+      "marketProb": 0.6306,
+      "reasoning": "Beide Teams sind schwach, aber die Chargers erzielen mit rund 18 Punkten pro Spiel deutlich mehr als die Dolphins mit etwa 14,9, und ihre Defensive ist ähnlich schwach. Bei Miami fehlen laut finalem Report Savaiinaea, Anderson und Reagor, und Brents sowie Moore sind fraglich, während bei den Chargers Henley und Harris ausfallen; der Ausfall-Stand bei ESPN (keine bekannten Ausfälle) passt nicht zu den aktuellen Berichten.",
+      "sources": [
+        {
+          "title": "Chargers vs. Dolphins Injury Report: Njoku & Vidal Questionable for Week 16",
+          "url": "https://www.chargers.com/news/dolphins-injury-report-week-16-2026"
+        },
+        {
+          "title": "Injury Report: Week 16 Dolphins vs Chargers",
+          "url": "https://www.miamidolphins.com/news/injury-report-week-16-dolphins-vs-chargers"
+        },
+        {
+          "title": "Chargers vs Dolphins Injury Report — Week 16 · Statz NFL",
+          "url": "https://statz.ai/nfl/games/1088/chargers-at-dolphins/injuries"
+        },
+        {
+          "title": "Chargers at Dolphins · WeatherQB",
+          "url": "https://weatherqb.com/nfl/game/chargers-at-dolphins-dec-27/"
+        }
+      ]
+    },
+    {
+      "gameId": "401873151",
+      "createdAt": "2026-12-27T12:10:55Z",
+      "winnerTeamId": "17",
+      "pWinner": 0.64,
+      "marketPickTeamId": "20",
+      "marketProb": 0.5735,
+      "reasoning": "Die Patriots gehen mit 8-6 gegen 5-9 als klar bessere Mannschaft in die Partie, und sie haben ohne Drake Maye bereits 3-1 gespielt. Die Jets verlieren mit Dylan Parham wohl einen wichtigen Guard und mit David Bailey einen Edge-Rusher, der nur fraglich ist, dazu fallen Tyler Baron und Anez Cooper aus. Gegen die Patriots spricht, dass Tommy DeVito wegen einer Brustverletzung fraglich ist und Rhamondre Stevenson am Knie laboriert, während die Jets zu Hause spielen.",
+      "sources": [
+        {
+          "title": "Jets vs. Patriots Injury Report, Inactives – Week 16",
+          "url": "https://www.bleachernation.com/stats-and-news/2026/12/26/jets-vs-patriots-injury-report-inactives-week-16/"
+        },
+        {
+          "title": "NY Jets vs. Patriots preview: Last chance for a statement?",
+          "url": "https://jetsxfactor.com/2026/12/27/ny-jets-patriots-preview-last-chance-statement/"
+        },
+        {
+          "title": "BSJ Live Coverage: Patriots (8-6) at New York Jets (5-9), 1 p.m.",
+          "url": "https://www.bostonsportsjournal.com/live/bsj-live-coverage-patriots-8-6-at-new-york-jets-5-9-1-pm-can-devito-do-it-again-in-homecoming"
+        },
+        {
+          "title": "Jets Share Bad Dylan Parham Injury Update Ahead of Pats Game",
+          "url": "https://heavy.com/sports/nfl/new-york-jets/dylan-parham-injury-pats-rematch/"
         }
       ]
     }
