@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 16,
-  "updatedAt": "2026-12-27T19:47:26Z",
+  "updatedAt": "2026-12-27T21:47:23Z",
   "complete": false,
   "games": [
     {
@@ -70,9 +70,9 @@
       "gameId": "401873144",
       "pickTeamId": "29",
       "favoriteTeamId": "23",
-      "winnerTeamId": null,
-      "final": false,
-      "correct": null,
+      "winnerTeamId": "29",
+      "final": true,
+      "correct": true,
       "deviation": false,
       "deviationEffect": null
     },
@@ -80,9 +80,9 @@
       "gameId": "401873146",
       "pickTeamId": "27",
       "favoriteTeamId": "27",
-      "winnerTeamId": null,
-      "final": false,
-      "correct": null,
+      "winnerTeamId": "27",
+      "final": true,
+      "correct": true,
       "deviation": false,
       "deviationEffect": null
     },
@@ -90,9 +90,9 @@
       "gameId": "401873148",
       "pickTeamId": "18",
       "favoriteTeamId": "18",
-      "winnerTeamId": null,
-      "final": false,
-      "correct": null,
+      "winnerTeamId": "18",
+      "final": true,
+      "correct": true,
       "deviation": false,
       "deviationEffect": null
     },
@@ -100,9 +100,9 @@
       "gameId": "401873149",
       "pickTeamId": "33",
       "favoriteTeamId": "33",
-      "winnerTeamId": null,
-      "final": false,
-      "correct": null,
+      "winnerTeamId": "33",
+      "final": true,
+      "correct": true,
       "deviation": false,
       "deviationEffect": null
     },
@@ -110,9 +110,9 @@
       "gameId": "401873150",
       "pickTeamId": "24",
       "favoriteTeamId": "24",
-      "winnerTeamId": null,
-      "final": false,
-      "correct": null,
+      "winnerTeamId": "24",
+      "final": true,
+      "correct": true,
       "deviation": false,
       "deviationEffect": null
     },
@@ -120,9 +120,9 @@
       "gameId": "401873151",
       "pickTeamId": "20",
       "favoriteTeamId": "20",
-      "winnerTeamId": null,
-      "final": false,
-      "correct": null,
+      "winnerTeamId": "20",
+      "final": true,
+      "correct": true,
       "deviation": false,
       "deviationEffect": null
     },
@@ -167,7 +167,7 @@
       "deviationEffect": null
     }
   ],
-  "points": 5,
+  "points": 11,
   "tipped": 16,
   "deviationNet": 0,
   "tiebreakers": [
@@ -192,31 +192,31 @@
   ],
   "opinionCompare": {
     "opinions": 15,
-    "scored": 6,
-    "marketHits": 5,
-    "aiHits": 5,
-    "marketHitRate": 0.8333,
-    "aiHitRate": 0.8333,
-    "marketBrier": 0.1884,
-    "aiBrier": 0.1868,
+    "scored": 12,
+    "marketHits": 11,
+    "aiHits": 8,
+    "marketHitRate": 0.9167,
+    "aiHitRate": 0.6667,
+    "marketBrier": 0.1708,
+    "aiBrier": 0.2274,
     "disagreements": [
       {
         "gameId": "401873144",
         "marketPickTeamId": "29",
         "aiPickTeamId": "23",
-        "winnerTeamId": null
+        "winnerTeamId": "29"
       },
       {
         "gameId": "401873149",
         "marketPickTeamId": "33",
         "aiPickTeamId": "5",
-        "winnerTeamId": null
+        "winnerTeamId": "33"
       },
       {
         "gameId": "401873151",
         "marketPickTeamId": "20",
         "aiPickTeamId": "17",
-        "winnerTeamId": null
+        "winnerTeamId": "20"
       }
     ]
   }
