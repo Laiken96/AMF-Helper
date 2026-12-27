@@ -1227,7 +1227,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-27T18:30:40Z",
+    "takenAt": "2026-12-27T18:40:35Z",
     "games": [
       {
         "gameId": "401873140",
@@ -1936,17 +1936,6 @@
             "status": null
           },
           {
-            "athleteId": "4428512",
-            "name": "Kedon Slovis",
-            "pos": "QB",
-            "teamId": "22",
-            "teamAbbr": "ARI",
-            "roles": [
-              "qb"
-            ],
-            "status": "Out"
-          },
-          {
             "athleteId": "4430841",
             "name": "Carson Beck",
             "pos": "QB",
@@ -1955,17 +1944,6 @@
             "roles": [
               "qb",
               "passing"
-            ],
-            "status": null
-          },
-          {
-            "athleteId": "4239996",
-            "name": "Travis Etienne Jr.",
-            "pos": "RB",
-            "teamId": "18",
-            "teamAbbr": "NO",
-            "roles": [
-              "rushing"
             ],
             "status": null
           },
@@ -1989,6 +1967,17 @@
             "roles": [
               "qb",
               "passing"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4569682",
+            "name": "Audric Estime",
+            "pos": "RB",
+            "teamId": "18",
+            "teamAbbr": "NO",
+            "roles": [
+              "rushing"
             ],
             "status": null
           },
@@ -2787,16 +2776,6 @@
       "name": "Tyler Shough",
       "pos": "QB",
       "teamAbbr": "NO",
-      "kind": "neu",
-      "from": null,
-      "to": "Out"
-    },
-    {
-      "gameId": "401873148",
-      "athleteId": "4428512",
-      "name": "Kedon Slovis",
-      "pos": "QB",
-      "teamAbbr": "ARI",
       "kind": "neu",
       "from": null,
       "to": "Out"
