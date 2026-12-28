@@ -1,7 +1,28 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T08:47:27Z",
+  "updatedAt": "2026-12-28T09:47:29Z",
   "items": [
+    {
+      "id": "cb78149038378aa5",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/brian-schottenheimer-says-ceedee-lamb-has-a-concussion-jerry-jones-says-hes-fine",
+      "title": "Brian Schottenheimer says CeeDee Lamb has a concussion, Jerry Jones says he's \"fine\"",
+      "summary": "Lamb went down hard trying to catch a pass in the end zone late in Sunday night's loss.",
+      "publishedAt": "2026-12-28T09:09:46Z",
+      "teamIds": []
+    },
+    {
+      "id": "d4efe780a3cc7082",
+      "source": "espn",
+      "url": "https://espn.com/espn/story/_/id/50898916/new-york-giantsnigerian-lineman-cj-okoye-john-harbaugh-nfl",
+      "title": "New York Giants' Nigerian lineman Okoye credits John Harbaugh for his NFL growth",
+      "summary": "CJ Okoye has credited John Harbaugh's New York Giants coaching staff for helping him learn from his mistakes and become the first homegrown African NFL IPP graduate to get a sack in a regular season game.",
+      "publishedAt": "2026-12-28T09:00:58Z",
+      "teamIds": [
+        "33",
+        "19"
+      ]
+    },
     {
       "id": "a167bdabf29fd34f",
       "source": "espn",
@@ -914,11 +935,11 @@
       "source": "pft",
       "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-16",
       "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 16",
-      "summary": "The Chiefs beat the 49ers on Sunday, virtually guaranteeing that Kansas City will earn an AFC wild card berth while delaying San Francisco's hopes of earning the No. 1 seed in the NFC.",
+      "summary": "The Jaguars beat the Cowboys on Sunday night, meaning Jacksonville still has an outside shot at the No. 1 seed in the AFC.",
       "publishedAt": "2026-12-27T21:40:00Z",
       "teamIds": [
-        "12",
-        "25"
+        "6",
+        "30"
       ]
     },
     {
@@ -1672,30 +1693,6 @@
       "publishedAt": "2026-12-27T15:19:48Z",
       "teamIds": [
         "14"
-      ]
-    },
-    {
-      "id": "26f5dc4c20cb3195",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50891303/sources-bears-kyle-monangai-avoids-major-knee-injury",
-      "title": "Sources: Bears' Kyle Monangai avoided major injury on Zaire Franklin leg grab",
-      "summary": "Kyle Monangai's ACL is intact and there is no meniscus damage in the Bears RB's injured left knee, sources told NFL Network.",
-      "publishedAt": "2026-12-27T15:14:00Z",
-      "teamIds": [
-        "3",
-        "9"
-      ]
-    },
-    {
-      "id": "9943396df6bdfd0d",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-kyle-monangai-has-an-mcl-sprain-bears-hope-for-playoff-return",
-      "title": "Report: Kyle Monangai has an MCL sprain, Bears hope for playoff return",
-      "summary": "Monangai was injured in Friday's win over the Packers.",
-      "publishedAt": "2026-12-27T15:06:21Z",
-      "teamIds": [
-        "3",
-        "9"
       ]
     }
   ]
