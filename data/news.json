@@ -1,7 +1,29 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T03:47:29Z",
+  "updatedAt": "2026-12-28T04:47:32Z",
   "items": [
+    {
+      "id": "ff5f621552bba9e8",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50897682/chiefs-defense-rebounds-lights-performance-vs-49ers",
+      "title": "Chiefs' defense rebounds with 'lights-out' performance vs. 49ers",
+      "summary": "The Chiefs' defense held the 49ers to a season-low nine points while keeping them out of the end zone on Sunday.",
+      "publishedAt": "2026-12-28T04:29:21Z",
+      "teamIds": [
+        "12"
+      ]
+    },
+    {
+      "id": "efe742f3e77e0ff7",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaguars-rule-out-s-jessie-bates-lb-dennis-gardeck-but-take-27-24-lead",
+      "title": "Jaguars rule out S Jessie Bates, LB Dennis Gardeck, but take 27-24 lead",
+      "summary": "The Jaguars have ruled out two defensive starters, and their kick returner is questionable.",
+      "publishedAt": "2026-12-28T04:02:34Z",
+      "teamIds": [
+        "30"
+      ]
+    },
     {
       "id": "195f7f315f2bc98a",
       "source": "espn",
@@ -1347,6 +1369,15 @@
       ]
     },
     {
+      "id": "b7d9cf0192662a64",
+      "source": "cbs",
+      "url": "https://cbssports.com/betting/news/nfl-picks-against-the-spread-week-16-2026-expert-ats-picks-predictions-best-bets-player-props-for-dec-27",
+      "title": "NFL picks against the spread, Week 16 2026: Expert ATS picks, predictions, best bets, player props for Dec. 27",
+      "summary": "The SportsLine experts have locked in their top Week 16 picks from this week's NFL schedule. See who they are backing and fading here",
+      "publishedAt": "2026-12-27T17:47:14Z",
+      "teamIds": []
+    },
+    {
       "id": "694c72e8eb3b0640",
       "source": "pft",
       "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/saints-scrambled-to-fix-hash-mark-painting-error-before-sundays-kickoff",
@@ -1666,33 +1697,6 @@
       "title": "Fantasy football rankings for Week 16: Quarterback",
       "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
       "publishedAt": "2026-12-27T12:53:42Z",
-      "teamIds": []
-    },
-    {
-      "id": "ff4bbcdd54fb3aed",
-      "source": "espn",
-      "url": "https://espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50850321/nfl-fantasy-football-rankings-2026-rb-running-back",
-      "title": "Fantasy football rankings for Week 16: Running back",
-      "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-      "publishedAt": "2026-12-27T12:53:26Z",
-      "teamIds": []
-    },
-    {
-      "id": "3969eb93578df3ed",
-      "source": "espn",
-      "url": "https://espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50850471/nfl-fantasy-football-rankings-2026-wr-wide-receiver",
-      "title": "Fantasy football rankings for Week 16: Wide receiver",
-      "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-      "publishedAt": "2026-12-27T12:53:08Z",
-      "teamIds": []
-    },
-    {
-      "id": "f710c7a05366ac65",
-      "source": "espn",
-      "url": "https://espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50855167/nfl-fantasy-football-rankings-2026-dst-defense",
-      "title": "Fantasy football rankings for Week 16: D/ST",
-      "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-      "publishedAt": "2026-12-27T12:52:51Z",
       "teamIds": []
     }
   ]
