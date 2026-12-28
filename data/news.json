@@ -1,7 +1,28 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T05:47:27Z",
+  "updatedAt": "2026-12-28T06:47:28Z",
   "items": [
+    {
+      "id": "9324b6cbd94d4e79",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50895287/why-sean-tucker-start-fantasy-championship-week",
+      "title": "Why Sean Tucker is a must start in fantasy championship week",
+      "summary": null,
+      "publishedAt": "2026-12-28T06:39:30Z",
+      "teamIds": []
+    },
+    {
+      "id": "6558824c9a881811",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/trevor-lawrence-looks-for-more-consistency-from-offense",
+      "title": "Trevor Lawrence looks for more consistency from offense",
+      "summary": "Jaguars quarterback Trevor Lawrence missed last week's game against the Texans with a concussion.",
+      "publishedAt": "2026-12-28T05:57:02Z",
+      "teamIds": [
+        "34",
+        "30"
+      ]
+    },
     {
       "id": "c83db127ff678467",
       "source": "espn",
@@ -50,7 +71,7 @@
       "source": "espn",
       "url": "https://espn.com/nfl/recap?gameId=401873154",
       "title": "Trevor Lawrence throws for 2 TDs in return as Jaguars hang on to beat Cowboys 30-24",
-      "summary": "Trevor Lawrence threw for two touchdowns after missing a game in concussion protocol, and the Jacksonville Jaguars held on to beat the Dallas Cowboys 30-24 on Sunday night.",
+      "summary": "On his first snap after missing a game in concussion protocol, Trevor Lawrence looked up to see edge rusher Rashan Gary right in his face.",
       "publishedAt": "2026-12-28T04:55:40Z",
       "teamIds": [
         "6",
@@ -1209,6 +1230,17 @@
       "teamIds": []
     },
     {
+      "id": "2b43786145647ab1",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/bucky-irving-says-he-will-not-play-for-buccaneers-again",
+      "title": "Bucky Irving says he will not play for Buccaneers again: 'Nobody in this world can change how I feel'",
+      "summary": "Irving reportedly will not play again this season, but the running back said in a since-deleted post that he's done with Tampa for good",
+      "publishedAt": "2026-12-27T19:43:58Z",
+      "teamIds": [
+        "27"
+      ]
+    },
+    {
       "id": "0af08e6a6fe4c197",
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50875482/nfl-fashion-arrivals-week-16",
@@ -1664,41 +1696,6 @@
       "publishedAt": "2026-12-27T14:22:21Z",
       "teamIds": [
         "16"
-      ]
-    },
-    {
-      "id": "47e2900486cdecbf",
-      "source": "cbs",
-      "url": "https://cbssports.com/betting/news/week-16-nfl-betting-promos-get-almost-4000-in-bonuses-from-betting-apps-sportsbooks-for-nfl-week-16",
-      "title": "Week 16 NFL betting promos: Get almost $4,000 in bonuses from betting apps, sportsbooks for NFL Week 16",
-      "summary": "Top Week 16 NFL betting apps include DraftKings, FanDuel, BetMGM, bet365, Caesars, Fanatics Sportsbook and Hard Rock Bet",
-      "publishedAt": "2026-12-27T14:11:17Z",
-      "teamIds": []
-    },
-    {
-      "id": "31487e3b8dd0489f",
-      "source": "cbs",
-      "url": "https://cbssports.com/betting/news/week-16-nfl-betting-odds-lines-spreads-totals",
-      "title": "Week 16 NFL odds, lines, totals, spreads for every game, including Panthers-Steelers, 49ers-Chiefs, and more",
-      "summary": "Check out the latest Week 16 NFL odds, spreads, moneylines and totals for every game",
-      "publishedAt": "2026-12-27T14:00:15Z",
-      "teamIds": [
-        "29",
-        "12",
-        "23",
-        "25"
-      ]
-    },
-    {
-      "id": "759f19781bda7736",
-      "source": "cbs",
-      "url": "https://cbssports.com/betting/news/nfl-odds-picks-lines-spread-predictions-best-bets-today-for-week-16-2026",
-      "title": "Week 16 NFL odds, picks, predictions: Computer model backs Browns and Buccaneers",
-      "summary": "SportsLine's advanced model has simulated every game on the Week 16 NFL schedule 10,000 times and locked in its NFL best bets today",
-      "publishedAt": "2026-12-27T13:35:13Z",
-      "teamIds": [
-        "5",
-        "27"
       ]
     }
   ]
