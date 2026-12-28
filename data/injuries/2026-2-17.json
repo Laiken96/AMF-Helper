@@ -6,7 +6,7 @@
   "baselineFrom": "2026-12-31T05:00:00Z",
   "baseline": null,
   "current": {
-    "takenAt": "2026-12-28T04:47:29Z",
+    "takenAt": "2026-12-28T16:47:24Z",
     "games": [
       {
         "gameId": "401873156",
@@ -325,17 +325,6 @@
             "status": null
           },
           {
-            "athleteId": "3120590",
-            "name": "Easton Stick",
-            "pos": "QB",
-            "teamId": "27",
-            "teamAbbr": "TB",
-            "roles": [
-              "qb"
-            ],
-            "status": "Out"
-          },
-          {
             "athleteId": "4567750",
             "name": "Emeka Egbuka",
             "pos": "WR",
@@ -355,7 +344,7 @@
             "roles": [
               "rushing"
             ],
-            "status": null
+            "status": "Out"
           }
         ]
       },
