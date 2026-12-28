@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 17,
-  "updatedAt": "2026-12-28T01:47:33Z",
+  "updatedAt": "2026-12-28T02:47:20Z",
   "maxDeviations": 0,
   "tips": [
     {
@@ -85,14 +85,14 @@
       "gameId": "401873159",
       "kickoffUtc": "2027-01-03T18:00:00Z",
       "odds": {
-        "provider": "Draft Kings",
-        "spreadHome": 3.5,
+        "provider": "DraftKings",
+        "spreadHome": 4.5,
         "overUnder": 40.5,
-        "fetchedAt": "2026-12-27T23:47:45Z"
+        "fetchedAt": "2026-12-28T02:47:20Z"
       },
-      "pHome": 0.3977,
+      "pHome": 0.3694,
       "pickTeamId": "14",
-      "pickProb": 0.6023,
+      "pickProb": 0.6306,
       "level": "favorit",
       "deviation": false,
       "firstPickTeamId": "14",
@@ -235,14 +235,14 @@
       "gameId": "401873166",
       "kickoffUtc": "2027-01-03T18:00:00Z",
       "odds": {
-        "provider": "Draft Kings",
-        "spreadHome": 2.5,
+        "provider": "DraftKings",
+        "spreadHome": 1.5,
         "overUnder": 38.5,
-        "fetchedAt": "2026-12-27T23:47:45Z"
+        "fetchedAt": "2026-12-28T02:47:20Z"
       },
-      "pHome": 0.4265,
+      "pHome": 0.4558,
       "pickTeamId": "23",
-      "pickProb": 0.5735,
+      "pickProb": 0.5442,
       "level": "unklar",
       "deviation": false,
       "firstPickTeamId": "23",
@@ -262,8 +262,8 @@
       "odds": {
         "provider": "DraftKings",
         "spreadHome": 3.5,
-        "overUnder": 46.5,
-        "fetchedAt": "2026-12-22T19:47:45Z"
+        "overUnder": 45.5,
+        "fetchedAt": "2026-12-28T02:47:20Z"
       },
       "pHome": 0.3977,
       "pickTeamId": "26",
@@ -335,10 +335,10 @@
       "gameId": "401873170",
       "kickoffUtc": "2027-01-03T21:25:00Z",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spreadHome": -17.5,
-        "overUnder": 46.5,
-        "fetchedAt": "2026-12-27T23:47:45Z"
+        "overUnder": 45.5,
+        "fetchedAt": "2026-12-28T02:47:20Z"
       },
       "pHome": 0.9026,
       "pickTeamId": "25",
