@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 16,
-  "updatedAt": "2026-12-27T19:20:43Z",
+  "updatedAt": "2026-12-28T19:20:44Z",
   "model": "claude-haiku-5-5",
   "opinions": [
     {
@@ -400,6 +400,33 @@
         {
           "title": "Jaguars vs Cowboys Prediction & Preview",
           "url": "https://ats.io/nfl/jaguars-vs-cowboys-prediction-preview-12-27-2026/"
+        }
+      ]
+    },
+    {
+      "gameId": "401873155",
+      "createdAt": "2026-12-28T19:20:44Z",
+      "winnerTeamId": "8",
+      "pWinner": 0.72,
+      "marketPickTeamId": "8",
+      "marketProb": 0.698,
+      "reasoning": "Die Lions (11-3) sind klar favorisiert, da die Giants ohne ihre drei besten Cornerbacks Adebo, Banks und Newsome antreten und Detroit im Ford Field als Dome-Team zuhause 7-1 steht. Amon-Ra St. Brown ist zwar Questionable mit gebrochener Rippe, doch Jared Goff hat auch ohne ihn genug Waffen, und die Giants sind mit Ausfällen auf der Offensive Line und ohne Starter-QB Dart ebenfalls geschwächt. Die Unsicherheit um St. Brown und die Giants-Form (8-5-1) halten die Wahrscheinlichkeit unter 75 Prozent.",
+      "sources": [
+        {
+          "title": "Giants-Lions final injury report: Colton Hood's time is now at cornerback",
+          "url": "https://sports.yahoo.com/nfl/articles/giants-lions-final-injury-report-210642133.html"
+        },
+        {
+          "title": "Lions star WR Amon-Ra St. Brown (rib) questionable vs. Giants",
+          "url": "https://kelo.com/2026/12/26/lions-star-wr-amon-ra-st-brown-rib-questionable-vs-giants/"
+        },
+        {
+          "title": "Giants vs. Lions: Preview, prediction, what to watch for in Week 16 - Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/giants-vs-lions-preview-prediction-153404620.html"
+        },
+        {
+          "title": "Lions and Giants big game on Monday Night Football",
+          "url": "https://sportstalkflorida.com/featured/giants-vs-lions-monday-night-football-preview-dec-28-2026/"
         }
       ]
     }
