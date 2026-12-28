@@ -1,7 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T06:47:28Z",
+  "updatedAt": "2026-12-28T07:47:40Z",
   "items": [
+    {
+      "id": "a167bdabf29fd34f",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50898509/cowboys-jerry-jones-says-changes-come-2027-mum-names-details",
+      "title": "Cowboys' Jerry Jones says changes to come in 2027, but mum on names, details",
+      "summary": "Cowboys owner and general manager Jerry Jones acknowledged there will be changes in 2027 -- but would not get into the who, how and when after his team's 30-24 loss to the Jaguars on Sunday night.",
+      "publishedAt": "2026-12-28T07:36:49Z",
+      "teamIds": [
+        "6"
+      ]
+    },
     {
       "id": "9324b6cbd94d4e79",
       "source": "espn",
@@ -1489,6 +1500,29 @@
       "teamIds": []
     },
     {
+      "id": "47e2900486cdecbf",
+      "source": "cbs",
+      "url": "https://cbssports.com/betting/news/week-16-nfl-betting-promos-get-almost-4000-in-bonuses-from-betting-apps-sportsbooks-for-nfl-week-16",
+      "title": "Week 16 NFL betting promos: Get almost $4,000 in bonuses from betting apps, sportsbooks for NFL Week 16",
+      "summary": "Top Week 16 NFL betting apps include DraftKings, FanDuel, BetMGM, bet365, Caesars, Fanatics Sportsbook and Hard Rock Bet",
+      "publishedAt": "2026-12-27T17:43:10Z",
+      "teamIds": []
+    },
+    {
+      "id": "31487e3b8dd0489f",
+      "source": "cbs",
+      "url": "https://cbssports.com/betting/news/week-16-nfl-betting-odds-lines-spreads-totals",
+      "title": "Week 16 NFL odds, lines, totals, spreads for every game, including Panthers-Steelers, 49ers-Chiefs, and more",
+      "summary": "Check out the latest Week 16 NFL odds, spreads, moneylines and totals for every game",
+      "publishedAt": "2026-12-27T17:40:31Z",
+      "teamIds": [
+        "29",
+        "12",
+        "23",
+        "25"
+      ]
+    },
+    {
       "id": "694c72e8eb3b0640",
       "source": "pft",
       "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/saints-scrambled-to-fix-hash-mark-painting-error-before-sundays-kickoff",
@@ -1662,40 +1696,6 @@
       "teamIds": [
         "3",
         "9"
-      ]
-    },
-    {
-      "id": "d774cfbe6626d89d",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/the-steelers-effort-to-explain-last-weeks-overtime-debacle-is-too-little-too-late",
-      "title": "The Steelers' effort to explain last week's overtime debacle is too little, too late",
-      "summary": "It's obvious that the front office has no desire to make a coaching change.",
-      "publishedAt": "2026-12-27T15:02:46Z",
-      "teamIds": [
-        "23"
-      ]
-    },
-    {
-      "id": "fef4d80c08c933e0",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/samaje-perine-is-first-bengal-with-more-rushing-yards-in-a-game-than-joe-burrow-passing-yards",
-      "title": "Samaje Perine is first Bengal to run for more yards than Joe Burrow threw for in same game",
-      "summary": "The Bengals have been known for big passing numbers since Joe Burrow became their quarterback, but Saturday's game against the Colts played out differently.",
-      "publishedAt": "2026-12-27T14:45:38Z",
-      "teamIds": [
-        "4",
-        "11"
-      ]
-    },
-    {
-      "id": "562ec72196773fd9",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50891090/never-believed-vikings-advance-deep-playoffs",
-      "title": "Stephen A.: I never believed Vikings would advance deep in playoffs",
-      "summary": null,
-      "publishedAt": "2026-12-27T14:22:21Z",
-      "teamIds": [
-        "16"
       ]
     }
   ]
