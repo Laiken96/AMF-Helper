@@ -6,7 +6,7 @@
   "baselineFrom": "2026-12-31T05:00:00Z",
   "baseline": null,
   "current": {
-    "takenAt": "2026-12-28T18:47:27Z",
+    "takenAt": "2026-12-28T19:47:28Z",
     "games": [
       {
         "gameId": "401873156",
@@ -142,17 +142,6 @@
               "passing"
             ],
             "status": null
-          },
-          {
-            "athleteId": "4432722",
-            "name": "Athan Kaliakmanis",
-            "pos": "QB",
-            "teamId": "28",
-            "teamAbbr": "WSH",
-            "roles": [
-              "qb"
-            ],
-            "status": "Out"
           },
           {
             "athleteId": "4575131",
@@ -478,17 +467,6 @@
               "passing"
             ],
             "status": null
-          },
-          {
-            "athleteId": "2573079",
-            "name": "Carson Wentz",
-            "pos": "QB",
-            "teamId": "16",
-            "teamAbbr": "MIN",
-            "roles": [
-              "qb"
-            ],
-            "status": "Out"
           },
           {
             "athleteId": "3042519",
@@ -831,17 +809,6 @@
             "status": null
           },
           {
-            "athleteId": "3059989",
-            "name": "Nick Mullens",
-            "pos": "QB",
-            "teamId": "26",
-            "teamAbbr": "SEA",
-            "roles": [
-              "qb"
-            ],
-            "status": "Out"
-          },
-          {
             "athleteId": "3912547",
             "name": "Sam Darnold",
             "pos": "QB",
@@ -1096,17 +1063,6 @@
               "passing"
             ],
             "status": null
-          },
-          {
-            "athleteId": "4430431",
-            "name": "Kurtis Rourke",
-            "pos": "QB",
-            "teamId": "25",
-            "teamAbbr": "SF",
-            "roles": [
-              "qb"
-            ],
-            "status": "Out"
           }
         ]
       },

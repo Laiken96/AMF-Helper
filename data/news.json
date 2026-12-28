@@ -1,7 +1,54 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T18:47:30Z",
+  "updatedAt": "2026-12-28T19:47:30Z",
   "items": [
+    {
+      "id": "9e87e0f49b2f3de7",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50902371/dolphins-shut-qb-malik-willis",
+      "title": "Dolphins may shut down quarterback Malik Willis",
+      "summary": "The Miami Dolphins may play the remainder of the season without quarterback Malik Willis, who continues to deal with core and groin injuries.",
+      "publishedAt": "2026-12-28T19:38:21Z",
+      "teamIds": [
+        "15"
+      ]
+    },
+    {
+      "id": "b662f7cc24a63262",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/bud-dupree-could-make-bengals-debut-as-soon-as-thursday-night-vs-ravens",
+      "title": "Bud Dupree could make Bengals debut as soon as Thursday night vs. Ravens",
+      "summary": "After defeating the Colts on Saturday, the Bengals signed veteran edge rusher Bud Dupree to their practice squad on Sunday.",
+      "publishedAt": "2026-12-28T19:36:17Z",
+      "teamIds": [
+        "33",
+        "4",
+        "11"
+      ]
+    },
+    {
+      "id": "33f3f98fe180096b",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50902545/panthers-get-great-news-ol-damien-lewis-knee-injury",
+      "title": "Panthers get 'great news' on OL Damien Lewis' knee injury, says Dave Canales",
+      "summary": "Panthers coach Dave Canales says the team got \"great news\" on left guard Damien Lewis' knee injury suffered in Sunday's road win over the Steelers.",
+      "publishedAt": "2026-12-28T19:34:21Z",
+      "teamIds": [
+        "29"
+      ]
+    },
+    {
+      "id": "e41d1358594fa1bc",
+      "source": "espn",
+      "url": "https://espn.com/espn/betting/story/_/id/50901579/2026-nfl-week-17-schedule-odds-point-spreads-totals",
+      "title": "Week 17 odds for every game: Bears early favorites over Lions",
+      "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 17.",
+      "publishedAt": "2026-12-28T19:19:34Z",
+      "teamIds": [
+        "3",
+        "8"
+      ]
+    },
     {
       "id": "7eea60ffd65073bc",
       "source": "pft",
@@ -37,6 +84,17 @@
       ]
     },
     {
+      "id": "176857e15b13c0e0",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/problems-pittsburgh-are-steelers-worse-shape-than-nfls-worst-teams",
+      "title": "Problems in Pittsburgh: Are Steelers in worse shape than some of the NFL's worst teams?",
+      "summary": "An expensive roster, an ineffective offense and limited draft capital have Pittsburgh boxed in",
+      "publishedAt": "2026-12-28T18:33:55Z",
+      "teamIds": [
+        "23"
+      ]
+    },
+    {
       "id": "7d778e6d0629a8fa",
       "source": "pft",
       "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-brady-nothing-but-good-news-on-dj-moore-dalton-kincaid-injuries",
@@ -46,6 +104,17 @@
       "teamIds": [
         "2",
         "7"
+      ]
+    },
+    {
+      "id": "1f2392aab2434c76",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/commanders-to-sign-jauan-jennings-to-practice-squad-amid-nfc-east-race",
+      "title": "Commanders to sign Jauan Jennings to practice squad amid NFC East race, per report",
+      "summary": "Jennings could play a role in determining which team clinches a postseason berth from the NFC East",
+      "publishedAt": "2026-12-28T18:24:53Z",
+      "teamIds": [
+        "28"
       ]
     },
     {
@@ -116,6 +185,19 @@
       "teamIds": [
         "8",
         "17"
+      ]
+    },
+    {
+      "id": "edc7d00c242b488c",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/2027-nfl-draft-order-after-week-16-dolphins-top-overall-pick",
+      "title": "2027 NFL Draft order after Week 16: Dolphins' loss all but assures them of top overall pick",
+      "summary": "Titans climb back into No. 2 spot; Jets currently have two picks in the top 8",
+      "publishedAt": "2026-12-28T17:43:00Z",
+      "teamIds": [
+        "15",
+        "20",
+        "10"
       ]
     },
     {
@@ -255,7 +337,7 @@
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50901583/eagles-lb-jeremiah-trotter-jr-torn-acl-sources-say",
       "title": "Sources: Eagles LB Jeremiah Trotter Jr. has torn ACL",
-      "summary": "Eagles LB Jeremiah Trotter Jr. suffered a torn ACL, sources told NFL Network's Mike Garofalo. Trotter was injured in Thursday's loss to the Texans.",
+      "summary": "Eagles LB Jeremiah Trotter Jr. suffered a torn ACL, sources told NFL Network's Mike Garafolo. Trotter was injured in Thursday's loss to the Texans.",
       "publishedAt": "2026-12-28T16:45:46Z",
       "teamIds": [
         "21"
@@ -436,8 +518,8 @@
       "id": "4a2e45b5eee24cb5",
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50901107/browns-lose-dt-maliek-collins-torn-achilles",
-      "title": "Source: Browns lose starting DT Maliek Collins to torn Achilles",
-      "summary": "Browns DT Maliek Collins tore his Achilles in Sunday's loss to the Ravens and will miss the remainder of the season, a source told ESPN's Adam Schefter.",
+      "title": "Browns lose starting DT Maliek Collins to season-ending torn Achilles",
+      "summary": "Browns defensive tackle Maliek Collins tore his Achilles in Sunday's loss to the Ravens and will miss the remainder of the season.",
       "publishedAt": "2026-12-28T15:44:43Z",
       "teamIds": [
         "5"
@@ -1592,81 +1674,6 @@
       "publishedAt": "2026-12-27T23:00:28Z",
       "teamIds": [
         "1"
-      ]
-    },
-    {
-      "id": "4d93a98a1913fa1b",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/austin-thomas-backs-out-of-unc-job-stays-at-ole-miss",
-      "title": "Austin Thomas backs out of UNC job, stays at Ole Miss",
-      "summary": "North Carolina's search for a G.M. to work with coach Bill Belichick (if he stays) will be resuming.",
-      "publishedAt": "2026-12-27T22:59:32Z",
-      "teamIds": []
-    },
-    {
-      "id": "7479140650ad0d60",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50895293/can-omarion-hampton-trusted-fantasy-lineups-week-17",
-      "title": "Can Omarion Hampton be trusted in fantasy lineups in Week 17?",
-      "summary": null,
-      "publishedAt": "2026-12-27T22:59:07Z",
-      "teamIds": []
-    },
-    {
-      "id": "978f845d6f49cdf1",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50895216/why-khalil-shakir-feasting-fantasy-playoffs",
-      "title": "Why Khalil Shakir has been feasting in the fantasy playoffs",
-      "summary": null,
-      "publishedAt": "2026-12-27T22:49:17Z",
-      "teamIds": []
-    },
-    {
-      "id": "0e776aff920e90dc",
-      "source": "cbs",
-      "url": "https://cbssports.com/betting/news/cowboys-vs-jaguars-odds-prediction-betting-preview-start-time-sunday-night-football-picks-best-bets",
-      "title": "Cowboys vs. Jaguars odds, prediction, betting preview, start time: Sunday Night Football picks, best bets",
-      "summary": "Best bets and betting preview for Cowboys vs. Jaguars on Sunday Night Football in Week 16",
-      "publishedAt": "2026-12-27T22:49:07Z",
-      "teamIds": [
-        "6",
-        "30"
-      ]
-    },
-    {
-      "id": "ccdfcfbc91e1bb26",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-chiefs-head-to-halftime-tied-6-6",
-      "title": "49ers, Chiefs head to halftime tied 6-6",
-      "summary": "The first 30 minutes of play between the 49ers and Chiefs in Kansas City featured no touchdowns. 49ers kicker Eddy Pineiro and Chiefs kicker Justin Tucker accounted for all the scoring in the first half and the two teams have headed into halftime tied 6-6 as a result.",
-      "publishedAt": "2026-12-27T22:44:39Z",
-      "teamIds": [
-        "12",
-        "25"
-      ]
-    },
-    {
-      "id": "ad7a1900ce5a13fb",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/mike-mccarthy-names-drew-allar-starting-qb-after-disaster-vs-panthers",
-      "title": "Mike McCarthy changing Steelers' starting QBs again following Sunday's disaster vs. Panthers",
-      "summary": "The move comes after Will Howard threw four interceptions in a loss to Carolina",
-      "publishedAt": "2026-12-27T22:33:59Z",
-      "teamIds": [
-        "29",
-        "23"
-      ]
-    },
-    {
-      "id": "08d19b3fad3f892d",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/t-j-watt-on-behind-the-scenes-efforts-to-fix-the-steelers-clearly-nothing-works",
-      "title": "T.J. Watt on behind-the-scenes efforts to fix the Steelers: \"Clearly, nothing works\"",
-      "summary": "After last week's tie against the Ravens, Steelers linebacker T.J.",
-      "publishedAt": "2026-12-27T22:33:24Z",
-      "teamIds": [
-        "33",
-        "23"
       ]
     }
   ]
