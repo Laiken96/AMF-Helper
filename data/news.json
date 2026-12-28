@@ -1,7 +1,86 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T04:47:32Z",
+  "updatedAt": "2026-12-28T05:47:27Z",
   "items": [
+    {
+      "id": "c83db127ff678467",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50860999/jaguars-beat-cowboys-sunday-night-trevor-lawrence-george-pickens",
+      "title": "Jaguars hold off Cowboys, stay in hunt for No. 2 seed in AFC playoffs",
+      "summary": "The Jaguars started and ended fast, overcoming the Cowboys to stay in the hunt for the No. 2 seed in the playoffs.",
+      "publishedAt": "2026-12-28T05:41:42Z",
+      "teamIds": [
+        "6",
+        "30"
+      ]
+    },
+    {
+      "id": "210ef1fd448688bc",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/40994229/what-longest-field-goals-nfl-history",
+      "title": "What are the longest field goals in NFL history?",
+      "summary": "Timely field goals can change game trajectories in a dramatic fashion. Check out the longest field goals in NFL history now.",
+      "publishedAt": "2026-12-28T05:05:37Z",
+      "teamIds": []
+    },
+    {
+      "id": "6c34a3165e07de7b",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/39286200/best-nfl-coaches-all-ranked-wins",
+      "title": "Who are the winningest NFL coaches of all time?",
+      "summary": "From Belichick to Reid, there are many iconic coaches in NFL history. Who has the best career record? Check out the stat breakdown now.",
+      "publishedAt": "2026-12-28T05:02:43Z",
+      "teamIds": []
+    },
+    {
+      "id": "c7a8fe7bcf5df8a5",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/nfl-playoff-picture-2026-updated-afc-nfc-standings-bears-broncos-lions",
+      "title": "NFL playoff picture 2026: Updated AFC, NFC standings as Bears, Broncos, Lions clinch postseason berths",
+      "summary": "A comprehensive look at all seven seeds in the AFC and NFC and the teams on the outside looking in",
+      "publishedAt": "2026-12-28T04:58:02Z",
+      "teamIds": [
+        "3",
+        "7",
+        "8"
+      ]
+    },
+    {
+      "id": "d40e5ad3d777e283",
+      "source": "espn",
+      "url": "https://espn.com/nfl/recap?gameId=401873154",
+      "title": "Trevor Lawrence throws for 2 TDs in return as Jaguars hang on to beat Cowboys 30-24",
+      "summary": "Trevor Lawrence threw for two touchdowns after missing a game in concussion protocol, and the Jacksonville Jaguars held on to beat the Dallas Cowboys 30-24 on Sunday night.",
+      "publishedAt": "2026-12-28T04:55:40Z",
+      "teamIds": [
+        "6",
+        "30"
+      ]
+    },
+    {
+      "id": "89e2b8b31d3e25b1",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50897991/jaguars-take-cowboys-third-straight-win",
+      "title": "Jaguars take down Cowboys for third straight win",
+      "summary": null,
+      "publishedAt": "2026-12-28T04:49:31Z",
+      "teamIds": [
+        "6",
+        "30"
+      ]
+    },
+    {
+      "id": "45a0204d39623bcd",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/sunday-night-football-jaguars-hold-off-cowboys-30-24-to-move-to-11-4",
+      "title": "Sunday Night Football: Jaguars hold off Cowboys 30-24 to move to 11-4",
+      "summary": "Antonio Johnson broke up Dak Prescott's throw into the end zone with 55 seconds left.",
+      "publishedAt": "2026-12-28T04:44:38Z",
+      "teamIds": [
+        "6",
+        "30"
+      ]
+    },
     {
       "id": "ff5f621552bba9e8",
       "source": "espn",
@@ -306,7 +385,7 @@
       "id": "c6f2a8002bacab21",
       "source": "espn",
       "url": "https://espn.com/fantasy/football/story/_/page/FFSundayHighLows-50893066/nfl-week-16-fantasy-football-winners-losers-injuries-rankings-more",
-      "title": "Fantasy winners and losers: Perine, JSN lead the way; CMC, Purdy, McBride flop",
+      "title": "Fantasy winners and losers: Perine, Pickens, JSN lead the way; CMC, Purdy flop",
       "summary": "Jaxon Smith-Njigba and Samaje Perine propelled fantasy teams in Week 16, while Christian McCaffrey and Brock Purdy were among the biggest disappointments.",
       "publishedAt": "2026-12-28T00:40:52Z",
       "teamIds": []
@@ -825,7 +904,7 @@
       "id": "9e9084f78093f22e",
       "source": "espn",
       "url": "https://espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
-      "title": "Fantasy football buzz: Leading Week 16 scorers through Sunday's 4 p.m. ET games",
+      "title": "Fantasy football buzz: Leading Week 16 scorers through SNF",
       "summary": "The leading scorers in fantasy football for Week 16.",
       "publishedAt": "2026-12-27T21:32:50Z",
       "teamIds": []
@@ -1621,83 +1700,6 @@
         "5",
         "27"
       ]
-    },
-    {
-      "id": "2b43786145647ab1",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/bucky-irving-says-he-will-not-play-for-buccaneers-again",
-      "title": "Bucky Irving says he will not play for Buccaneers again: 'Nobody in this world can change how I feel'",
-      "summary": "Irving reportedly will not play again this season, but the running back said in a since-deleted post that he's done with Tampa for good",
-      "publishedAt": "2026-12-27T13:34:40Z",
-      "teamIds": [
-        "27"
-      ]
-    },
-    {
-      "id": "9aab1669c0e5d869",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50849746/week-16-picks-predictions-schedule-fantasy-odds-2026",
-      "title": "NFL Week 16 preview: Picks, predictions, schedule, betting odds, fantasy tips",
-      "summary": "Get ready for 49ers-Chiefs, Giants-Lions, Panthers-Steelers and more. We have picks, predictions and more for 10 remaining games this week.",
-      "publishedAt": "2026-12-27T13:24:07Z",
-      "teamIds": [
-        "29",
-        "8",
-        "12",
-        "19",
-        "23",
-        "25"
-      ]
-    },
-    {
-      "id": "b0ae53c0449db437",
-      "source": "espn",
-      "url": "https://espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks",
-      "title": "2027 NFL draft order projections for Round 1, chances for top pick in Week 16",
-      "summary": "ESPN's Football Power Index is projecting the full draft order for Round 1 throughout Week 16, and Chargers-Dolphins will impact the No. 1 pick race.",
-      "publishedAt": "2026-12-27T13:21:35Z",
-      "teamIds": [
-        "24",
-        "15"
-      ]
-    },
-    {
-      "id": "be80023b52272fef",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/49745176/2026-nfl-playoff-predictions-afc-nfc-odds-super-bowl",
-      "title": "2026 NFL playoff picture: Chances to make it, risers and fallers in Week 16",
-      "summary": "We're looking at how the 14-team playoff picture could line up en route to the Super Bowl. Which teams can still make the field?",
-      "publishedAt": "2026-12-27T13:21:02Z",
-      "teamIds": []
-    },
-    {
-      "id": "f3e0822cb2787b8d",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50888676/sources-lions-star-lt-penei-sewell-needs-knee-surgery",
-      "title": "Sources: Lions LT Penei Sewell needs knee surgery, wants to return this season",
-      "summary": "Penei Sewell's knee injury will require surgery, but the Lions star LT is insisting on returning to the field this season, sources told NFL Network.",
-      "publishedAt": "2026-12-27T13:01:24Z",
-      "teamIds": [
-        "8"
-      ]
-    },
-    {
-      "id": "2ab0e89861ddf0d2",
-      "source": "espn",
-      "url": "https://espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26main-49797082/fantasy-football-rankings-2026-qb-rb-wr-te-dst",
-      "title": "Fantasy football rankings Week 16: PPR and superflex",
-      "summary": "Weekly composite ranks for each position in PPR and IDP formats, as well as Eric Karabell's superflex ranks.",
-      "publishedAt": "2026-12-27T12:54:14Z",
-      "teamIds": []
-    },
-    {
-      "id": "6b444d0b38d195bd",
-      "source": "espn",
-      "url": "https://espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50850131/nfl-fantasy-football-rankings-2026-qb-quarterback",
-      "title": "Fantasy football rankings for Week 16: Quarterback",
-      "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-      "publishedAt": "2026-12-27T12:53:42Z",
-      "teamIds": []
     }
   ]
 }
