@@ -1,7 +1,74 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T13:47:25Z",
+  "updatedAt": "2026-12-28T14:47:29Z",
   "items": [
+    {
+      "id": "9b19469030d8c89f",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50900521/is-there-chance-dak-prescott-leaves-cowboys-offseason",
+      "title": "Is there a chance Dak Prescott leaves the Cowboys this offseason?",
+      "summary": null,
+      "publishedAt": "2026-12-28T14:39:10Z",
+      "teamIds": [
+        "6"
+      ]
+    },
+    {
+      "id": "d1e49e4b0ee308f8",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/jerry-jones-dallas-cowboys-coaching-change-7-candidates",
+      "title": "Jerry Jones says Bill Parcells-like hire may be 'great idea:' 7 coaches Cowboys should consider",
+      "summary": "Current Cowboys coach Brian Schottenheimer's .391 winning percentage is the second-worst in franchise history, behind only Dave Campo's .313. After Campo, Jones hired Parcells",
+      "publishedAt": "2026-12-28T14:35:37Z",
+      "teamIds": [
+        "6"
+      ]
+    },
+    {
+      "id": "579cbfa637cb8a99",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50900510/did-kyle-shanahan-mismanage-49ers-loss-chiefs",
+      "title": "Did Kyle Shanahan mismanage 49ers in loss to Chiefs?",
+      "summary": null,
+      "publishedAt": "2026-12-28T14:28:10Z",
+      "teamIds": [
+        "25"
+      ]
+    },
+    {
+      "id": "22e609c78fa60b68",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50900310/a-disaster-coaching-malpractice",
+      "title": "Rex rips Mike McCarthy: 'This has been a disaster. Coaching malpractice!'",
+      "summary": null,
+      "publishedAt": "2026-12-28T14:08:40Z",
+      "teamIds": [
+        "23"
+      ]
+    },
+    {
+      "id": "0a068adc6b2dbaec",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/lions-vs-giants-prediction-odds-how-to-watch-mnf",
+      "title": "Lions vs. Giants prediction: Can New York's banged-up defense slow down high-powered Detroit",
+      "summary": "Detroit fights to stay in the NFC North hunt despite a rash of injuries, while New York puts its NFC East lead on the line at Ford Field",
+      "publishedAt": "2026-12-28T14:06:52Z",
+      "teamIds": [
+        "8",
+        "19"
+      ]
+    },
+    {
+      "id": "9e1d030540b55aec",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/woody-johnson-on-decision-on-aaron-glenns-future-still-a-couple-of-games-to-go",
+      "title": "Woody Johnson on decision on Aaron Glenn's future: Still a couple of games to go",
+      "summary": "Prior to the start of Sunday's games, Jay Glazer of Fox Sports said that his belief was that Jets head coach Aaron Glenn has done enough to return for a third season with the team.",
+      "publishedAt": "2026-12-28T13:54:02Z",
+      "teamIds": [
+        "20"
+      ]
+    },
     {
       "id": "f881ee48adc04cc6",
       "source": "pft",
@@ -634,6 +701,17 @@
       ]
     },
     {
+      "id": "bcebb08ebc11815e",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/aaron-glenn-likely-remains-jets-coach-2027-nfl-coaching-hot-seats",
+      "title": "Aaron Glenn's status with Jets for 2027 likely decided, per report",
+      "summary": "It's starting to click for Glenn in New York, and the players reportedly believe in his message",
+      "publishedAt": "2026-12-28T00:43:21Z",
+      "teamIds": [
+        "20"
+      ]
+    },
+    {
       "id": "c6f2a8002bacab21",
       "source": "espn",
       "url": "https://espn.com/fantasy/football/story/_/page/FFSundayHighLows-50893066/nfl-week-16-fantasy-football-winners-losers-injuries-rankings-more",
@@ -1156,8 +1234,8 @@
       "id": "9e9084f78093f22e",
       "source": "espn",
       "url": "https://espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
-      "title": "Fantasy football buzz: Leading Week 16 scorers through SNF",
-      "summary": "The leading scorers in fantasy football for Week 16.",
+      "title": "Fantasy football buzz: Who got the ball, what it means for championship matchups",
+      "summary": "Eric Moody tells you who got the ball in Week 16 and who might get the call in Week 17.",
       "publishedAt": "2026-12-27T21:32:50Z",
       "teamIds": []
     },
@@ -1612,87 +1690,6 @@
       "title": "Jets call Geno Smith questionable to return from knee injury",
       "summary": "Smith was injured on a low hit by Patriots DT Milton Williams",
       "publishedAt": "2026-12-27T18:47:04Z",
-      "teamIds": [
-        "17",
-        "20"
-      ]
-    },
-    {
-      "id": "0068d7bc330bb8cd",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50892704/bengals-de-shemar-stewart-week-week-knee-injury",
-      "title": "Source: Bengals DE Shemar Stewart week-to-week with knee injury",
-      "summary": "Bengals defensive end Shemar Stewart is considered week-to-week with a knee injury, a source told NFL Network's Ian Rapoport.",
-      "publishedAt": "2026-12-27T18:44:42Z",
-      "teamIds": [
-        "4"
-      ]
-    },
-    {
-      "id": "e89cd4ab596e190f",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/bengals-add-lb-bud-dupree-to-the-practice-squad",
-      "title": "Bengals add LB Bud Dupree to the practice squad",
-      "summary": "Earlier this month, linebacker Bud Dupree finally got his wish to be released by the Chargers.",
-      "publishedAt": "2026-12-27T18:36:48Z",
-      "teamIds": [
-        "4",
-        "24"
-      ]
-    },
-    {
-      "id": "6d28901eb00b4ba3",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/geno-smith-to-medical-tent-after-illegal-hit-by-milton-williams",
-      "title": "Geno Smith to medical tent after illegal hit by Milton Williams",
-      "summary": "Jets quarterback Geno Smith had to take a trip to the medical tent late in the first quarter of Sunday's home game against the Patriots.",
-      "publishedAt": "2026-12-27T18:35:55Z",
-      "teamIds": [
-        "17",
-        "20"
-      ]
-    },
-    {
-      "id": "11c89986b444ae6a",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50892515/superdome-crew-repaints-hashmarks-alignment-error",
-      "title": "Superdome crew repaints hashmarks before Saints' game after alignment error",
-      "summary": "The field crew at the Caesars Superdome had to repaint the hashmarks on Sunday morning before the Saints' game against the Cardinals.",
-      "publishedAt": "2026-12-27T18:27:54Z",
-      "teamIds": [
-        "22",
-        "18"
-      ]
-    },
-    {
-      "id": "042736fe42529c02",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/cardinals-center-jon-gaines-carted-off-with-serious-leg-injury",
-      "title": "Cardinals center Jon Gaines carted off with serious leg injury",
-      "summary": "Cardinals center Jon Gaines was carted off the field in New Orleans today with an apparently serious leg injury.",
-      "publishedAt": "2026-12-27T18:26:43Z",
-      "teamIds": [
-        "22"
-      ]
-    },
-    {
-      "id": "11081115d7ebb082",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/justice-hill-gives-ravens-early-7-0-lead-with-24-yard-touchdown-run",
-      "title": "Justice Hill gives Ravens early 7-0 lead with 24-yard touchdown run",
-      "summary": "It was an eventful first drive for Baltimore, but the club was able to strike first against division rival Cleveland.",
-      "publishedAt": "2026-12-27T18:19:56Z",
-      "teamIds": [
-        "33"
-      ]
-    },
-    {
-      "id": "8dfa161be953b1c3",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jets-get-out-to-7-0-lead-over-patriots",
-      "title": "Jets get out to 7-0 lead over Patriots",
-      "summary": "The Jets have jumped out to an early lead over the Patriots at MetLife Stadium.",
-      "publishedAt": "2026-12-27T18:19:28Z",
       "teamIds": [
         "17",
         "20"
