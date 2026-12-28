@@ -1227,7 +1227,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-28T01:30:39Z",
+    "takenAt": "2026-12-28T01:40:31Z",
     "games": [
       {
         "gameId": "401873140",
@@ -2424,6 +2424,40 @@
         "gameId": "401873154",
         "kickoffUtc": "2026-12-28T01:20:00Z",
         "players": [
+          {
+            "athleteId": "2577417",
+            "name": "Dak Prescott",
+            "pos": "QB",
+            "teamId": "6",
+            "teamAbbr": "DAL",
+            "roles": [
+              "qb",
+              "passing"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4241389",
+            "name": "CeeDee Lamb",
+            "pos": "WR",
+            "teamId": "6",
+            "teamAbbr": "DAL",
+            "roles": [
+              "receiving"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4361579",
+            "name": "Javonte Williams",
+            "pos": "RB",
+            "teamId": "6",
+            "teamAbbr": "DAL",
+            "roles": [
+              "rushing"
+            ],
+            "status": null
+          },
           {
             "athleteId": "3916433",
             "name": "Jakobi Meyers",
