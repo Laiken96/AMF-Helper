@@ -6,7 +6,7 @@
   "baselineFrom": "2026-12-31T05:00:00Z",
   "baseline": null,
   "current": {
-    "takenAt": "2026-12-28T17:47:27Z",
+    "takenAt": "2026-12-28T18:47:27Z",
     "games": [
       {
         "gameId": "401873156",
@@ -206,28 +206,6 @@
             "status": null
           },
           {
-            "athleteId": "4567747",
-            "name": "Garrett Nussmeier",
-            "pos": "QB",
-            "teamId": "12",
-            "teamAbbr": "KC",
-            "roles": [
-              "qb"
-            ],
-            "status": "Out"
-          },
-          {
-            "athleteId": "3886812",
-            "name": "Jake Browning",
-            "pos": "QB",
-            "teamId": "24",
-            "teamAbbr": "LAC",
-            "roles": [
-              "qb"
-            ],
-            "status": "Out"
-          },
-          {
             "athleteId": "4038941",
             "name": "Justin Herbert",
             "pos": "QB",
@@ -288,7 +266,7 @@
             "roles": [
               "receiving"
             ],
-            "status": null
+            "status": "Injured Reserve"
           },
           {
             "athleteId": "4429096",
@@ -300,17 +278,6 @@
               "rushing"
             ],
             "status": null
-          },
-          {
-            "athleteId": "4685522",
-            "name": "Ty Simpson",
-            "pos": "QB",
-            "teamId": "14",
-            "teamAbbr": "LAR",
-            "roles": [
-              "qb"
-            ],
-            "status": "Out"
           },
           {
             "athleteId": "3052587",
@@ -396,7 +363,7 @@
               "qb",
               "passing"
             ],
-            "status": null
+            "status": "Questionable"
           },
           {
             "athleteId": "4711533",
@@ -436,18 +403,7 @@
               "qb",
               "passing"
             ],
-            "status": null
-          },
-          {
-            "athleteId": "4431325",
-            "name": "Taylen Green",
-            "pos": "QB",
-            "teamId": "5",
-            "teamAbbr": "CLE",
-            "roles": [
-              "qb"
-            ],
-            "status": "Out"
+            "status": "Injured Reserve"
           },
           {
             "athleteId": "4685702",
@@ -470,17 +426,6 @@
               "receiving"
             ],
             "status": null
-          },
-          {
-            "athleteId": "4039034",
-            "name": "Shane Buechele",
-            "pos": "QB",
-            "teamId": "11",
-            "teamAbbr": "IND",
-            "roles": [
-              "qb"
-            ],
-            "status": "Out"
           },
           {
             "athleteId": "4242335",
@@ -628,7 +573,7 @@
             "roles": [
               "receiving"
             ],
-            "status": null
+            "status": "Out"
           },
           {
             "athleteId": "4430807",
@@ -638,17 +583,6 @@
             "teamAbbr": "ATL",
             "roles": [
               "rushing"
-            ],
-            "status": null
-          },
-          {
-            "athleteId": "5344782",
-            "name": "Jack Strand",
-            "pos": "QB",
-            "teamId": "1",
-            "teamAbbr": "ATL",
-            "roles": [
-              "qb"
             ],
             "status": "Out"
           },
@@ -790,17 +724,6 @@
             "status": null
           },
           {
-            "athleteId": "2972515",
-            "name": "Cooper Rush",
-            "pos": "QB",
-            "teamId": "23",
-            "teamAbbr": "PIT",
-            "roles": [
-              "qb"
-            ],
-            "status": "Out"
-          },
-          {
             "athleteId": "3116407",
             "name": "Mason Rudolph",
             "pos": "QB",
@@ -883,17 +806,6 @@
               "rushing"
             ],
             "status": null
-          },
-          {
-            "athleteId": "4428993",
-            "name": "Haynes King",
-            "pos": "QB",
-            "teamId": "29",
-            "teamAbbr": "CAR",
-            "roles": [
-              "qb"
-            ],
-            "status": "Out"
           },
           {
             "athleteId": "4685472",
@@ -1001,7 +913,7 @@
               "qb",
               "passing"
             ],
-            "status": null
+            "status": "Out"
           },
           {
             "athleteId": "4432665",
@@ -1043,17 +955,6 @@
         "gameId": "401873169",
         "kickoffUtc": "2027-01-03T21:25:00Z",
         "players": [
-          {
-            "athleteId": "15168",
-            "name": "Case Keenum",
-            "pos": "QB",
-            "teamId": "3",
-            "teamAbbr": "CHI",
-            "roles": [
-              "qb"
-            ],
-            "status": "Out"
-          },
           {
             "athleteId": "4259545",
             "name": "D'Andre Swift",
@@ -1213,17 +1114,6 @@
         "gameId": "401873157",
         "kickoffUtc": "2027-01-04T01:20:00Z",
         "players": [
-          {
-            "athleteId": "4241820",
-            "name": "Sam Ehlinger",
-            "pos": "QB",
-            "teamId": "7",
-            "teamAbbr": "DEN",
-            "roles": [
-              "qb"
-            ],
-            "status": "Out"
-          },
           {
             "athleteId": "4426338",
             "name": "Bo Nix",
