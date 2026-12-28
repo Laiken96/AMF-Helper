@@ -1,7 +1,31 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T01:20:19Z",
+  "updatedAt": "2026-12-28T01:47:36Z",
   "items": [
+    {
+      "id": "4f7869b0986981f0",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaguars-take-opening-kickoff-and-drive-60-yards-for-td",
+      "title": "Jaguars take opening kickoff and drive 60 yards for TD",
+      "summary": "Mike Tomlin, a studio analyst on NBC's Football Night in America, called the Cowboys' defense \"ice cream in the summertime, soft and melting.\"",
+      "publishedAt": "2026-12-28T01:46:19Z",
+      "teamIds": [
+        "6",
+        "30"
+      ]
+    },
+    {
+      "id": "cdfed39064f5b293",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/andy-reid-has-20-seasons-with-double-digit-wins-ties-don-shula-and-bill-belichick",
+      "title": "Andy Reid has 20 seasons with double-digit wins, ties Don Shula and Bill Belichick",
+      "summary": "The Chiefs improved to 10-5 today with a win over the 49ers, and that gives head coach Andy Reid a special accomplishment in NFL history.",
+      "publishedAt": "2026-12-28T01:30:31Z",
+      "teamIds": [
+        "12",
+        "25"
+      ]
+    },
     {
       "id": "2cfc24ab65d89dfe",
       "source": "espn",
@@ -149,7 +173,7 @@
       "source": "espn",
       "url": "https://espn.com/nfl/recap?gameId=401873153",
       "title": "Mahomes throws 2 TD passes and the Chiefs shut down the 49ers' high-scoring offense in 20-9 victory",
-      "summary": "Patrick Mahomes threw for 196 yards and two touchdowns, the Chiefs shut down the highest-scoring offense in the NFL, and Kansas City continued its mastery of the San Francisco 49ers with a 20-9 victory Sunday.",
+      "summary": "Patrick Mahomes spent last week talking about how the Kansas City Chiefs needed to prove they could put away a game.",
       "publishedAt": "2026-12-28T00:33:32Z",
       "teamIds": [
         "12",
@@ -1660,29 +1684,6 @@
         "12",
         "23",
         "25"
-      ]
-    },
-    {
-      "id": "697783712733e972",
-      "source": "cbs",
-      "url": "https://cbssports.com/betting/news/patriots-vs-jets-odds-picks-prediction-spread-nfl-week-16-betting-preview-best-bets-for-sunday",
-      "title": "Patriots vs. Jets odds, picks, prediction, spread: NFL Week 16 betting preview, best bets for Sunday",
-      "summary": "Here's everything bettors need to know for Patriots vs. Jets in NFL Week 16",
-      "publishedAt": "2026-12-27T11:00:26Z",
-      "teamIds": [
-        "17",
-        "20"
-      ]
-    },
-    {
-      "id": "02637e176357cb23",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50876133/david-bailey-pursues-jevon-kearse-rookie-sack-record",
-      "title": "Opponents praise Jets' Bailey as he inches closer to Kearse's rookie sack record",
-      "summary": "The No. 2 pick needs two sacks in three games to equal Kearse's 14.5 sacks set in 1999.",
-      "publishedAt": "2026-12-27T11:00:03Z",
-      "teamIds": [
-        "20"
       ]
     }
   ]

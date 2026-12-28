@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 16,
-  "fetchedAt": "2026-12-28T00:47:21Z",
+  "fetchedAt": "2026-12-28T01:47:31Z",
   "source": "espn",
   "games": [
     {
@@ -322,10 +322,10 @@
       "kickoffUtc": "2026-12-28T01:20:00Z",
       "homeId": "6",
       "awayId": "30",
-      "status": "scheduled",
-      "statusDetail": "12/27 - 8:20 PM EST",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "in_progress",
+      "statusDetail": "8:36 - 1st",
+      "homeScore": 0,
+      "awayScore": 7,
       "venue": "AT&T Stadium",
       "neutralSite": false,
       "venueInfo": {
