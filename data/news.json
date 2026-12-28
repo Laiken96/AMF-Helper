@@ -1,7 +1,42 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T11:47:40Z",
+  "updatedAt": "2026-12-28T12:47:27Z",
   "items": [
+    {
+      "id": "011c696c933feb2b",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jets-rb-braelon-allen-we-kept-receipts-from-last-year-with-patriots",
+      "title": "Jets RB Braelon Allen: We kept receipts from last year with Patriots",
+      "summary": "The outcome of Sunday's game between the Jets and Patriots was already settled in the fourth quarter when the Jets lined up for a punt on fourth-and-1 from the 37-yard-line.",
+      "publishedAt": "2026-12-28T12:38:47Z",
+      "teamIds": [
+        "17",
+        "20"
+      ]
+    },
+    {
+      "id": "51d38bf2fc946b1c",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/since-missing-a-70-yard-attempt-in-week-3-cam-little-has-made-30-consecutive-field-goals",
+      "title": "Since missing a 70-yard attempt in Week 3, Cam Little has made 30 consecutive field goals",
+      "summary": "In Week 3, Jaguars coach Liam Coen sent kicker Cam Little onto the field to attempt a 70-yard field goal.",
+      "publishedAt": "2026-12-28T12:20:43Z",
+      "teamIds": [
+        "30"
+      ]
+    },
+    {
+      "id": "d1f2bcfcb1c85f2a",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/kyle-shanahan-defends-decision-not-to-try-to-score-before-halftime",
+      "title": "Kyle Shanahan defends decision not to try to score before halftime",
+      "summary": "With 1:25 remaining in the second quarter on Sunday, the 49ers' defense stopped the Chiefs' offense on a third down, and the Chiefs sent in the punt team. 49ers head coach Kyle Shanahan could have called timeout to give his offense plenty of time to score before halftime.",
+      "publishedAt": "2026-12-28T11:44:48Z",
+      "teamIds": [
+        "12",
+        "25"
+      ]
+    },
     {
       "id": "f683162d1358dc00",
       "source": "espn",
@@ -48,7 +83,7 @@
       "id": "8cd5d0cf17108ea6",
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50894546/colts-quarterback-anthony-richardson-turnovers-future",
-      "title": "Inside the good, bad and enigmatic of Anthony Richardson",
+      "title": "Inside the good, bad and enigmatic of Anthony Richardson Sr.",
       "summary": "Is he as good as his first couple of games or as bad as his last? The Indianapolis QB has two games to provide clarity.",
       "publishedAt": "2026-12-28T11:00:02Z",
       "teamIds": [
@@ -279,8 +314,8 @@
       "id": "8428ebdd3719b6c6",
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50897235/cowboys-shavon-revel-jr-injures-ankle-ruled-vs-jaguars",
-      "title": "Cowboys' Shavon Revel Jr. (ankle) carted off, ruled out of SNF vs. Jaguars",
-      "summary": "Cowboys cornerback Shavon Revel Jr. was carted off the field after injuring his left ankle while covering a first-quarter kickoff against the Jaguars on Sunday night.",
+      "title": "Cowboys' Shavon Revel Jr. suffers season-ending dislocated ankle vs. Jaguars",
+      "summary": "Cowboys cornerback Shavon Revel Jr. suffered a season-ending dislocated ankle while covering a first-quarter kickoff against the Jaguars on Sunday night.",
       "publishedAt": "2026-12-28T02:44:12Z",
       "teamIds": [
         "6"
@@ -1660,36 +1695,6 @@
       "teamIds": [
         "20"
       ]
-    },
-    {
-      "id": "7e010d21f816b911",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50891978/a-potentially-historic-quarterback-offseason",
-      "title": "Schefter: This could be a 'potentially historic quarterback offseason'",
-      "summary": null,
-      "publishedAt": "2026-12-27T16:52:28Z",
-      "teamIds": []
-    },
-    {
-      "id": "5c1f14df232f2b7d",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/tommy-devito-is-active-for-the-patriots",
-      "title": "Tommy Devito is active for the Patriots",
-      "summary": "Christian Gonzalez and Rhamondre Stevenson will also play against the Jets.",
-      "publishedAt": "2026-12-27T16:33:18Z",
-      "teamIds": [
-        "17",
-        "20"
-      ]
-    },
-    {
-      "id": "3d455f1b72c8569b",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-networks-pregame-show-omits-walt-anderson-appearance-to-explain-pat-bryant-ii-fumble",
-      "title": "NFL Network's pregame show omits Walt Anderson appearance to explain Pat Bryant II fumble",
-      "summary": "Last year, NFL Network's GameDay Morning included weekly appearances from NFL officiating & rules analyst Walt Anderson.",
-      "publishedAt": "2026-12-27T16:14:22Z",
-      "teamIds": []
     }
   ]
 }
