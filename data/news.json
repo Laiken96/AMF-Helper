@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T12:46:19Z",
+  "updatedAt": "2026-12-29T12:47:26Z",
   "items": [
     {
       "id": "00cae1fc5cc02739",
@@ -1619,6 +1619,19 @@
       ]
     },
     {
+      "id": "416f80c535a8013d",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/nfl-week-17-early-odds-bears-lions-patriots-broncos",
+      "title": "NFL Week 17 early odds: Bears' line shifts against Lions, Patriots home underdogs after demoralizing loss",
+      "summary": "The Bears enter their NFC North showdown with the Lions as growing favorites, highlighting a Week 17 slate filled with playoff implications and intriguing betting lines",
+      "publishedAt": "2026-12-28T13:45:36Z",
+      "teamIds": [
+        "3",
+        "8",
+        "17"
+      ]
+    },
+    {
       "id": "f881ee48adc04cc6",
       "source": "pft",
       "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-vrabel-on-drake-maye-dont-know-his-practice-availability-for-this-week",
@@ -1670,17 +1683,6 @@
       "teamIds": [
         "33",
         "5"
-      ]
-    },
-    {
-      "id": "5eeb8b85ac288680",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/nfl-draft-rams-went-all-in-super-bowl-drafting-ty-simpson-biggest-mistake",
-      "title": "The Rams went all in on a Super Bowl run. Was drafting Ty Simpson their biggest mistake?",
-      "summary": "Why taking a quarterback who has yet to throw an NFL pass might turn out to be LA's best move",
-      "publishedAt": "2026-12-28T12:55:13Z",
-      "teamIds": [
-        "14"
       ]
     }
   ]
