@@ -1,7 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T05:48:08Z",
+  "updatedAt": "2026-12-29T07:47:26Z",
   "items": [
+    {
+      "id": "8796ce7c371d24f3",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50907528/amon-ra-st-brown-plays-broken-rib-104-receiving-yards-lions-win-vs-giants",
+      "title": "Lions' Amon-Ra St. Brown has 104 receiving yards despite playing with broken rib",
+      "summary": "Playing through a broken rib, Amon-Ra St. Brown registered five receptions for 104 receiving yards, including one catch for 30 yards in Detroit's 17-10 win over the Giants on Monday night.",
+      "publishedAt": "2026-12-29T07:36:20Z",
+      "teamIds": [
+        "8"
+      ]
+    },
     {
       "id": "3c0008e15d2551df",
       "source": "espn",
@@ -1667,18 +1678,6 @@
       "summary": "Lamb went down hard trying to catch a pass in the end zone late in Sunday night's loss.",
       "publishedAt": "2026-12-28T09:09:46Z",
       "teamIds": []
-    },
-    {
-      "id": "d4efe780a3cc7082",
-      "source": "espn",
-      "url": "https://espn.com/espn/story/_/id/50898916/new-york-giantsnigerian-lineman-cj-okoye-john-harbaugh-nfl",
-      "title": "New York Giants' Nigerian lineman Okoye credits John Harbaugh for his NFL growth",
-      "summary": "CJ Okoye has credited John Harbaugh's New York Giants coaching staff for helping him learn from his mistakes and become the first homegrown African NFL IPP graduate to get a sack in a regular season game.",
-      "publishedAt": "2026-12-28T09:00:58Z",
-      "teamIds": [
-        "33",
-        "19"
-      ]
     }
   ]
 }
