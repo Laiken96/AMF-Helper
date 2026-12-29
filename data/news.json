@@ -1,7 +1,42 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T02:47:28Z",
+  "updatedAt": "2026-12-29T03:46:22Z",
   "items": [
+    {
+      "id": "2a3d8fe8f9f1e42c",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-db-brian-branch-transported-to-hospital-for-evaluation-of-back-injury",
+      "title": "Lions DB Brian Branch transported to hospital for evaluation of back injury",
+      "summary": "Branch was injured on the final play of the first half on a hit on Giants quarterback J.J. McCarthy.",
+      "publishedAt": "2026-12-29T03:35:12Z",
+      "teamIds": [
+        "8",
+        "19"
+      ]
+    },
+    {
+      "id": "abc31809bb945f44",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-db-brian-branch-questionable-to-return-j-j-mccarthy-cleared",
+      "title": "Lions DB Brian Branch questionable to return; J.J. McCarthy cleared",
+      "summary": "Lions defensive back Brian Branch is questionable to return to the second half.",
+      "publishedAt": "2026-12-29T03:12:05Z",
+      "teamIds": [
+        "8"
+      ]
+    },
+    {
+      "id": "8dac77679e7d6205",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-jahmyr-gibbs-lions-lead-giants-14-0-at-halftime",
+      "title": "Monday Night Football: Jahmyr Gibbs, Lions lead Giants 14-0 at halftime",
+      "summary": "Gibbs has 57 yards and two touchdowns on 14 touches.",
+      "publishedAt": "2026-12-29T02:51:52Z",
+      "teamIds": [
+        "8",
+        "19"
+      ]
+    },
     {
       "id": "3a0ee30640da7e83",
       "source": "espn",
@@ -1635,39 +1670,6 @@
       "teamIds": [
         "6",
         "30"
-      ]
-    },
-    {
-      "id": "ff5f621552bba9e8",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50897682/chiefs-defense-rebounds-lights-performance-vs-49ers",
-      "title": "Chiefs' defense rebounds with 'lights-out' performance vs. 49ers",
-      "summary": "The Chiefs' defense held the 49ers to a season-low nine points while keeping them out of the end zone on Sunday.",
-      "publishedAt": "2026-12-28T04:29:21Z",
-      "teamIds": [
-        "12"
-      ]
-    },
-    {
-      "id": "efe742f3e77e0ff7",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaguars-rule-out-s-jessie-bates-lb-dennis-gardeck-but-take-27-24-lead",
-      "title": "Jaguars rule out S Jessie Bates, LB Dennis Gardeck, but take 27-24 lead",
-      "summary": "The Jaguars have ruled out two defensive starters, and their kick returner is questionable.",
-      "publishedAt": "2026-12-28T04:02:34Z",
-      "teamIds": [
-        "30"
-      ]
-    },
-    {
-      "id": "195f7f315f2bc98a",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50897502/49ers-woes-continue-6th-straight-loss-chiefs-shanahan",
-      "title": "49ers' woes continue with 6th straight loss to Chiefs under Shanahan",
-      "summary": "The 49ers now have lost all six meetings against the Chiefs since coach Kyle Shanahan took over in 2017.",
-      "publishedAt": "2026-12-28T03:44:04Z",
-      "teamIds": [
-        "25"
       ]
     }
   ]
