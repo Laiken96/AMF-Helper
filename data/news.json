@@ -1,7 +1,115 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T18:47:40Z",
+  "updatedAt": "2026-12-29T19:47:25Z",
   "items": [
+    {
+      "id": "8011e2bc0b4f4b5a",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/28925920/nba-nhl-nfl-wnba-stars-left-iconic-teams",
+      "title": "Draymond Green latest among athletes to suit up far from where they became stars",
+      "summary": "Draymond Green wearing a uniform other than the Warriors' doesn't feel quite right. It wouldn't be the first time.",
+      "publishedAt": "2026-12-29T19:44:49Z",
+      "teamIds": []
+    },
+    {
+      "id": "532a22332f06593f",
+      "source": "espn",
+      "url": "https://espn.com/fantasy/football/story/_/id/50911515/fantasy-football-knockout-league-pickups-week-17-nfl",
+      "title": "Fantasy football Knockout league: Advice for the final showdown",
+      "summary": "Breaking down the most common players on eliminated teams and highlighting which big-name players to add for Week 17.",
+      "publishedAt": "2026-12-29T19:38:46Z",
+      "teamIds": []
+    },
+    {
+      "id": "bd42b69e3d4068c0",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50911893/chiefs-bring-back-s-justin-reid-add-veteran-practice-squad",
+      "title": "Chiefs sign S Justin Reid to practice squad, reuniting with 2-time SB winner",
+      "summary": "The Chiefs are signing Justin Reid to their practice squad, reuniting with the veteran safety who was part of two Super Bowl wins in Kansas City.",
+      "publishedAt": "2026-12-29T19:37:03Z",
+      "teamIds": [
+        "12",
+        "18"
+      ]
+    },
+    {
+      "id": "c35f6eda80f9d5b4",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/giants-explore-qb-market-aaron-rodgers-tua-tagovailoa-j-j-mccarthy-injury",
+      "title": "Should Giants explore QB market? Aaron Rodgers, Tua Tagovailoa among possibilities after J.J. McCarthy injury",
+      "summary": "Jameis Winston will start New York's Week 17 matchup against Dallas",
+      "publishedAt": "2026-12-29T19:30:44Z",
+      "teamIds": [
+        "19"
+      ]
+    },
+    {
+      "id": "af11a4d6928cd265",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50911695/eli-manning-3-not-return-hall-fame-final-vote",
+      "title": "Eli Manning among 3 to not return to final voting round for Hall of Fame",
+      "summary": "Former Giants QB Eli Manning was among the most notable players to not make it to the final round of voting for the Pro Football Hall of Fame's Class of 2027.",
+      "publishedAt": "2026-12-29T19:30:15Z",
+      "teamIds": [
+        "11",
+        "19",
+        "23"
+      ]
+    },
+    {
+      "id": "43f7b10108c22010",
+      "source": "espn",
+      "url": "https://espn.com/fantasy/football/story/_/id/50117108/fantasy-football-2026-strength-schedule-rest-season",
+      "title": "Strength of schedule (SOS): Every team's year-to-date and rest-of-season ratings",
+      "summary": "Ranking each team's remaining schedule and how it might impact every position's fantasy performance.",
+      "publishedAt": "2026-12-29T19:25:40Z",
+      "teamIds": []
+    },
+    {
+      "id": "46f3813c7faedfe2",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/trevor-lawrence-hips-a-little-sore-expect-to-be-better-next-couple-days",
+      "title": "Trevor Lawrence: Hip's a little sore, expect to be better next couple days",
+      "summary": "Jaguars quarterback Trevor Lawrence never left last Sunday night's win over the Cowboys, but he did get some treatment on his hip during the game.",
+      "publishedAt": "2026-12-29T19:10:41Z",
+      "teamIds": [
+        "6",
+        "30"
+      ]
+    },
+    {
+      "id": "1e4b92da131665b8",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jerry-jones-once-again-downplays-the-value-of-hiring-a-proven-nfl-coach",
+      "title": "Jerry Jones once again downplays the value of hiring a proven NFL coach",
+      "summary": "In many respects, Cowboys owner and G.M.",
+      "publishedAt": "2026-12-29T19:07:05Z",
+      "teamIds": [
+        "6"
+      ]
+    },
+    {
+      "id": "237f0692e883fea4",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50911521/why-cardinals-firing-gm-monti-ossenfort-felt-inevitable-pat-mcafee",
+      "title": "Why Cardinals firing GM Monti Ossenfort felt 'inevitable' to Pat McAfee",
+      "summary": null,
+      "publishedAt": "2026-12-29T18:55:06Z",
+      "teamIds": [
+        "22"
+      ]
+    },
+    {
+      "id": "a2f6bc2c13b56b46",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jayden-daniels-tough-not-controlling-our-fate-but-just-have-to-handle-our-business",
+      "title": "Jayden Daniels: Tough not controlling our fate, but just have to handle our business",
+      "summary": "The Commanders remain alive in the race for the NFC East title heading into the final two weeks of the regular season, but winning out won't be enough for them to advance to the postseason.",
+      "publishedAt": "2026-12-29T18:51:48Z",
+      "teamIds": [
+        "28"
+      ]
+    },
     {
       "id": "4a735b100601d388",
       "source": "espn",
@@ -1547,116 +1655,6 @@
       "publishedAt": "2026-12-28T21:10:57Z",
       "teamIds": [
         "5"
-      ]
-    },
-    {
-      "id": "76a5b5fb52781885",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/nick-sirianni-i-have-no-doubt-zach-ertz-will-get-franchise-reception-record-this-week",
-      "title": "Nick Sirianni: I have no doubt Zach Ertz will get franchise reception record this week",
-      "summary": "Sirianni expressed regret that Ertz did not set the record at home last Thursday.",
-      "publishedAt": "2026-12-28T21:08:44Z",
-      "teamIds": []
-    },
-    {
-      "id": "67342b3b1f60fbfe",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50903148/raiders-tyler-linderbaum-needs-season-ending-bicep-surgery",
-      "title": "Raiders starting center Tyler Linderbaum needs season-ending bicep surgery",
-      "summary": "Raiders starting center Tyler Linderbaum will undergo season-ending bicep surgery and be placed on injured reserve.",
-      "publishedAt": "2026-12-28T20:49:51Z",
-      "teamIds": [
-        "13"
-      ]
-    },
-    {
-      "id": "fd9188444478dd50",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50903120/colts-charvarius-ward-sure-plans-play-2027",
-      "title": "Colts' Charvarius Ward plans to play in '27 a year after considering retirement",
-      "summary": "Colts cornerback Charvarius Ward said he's all-in on playing in 2027 one year after seriously contemplating retirement.",
-      "publishedAt": "2026-12-28T20:48:06Z",
-      "teamIds": [
-        "11"
-      ]
-    },
-    {
-      "id": "e9a844f5b5cd97c3",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50902991/commanders-sign-wr-jauan-jennings-practice-squad",
-      "title": "Commanders turn to another ex-49er to aid hurting WR corps, sign Jauan Jennings",
-      "summary": "With a banged-up receiving corps, the Commanders signed veteran Jauan Jennings to the practice squad Monday.",
-      "publishedAt": "2026-12-28T20:45:39Z",
-      "teamIds": [
-        "28"
-      ]
-    },
-    {
-      "id": "efa117ec569bfc3d",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50902933/aaron-glenn-new-york-jets-challenge-flag-toss-viral",
-      "title": "New York Jets head coach Aaron Glenn makes waves with replay flag toss technique",
-      "summary": "Glenn and the Jets are having fun on the sidelines after winning four of their past five games.",
-      "publishedAt": "2026-12-28T20:43:34Z",
-      "teamIds": [
-        "20"
-      ]
-    },
-    {
-      "id": "ba41f7587af16dae",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/how-cowboys-can-afford-george-pickens-contract-extension",
-      "title": "How Cowboys can afford a George Pickens contract extension as Jerry Jones, Dak Prescott want to retain star WR",
-      "summary": "The Cowboys might have to pull off some salary cap gymnastics to bring Pickens back on a multi-year deal",
-      "publishedAt": "2026-12-28T20:33:46Z",
-      "teamIds": [
-        "6"
-      ]
-    },
-    {
-      "id": "58c84bb07c572f36",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/raiders-lose-center-tyler-linderbaum-for-season-with-bicep-injury",
-      "title": "Raiders lose center Tyler Linderbaum for season with bicep injury",
-      "summary": "Raiders center Tyler Linderbaum will miss the rest of the season after injuring his bicep on Sunday against the Titans.",
-      "publishedAt": "2026-12-28T20:12:27Z",
-      "teamIds": [
-        "13",
-        "10"
-      ]
-    },
-    {
-      "id": "86dcb04645c8cf79",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/tyler-shough-will-not-return-in-week-17-not-ruled-out-for-season-finale",
-      "title": "Tyler Shough will not return in Week 17, not ruled out for season finale",
-      "summary": "If Saints quarterback Tyler Shough is going to return this season, it will have to be in Week 18.",
-      "publishedAt": "2026-12-28T20:09:50Z",
-      "teamIds": [
-        "18"
-      ]
-    },
-    {
-      "id": "88969061c8a59a08",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/davante-adams-injury-update-sean-mcvay-week-17-vs-buccaneers",
-      "title": "Davante Adams injury update: Sean McVay gives Week 17 update on star WR vs. Buccaneers",
-      "summary": "Adams (hamstring) has not played since Week 6",
-      "publishedAt": "2026-12-28T20:02:50Z",
-      "teamIds": [
-        "27"
-      ]
-    },
-    {
-      "id": "1964f5ec9480fc1a",
-      "source": "cbs",
-      "url": "https://cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-giants-vs-lions-on-mnf-cavaliers-vs-celtics-and-more",
-      "title": "Today's top games to watch, best bets, odds: Giants vs. Lions on MNF, Cavaliers vs. Celtics and more",
-      "summary": "Find best bets and props for the biggest games in sports on Monday from the SportsLine Projection Model and top CBS Sports experts",
-      "publishedAt": "2026-12-28T19:59:46Z",
-      "teamIds": [
-        "8",
-        "19"
       ]
     }
   ]
