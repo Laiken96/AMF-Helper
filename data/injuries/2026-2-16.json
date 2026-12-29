@@ -1227,7 +1227,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-29T01:29:19Z",
+    "takenAt": "2026-12-29T01:59:18Z",
     "games": [
       {
         "gameId": "401873140",
@@ -2511,6 +2511,17 @@
             "status": null
           },
           {
+            "athleteId": "4374302",
+            "name": "Amon-Ra St. Brown",
+            "pos": "WR",
+            "teamId": "8",
+            "teamAbbr": "DET",
+            "roles": [
+              "receiving"
+            ],
+            "status": null
+          },
+          {
             "athleteId": "4429795",
             "name": "Jahmyr Gibbs",
             "pos": "RB",
@@ -2522,24 +2533,12 @@
             "status": null
           },
           {
-            "athleteId": "4430027",
-            "name": "Sam LaPorta",
-            "pos": "TE",
-            "teamId": "8",
-            "teamAbbr": "DET",
-            "roles": [
-              "receiving"
-            ],
-            "status": null
-          },
-          {
             "athleteId": "4360516",
             "name": "Tyrone Tracy Jr.",
             "pos": "RB",
             "teamId": "19",
             "teamAbbr": "NYG",
             "roles": [
-              "rushing",
               "receiving"
             ],
             "status": null
@@ -2553,6 +2552,17 @@
             "roles": [
               "qb",
               "passing"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4696981",
+            "name": "Cam Skattebo",
+            "pos": "RB",
+            "teamId": "19",
+            "teamAbbr": "NYG",
+            "roles": [
+              "rushing"
             ],
             "status": null
           }
