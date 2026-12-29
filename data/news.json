@@ -1,13 +1,57 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T01:47:29Z",
+  "updatedAt": "2026-12-29T02:47:28Z",
   "items": [
+    {
+      "id": "3a0ee30640da7e83",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50905136/joe-burrow-bengals-american-flag-pregame-colts",
+      "title": "Joe Burrow details pregame run-in with giant American flag before Bengals-Colts",
+      "summary": "Before throwing four touchdowns against the Colts, the Bengals' quarterback had to navigate an unexpected pregame obstacle.",
+      "publishedAt": "2026-12-29T02:33:34Z",
+      "teamIds": [
+        "4"
+      ]
+    },
+    {
+      "id": "7cfc1d9d12cd49aa",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jesse-minter-confirms-lamar-jackson-will-not-return-this-season",
+      "title": "Jesse Minter confirms Lamar Jackson will not return this season",
+      "summary": "Lamar Jackson has played only five games this season.",
+      "publishedAt": "2026-12-29T02:29:38Z",
+      "teamIds": []
+    },
+    {
+      "id": "042f9bd173d6d47f",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-gives-lions-an-early-7-0-lead",
+      "title": "Jahmyr Gibbs gives Lions an early 7-0 lead",
+      "summary": "The Lions have a touchdown and a 7-0 lead over the Giants thanks to guess who.",
+      "publishedAt": "2026-12-29T02:12:31Z",
+      "teamIds": [
+        "8",
+        "19"
+      ]
+    },
+    {
+      "id": "555fab74a751800c",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/cbs-nate-wiggins-keyon-martin-are-full-participants-on-ravens-estimated-injury-report",
+      "title": "CBs Nate Wiggins, Keyon Martin are full participants on Ravens' estimated injury report",
+      "summary": "The Ravens will play the Bengals on Thursday, and they thus were required to release an estimated injury report.",
+      "publishedAt": "2026-12-29T02:01:14Z",
+      "teamIds": [
+        "33",
+        "4"
+      ]
+    },
     {
       "id": "62d0baf598606b5d",
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50905521/trotter-brothers-suffer-torn-acls",
       "title": "Sources: Trotter bros -- Bucs' Josiah, Eagles' Jeremiah -- both have torn ACLs",
-      "summary": "In a cruel twist of fate, Jeremiah Trotter Jr. and Josiah Trotter, brothers who were having outstanding 2026 NFL seasons, both suffered torn ACLs in Week 16.",
+      "summary": "In a cruel twist of fate, Jeremiah Trotter Jr. and Josiah Trotter, brothers who were having outstanding 2026 NFL seasons, both sustained torn ACLs in Week 16.",
       "publishedAt": "2026-12-29T01:43:30Z",
       "teamIds": [
         "21",
@@ -1624,52 +1668,6 @@
       "publishedAt": "2026-12-28T03:44:04Z",
       "teamIds": [
         "25"
-      ]
-    },
-    {
-      "id": "d34cd5b45c2c9cbd",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50897604/game-highlights",
-      "title": "New England Patriots vs New York Jets: Game Highlights",
-      "summary": null,
-      "publishedAt": "2026-12-28T03:32:50Z",
-      "teamIds": [
-        "17",
-        "20"
-      ]
-    },
-    {
-      "id": "c8e7bb5cc552ec57",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/cowboys-take-first-lead-at-24-20",
-      "title": "Cowboys take first lead at 24-20",
-      "summary": "The Cowboys have their first lead of the night.",
-      "publishedAt": "2026-12-28T03:27:44Z",
-      "teamIds": [
-        "6"
-      ]
-    },
-    {
-      "id": "d7fe0d36dfc28ffc",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/sunday-night-football-jaguars-lead-cowboys-20-17-at-halftime",
-      "title": "Sunday Night Football: Jaguars lead Cowboys 20-17 at halftime",
-      "summary": "The Jaguars led 14-0 before the Cowboys made it a game.",
-      "publishedAt": "2026-12-28T03:02:52Z",
-      "teamIds": [
-        "6",
-        "30"
-      ]
-    },
-    {
-      "id": "8428ebdd3719b6c6",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50897235/cowboys-shavon-revel-jr-injures-ankle-ruled-vs-jaguars",
-      "title": "Cowboys' Shavon Revel Jr. suffers season-ending dislocated ankle vs. Jaguars",
-      "summary": "Cowboys cornerback Shavon Revel Jr. suffered a season-ending dislocated ankle while covering a first-quarter kickoff against the Jaguars on Sunday night.",
-      "publishedAt": "2026-12-28T02:44:12Z",
-      "teamIds": [
-        "6"
       ]
     }
   ]
