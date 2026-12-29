@@ -1227,7 +1227,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-29T00:10:32Z",
+    "takenAt": "2026-12-29T01:20:36Z",
     "games": [
       {
         "gameId": "401873140",
@@ -2499,36 +2499,14 @@
         "kickoffUtc": "2026-12-29T01:15:00Z",
         "players": [
           {
-            "athleteId": "3046779",
-            "name": "Jared Goff",
-            "pos": "QB",
-            "teamId": "8",
-            "teamAbbr": "DET",
-            "roles": [
-              "qb",
-              "passing"
-            ],
-            "status": null
-          },
-          {
-            "athleteId": "4374302",
-            "name": "Amon-Ra St. Brown",
-            "pos": "WR",
-            "teamId": "8",
-            "teamAbbr": "DET",
-            "roles": [
-              "receiving"
-            ],
-            "status": null
-          },
-          {
-            "athleteId": "4429795",
-            "name": "Jahmyr Gibbs",
+            "athleteId": "4360516",
+            "name": "Tyrone Tracy Jr.",
             "pos": "RB",
-            "teamId": "8",
-            "teamAbbr": "DET",
+            "teamId": "19",
+            "teamAbbr": "NYG",
             "roles": [
-              "rushing"
+              "rushing",
+              "receiving"
             ],
             "status": null
           },
@@ -2541,28 +2519,6 @@
             "roles": [
               "qb",
               "passing"
-            ],
-            "status": null
-          },
-          {
-            "athleteId": "4595348",
-            "name": "Malik Nabers",
-            "pos": "WR",
-            "teamId": "19",
-            "teamAbbr": "NYG",
-            "roles": [
-              "receiving"
-            ],
-            "status": null
-          },
-          {
-            "athleteId": "4696981",
-            "name": "Cam Skattebo",
-            "pos": "RB",
-            "teamId": "19",
-            "teamAbbr": "NYG",
-            "roles": [
-              "rushing"
             ],
             "status": null
           }
