@@ -1,7 +1,20 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T09:47:49Z",
+  "updatedAt": "2026-12-29T10:47:37Z",
   "items": [
+    {
+      "id": "f50e150a9e0a6920",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-cant-clinch-the-no-1-seed-this-week-unless-lions-and-bears-tie",
+      "title": "49ers can't clinch the No. 1 seed this week unless Lions and Bears tie",
+      "summary": "The 49ers won't be able to rest their starters in Week 18 unless something highly unlikely happens: A Lions-Bears tie.",
+      "publishedAt": "2026-12-29T10:34:49Z",
+      "teamIds": [
+        "3",
+        "8",
+        "25"
+      ]
+    },
     {
       "id": "dd84ae0bdd9c6863",
       "source": "pft",
@@ -1674,17 +1687,6 @@
       "summary": "We're looking at how the 14-team playoff picture could line up en route to the Super Bowl. Which teams can still make the field?",
       "publishedAt": "2026-12-28T11:00:09Z",
       "teamIds": []
-    },
-    {
-      "id": "8cd5d0cf17108ea6",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50894546/colts-quarterback-anthony-richardson-turnovers-future",
-      "title": "Inside the good, bad and enigmatic of Anthony Richardson Sr.",
-      "summary": "Is he as good as his first couple of games or as bad as his last? The Indianapolis QB has two games to provide clarity.",
-      "publishedAt": "2026-12-28T11:00:02Z",
-      "teamIds": [
-        "11"
-      ]
     }
   ]
 }
