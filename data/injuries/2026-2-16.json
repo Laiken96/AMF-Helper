@@ -1227,7 +1227,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-29T01:20:36Z",
+    "takenAt": "2026-12-29T01:29:19Z",
     "games": [
       {
         "gameId": "401873140",
@@ -2498,6 +2498,40 @@
         "gameId": "401873155",
         "kickoffUtc": "2026-12-29T01:15:00Z",
         "players": [
+          {
+            "athleteId": "3046779",
+            "name": "Jared Goff",
+            "pos": "QB",
+            "teamId": "8",
+            "teamAbbr": "DET",
+            "roles": [
+              "qb",
+              "passing"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4429795",
+            "name": "Jahmyr Gibbs",
+            "pos": "RB",
+            "teamId": "8",
+            "teamAbbr": "DET",
+            "roles": [
+              "rushing"
+            ],
+            "status": null
+          },
+          {
+            "athleteId": "4430027",
+            "name": "Sam LaPorta",
+            "pos": "TE",
+            "teamId": "8",
+            "teamAbbr": "DET",
+            "roles": [
+              "receiving"
+            ],
+            "status": null
+          },
           {
             "athleteId": "4360516",
             "name": "Tyrone Tracy Jr.",
