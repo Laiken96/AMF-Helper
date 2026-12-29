@@ -1,7 +1,110 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T15:47:48Z",
+  "updatedAt": "2026-12-29T16:47:42Z",
   "items": [
+    {
+      "id": "a87fb2357c2373e4",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50910489/sources-giants-qb-jj-mccarthy-fractured-thumb",
+      "title": "Sources: Giants QB J.J. McCarthy has fractured thumb, could require surgery",
+      "summary": "Giants QB J.J. McCarthy has a fractured right thumb and could require surgery, sources told ESPN's Adam Schefter and NFL Network's Ian Rapoport.",
+      "publishedAt": "2026-12-29T16:37:33Z",
+      "teamIds": [
+        "19"
+      ]
+    },
+    {
+      "id": "71fcbda45327d806",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/j-j-mccarthy-suffered-fractured-thumb-could-require-surgery",
+      "title": "J.J. McCarthy suffered fractured thumb, could require surgery",
+      "summary": "Jameis Winston is now back in line to start for the Giants.",
+      "publishedAt": "2026-12-29T16:37:09Z",
+      "teamIds": [
+        "19"
+      ]
+    },
+    {
+      "id": "8dd7ee1ec588f657",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50910336/jeff-saturday-gives-lions-edge-bears",
+      "title": "Jeff Saturday gives the Lions the edge over the Bears",
+      "summary": null,
+      "publishedAt": "2026-12-29T16:35:03Z",
+      "teamIds": [
+        "3",
+        "8"
+      ]
+    },
+    {
+      "id": "f31e3739801b7432",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50910129/are-49ers-team-beat-nfl",
+      "title": "Are the 49ers still the team to beat in the NFL?",
+      "summary": null,
+      "publishedAt": "2026-12-29T16:23:58Z",
+      "teamIds": [
+        "25"
+      ]
+    },
+    {
+      "id": "67aeee5e21a28eec",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/tennessee-dt-xavier-gilliam-is-entering-the-draft",
+      "title": "Tennessee DT Xavier Gilliam is entering the draft",
+      "summary": "Add defensive tackle Xavier Gilliam to the list of college players who have thrown their hats in the ring for the 2027 NFL Draft.",
+      "publishedAt": "2026-12-29T16:19:05Z",
+      "teamIds": []
+    },
+    {
+      "id": "e61f3c8ae2ddd766",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/nfl-week-17-picks-and-score-predictions-lions-stun-bears-nfc-north",
+      "title": "NFL Week 17 picks and score predictions: Lions stun Bears in NFC North title game, Jets shock Vikings",
+      "summary": "The Lions and Bears battle for the NFC North crown, the Bengals can clinch their division, and several playoff contenders face potential upsets in Week 17",
+      "publishedAt": "2026-12-29T16:15:14Z",
+      "teamIds": [
+        "3",
+        "4",
+        "8",
+        "16",
+        "20"
+      ]
+    },
+    {
+      "id": "cc5da2fe09776116",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/cowboys-jerry-jones-says-there-will-be-some-changes-brian-schottenheimer",
+      "title": "Jerry Jones says 'There will be some changes' this offseason as Brian Schottenheimer's seat gets hotter",
+      "summary": "The Cowboys will miss the postseason for the third straight year",
+      "publishedAt": "2026-12-29T16:14:48Z",
+      "teamIds": [
+        "6"
+      ]
+    },
+    {
+      "id": "f0e385100aeae5df",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/cam-skattebo-addresses-heated-sideline-exchange-john-harbaugh-giants",
+      "title": "Cam Skattebo addresses heated sideline exchange with John Harbaugh during Giants' loss to Lions",
+      "summary": "Skattebo admitted that he was frustrated with his reduced role as New York's NFC East lead shrank to one game",
+      "publishedAt": "2026-12-29T16:01:47Z",
+      "teamIds": [
+        "8",
+        "19"
+      ]
+    },
+    {
+      "id": "2c00a0bc2158c8cc",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/how-will-the-steelers-handle-their-mike-mccarthy-problem",
+      "title": "How will the Steelers handle their Mike McCarthy problem?",
+      "summary": "Everyone, it seems, knows that the Steelers have a head-coach problem.",
+      "publishedAt": "2026-12-29T15:59:31Z",
+      "teamIds": [
+        "23"
+      ]
+    },
     {
       "id": "c77daa7e48532354",
       "source": "espn",
@@ -15,10 +118,22 @@
       "id": "2ab0e89861ddf0d2",
       "source": "espn",
       "url": "https://espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26main-49797082/fantasy-football-rankings-2026-qb-rb-wr-te-dst",
-      "title": "Fantasy football rankings Week 17: PPR and superflex",
+      "title": "Fantasy football PPR rankings Week 17",
       "summary": "Weekly composite ranks for each position in PPR and IDP formats, as well as Eric Karabell's superflex ranks.",
       "publishedAt": "2026-12-29T15:37:54Z",
       "teamIds": []
+    },
+    {
+      "id": "8726cca6888506a4",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/jahmyr-gibbs-injury-update-lions-hip-nfc-north-2026",
+      "title": "Jahmyr Gibbs injury update: Lions star dealing with hip issue ahead of NFC North clash with Bears",
+      "summary": "Gibbs suffered a hip injury during Detroit's Monday night win over New York but remains optimistic about playing against Chicago",
+      "publishedAt": "2026-12-29T15:35:21Z",
+      "teamIds": [
+        "3",
+        "8"
+      ]
     },
     {
       "id": "f2be6fa2703ef007",
@@ -134,8 +249,8 @@
       "id": "d890fed87522c707",
       "source": "cbs",
       "url": "https://cbssports.com/nfl/news/giants-j-j-mccarthy-injury-week-17-cowboys",
-      "title": "Giants' J.J. McCarthy suffers thumb injury vs. Lions, status uncertain for Week 17 showdown with Cowboys",
-      "summary": "New York's NFC East lead is down to one game, and an injury to its starting quarterback could complicate the team's playoff push",
+      "title": "Giants' JJ McCarthy suffers fractured thumb, could need surgery; Jameis Winston to start vs. Cowboys",
+      "summary": "The Giants will turn to Winston against the Cowboys after McCarthy fractured his thumb in Monday night's loss to the Lions",
       "publishedAt": "2026-12-29T14:45:07Z",
       "teamIds": [
         "6",
@@ -1131,6 +1246,18 @@
       ]
     },
     {
+      "id": "c2def03b10a21d5e",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/amon-ra-st-brown-playing-status-injury-update-lions-vs-giants-mnf",
+      "title": "Is Amon-Ra St. Brown playing in Lions-Giants on 'MNF?' Latest updates on star wide receiver",
+      "summary": "St. Brown is dealing with a broken rib suffered last week",
+      "publishedAt": "2026-12-28T21:30:32Z",
+      "teamIds": [
+        "8",
+        "19"
+      ]
+    },
+    {
       "id": "44e1ad06ee7d5735",
       "source": "pft",
       "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-mccarthy-says-its-in-the-steelers-best-interest-for-him-to-continue-to-call-plays",
@@ -1560,123 +1687,6 @@
         "19",
         "28"
       ]
-    },
-    {
-      "id": "f45e4630ff2f498a",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50901237/pat-bryant-superstar-fantasy",
-      "title": "Mike Clay: Pat Bryant is a superstar in fantasy",
-      "summary": null,
-      "publishedAt": "2026-12-28T17:25:40Z",
-      "teamIds": []
-    },
-    {
-      "id": "8d9d96c577f2e414",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/dolphins-to-waive-te-justin-joly-sign-te-tre-watson-to-53-man-roster",
-      "title": "Dolphins to waive TE Justin Joly, sign TE Tre Watson to 53-man roster",
-      "summary": "The Dolphins are making a change at tight end.",
-      "publishedAt": "2026-12-28T17:23:42Z",
-      "teamIds": [
-        "15"
-      ]
-    },
-    {
-      "id": "d1fece1fa9b3776a",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/mike-vrabel-update-drake-maye-patriots-qb-fibula-injury",
-      "title": "Mike Vrabel provides update on Drake Maye as Patriots QB continues to recover from fibula injury",
-      "summary": "Maye will not practice this week, which effectively rules him out for the Week 17 contest against Denver",
-      "publishedAt": "2026-12-28T17:07:10Z",
-      "teamIds": [
-        "17"
-      ]
-    },
-    {
-      "id": "6da84d392baf0698",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-vrabel-on-late-jets-fake-punt-we-cant-complain-about-them-trying-to-win-the-game",
-      "title": "Mike Vrabel on late Jets fake punt: We can't complain about them trying to win the game",
-      "summary": "Among the embarrassing moments for the Patriots in Sunday's 34-0 loss to the Jets was the Jets' decision to run a fake punt while leading by 31 points in the fourth quarter of the game.",
-      "publishedAt": "2026-12-28T17:05:50Z",
-      "teamIds": [
-        "17",
-        "20"
-      ]
-    },
-    {
-      "id": "8ff4b4947c8bcece",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/pick-six-giants-lions-picks-mnf-playoff-picture-plus-13-crazy-stats-week-16",
-      "title": "Pick Six: Giants-Lions picks for 'MNF,' breaking down playoff picture, plus 13 crazy stats from Week 16",
-      "summary": "Here's everything you need to know about the NFL for Dec. 28",
-      "publishedAt": "2026-12-28T16:47:09Z",
-      "teamIds": [
-        "8",
-        "19"
-      ]
-    },
-    {
-      "id": "7f7d8335d1d0fc14",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50901624/parker-washington-week-16-fantasy-recap",
-      "title": "Parker Washington's Week 16 fantasy recap",
-      "summary": null,
-      "publishedAt": "2026-12-28T16:46:57Z",
-      "teamIds": []
-    },
-    {
-      "id": "600c025fa9636c89",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50901583/eagles-lb-jeremiah-trotter-jr-torn-acl-sources-say",
-      "title": "Sources: Eagles LB Jeremiah Trotter Jr. has torn ACL",
-      "summary": "Eagles LB Jeremiah Trotter Jr. suffered a torn ACL, sources told NFL Network's Mike Garafolo. Trotter was injured in Thursday's loss to the Texans.",
-      "publishedAt": "2026-12-28T16:45:46Z",
-      "teamIds": [
-        "21"
-      ]
-    },
-    {
-      "id": "7c02651124e735f1",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/shane-steichen-anthony-richardson-has-got-to-grow-through-these-opportunities",
-      "title": "Shane Steichen: Anthony Richardson has got to grow through these opportunities",
-      "summary": "Saturday was rough for Colts quarterback Anthony Richardson, as he committed five turnovers in Indianapolis' 41-23 loss to Cincinnati.",
-      "publishedAt": "2026-12-28T16:45:18Z",
-      "teamIds": [
-        "11"
-      ]
-    },
-    {
-      "id": "63285dc54fe07de7",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50901559/beating-josh-allen-bills",
-      "title": "Michael Irvin: Nobody's beating Josh Allen and the Bills",
-      "summary": null,
-      "publishedAt": "2026-12-28T16:43:40Z",
-      "teamIds": [
-        "2"
-      ]
-    },
-    {
-      "id": "4657ce50623e4e74",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-eagles-lb-jeremiah-trotter-jr-tore-his-acl",
-      "title": "Report: Eagles LB Jeremiah Trotter Jr. tore his ACL",
-      "summary": "Linebacker Jeremiah Trotter Jr. suffered a knee injury last Thursday night and it will reportedly end his season.",
-      "publishedAt": "2026-12-28T16:42:25Z",
-      "teamIds": [
-        "21"
-      ]
-    },
-    {
-      "id": "a55e08915316921d",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50901333/christian-mccaffrey-week-16-fantasy-recap",
-      "title": "Christian McCaffrey's Week 16 fantasy recap",
-      "summary": null,
-      "publishedAt": "2026-12-28T16:37:23Z",
-      "teamIds": []
     }
   ]
 }
