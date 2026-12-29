@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T08:47:26Z",
+  "updatedAt": "2026-12-29T09:47:49Z",
   "items": [
     {
       "id": "dd84ae0bdd9c6863",
@@ -155,6 +155,15 @@
         "8",
         "19"
       ]
+    },
+    {
+      "id": "0e35b756a020f34f",
+      "source": "espn",
+      "url": "https://espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances",
+      "title": "Live tracking 2026 NFL playoff picture after Week 16: Bracket, seeds, draft order",
+      "summary": "We're following the NFL playoff picture and tight races, plus the projected draft order. Which teams will make the postseason field?",
+      "publishedAt": "2026-12-29T04:31:58Z",
+      "teamIds": []
     },
     {
       "id": "ce17be326e6171fd",
@@ -1675,17 +1684,6 @@
       "publishedAt": "2026-12-28T11:00:02Z",
       "teamIds": [
         "11"
-      ]
-    },
-    {
-      "id": "11a179fcc3d7ef82",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50869080/jahmyr-gibbs-lions-touchdown-record-dalton-high-school",
-      "title": "Looking back at the night Lions' RB Jahmyr Gibbs became a touchdown machine",
-      "summary": "Gibbs is on a historic touchdown run in the NFL. On Aug. 23, 2019, fans of Dalton High School in northwest Georgia saw how it began.",
-      "publishedAt": "2026-12-28T11:00:01Z",
-      "teamIds": [
-        "8"
       ]
     }
   ]
