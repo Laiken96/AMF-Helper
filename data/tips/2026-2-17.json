@@ -3,22 +3,22 @@
   "season": 2026,
   "seasonType": 2,
   "week": 17,
-  "updatedAt": "2026-12-29T18:47:37Z",
+  "updatedAt": "2026-12-29T21:47:22Z",
   "maxDeviations": 0,
   "tips": [
     {
       "gameId": "401873156",
       "kickoffUtc": "2027-01-01T01:15:00Z",
       "odds": {
-        "provider": "Draft Kings",
-        "spreadHome": -8.5,
+        "provider": "DraftKings",
+        "spreadHome": -10.5,
         "overUnder": 51.5,
-        "fetchedAt": "2026-12-29T01:47:25Z"
+        "fetchedAt": "2026-12-29T21:47:22Z"
       },
-      "pHome": 0.7355,
+      "pHome": 0.7817,
       "pickTeamId": "4",
-      "pickProb": 0.7355,
-      "level": "favorit",
+      "pickProb": 0.7817,
+      "level": "klar",
       "deviation": false,
       "firstPickTeamId": "4",
       "firstOdds": {
@@ -260,15 +260,15 @@
       "gameId": "401873167",
       "kickoffUtc": "2027-01-03T18:00:00Z",
       "odds": {
-        "provider": "Draft Kings",
-        "spreadHome": 3,
+        "provider": "DraftKings",
+        "spreadHome": 3.5,
         "overUnder": 45.5,
-        "fetchedAt": "2026-12-29T03:46:18Z"
+        "fetchedAt": "2026-12-29T21:47:22Z"
       },
-      "pHome": 0.4121,
+      "pHome": 0.3977,
       "pickTeamId": "26",
-      "pickProb": 0.5879,
-      "level": "unklar",
+      "pickProb": 0.6023,
+      "level": "favorit",
       "deviation": false,
       "firstPickTeamId": "26",
       "firstOdds": {
@@ -310,14 +310,14 @@
       "gameId": "401873169",
       "kickoffUtc": "2027-01-03T21:25:00Z",
       "odds": {
-        "provider": "Draft Kings",
-        "spreadHome": -4.5,
+        "provider": "DraftKings",
+        "spreadHome": -5.5,
         "overUnder": 49.5,
-        "fetchedAt": "2026-12-29T17:47:46Z"
+        "fetchedAt": "2026-12-29T21:47:22Z"
       },
-      "pHome": 0.6306,
+      "pHome": 0.6581,
       "pickTeamId": "3",
-      "pickProb": 0.6306,
+      "pickProb": 0.6581,
       "level": "favorit",
       "deviation": false,
       "firstPickTeamId": "3",
@@ -411,8 +411,8 @@
     {
       "gameId": "401873156",
       "slot": "thursday",
-      "homePoints": 30,
-      "awayPoints": 22,
+      "homePoints": 31,
+      "awayPoints": 21,
       "basis": "quote"
     },
     {
