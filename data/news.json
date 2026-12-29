@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T05:27:17Z",
+  "updatedAt": "2026-12-29T05:48:08Z",
   "items": [
     {
       "id": "3c0008e15d2551df",
@@ -27,6 +27,18 @@
       ]
     },
     {
+      "id": "5971ef03446c9169",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/after-second-quarter-sideline-exchange-with-john-harbaugh-cam-skattebo-got-one-carry",
+      "title": "After second-quarter sideline exchange with John Harbaugh, Cam Skattebo got one carry",
+      "summary": "In the first quarter of Monday night's loss to the Lions, Giants running back Cam Skattebo had three carries.",
+      "publishedAt": "2026-12-29T05:25:25Z",
+      "teamIds": [
+        "8",
+        "19"
+      ]
+    },
+    {
       "id": "300298e8f3f64829",
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50906457/lions-safety-brian-branch-exits-concussion-back-injury",
@@ -38,6 +50,20 @@
       ]
     },
     {
+      "id": "182916efb1ace3ee",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/nfl-week-16-grades-2026-patriots-fail-seahawks-christmas",
+      "title": "NFL Week 16 grades for every game: Giants earn 'C+' on Monday loss to Lions, Patriots fail embarrassingly",
+      "summary": "The Patriots suffered a stunning 34-0 loss to the Jets, but they weren't the only AFC playoff hopefuls to squander a golden opportunity in Week 16",
+      "publishedAt": "2026-12-29T04:50:33Z",
+      "teamIds": [
+        "8",
+        "17",
+        "19",
+        "20"
+      ]
+    },
+    {
       "id": "b6b673a12948f21b",
       "source": "pft",
       "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/before-saturdays-game-at-indy-joe-burrow-was-trapped-under-the-flag",
@@ -45,6 +71,19 @@
       "summary": "The organization known for hanging banners has a new move — trapping opposing quarterbacks under the flag before the national anthem.",
       "publishedAt": "2026-12-29T04:48:22Z",
       "teamIds": []
+    },
+    {
+      "id": "c7a8fe7bcf5df8a5",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/nfl-playoff-picture-2026-updated-afc-nfc-standings-bears-broncos-lions",
+      "title": "NFL playoff picture 2026: Updated AFC, NFC standings as Bears, Broncos, Lions clinch postseason berths",
+      "summary": "A comprehensive look at all seven seeds in the AFC and NFC and the teams on the outside looking in",
+      "publishedAt": "2026-12-29T04:38:39Z",
+      "teamIds": [
+        "3",
+        "7",
+        "8"
+      ]
     },
     {
       "id": "c5770f93ac2b9f37",
@@ -1639,38 +1678,6 @@
       "teamIds": [
         "33",
         "19"
-      ]
-    },
-    {
-      "id": "a167bdabf29fd34f",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50898509/cowboys-jerry-jones-says-changes-come-2027-mum-names-details",
-      "title": "Cowboys' Jerry Jones says changes to come in 2027, but mum on names, details",
-      "summary": "Cowboys owner and general manager Jerry Jones acknowledged there will be changes in 2027 but would not get into the who, how and when after his team's 30-24 loss to the Jaguars on Sunday night.",
-      "publishedAt": "2026-12-28T07:36:49Z",
-      "teamIds": [
-        "6"
-      ]
-    },
-    {
-      "id": "9324b6cbd94d4e79",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50895287/why-sean-tucker-start-fantasy-championship-week",
-      "title": "Why Sean Tucker is a must start in fantasy championship week",
-      "summary": null,
-      "publishedAt": "2026-12-28T06:39:30Z",
-      "teamIds": []
-    },
-    {
-      "id": "6558824c9a881811",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/trevor-lawrence-looks-for-more-consistency-from-offense",
-      "title": "Trevor Lawrence looks for more consistency from offense",
-      "summary": "Jaguars quarterback Trevor Lawrence missed last week's game against the Texans with a concussion.",
-      "publishedAt": "2026-12-28T05:57:02Z",
-      "teamIds": [
-        "34",
-        "30"
       ]
     }
   ]
