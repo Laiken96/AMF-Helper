@@ -1,7 +1,48 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T11:47:32Z",
+  "updatedAt": "2026-12-29T12:46:19Z",
   "items": [
+    {
+      "id": "00cae1fc5cc02739",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/priscos-nfl-week-17-power-rankings-seahawks-49ers-super-bowl",
+      "title": "Prisco's NFL Week 17 Power Rankings: Seahawks surge back, but can they challenge the 49ers?",
+      "summary": "From first to worst, Pete Prisco ranks every NFL team after a busy Week 16 of action and major changes in the playoff picture for both the NFC and AFC",
+      "publishedAt": "2026-12-29T12:35:49Z",
+      "teamIds": [
+        "26",
+        "25"
+      ]
+    },
+    {
+      "id": "d6f6e60c9ececf7e",
+      "source": "espn",
+      "url": "https://espn.com/fantasy/football/story/_/id/50901869/fantasy-football-waiver-wire-knockout-chat-week-17",
+      "title": "Fantasy football: Live Knockout, free agency, lineup advice with ESPN expert",
+      "summary": "ESPN fantasy football expert Eric Moody is here to answer your pressing questions live from noon to 1 p.m. ET.",
+      "publishedAt": "2026-12-29T12:32:09Z",
+      "teamIds": []
+    },
+    {
+      "id": "be80023b52272fef",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/49745176/2026-nfl-playoff-predictions-afc-nfc-odds-super-bowl",
+      "title": "2026 NFL playoff picture: Chances to make it, risers and fallers after Week 16",
+      "summary": "We're looking at how the 14-team playoff picture could line up en route to the Super Bowl. Which teams can still make the field?",
+      "publishedAt": "2026-12-29T11:43:51Z",
+      "teamIds": []
+    },
+    {
+      "id": "b0ae53c0449db437",
+      "source": "espn",
+      "url": "https://espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks",
+      "title": "2027 NFL draft order projections for Round 1, chances for top pick after Week 16",
+      "summary": "ESPN's Football Power Index is projecting the full draft order for Round 1 through Week 16, with the Dolphins taking a big step toward the No. 1 pick.",
+      "publishedAt": "2026-12-29T11:43:03Z",
+      "teamIds": [
+        "15"
+      ]
+    },
     {
       "id": "9503b956e2b3d9d3",
       "source": "espn",
@@ -1479,10 +1520,13 @@
       "id": "9e9084f78093f22e",
       "source": "espn",
       "url": "https://espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
-      "title": "Fantasy football buzz: Who got the ball, what it means for championship matchups",
-      "summary": "Eric Moody tells you who got the ball in Week 16 and who might get the call in Week 17.",
+      "title": "Fantasy football buzz: Gibbs continues MVP-level season and other MNF takeaways",
+      "summary": "Fantasy takeaways from Week 16, concluding with a tough MNF battle between Detroit and the Giants.",
       "publishedAt": "2026-12-28T14:53:04Z",
-      "teamIds": []
+      "teamIds": [
+        "8",
+        "19"
+      ]
     },
     {
       "id": "8afdf9c30ea22320",
@@ -1637,55 +1681,6 @@
       "publishedAt": "2026-12-28T12:55:13Z",
       "teamIds": [
         "14"
-      ]
-    },
-    {
-      "id": "416f80c535a8013d",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/nfl-week-17-early-odds-bears-lions-patriots-broncos",
-      "title": "NFL Week 17 early odds: Bears' line shifts against Lions, Patriots home underdogs after demoralizing loss",
-      "summary": "The Bears enter their NFC North showdown with the Lions as growing favorites, highlighting a Week 17 slate filled with playoff implications and intriguing betting lines",
-      "publishedAt": "2026-12-28T12:53:36Z",
-      "teamIds": [
-        "3",
-        "8",
-        "17"
-      ]
-    },
-    {
-      "id": "3835d90fc817d725",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/andy-reid-we-played-lights-out-defense-against-a-very-good-offense",
-      "title": "Andy Reid: We played lights-out defense against a very good offense",
-      "summary": "The Chiefs defense broke down late in their Week 15 loss to the Patriots, but there was no repeat of that against the 49ers on Sunday.",
-      "publishedAt": "2026-12-28T12:51:41Z",
-      "teamIds": [
-        "12",
-        "17",
-        "25"
-      ]
-    },
-    {
-      "id": "011c696c933feb2b",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jets-rb-braelon-allen-we-kept-receipts-from-last-year-with-patriots",
-      "title": "Jets RB Braelon Allen: We kept receipts from last year with Patriots",
-      "summary": "The outcome of Sunday's game between the Jets and Patriots was already settled in the fourth quarter when the Jets lined up for a punt on fourth-and-1 from the 37-yard-line.",
-      "publishedAt": "2026-12-28T12:38:47Z",
-      "teamIds": [
-        "17",
-        "20"
-      ]
-    },
-    {
-      "id": "51d38bf2fc946b1c",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/since-missing-a-70-yard-attempt-in-week-3-cam-little-has-made-30-consecutive-field-goals",
-      "title": "Since missing a 70-yard attempt in Week 3, Cam Little has made 30 consecutive field goals",
-      "summary": "In Week 3, Jaguars coach Liam Coen sent kicker Cam Little onto the field to attempt a 70-yard field goal.",
-      "publishedAt": "2026-12-28T12:20:43Z",
-      "teamIds": [
-        "30"
       ]
     }
   ]
