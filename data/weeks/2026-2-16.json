@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 16,
-  "fetchedAt": "2026-12-28T04:47:27Z",
+  "fetchedAt": "2026-12-29T01:47:24Z",
   "source": "espn",
   "games": [
     {
@@ -344,10 +344,10 @@
       "kickoffUtc": "2026-12-29T01:15:00Z",
       "homeId": "8",
       "awayId": "19",
-      "status": "scheduled",
-      "statusDetail": "12/28 - 8:15 PM EST",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "in_progress",
+      "statusDetail": "15:00 - 2nd",
+      "homeScore": 0,
+      "awayScore": 0,
       "venue": "Ford Field",
       "neutralSite": false,
       "venueInfo": {
