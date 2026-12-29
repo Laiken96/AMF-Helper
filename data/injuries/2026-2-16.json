@@ -1227,7 +1227,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-28T01:40:31Z",
+    "takenAt": "2026-12-29T00:10:32Z",
     "games": [
       {
         "gameId": "401873140",
@@ -2519,7 +2519,7 @@
             "roles": [
               "receiving"
             ],
-            "status": "Questionable"
+            "status": null
           },
           {
             "athleteId": "4429795",
@@ -2554,17 +2554,6 @@
               "receiving"
             ],
             "status": null
-          },
-          {
-            "athleteId": "4689114",
-            "name": "Jaxson Dart",
-            "pos": "QB",
-            "teamId": "19",
-            "teamAbbr": "NYG",
-            "roles": [
-              "qb"
-            ],
-            "status": "Injured Reserve"
           },
           {
             "athleteId": "4696981",
@@ -2938,6 +2927,26 @@
       "name": "Quinn Ewers",
       "pos": "QB",
       "teamAbbr": "JAX",
+      "kind": "weg",
+      "from": "Questionable",
+      "to": null
+    },
+    {
+      "gameId": "401873155",
+      "athleteId": "4689114",
+      "name": "Jaxson Dart",
+      "pos": "QB",
+      "teamAbbr": "NYG",
+      "kind": "weg",
+      "from": "Injured Reserve",
+      "to": null
+    },
+    {
+      "gameId": "401873155",
+      "athleteId": "4374302",
+      "name": "Amon-Ra St. Brown",
+      "pos": "WR",
+      "teamAbbr": "DET",
       "kind": "weg",
       "from": "Questionable",
       "to": null
