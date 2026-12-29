@@ -1,13 +1,91 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T22:47:29Z",
+  "updatedAt": "2026-12-29T23:47:40Z",
   "items": [
+    {
+      "id": "dce08b34177051bd",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50913905/goodell-applauds-dolphins-chargers-trying-win-game",
+      "title": "Goodell applauds Fins, Bolts playing to win despite No. 1 pick closer with loss",
+      "summary": "NFL commissioner Roger Goodell wrote in a memo that \"Week 16 was one of the proudest moments\" of the season for him because of the intensity of the competition.",
+      "publishedAt": "2026-12-29T23:42:15Z",
+      "teamIds": [
+        "33",
+        "24",
+        "15",
+        "20"
+      ]
+    },
+    {
+      "id": "f3578ad9ecb032fd",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/chargers-place-dl-teair-tart-on-ir",
+      "title": "Chargers place DL Teair Tart on IR",
+      "summary": "The Chargers placed defensive lineman Teair Tart on injured reserve Tuesday, the team announced.",
+      "publishedAt": "2026-12-29T23:41:40Z",
+      "teamIds": [
+        "24"
+      ]
+    },
+    {
+      "id": "ff0b510515e5b6d2",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50913760/chiefs-defense-gillotte-stars-sacks-win-49ers",
+      "title": "Chiefs second-year DE Ashton Gillotte records two sacks, forced fumble vs. 49ers",
+      "summary": "If Kansas City wants to continue leaning on its defense in the playoffs, Gillotte will need to continue his stellar play.",
+      "publishedAt": "2026-12-29T23:35:32Z",
+      "teamIds": [
+        "12"
+      ]
+    },
+    {
+      "id": "80fa7c4ca99c2d5d",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50914130/make-sure-start-demarcco-hellams-week-17",
+      "title": "Cockcroft: Make sure you start DeMarcco Hellams in Week 17",
+      "summary": null,
+      "publishedAt": "2026-12-29T23:25:50Z",
+      "teamIds": []
+    },
+    {
+      "id": "1c9ac5e56f591462",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50914114/the-ashton-jeanty-fantasy-upside-week-17-vs-cardinals",
+      "title": "The Ashton Jeanty fantasy upside in Week 17 vs. Cardinals",
+      "summary": null,
+      "publishedAt": "2026-12-29T23:23:21Z",
+      "teamIds": [
+        "22"
+      ]
+    },
+    {
+      "id": "57b75547f2bcd27d",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50913980/why-cockcroft-encouraging-fantasy-managers-take-raiders-defense-week-17",
+      "title": "Why Cockcroft is encouraging fantasy managers to take the Raiders' defense in Week 17",
+      "summary": null,
+      "publishedAt": "2026-12-29T23:15:03Z",
+      "teamIds": [
+        "13"
+      ]
+    },
+    {
+      "id": "13f6c79a789fce85",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/falcons-place-db-billy-bowman-on-ir",
+      "title": "Falcons place DB Billy Bowman on IR",
+      "summary": "The Falcons placed defensive back Billy Bowman on injured reserve, the team announced Tuesday.",
+      "publishedAt": "2026-12-29T23:06:34Z",
+      "teamIds": [
+        "1"
+      ]
+    },
     {
       "id": "079611f7a34b28a2",
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50912702/croskey-merritt-commanders-rush-jags-playoffs-nfc-east",
       "title": "Jacory Croskey-Merritt has given Commanders' run game a needed spark",
-      "summary": "With a host of receivers down, Croskey-Merritt and the Washington run game are beginning to step up.",
+      "summary": "With a host of receivers down, Jacory Croskey-Merritt and the Washington run game are beginning to step up.",
       "publishedAt": "2026-12-29T22:40:02Z",
       "teamIds": [
         "28"
@@ -17,8 +95,8 @@
       "id": "79f404c46886c27b",
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50913686/bears-ben-johnson-addresses-zaire-franklin-post-whistle-actions-injured-kyle-monangai",
-      "title": "Bears' Ben Johnson calls out Zaire Franklin's actions that injured Kyle Monangai",
-      "summary": "Bears coach Ben Johnson, addressing the actions of Packers linebacker Zaire Franklin that injured running back Kyle Monangai on Christmas Day, said Monday, \"when I turned on the tape, I was not happy with what I saw.\"",
+      "title": "Bears' Ben Johnson calls out Franklin's actions that led to Monangai injury",
+      "summary": "Bears coach Ben Johnson, addressing the actions of Packers linebacker Zaire Franklin that led to running back Kyle Monangai's knee injury on Christmas Day, said Monday, \"When I turned on the tape, I was not happy with what I saw.\"",
       "publishedAt": "2026-12-29T22:36:46Z",
       "teamIds": [
         "3",
@@ -1537,85 +1615,6 @@
       "publishedAt": "2026-12-29T02:33:34Z",
       "teamIds": [
         "4"
-      ]
-    },
-    {
-      "id": "7cfc1d9d12cd49aa",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jesse-minter-confirms-lamar-jackson-will-not-return-this-season",
-      "title": "Jesse Minter confirms Lamar Jackson will not return this season",
-      "summary": "Lamar Jackson has played only five games this season.",
-      "publishedAt": "2026-12-29T02:29:38Z",
-      "teamIds": []
-    },
-    {
-      "id": "042f9bd173d6d47f",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-gives-lions-an-early-7-0-lead",
-      "title": "Jahmyr Gibbs gives Lions an early 7-0 lead",
-      "summary": "The Lions have a touchdown and a 7-0 lead over the Giants thanks to guess who.",
-      "publishedAt": "2026-12-29T02:12:31Z",
-      "teamIds": [
-        "8",
-        "19"
-      ]
-    },
-    {
-      "id": "555fab74a751800c",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/cbs-nate-wiggins-keyon-martin-are-full-participants-on-ravens-estimated-injury-report",
-      "title": "CBs Nate Wiggins, Keyon Martin are full participants on Ravens' estimated injury report",
-      "summary": "The Ravens will play the Bengals on Thursday, and they thus were required to release an estimated injury report.",
-      "publishedAt": "2026-12-29T02:01:14Z",
-      "teamIds": [
-        "33",
-        "4"
-      ]
-    },
-    {
-      "id": "62d0baf598606b5d",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50905521/trotter-brothers-suffer-torn-acls",
-      "title": "Sources: Trotter bros -- Bucs' Josiah, Eagles' Jeremiah -- both have torn ACLs",
-      "summary": "In a cruel twist of fate, Jeremiah Trotter Jr. and Josiah Trotter, brothers who were having outstanding 2026 NFL seasons, both sustained torn ACLs in Week 16.",
-      "publishedAt": "2026-12-29T01:43:30Z",
-      "teamIds": [
-        "21",
-        "27"
-      ]
-    },
-    {
-      "id": "4cce57219ceb6427",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-geno-smith-has-a-low-grade-mcl-sprain-not-ruled-out-for-sunday",
-      "title": "Report: Geno Smith has a low-grade MCL sprain, not ruled out for Sunday",
-      "summary": "Jets quarterback Geno Smith underwent an MRI on his injured left knee Monday.",
-      "publishedAt": "2026-12-29T01:41:59Z",
-      "teamIds": [
-        "20"
-      ]
-    },
-    {
-      "id": "ff330c5afa8a7b5c",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-burrow-chase-brown-listed-as-full-participants",
-      "title": "Joe Burrow, Chase Brown listed as full participants",
-      "summary": "The Bengals did not practice Monday, but they were required to issue an estimated injury report ahead of Thursday's game against the Ravens.",
-      "publishedAt": "2026-12-29T01:31:18Z",
-      "teamIds": [
-        "33",
-        "4"
-      ]
-    },
-    {
-      "id": "1625be362385de2c",
-      "source": "espn",
-      "url": "https://espn.com/soccer/story/_/id/50905118/baltimore-ravens-derrick-henry-worst-season-9-years",
-      "title": "Ravens' Henry, 32, 'not tripping' over age amid worst season in 9 years",
-      "summary": "Baltimore Ravens running back Derrick Henry confidently pushed back against questions that he's declining at the age of 32.",
-      "publishedAt": "2026-12-29T01:23:06Z",
-      "teamIds": [
-        "33"
       ]
     }
   ]
