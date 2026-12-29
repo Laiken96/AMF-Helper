@@ -1,7 +1,117 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T13:47:30Z",
+  "updatedAt": "2026-12-29T14:47:26Z",
   "items": [
+    {
+      "id": "f8e055609520f815",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50909762/steelers-not-professionally-run-organization",
+      "title": "Jeff Saturday: These Steelers are 'not a professionally run organization'",
+      "summary": null,
+      "publishedAt": "2026-12-29T14:39:05Z",
+      "teamIds": [
+        "23"
+      ]
+    },
+    {
+      "id": "3aca05a08ea1d5f3",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50909579/cam-skattebo-downplays-john-harbaugh-sideline-exchange",
+      "title": "Giants' Cam Skattebo downplays MNF sideline exchange with John Harbaugh",
+      "summary": "Giants RB Cam Skattebo dismissed his sideline interaction with John Harbaugh as \"nothing too crazy,\" saying the moment was a \"player-coach\" exchange.",
+      "publishedAt": "2026-12-29T14:34:26Z",
+      "teamIds": [
+        "19"
+      ]
+    },
+    {
+      "id": "a9f640729fb132fe",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/vikings-kevin-oconnell-problem-kirk-cousins-trade-nfl-playoffs-2026",
+      "title": "Vikings have a Kevin O'Connell problem, and Kirk Cousins' struggles are only making it worse",
+      "summary": "Kirk Cousins' struggles are only part of the problem in Minnesota, where Kevin O'Connell's stubborn offensive approach is wasting an elite defense",
+      "publishedAt": "2026-12-29T14:17:37Z",
+      "teamIds": [
+        "16"
+      ]
+    },
+    {
+      "id": "dfd954fb0cba6e31",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50909618/lions-jahmyr-gibbs-suffer-hip-contusion-late-mnf-win",
+      "title": "Lions' Jahmyr Gibbs suffers hip contusion late in MNF win",
+      "summary": "Lions running back Jahmyr Gibbs suffered a hip contusion late in Monday night's win over the Giants.",
+      "publishedAt": "2026-12-29T14:15:36Z",
+      "teamIds": [
+        "8"
+      ]
+    },
+    {
+      "id": "8010fb9be830e7f0",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-17-2026-nfl-power-rankings",
+      "title": "PFT's Week 17 2026 NFL power rankings",
+      "summary": "There's a new sheriff in town.",
+      "publishedAt": "2026-12-29T14:13:51Z",
+      "teamIds": []
+    },
+    {
+      "id": "012668c687bd797d",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/lions-wr-isaac-teslaa-benched-violating-team-rules-dan-campbell",
+      "title": "Lions WR Isaac TeSlaa benched for 'Monday Night Football' for violating team rules, per Dan Campbell",
+      "summary": "TeSlaa was a healthy scratch against New York despite not appearing on the injury report, and Campbell explained the decision after Detroit's win",
+      "publishedAt": "2026-12-29T14:10:43Z",
+      "teamIds": [
+        "8"
+      ]
+    },
+    {
+      "id": "72581c33fe1e505a",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50909557/amon-ra-st-brown-talks-playing-broken-rib-lions-win",
+      "title": "Amon-Ra St. Brown talks about playing through a broken rib in Lions' win",
+      "summary": null,
+      "publishedAt": "2026-12-29T14:10:24Z",
+      "teamIds": [
+        "8"
+      ]
+    },
+    {
+      "id": "e1d612a98c857b69",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-ties-barry-sanders-lions-record-of-91-rushing-first-downs-in-a-season",
+      "title": "Jahmyr Gibbs ties Barry Sanders' Lions record of 91 rushing first downs in a season",
+      "summary": "Lions running back Jahmyr Gibbs is, like Lions running back Barry Sanders before him, best known for highlight-reel runs.",
+      "publishedAt": "2026-12-29T14:10:22Z",
+      "teamIds": [
+        "8"
+      ]
+    },
+    {
+      "id": "aa5ea9633794653c",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/lions-bears-nfc-north-title-college-football-coaching-hires-nfl-mock-draft",
+      "title": "Lions, Bears set for NFC North title clash; grading 24 college football coaching hires; NFL mock draft",
+      "summary": "Plus, USC five-star freshman Luke Wafle is expected to enter the transfer portal",
+      "publishedAt": "2026-12-29T13:50:50Z",
+      "teamIds": [
+        "3",
+        "8"
+      ]
+    },
+    {
+      "id": "c2abeb0c42738d64",
+      "source": "cbs",
+      "url": "https://cbssports.com/betting/news/nfl-odds-picks-predictions-week-17-2026",
+      "title": "Week 17 NFL odds, picks, predictions: Computer model backs Steelers and Eagles",
+      "summary": "SportsLine's advanced model has simulated every game on the Week 17 NFL schedule 10,000 times and locked in its NFL best bets today",
+      "publishedAt": "2026-12-29T13:45:13Z",
+      "teamIds": [
+        "21",
+        "23"
+      ]
+    },
     {
       "id": "299c0c01b34359ba",
       "source": "pft",
@@ -594,6 +704,18 @@
       "teamIds": [
         "17",
         "20"
+      ]
+    },
+    {
+      "id": "0a068adc6b2dbaec",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/lions-vs-giants-prediction-odds-how-to-watch-mnf",
+      "title": "Lions vs. Giants prediction: Can New York's banged-up defense slow down high-powered Detroit",
+      "summary": "Detroit fights to stay in the NFC North hunt despite a rash of injuries, while New York puts its NFC East lead on the line at Ford Field",
+      "publishedAt": "2026-12-29T00:17:02Z",
+      "teamIds": [
+        "8",
+        "19"
       ]
     },
     {
@@ -1564,130 +1686,6 @@
       "teamIds": [
         "8",
         "19"
-      ]
-    },
-    {
-      "id": "15291e5068279da0",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jeremiyah-love-sundays-game-a-good-glimpse-of-what-i-can-do",
-      "title": "Jeremiyah Love: Sunday's game \"a good glimpse\" of what I can do",
-      "summary": "Cardinals rookie running back Jeremiyah Love said last week that he wanted to \"go out and be Jeremiyah Love\" in his return from missing six games with an ankle injury and he looked like the player Arizona was hoping to get with the third overall pick.",
-      "publishedAt": "2026-12-28T15:34:37Z",
-      "teamIds": [
-        "22"
-      ]
-    },
-    {
-      "id": "f1a5c22e2f3aa2ef",
-      "source": "cbs",
-      "url": "https://cbssports.com/betting/news/lions-vs-giants-odds-picks-player-props-experts-nfl-week-16-best-bets-for-monday-night-football-battle",
-      "title": "Lions vs. Giants odds, NFL Week 16 picks, player props: Expert's best bets for Monday Night Football matchup",
-      "summary": "CBS Sports NFL expert Will Brinson shares his top picks and props for Monday Night Football as the Lions host the Giants",
-      "publishedAt": "2026-12-28T15:31:44Z",
-      "teamIds": [
-        "8",
-        "19"
-      ]
-    },
-    {
-      "id": "77a8c17c217767e0",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jason-garrett-suggests-that-jerry-jones-should-hire-mike-tomlin",
-      "title": "Jason Garrett suggests that Jerry Jones should hire Mike Tomlin",
-      "summary": "With Cowboys owner and G.M.",
-      "publishedAt": "2026-12-28T15:31:16Z",
-      "teamIds": [
-        "6"
-      ]
-    },
-    {
-      "id": "b6256187afe371c4",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50900973/jaxon-smith-njigba-week-16-fantasy-recap",
-      "title": "Jaxon Smith-Njigba's Week 16 fantasy recap",
-      "summary": null,
-      "publishedAt": "2026-12-28T15:28:06Z",
-      "teamIds": []
-    },
-    {
-      "id": "619d34dd0cb574e1",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-browns-dt-maliek-collins-tore-his-achilles",
-      "title": "Report: Browns DT Maliek Collins tore his Achilles",
-      "summary": "Browns head coach Todd Monken said on Sunday that defensive tackle Maliek Collins would go for further tests on his injured Achilles on Monday and they have reportedly brought back bad news.",
-      "publishedAt": "2026-12-28T15:16:24Z",
-      "teamIds": [
-        "5"
-      ]
-    },
-    {
-      "id": "58a99fbe43e4616f",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/playoff-odds-have-patriots-and-steelers-in-browns-out",
-      "title": "Playoff odds have Patriots and Steelers in, Browns out",
-      "summary": "In the three-team race for the final two AFC playoff spots, the Browns look like the odd team out.",
-      "publishedAt": "2026-12-28T15:11:12Z",
-      "teamIds": [
-        "5",
-        "17",
-        "23"
-      ]
-    },
-    {
-      "id": "9e9084f78093f22e",
-      "source": "espn",
-      "url": "https://espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
-      "title": "Fantasy football buzz: Gibbs continues MVP-level season and other MNF takeaways",
-      "summary": "Fantasy takeaways from Week 16, concluding with a tough MNF battle between Detroit and the Giants.",
-      "publishedAt": "2026-12-28T14:53:04Z",
-      "teamIds": [
-        "8",
-        "19"
-      ]
-    },
-    {
-      "id": "8afdf9c30ea22320",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50900671/giants-vs-lions-watch-monday-night-football-week-16",
-      "title": "Giants vs. Lions: Where to watch 'Monday Night Football'",
-      "summary": "Here's what to know about the Week 16 matchup.",
-      "publishedAt": "2026-12-28T14:52:11Z",
-      "teamIds": [
-        "8",
-        "19"
-      ]
-    },
-    {
-      "id": "811a2ef52995036f",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/brock-purdys-subpar-day-tightens-mvp-race-with-josh-allen",
-      "title": "Brock Purdy's subpar day tightens MVP race with Josh Allen",
-      "summary": "In recent weeks, 49ers quarterback Brock Purdy had become the clear favorite for NFL MVP.",
-      "publishedAt": "2026-12-28T14:50:54Z",
-      "teamIds": [
-        "25"
-      ]
-    },
-    {
-      "id": "9b19469030d8c89f",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50900521/is-there-chance-dak-prescott-leaves-cowboys-offseason",
-      "title": "Is there a chance Dak Prescott leaves the Cowboys this offseason?",
-      "summary": null,
-      "publishedAt": "2026-12-28T14:39:10Z",
-      "teamIds": [
-        "6"
-      ]
-    },
-    {
-      "id": "d1e49e4b0ee308f8",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/jerry-jones-dallas-cowboys-coaching-change-7-candidates",
-      "title": "Jerry Jones says Bill Parcells-like hire may be 'great idea:' 7 coaches Cowboys should consider",
-      "summary": "Current Cowboys coach Brian Schottenheimer's .391 winning percentage is the second-worst in franchise history, behind only Dave Campo's .313. After Campo, Jones hired Parcells",
-      "publishedAt": "2026-12-28T14:35:37Z",
-      "teamIds": [
-        "6"
       ]
     }
   ]
