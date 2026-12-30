@@ -1,7 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T03:47:24Z",
+  "updatedAt": "2026-12-30T07:47:24Z",
   "items": [
+    {
+      "id": "87e53cbe775f1b40",
+      "source": "espn",
+      "url": "https://espn.com/espn/story/_/id/50918147/kingsley-enagbare-nfl-week-16-jaxon-smith-njigba-history",
+      "title": "Will the New York Jets be able to hold onto Enagbare in the NFL offseason?",
+      "summary": "The New York Jets may be out of postseason contention, but Kingsley Enagbare's stock is only going up after a huge performance in a comfortable win over the New England Patriots.",
+      "publishedAt": "2026-12-30T07:35:16Z",
+      "teamIds": [
+        "20",
+        "26"
+      ]
+    },
     {
       "id": "fd25b94eeccaba9c",
       "source": "pft",
@@ -1603,19 +1615,6 @@
       "summary": "The organization known for hanging banners has a new move — trapping opposing quarterbacks under the flag before the national anthem.",
       "publishedAt": "2026-12-29T04:48:22Z",
       "teamIds": []
-    },
-    {
-      "id": "c7a8fe7bcf5df8a5",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/nfl-playoff-picture-2026-updated-afc-nfc-standings-bears-broncos-lions",
-      "title": "NFL playoff picture 2026: Updated AFC, NFC standings as Bears, Broncos, Lions clinch postseason berths",
-      "summary": "A comprehensive look at all seven seeds in the AFC and NFC and the teams on the outside looking in",
-      "publishedAt": "2026-12-29T04:38:39Z",
-      "teamIds": [
-        "3",
-        "7",
-        "8"
-      ]
     }
   ]
 }
