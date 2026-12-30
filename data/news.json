@@ -1,7 +1,84 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T22:47:25Z",
+  "updatedAt": "2026-12-30T23:45:32Z",
   "items": [
+    {
+      "id": "d50fd9adde16f1cb",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50923870/zach-ertz-disappointed-not-set-eagles-record-home",
+      "title": "Zach Ertz disappointed not to set Eagles record at home, frustrated with role",
+      "summary": "TE Zach Ertz on Wednesday expressed disappointment about not getting the chance to break the Eagles receptions record at home last week.",
+      "publishedAt": "2026-12-30T23:22:19Z",
+      "teamIds": [
+        "21"
+      ]
+    },
+    {
+      "id": "a9d1b7eaa8a91956",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-evans-deebo-samuel-did-not-practice-wednesday",
+      "title": "Mike Evans, Deebo Samuel did not practice Wednesday",
+      "summary": "The 49ers played without wide receivers Mike Evans and Deebo Samuel in last Sunday's loss to the Chiefs and both players remained out of practice on Wednesday.",
+      "publishedAt": "2026-12-30T23:18:36Z",
+      "teamIds": [
+        "12",
+        "25"
+      ]
+    },
+    {
+      "id": "ff804d353ea55547",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/bengals-sign-cb-jalen-davis-to-active-roster-from-the-practice-squad",
+      "title": "Bengals sign CB Jalen Davis to active roster from the practice squad",
+      "summary": "The Bengals signed cornerback Jalen Davis off the practice squad to the active roster, the team announced Wednesday.",
+      "publishedAt": "2026-12-30T23:15:53Z",
+      "teamIds": [
+        "4"
+      ]
+    },
+    {
+      "id": "9709f7d6f9e29587",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-wr-isaac-teslaa-says-mondays-benching-was-because-he-overslept-and-missed-a-team-meeting",
+      "title": "Lions WR Isaac TeSlaa says Monday's benching was because he overslept and missed a team meeting",
+      "summary": "Lions wide receiver Isaac TeSlaa shed some more light on why he was inactive for Monday night's win over the Giants during a session with reporters on Wednesday.",
+      "publishedAt": "2026-12-30T23:09:50Z",
+      "teamIds": [
+        "8",
+        "19"
+      ]
+    },
+    {
+      "id": "0e35aa211e114442",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/zach-ertz-i-was-disappointed-last-thursday-but-want-to-turn-the-page",
+      "title": "Zach Ertz: I was disappointed last Thursday, but want to turn the page",
+      "summary": "Eagles tight end Zach Ertz said on Wednesday he wants to \"turn the page\" from discussion about not breaking the Eagles' franchise reception record last Thursday.",
+      "publishedAt": "2026-12-30T23:02:32Z",
+      "teamIds": [
+        "21"
+      ]
+    },
+    {
+      "id": "c9390d55d7a4fecf",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/bucky-irving-calls-tampa-home-in-a-social-media-post",
+      "title": "Bucky Irving calls Tampa \"home\" in a social media post",
+      "summary": "Bucky Irving may . . . or may not play again this season.",
+      "publishedAt": "2026-12-30T23:00:07Z",
+      "teamIds": []
+    },
+    {
+      "id": "3aff459e7c7057c0",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50923654/saints-qb-shough-placed-ir-remain-starter-2027",
+      "title": "Saints QB Tyler Shough placed on IR, to remain starter in '27, says Kellen Moore",
+      "summary": "The Saints placed QB Tyler Shough on injured reserve Wednesday, ending his season, but head coach Kellen Moore says Shough will remain the team's starter in 2027.",
+      "publishedAt": "2026-12-30T22:57:40Z",
+      "teamIds": [
+        "18"
+      ]
+    },
     {
       "id": "1a95e76d5cd7a666",
       "source": "pft",
@@ -22,6 +99,17 @@
       "publishedAt": "2026-12-30T22:25:19Z",
       "teamIds": [
         "19"
+      ]
+    },
+    {
+      "id": "1f4a5f67c2cc1341",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/cowboys-george-pickens-fined-violating-media-policy-report",
+      "title": "Cowboys' George Pickens fined $100,000 for violating NFL's media policy, per report",
+      "summary": "The wideout reportedly hasn't spoken to reporters in over a month",
+      "publishedAt": "2026-12-30T22:17:40Z",
+      "teamIds": [
+        "6"
       ]
     },
     {
@@ -918,6 +1006,17 @@
       ]
     },
     {
+      "id": "c35f6eda80f9d5b4",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/giants-explore-qb-market-aaron-rodgers-tua-tagovailoa-j-j-mccarthy-injury",
+      "title": "Should Giants explore QB market? Aaron Rodgers, Tua Tagovailoa among possibilities after J.J. McCarthy injury",
+      "summary": "Jameis Winston will start New York's Week 17 matchup against Dallas",
+      "publishedAt": "2026-12-30T13:16:59Z",
+      "teamIds": [
+        "19"
+      ]
+    },
+    {
       "id": "ff5cfcbf77207784",
       "source": "cbs",
       "url": "https://cbssports.com/nfl/news/ranking-nfl-mvp-candidates-into-tiers-seven-finalists",
@@ -1544,89 +1643,6 @@
       "title": "Super Bowl LXI odds: All 32 teams' odds to win the championship",
       "summary": "Every NFL team's win total, as well as odds to win the division, the conference and Super Bowl LXI.",
       "publishedAt": "2026-12-29T20:25:20Z",
-      "teamIds": []
-    },
-    {
-      "id": "307876b8976162a8",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/cardinals-fire-gm-monti-ossenfort-2026",
-      "title": "Cardinals fire GM Monti Ossenfort after four seasons as Arizona prepares for major offseason overhaul",
-      "summary": "Arizona went 19-47 during Ossenfort's tenure and now faces a pivotal offseason that could reshape the franchise from the front office to the quarterback position",
-      "publishedAt": "2026-12-29T20:05:42Z",
-      "teamIds": [
-        "22"
-      ]
-    },
-    {
-      "id": "200a5d920c3934d7",
-      "source": "espn",
-      "url": "https://espn.com/fantasy/football/story/_/id/49869566/2026-fantasy-football-expected-fantasy-points-xfp-qb",
-      "title": "Expected fantasy points (xFP): 2026 leaderboard for QBs",
-      "summary": "xFP focuses solely on opportunity. Here are the leaders for 2026.",
-      "publishedAt": "2026-12-29T20:04:54Z",
-      "teamIds": []
-    },
-    {
-      "id": "33cf91fb12b5eb9b",
-      "source": "espn",
-      "url": "https://espn.com/fantasy/football/story/_/id/49869631/2026-fantasy-football-expected-fantasy-points-xfp-rb",
-      "title": "Expected fantasy points (xFP): 2026 leaderboard for RBs",
-      "summary": "xFP focuses solely on opportunity. Here are the leaders for 2026.",
-      "publishedAt": "2026-12-29T20:04:49Z",
-      "teamIds": []
-    },
-    {
-      "id": "a87076e256e75b81",
-      "source": "espn",
-      "url": "https://espn.com/fantasy/football/story/_/id/49869463/2026-fantasy-football-expected-points-xfpa-position-qb-rb-wr-te",
-      "title": "2026 expected fantasy points against (xFPA) by position",
-      "summary": "Measuring the best defenses against specific positions by using expected points vs. actual fantasy production.",
-      "publishedAt": "2026-12-29T20:04:31Z",
-      "teamIds": []
-    },
-    {
-      "id": "645e6b951c152925",
-      "source": "espn",
-      "url": "https://espn.com/fantasy/football/story/_/id/50911352/most-common-players-fantasy-football-playoff-final-team",
-      "title": "Gibbs, Hubbard among most common players on rosters of fantasy football finalists",
-      "summary": "Tristan H. Cockcroft highlights the players found on the highest percentage of teams in ESPN Fantasy championships.",
-      "publishedAt": "2026-12-29T20:01:21Z",
-      "teamIds": []
-    },
-    {
-      "id": "af1eb0bdc5b525e0",
-      "source": "espn",
-      "url": "https://espn.com/fantasy/football/story/_/id/49869668/2026-fantasy-football-expected-fantasy-points-xfp-te",
-      "title": "Expected fantasy points (xFP): 2026 leaderboard for TEs",
-      "summary": "xFP focuses solely on opportunity. Here are the leaders for 2026.",
-      "publishedAt": "2026-12-29T20:00:06Z",
-      "teamIds": []
-    },
-    {
-      "id": "5d67837c042d9f80",
-      "source": "espn",
-      "url": "https://espn.com/fantasy/football/story/_/id/49869659/fantasy-football-2026-expected-fantasy-points-xfp-wr",
-      "title": "Expected fantasy points (xFP): 2026 leaderboard for WRs",
-      "summary": "xFP focuses solely on opportunity. Here are the leaders for 2026.",
-      "publishedAt": "2026-12-29T19:59:04Z",
-      "teamIds": []
-    },
-    {
-      "id": "a5d77d6ddb02ae3c",
-      "source": "espn",
-      "url": "https://espn.com/fantasy/football/story/_/id/49954186/fantasy-football-rankings-consistency-ratings-start-sit-value",
-      "title": "Fantasy football consistency ratings: 2024 to 2026",
-      "summary": "The consistency ratings weigh both how consistent and how start-worthy players have been from 2024 to 2026.",
-      "publishedAt": "2026-12-29T19:56:38Z",
-      "teamIds": []
-    },
-    {
-      "id": "5981c1b08209b3c6",
-      "source": "espn",
-      "url": "https://espn.com/fantasy/football/story/_/id/47879765/fantasy-football-2026-defensive-depth-charts",
-      "title": "Fantasy football 2026 defensive depth charts",
-      "summary": "Your guide to each NFL team's most valuable fantasy defensive players for the 2026 season.",
-      "publishedAt": "2026-12-29T19:55:23Z",
       "teamIds": []
     }
   ]
