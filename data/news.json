@@ -1,7 +1,30 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T01:47:33Z",
+  "updatedAt": "2026-12-30T02:47:26Z",
   "items": [
+    {
+      "id": "2817a3d8502271ca",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/stefon-diggs-treylon-burks-listed-as-non-participants-tuesday",
+      "title": "Stefon Diggs, Treylon Burks listed as non-participants Tuesday",
+      "summary": "The Commanders did not practice Tuesday, but they were required to release an estimated injury report ahead of Saturday's game against the Jaguars.",
+      "publishedAt": "2026-12-30T02:31:07Z",
+      "teamIds": [
+        "30",
+        "28"
+      ]
+    },
+    {
+      "id": "2b6146e9842da04d",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/trevor-lawrence-is-not-on-the-jaguars-injury-report",
+      "title": "Trevor Lawrence is not on the Jaguars' injury report",
+      "summary": "Trevor Lawrence is not on the Jaguars' first injury report of the week.",
+      "publishedAt": "2026-12-30T02:07:43Z",
+      "teamIds": [
+        "30"
+      ]
+    },
     {
       "id": "6eefd9b3a9cb853f",
       "source": "pft",
@@ -1593,27 +1616,6 @@
         "8",
         "19"
       ]
-    },
-    {
-      "id": "b3ba9ab8779b4b9e",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-lions-hold-on-to-defeat-giants-17-10",
-      "title": "Monday Night Football: Lions hold on to defeat Giants 17-10",
-      "summary": "Giants quarterback J.J. McCarthy injured his throwing hand on the final drive.",
-      "publishedAt": "2026-12-29T04:34:01Z",
-      "teamIds": [
-        "8",
-        "19"
-      ]
-    },
-    {
-      "id": "0e35b756a020f34f",
-      "source": "espn",
-      "url": "https://espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances",
-      "title": "Live tracking 2026 NFL playoff picture after Week 16: Bracket, seeds, draft order",
-      "summary": "We're following the NFL playoff picture and tight races, plus the projected draft order. Which teams will make the postseason field?",
-      "publishedAt": "2026-12-29T04:31:58Z",
-      "teamIds": []
     }
   ]
 }
