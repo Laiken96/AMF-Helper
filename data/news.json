@@ -1,12 +1,113 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T14:47:38Z",
+  "updatedAt": "2026-12-30T15:47:22Z",
   "items": [
+    {
+      "id": "f88488da30ce1958",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50920185/jordan-rodgers-calls-giants-sign-brother-aaron",
+      "title": "Jordan Rodgers calls for the Giants to sign his brother Aaron",
+      "summary": null,
+      "publishedAt": "2026-12-30T15:45:50Z",
+      "teamIds": [
+        "19"
+      ]
+    },
+    {
+      "id": "10207690509ce6cc",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/micah-parsons-explains-his-decision-to-not-speak-to-reporters-after-loss-to-bears",
+      "title": "Micah Parsons explains his decision to not speak to reporters after loss to Bears",
+      "summary": "After each of Green Bay's last two losses (to the Bills and the Bears), linebacker Micah Parsons chose not to speak to reporters.",
+      "publishedAt": "2026-12-30T15:37:19Z",
+      "teamIds": [
+        "2",
+        "3"
+      ]
+    },
+    {
+      "id": "188ed1cd406ec97b",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50920079/cowboys-hire-kirby-smart-head-coach",
+      "title": "Jordan Rodgers: Cowboys should hire Kirby Smart as head coach",
+      "summary": null,
+      "publishedAt": "2026-12-30T15:25:43Z",
+      "teamIds": [
+        "6"
+      ]
+    },
+    {
+      "id": "f1e2f6db5d1351c8",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/dolphins-sign-tyrique-stevenson-to-53-man-roster",
+      "title": "Dolphins sign Tyrique Stevenson to 53-man roster",
+      "summary": "Tyrique Stevenson appears to be heading toward making his Dolphins debut.",
+      "publishedAt": "2026-12-30T15:18:40Z",
+      "teamIds": [
+        "15"
+      ]
+    },
+    {
+      "id": "e42edf8c817701b1",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50920049/does-eli-manning-deserve-the-hall-fame",
+      "title": "Does Eli Manning deserve to be in the Hall of Fame?",
+      "summary": null,
+      "publishedAt": "2026-12-30T15:08:12Z",
+      "teamIds": [
+        "19"
+      ]
+    },
+    {
+      "id": "3135163e6a1b265d",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/nfl-week-17-qb-power-rankings-patrick-mahomes-sam-darnold",
+      "title": "Week 17 QB Power Rankings: Patrick Mahomes, Sam Darnold climb upwards as playoffs near",
+      "summary": "Plus, where does Cade Klubnik enter the rankings ahead of what will likely be his first start for the Jets?",
+      "publishedAt": "2026-12-30T15:02:58Z",
+      "teamIds": [
+        "20"
+      ]
+    },
+    {
+      "id": "1f7bc3bdd70a54cf",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/bears-ben-johnson-not-happy-packers-zaire-franklin-kyle-monangai-injury",
+      "title": "Ben Johnson 'not happy' with Zaire Franklin's actions that led to Kyle Monangai's injury",
+      "summary": "Monangai suffered a sprained MCL and will miss 2-4 weeks, while the Packers linebacker faces a likely fine rather than a suspension for holding on after the whistle",
+      "publishedAt": "2026-12-30T15:01:47Z",
+      "teamIds": [
+        "9"
+      ]
+    },
+    {
+      "id": "a4b11bf2affeced9",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/upset-alert-nfl-week-17-can-jameis-winston-propel-giants-vikings-vulnerable",
+      "title": "Upset alert for NFL Week 17: Can Jameis Winston propel Giants over Cowboys? Vikings vulnerable",
+      "summary": "Plus, more misery for the Mike McCarthy-led Steelers in Nashville",
+      "publishedAt": "2026-12-30T15:01:15Z",
+      "teamIds": [
+        "6",
+        "16",
+        "19",
+        "23"
+      ]
+    },
+    {
+      "id": "952e2a3d1ba80d7c",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/uspto-final-refusal-blocks-caleb-williams-from-iceman-trademark",
+      "title": "USPTO \"final refusal\" blocks Caleb Williams from \"Iceman\" trademark",
+      "summary": "The Iceman continues to be frozen out by the feds.",
+      "publishedAt": "2026-12-30T14:45:31Z",
+      "teamIds": []
+    },
     {
       "id": "2fc4d43afef95d47",
       "source": "espn",
       "url": "https://espn.com/video/clip/_/id/50919824/most-blame-vikings-offensive-struggles",
-      "title": "Who's most at blame for Vikings' offensive struggles?",
+      "title": "Who's most to blame for Vikings' offensive struggles?",
       "summary": null,
       "publishedAt": "2026-12-30T14:25:58Z",
       "teamIds": [
@@ -17,8 +118,8 @@
       "id": "5ee3f102b4f60abf",
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50919778/source-aaron-rodgers-qbs-considered-giants",
-      "title": "Source: Aaron Rodgers among contingency QBs considered by injury-plagued Giants",
-      "summary": "The New York Giants are considering all options in their pursuit to add another quarterback, with Aaron Rodgers among them, a source told ESPN.",
+      "title": "Sources: Aaron Rodgers among contingency QBs considered by injury-plagued Giants",
+      "summary": "The New York Giants are considering all options in their pursuit to add another quarterback, with Aaron Rodgers among them, a sources told ESPN and NFL Network.",
       "publishedAt": "2026-12-30T14:25:03Z",
       "teamIds": [
         "19",
@@ -1013,6 +1114,18 @@
       "teamIds": []
     },
     {
+      "id": "00cae1fc5cc02739",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/priscos-nfl-week-17-power-rankings-seahawks-49ers-super-bowl",
+      "title": "Prisco's NFL Week 17 Power Rankings: Seahawks surge back, but can they challenge the 49ers?",
+      "summary": "From first to worst, Pete Prisco ranks every NFL team after a busy Week 16 of action and major changes in the playoff picture for both the NFC and AFC",
+      "publishedAt": "2026-12-29T17:53:20Z",
+      "teamIds": [
+        "26",
+        "25"
+      ]
+    },
+    {
       "id": "4b9b0533f46de7d9",
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50910974/lions-safety-branch-doing-good-collision-vs-giants",
@@ -1483,121 +1596,6 @@
       "publishedAt": "2026-12-29T14:10:24Z",
       "teamIds": [
         "8"
-      ]
-    },
-    {
-      "id": "e1d612a98c857b69",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-ties-barry-sanders-lions-record-of-91-rushing-first-downs-in-a-season",
-      "title": "Jahmyr Gibbs ties Barry Sanders' Lions record of 91 rushing first downs in a season",
-      "summary": "Lions running back Jahmyr Gibbs is, like Lions running back Barry Sanders before him, best known for highlight-reel runs.",
-      "publishedAt": "2026-12-29T14:10:22Z",
-      "teamIds": [
-        "8"
-      ]
-    },
-    {
-      "id": "aa5ea9633794653c",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/lions-bears-nfc-north-title-college-football-coaching-hires-nfl-mock-draft",
-      "title": "Lions, Bears set for NFC North title clash; grading 24 college football coaching hires; NFL mock draft",
-      "summary": "Plus, USC five-star freshman Luke Wafle is expected to enter the transfer portal",
-      "publishedAt": "2026-12-29T13:50:50Z",
-      "teamIds": [
-        "3",
-        "8"
-      ]
-    },
-    {
-      "id": "c2abeb0c42738d64",
-      "source": "cbs",
-      "url": "https://cbssports.com/betting/news/nfl-odds-picks-predictions-week-17-2026",
-      "title": "Week 17 NFL odds, picks, predictions: Computer model backs Steelers and Eagles",
-      "summary": "SportsLine's advanced model has simulated every game on the Week 17 NFL schedule 10,000 times and locked in its NFL best bets today",
-      "publishedAt": "2026-12-29T13:45:13Z",
-      "teamIds": [
-        "21",
-        "23"
-      ]
-    },
-    {
-      "id": "299c0c01b34359ba",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/amon-ra-st-brown-is-second-player-in-nfl-history-with-five-straight-100-catch-seasons",
-      "title": "Amon-Ra St. Brown is second player in NFL history with five straight 100-catch seasons",
-      "summary": "Lions wide receiver Amon-Ra St.",
-      "publishedAt": "2026-12-29T13:44:41Z",
-      "teamIds": [
-        "8"
-      ]
-    },
-    {
-      "id": "6f6089baf6ed92aa",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/malik-nabers-clear-as-day-d-j-reed-pulled-my-jersey-dont-understand-why-there-was-no-pi-call",
-      "title": "Malik Nabers: \"Clear as day\" D.J. Reed pulled my jersey, don't understand why there was no PI call",
-      "summary": "As the Giants were trying to come back in the final minute of Monday night's 17-10 loss to the Lions, quarterback J.J.",
-      "publishedAt": "2026-12-29T13:30:24Z",
-      "teamIds": [
-        "8",
-        "19"
-      ]
-    },
-    {
-      "id": "510f49b27948d334",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50909475/how-concerning-jj-mccarthy-thumb-injury",
-      "title": "How concerning is J.J. McCarthy's thumb injury?",
-      "summary": null,
-      "publishedAt": "2026-12-29T13:29:00Z",
-      "teamIds": [
-        "19"
-      ]
-    },
-    {
-      "id": "3ebce611dd47e15d",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/nfl-coach-hot-seat-rankings-mike-mccarthy-steelers-2026",
-      "title": "NFL coaches on the hot seat, ranked: Mike McCarthy, Steelers face critical final stretch",
-      "summary": "Aaron Glenn bought himself breathing room in New York, but several high-profile coaches face uncertain futures as playoff expectations clash with disappointing seasons",
-      "publishedAt": "2026-12-29T13:20:06Z",
-      "teamIds": [
-        "23"
-      ]
-    },
-    {
-      "id": "b37941e03b9258f7",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/brian-branch-had-torso-back-evaluated-at-hospital-and-is-in-concussion-protocol",
-      "title": "Brian Branch had torso, back evaluated at hospital and is in concussion protocol",
-      "summary": "Lions safety Brian Branch was taken to the hospital after being injured on the final play of the first half of Monday night's 17-10 win over the Giants.",
-      "publishedAt": "2026-12-29T13:16:46Z",
-      "teamIds": [
-        "8",
-        "19"
-      ]
-    },
-    {
-      "id": "94e7c76d03f218b1",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/nfl-joe-burrow-video-american-flag-bengals-colts-2026",
-      "title": "NFL nightmare fuel: Video shows Joe Burrow getting stuck under gigantic American flag before facing Colts",
-      "summary": "The Bengals quarterback spent more than 90 seconds trapped beneath a massive American flag before escaping and throwing four touchdowns",
-      "publishedAt": "2026-12-29T13:04:25Z",
-      "teamIds": [
-        "4",
-        "11"
-      ]
-    },
-    {
-      "id": "e29d853cf878f3d8",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/buccaneers-lb-josiah-trotter-tore-his-acl-days-after-his-brother-suffered-same-injury",
-      "title": "Buccaneers LB Josiah Trotter tore his ACL days after his brother suffered same injury",
-      "summary": "Week 17 was a rough one for the Trotter family.",
-      "publishedAt": "2026-12-29T12:59:10Z",
-      "teamIds": [
-        "27"
       ]
     }
   ]
