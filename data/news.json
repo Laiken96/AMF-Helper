@@ -1,7 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T02:47:26Z",
+  "updatedAt": "2026-12-30T03:47:24Z",
   "items": [
+    {
+      "id": "fd25b94eeccaba9c",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-network-reporter-retracts-portion-of-george-pickens-report",
+      "title": "NFL Network reporter retracts portion of George Pickens report",
+      "summary": "The reasons for the first-drive benching of Cowboys receiver George Pickens in the Week 15 loss to the Rams became an unexpected topic of discussion, and controversy, on Tuesday.",
+      "publishedAt": "2026-12-30T03:24:02Z",
+      "teamIds": [
+        "6",
+        "14"
+      ]
+    },
     {
       "id": "2817a3d8502271ca",
       "source": "pft",
@@ -1603,18 +1615,6 @@
         "3",
         "7",
         "8"
-      ]
-    },
-    {
-      "id": "c5770f93ac2b9f37",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50906673/lions-fend-giants-wild-win-mnf",
-      "title": "Lions fend off Giants for wild win on MNF",
-      "summary": null,
-      "publishedAt": "2026-12-29T04:34:18Z",
-      "teamIds": [
-        "8",
-        "19"
       ]
     }
   ]
