@@ -6,7 +6,7 @@
   "baselineFrom": "2027-01-07T05:00:00Z",
   "baseline": null,
   "current": {
-    "takenAt": "2026-12-30T20:47:30Z",
+    "takenAt": "2026-12-30T21:47:34Z",
     "games": [
       {
         "gameId": "401873172",
@@ -44,7 +44,7 @@
             "roles": [
               "rushing"
             ],
-            "status": "Questionable"
+            "status": null
           },
           {
             "athleteId": "4241416",
@@ -204,7 +204,7 @@
               "qb",
               "passing"
             ],
-            "status": "Injured Reserve"
+            "status": null
           },
           {
             "athleteId": "4685702",
@@ -636,7 +636,7 @@
             "roles": [
               "rushing"
             ],
-            "status": null
+            "status": "Questionable"
           },
           {
             "athleteId": "4869645",
@@ -1020,6 +1020,17 @@
             "status": null
           },
           {
+            "athleteId": "4259553",
+            "name": "Stetson Bennett IV",
+            "pos": "QB",
+            "teamId": "14",
+            "teamAbbr": "LAR",
+            "roles": [
+              "qb"
+            ],
+            "status": "Suspension"
+          },
+          {
             "athleteId": "4426515",
             "name": "Puka Nacua",
             "pos": "WR",
@@ -1102,7 +1113,7 @@
               "qb",
               "passing"
             ],
-            "status": "Out"
+            "status": "Injured Reserve"
           },
           {
             "athleteId": "4361370",
