@@ -6,7 +6,7 @@
   "baselineFrom": "2026-12-31T05:00:00Z",
   "baseline": null,
   "current": {
-    "takenAt": "2026-12-31T00:10:30Z",
+    "takenAt": "2026-12-31T00:40:33Z",
     "games": [
       {
         "gameId": "401873156",
@@ -862,7 +862,7 @@
             "roles": [
               "rushing"
             ],
-            "status": "Questionable"
+            "status": null
           }
         ]
       },
