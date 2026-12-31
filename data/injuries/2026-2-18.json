@@ -6,7 +6,7 @@
   "baselineFrom": "2027-01-07T05:00:00Z",
   "baseline": null,
   "current": {
-    "takenAt": "2026-12-31T21:56:33Z",
+    "takenAt": "2026-12-31T22:47:24Z",
     "games": [
       {
         "gameId": "401873172",
@@ -340,7 +340,7 @@
             "roles": [
               "rushing"
             ],
-            "status": null
+            "status": "Questionable"
           },
           {
             "athleteId": "4036378",
@@ -363,7 +363,7 @@
             "roles": [
               "rushing"
             ],
-            "status": null
+            "status": "Questionable"
           },
           {
             "athleteId": "4248528",
@@ -636,7 +636,7 @@
             "roles": [
               "rushing"
             ],
-            "status": "Questionable"
+            "status": null
           },
           {
             "athleteId": "4869645",
@@ -648,17 +648,6 @@
               "receiving"
             ],
             "status": null
-          },
-          {
-            "athleteId": "4240391",
-            "name": "Tommy DeVito",
-            "pos": "QB",
-            "teamId": "17",
-            "teamAbbr": "NE",
-            "roles": [
-              "qb"
-            ],
-            "status": "Questionable"
           },
           {
             "athleteId": "4427095",
@@ -942,7 +931,7 @@
             "roles": [
               "receiving"
             ],
-            "status": null
+            "status": "Questionable"
           },
           {
             "athleteId": "4373626",
