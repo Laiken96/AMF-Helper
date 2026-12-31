@@ -1,7 +1,165 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T13:47:27Z",
+  "updatedAt": "2026-12-31T14:47:26Z",
   "items": [
+    {
+      "id": "a98d1e81344e459c",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/nfl-mvp-rankings-jaxon-smith-njigba-should-be-first-wr-to-win-award",
+      "title": "NFL MVP rankings: He won't, but Jaxon Smith-Njigba should become first WR to win award",
+      "summary": "Josh Allen and five other quarterbacks dominate the betting board, but a deep look at the contenders shows why the race should break from tradition",
+      "publishedAt": "2026-12-31T14:42:04Z",
+      "teamIds": []
+    },
+    {
+      "id": "79ce63ff3ce610ad",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50929118/bengals-rg-dalton-risner-hospitalized-knee-infection",
+      "title": "Bengals RG Dalton Risner hospitalized after emergency surgery for knee infection",
+      "summary": "Bengals right guard Dalton Risner needed emergency surgery ahead of Thursday's game against the Ravens because of a left knee infection.",
+      "publishedAt": "2026-12-31T14:41:44Z",
+      "teamIds": [
+        "4"
+      ]
+    },
+    {
+      "id": "7f0c01bed2d19d00",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/bengals-g-dalton-risner-had-surgery-to-clean-out-infection-in-knee",
+      "title": "Bengals G Dalton Risner had surgery to clean out infection in knee",
+      "summary": "Bengals right guard Dalton Risner has been ruled out for Thursday night's game against the Ravens with a knee injury and he had surgery on that knee this week.",
+      "publishedAt": "2026-12-31T14:41:37Z",
+      "teamIds": [
+        "33",
+        "4"
+      ]
+    },
+    {
+      "id": "3ce980607c09afb0",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50929110/get-ready-texans-vs-packers-monday-night-football",
+      "title": "Get ready for Texans vs. Packers on Monday Night Football",
+      "summary": null,
+      "publishedAt": "2026-12-31T14:31:37Z",
+      "teamIds": [
+        "9",
+        "34"
+      ]
+    },
+    {
+      "id": "0530c594215a2515",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/nfl-week-17-picks-experts-predictions-odds-ravens-at-bengals-tnf-lions-vs-bears",
+      "title": "NFL Week 17 picks: Experts split on Ravens at Bengals on 'TNF' and big Lions vs. Bears matchup",
+      "summary": "CBS Sports writers Jordan Dajani and Jared Dubin predict this weekend's top games",
+      "publishedAt": "2026-12-31T14:29:24Z",
+      "teamIds": [
+        "33",
+        "3",
+        "4",
+        "8"
+      ]
+    },
+    {
+      "id": "1b157de448ae4634",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jameis-winston-not-my-business-who-giants-bring-in-my-business-is-playing-my-best",
+      "title": "Jameis Winston: Not my business who Giants bring in, my business is playing my best",
+      "summary": "There's been a lot of discussion this week about who the Giants might bring in at quarterback, but they haven't actually added a player to the roster since J.J.",
+      "publishedAt": "2026-12-31T14:26:53Z",
+      "teamIds": [
+        "19"
+      ]
+    },
+    {
+      "id": "b4ae278092d44b3e",
+      "source": "espn",
+      "url": "https://espn.com/fantasy/football/story/_/id/50902429/fantasy-playbook-projections-lineup-locks-week-17-shadow",
+      "title": "Fantasy playbook: Week 17's lineup locks and projected scores for each game",
+      "summary": "An all-encompassing look at the matchups to exploit or avoid and lineup locks in fantasy, as well as projected scores for all NFL games.",
+      "publishedAt": "2026-12-31T14:15:05Z",
+      "teamIds": []
+    },
+    {
+      "id": "707e67ee7f2fa0cd",
+      "source": "espn",
+      "url": "https://espn.com/espn/story/_/id/50921183/2026-sports-biggest-topics",
+      "title": "Mike Tomlin's Minecraft city, LeBron's hole-in-one and the top moments of 2026",
+      "summary": "We're revisiting the moments, milestones and trends that generated buzz across the sports world in 2026.",
+      "publishedAt": "2026-12-31T14:14:25Z",
+      "teamIds": [
+        "12",
+        "17",
+        "28"
+      ]
+    },
+    {
+      "id": "e899b121d78e057a",
+      "source": "cbs",
+      "url": "https://cbssports.com/betting/news/nfl-odds-picks-predictions-best-bets-today-week-17-2026",
+      "title": "Week 17 NFL odds, picks, predictions: Computer model backs Steelers and Eagles",
+      "summary": "SportsLine's advanced model has simulated every game on the Week 17 NFL schedule 10,000 times and locked in its NFL best bets today",
+      "publishedAt": "2026-12-31T14:14:21Z",
+      "teamIds": [
+        "21",
+        "23"
+      ]
+    },
+    {
+      "id": "1170526d078e9e1b",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50923168/the-biggest-sports-moments-2026",
+      "title": "The biggest sports moments of 2026",
+      "summary": null,
+      "publishedAt": "2026-12-31T14:14:18Z",
+      "teamIds": []
+    },
+    {
+      "id": "d7088e931e735018",
+      "source": "cbs",
+      "url": "https://cbssports.com/betting/news/bengals-vs-ravens-odds-prediction-betting-preview-time-thursday-night-football-picks-best-bets-at-bet365",
+      "title": "Bengals vs. Ravens odds, prediction, betting preview, time: Thursday Night Football picks, best bets at bet365",
+      "summary": "Best bets and betting preview for Cincinnati Bengals vs. Baltimore Ravens for Thursday Night Football on New Year's Eve",
+      "publishedAt": "2026-12-31T14:13:05Z",
+      "teamIds": [
+        "33",
+        "4"
+      ]
+    },
+    {
+      "id": "e079d68d3a6b013f",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50928984/do-giants-need-add-veteran-qb-back-jameis-winston",
+      "title": "Do the Giants need to add a veteran QB to back up Jameis Winston?",
+      "summary": null,
+      "publishedAt": "2026-12-31T14:09:23Z",
+      "teamIds": [
+        "19"
+      ]
+    },
+    {
+      "id": "6f0a1c41c232d15b",
+      "source": "cbs",
+      "url": "https://cbssports.com/betting/news/week-17-nfl-betting-odds-lines-totals-spreads",
+      "title": "Week 17 NFL odds, lines, totals, spreads for every game, including Ravens-Bengals, Thursday Night Football",
+      "summary": "Check out the latest Week 17 NFL odds, spreads, moneylines and totals for all 16 games.",
+      "publishedAt": "2026-12-31T14:05:13Z",
+      "teamIds": [
+        "33",
+        "4"
+      ]
+    },
+    {
+      "id": "c38677740cb21dec",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/giants-explored-reunion-with-falcons-daniel-jones-j-j-mccarthy-injury",
+      "title": "Giants explored reunion with former starter Daniel Jones after J.J. McCarthy injury, per report",
+      "summary": "Jones was elevated to Atlanta's 53-man roster on Wednesday",
+      "publishedAt": "2026-12-31T14:02:35Z",
+      "teamIds": [
+        "19"
+      ]
+    },
     {
       "id": "3a70015af9da7571",
       "source": "espn",
@@ -15,6 +173,15 @@
       ]
     },
     {
+      "id": "459c4c6cbe031d8c",
+      "source": "cbs",
+      "url": "https://cbssports.com/college-football/news/utah-rallies-past-miami-in-fiesta-bowl-to-reach-cfp-semifinals-nfl-week-17-expert-picks",
+      "title": "Utah rallies past Miami in Fiesta Bowl to reach CFP semifinals; NFL Week 17 expert picks",
+      "summary": "Plus, we have CFP quarterfinal previews for New Year's Day",
+      "publishedAt": "2026-12-31T13:42:17Z",
+      "teamIds": []
+    },
+    {
       "id": "328ebd039a28e5ad",
       "source": "pft",
       "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/myles-garrett-and-aidan-hutchinson-made-the-nfc-pro-bowl-team-for-playing-half-a-season",
@@ -23,6 +190,18 @@
       "publishedAt": "2026-12-31T13:26:33Z",
       "teamIds": [
         "18"
+      ]
+    },
+    {
+      "id": "87dc60cad3e0a06b",
+      "source": "cbs",
+      "url": "https://cbssports.com/betting/news/week-17-nfl-betting-promos-get-almost-4000-in-bonuses-from-betting-apps-sportsbooks-for-ravens-bengals",
+      "title": "Week 17 NFL betting promos: Get almost $4,000 in bonuses from betting apps, sportsbooks for Ravens-Bengals",
+      "summary": "Top Week 17 NFL betting apps include DraftKings, FanDuel, BetMGM, bet365, Caesars, Fanatics Sportsbook and Hard Rock Bet",
+      "publishedAt": "2026-12-31T13:15:11Z",
+      "teamIds": [
+        "33",
+        "4"
       ]
     },
     {
@@ -1480,176 +1659,6 @@
       "summary": "Ranking MVP candidates into tiers: The QB favorites, the offensive juggernauts, plus a defensive surprise",
       "publishedAt": "2026-12-30T13:10:18Z",
       "teamIds": []
-    },
-    {
-      "id": "112802f8014e58a6",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/eli-manning-misses-cut-hall-of-fame-finalist-ben-roethlisberger-bill-belichick",
-      "title": "Eli Manning misses cut as Hall of Fame finalist; Ben Roethlisberger, Bill Belichick one step closer",
-      "summary": "The two-time Super Bowl MVP fell short for a third straight year, while Adrian Peterson, Rob Gronkowski and Jason Witten advanced to the final round of voting",
-      "publishedAt": "2026-12-30T13:06:47Z",
-      "teamIds": []
-    },
-    {
-      "id": "3ebce611dd47e15d",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/nfl-coach-hot-seat-rankings-mike-mccarthy-steelers-2026",
-      "title": "NFL coaches on the hot seat, ranked: Mike McCarthy, Steelers face critical final stretch",
-      "summary": "Aaron Glenn bought himself breathing room in New York, but several high-profile coaches face uncertain futures as playoff expectations clash with disappointing seasons",
-      "publishedAt": "2026-12-30T13:05:02Z",
-      "teamIds": [
-        "23"
-      ]
-    },
-    {
-      "id": "31a8e8366aabf645",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/trevor-lawrence-on-parker-washington-well-be-fine-we-have-a-great-connection",
-      "title": "Trevor Lawrence on Parker Washington: We'll be fine, we have a great connection",
-      "summary": "Last Sunday's game in Dallas was the first time that Jaguars quarterback Trevor Lawrence and wide receiver Parker Washington played together in more than a month and the connection wasn't as productive as it was earlier in the season.",
-      "publishedAt": "2026-12-30T13:01:49Z",
-      "teamIds": [
-        "30"
-      ]
-    },
-    {
-      "id": "f961e59b29232073",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/the-night-monti-ossenfort-traded-away-the-will-anderson-jahmyr-gibbs-and-sam-laporta-picks",
-      "title": "The night Monti Ossenfort traded away the Will Anderson, Jahmyr Gibbs and Sam LaPorta picks",
-      "summary": "After the 2023 NFL draft, the Cardinals released a video from inside their draft room, showing new General Manager Monti Ossenfort making phone calls, wheeling and dealing while dramatic music played on the soundtrack, as he traded down in the first round, then up again.",
-      "publishedAt": "2026-12-30T13:00:18Z",
-      "teamIds": [
-        "22"
-      ]
-    },
-    {
-      "id": "218e67f4296b14c6",
-      "source": "espn",
-      "url": "https://espn.com/fantasy/football/story/_/id/50913977/fantasy-football-rankings-start-sit-matchup-qb-rb-wr-te",
-      "title": "Fantasy football matchup ranks: Burrow, Douglas in good spots; what about Hubbard?",
-      "summary": "The most and least favorable matchups in the NFL for this week's games at the four key fantasy positions.",
-      "publishedAt": "2026-12-30T12:52:23Z",
-      "teamIds": []
-    },
-    {
-      "id": "330240f9fcab3a57",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/raiders-put-te-michael-mayer-on-injured-reserve",
-      "title": "Raiders put TE Michael Mayer on injured reserve",
-      "summary": "The Raiders will not have tight end Michael Mayer for the final two games of the 2026 season.",
-      "publishedAt": "2026-12-30T12:38:03Z",
-      "teamIds": [
-        "13"
-      ]
-    },
-    {
-      "id": "a3cdf6c1b5de4463",
-      "source": "espn",
-      "url": "https://espn.com/espn/betting/story/_/id/50903752/wildest-bets-2026-longshots-favorites-parlays",
-      "title": "Wildest bets of 2026: Big bets on big games, small bets on long shots made for some big winners (and losers)",
-      "summary": "Let's take a look at some of the wildest bets of 2026, from small bets that paid off big and even a few big bets that went awry.",
-      "publishedAt": "2026-12-30T12:24:49Z",
-      "teamIds": []
-    },
-    {
-      "id": "47b55c2fdbf9fe52",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/top-10-nfl-storylines-2026-aaron-rodgers-steelers-fallout-a-j-brown-trade",
-      "title": "Top 10 NFL storylines of 2026: Aaron Rodgers-Steelers fallout, A.J. Brown trade, plus surprising MVP race",
-      "summary": "Another year of football brought us tons to talk about -- both on and off the field",
-      "publishedAt": "2026-12-30T12:00:11Z",
-      "teamIds": [
-        "23"
-      ]
-    },
-    {
-      "id": "6f18d1f880faabad",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50912996/source-lb-matt-milano-signs-bears-practice-squad",
-      "title": "Source: Former All-Pro LB Matt Milano signs with Bears on practice squad",
-      "summary": "Former All-Pro linebacker Matt Milano has signed with the Bears on their practice squad, a source told ESPN's Adam Schefter on Tuesday.",
-      "publishedAt": "2026-12-30T11:53:42Z",
-      "teamIds": [
-        "3"
-      ]
-    },
-    {
-      "id": "b795a775c0fbd1ff",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50909936/week-17-buzz-predictions-coaching-graziano-fowler-2026",
-      "title": "NFL Week 17 latest intel, buzz questions, coaching carousel updates, news, more",
-      "summary": "Are things getting messier in Pittsburgh? How many coaching and QB1 changes will we see this offseason? And could we see any playoff race surprises?",
-      "publishedAt": "2026-12-30T11:44:15Z",
-      "teamIds": []
-    },
-    {
-      "id": "c75accbee3bc4dbe",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/one-day-later-john-harbaugh-denied-cutting-cam-skattebos-carries-over-sideline-incident",
-      "title": "One day later, John Harbaugh denied cutting Cam Skattebo's carries over sideline incident",
-      "summary": "Immediately after Monday night's loss to the Lions, Giants coach John Harbaugh said the limited workload of running back Cam Skattebo was the result of the game circumstances.",
-      "publishedAt": "2026-12-30T11:34:42Z",
-      "teamIds": [
-        "8",
-        "19"
-      ]
-    },
-    {
-      "id": "bf8963399164cb5a",
-      "source": "espn",
-      "url": "https://espn.com/college-football/story/_/id/50913354/miami-qb-darian-mensah-undecided-5th-season-vs-nfl-draft",
-      "title": "Miami QB Darian Mensah, projected top-10 pick, weighing 5th season vs. NFL draft",
-      "summary": "Miami Hurricanes quarterback Darian Mensah said Tuesday he is still weighing whether to return to the Hurricanes for his fifth collegiate season or leave for the NFL.",
-      "publishedAt": "2026-12-30T11:16:35Z",
-      "teamIds": []
-    },
-    {
-      "id": "e6c203a51b1b724f",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-has-the-most-tds-ever-in-a-players-first-70-games-he-has-played-63-games",
-      "title": "Jahmyr Gibbs has the most TDs ever in a player's first 70 games. He has played 63 games.",
-      "summary": "Gibbs is scoring touchdowns at a pace never before seen in NFL history.",
-      "publishedAt": "2026-12-30T11:01:35Z",
-      "teamIds": []
-    },
-    {
-      "id": "5585594654cc6731",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/pete-priscos-week-17-nfl-picks-odds-predictions",
-      "title": "Prisco's Week 17 NFL picks: Bengals rout Ravens on Thursday, Jaguars over Commanders",
-      "summary": "Pete Prisco reveals all of his Week 17 picks, including the Cowboys to beat the Giants",
-      "publishedAt": "2026-12-30T11:00:15Z",
-      "teamIds": [
-        "33",
-        "4",
-        "6",
-        "30",
-        "19",
-        "28"
-      ]
-    },
-    {
-      "id": "2ceb3c8c6ad10a06",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50915244/cowboys-offense-dak-prescott-brian-schottenheimer",
-      "title": "Why the Cowboys' offense isn't as good as you might think",
-      "summary": "Dallas has piled up a lot of offensive stats, but it hasn't come through when needed most.",
-      "publishedAt": "2026-12-30T11:00:03Z",
-      "teamIds": [
-        "6"
-      ]
-    },
-    {
-      "id": "1e42fc3bb061518e",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50914950/vikings-quarterback-kirk-cousins-turnovers",
-      "title": "Kirk Cousins' 'critical errors' leave Vikings in tough spot",
-      "summary": "Cousins' bad plays at critical times are causing the Vikings to search for answers as the postseason nears.",
-      "publishedAt": "2026-12-30T11:00:00Z",
-      "teamIds": [
-        "16"
-      ]
     }
   ]
 }
