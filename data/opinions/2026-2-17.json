@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "season": 2026,
+  "seasonType": 2,
+  "week": 17,
+  "updatedAt": "2026-12-31T19:20:46Z",
+  "model": "claude-haiku-5-5",
+  "opinions": [
+    {
+      "gameId": "401873156",
+      "createdAt": "2026-12-31T19:20:46Z",
+      "winnerTeamId": "4",
+      "pWinner": 0.68,
+      "marketPickTeamId": "4",
+      "marketProb": 0.7817,
+      "reasoning": "Die Bengals spielen zu Hause und haben mit Chase Brown und Joe Burrow, der trotz Rippenprellung voll trainierte, wohl die bessere Besetzung. Bei den Ravens fehlen laut aktuellem Bericht Kyle Hamilton, Marlon Humphrey und Ronnie Stanley, während Cincinnati mit Dax Hill und Dalton Risner zwei Starter verliert; das Wetter (ca. 33 bis 34 °F, trocken, kaum Wind) wirkt sich auf beide Offensiven ähnlich aus. Der Hinweis auf fehlende Ravens-Ausfälle von ESPN passt nicht zu den neuesten Berichten, weshalb ich mich auf die aktuelleren Meldungen stütze.",
+      "sources": [
+        {
+          "title": "Bengals vs. Ravens Injury Report: Chase Brown will play; Dalton Risner and Dax Hill out",
+          "url": "https://www.cincyjungle.com/cincinnati-bengals-injuries/210235/bengals-vs-ravens-injury-report-chase-brown-dalton-risner-dax-hill"
+        },
+        {
+          "title": "Bengals vs. Ravens Injury Report: Dalton Risner, Dax Hill still sidelined - Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/bengals-vs-ravens-injury-report-231816760.html"
+        },
+        {
+          "title": "Baltimore Ravens vs. Cincinnati Bengals Weather Forecast: Thursday Night Football Conditions",
+          "url": "https://dknetwork.draftkings.com/2026/12/31/ravens-vs-bengals-weather-forecast-tnf/"
+        }
+      ]
+    }
+  ]
+}
