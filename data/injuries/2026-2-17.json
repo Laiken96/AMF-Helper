@@ -1249,7 +1249,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-31T20:00:53Z",
+    "takenAt": "2026-12-31T21:10:33Z",
     "games": [
       {
         "gameId": "401873156",
@@ -1816,7 +1816,7 @@
             "roles": [
               "receiving"
             ],
-            "status": null
+            "status": "Questionable"
           },
           {
             "athleteId": "4430807",
@@ -2493,6 +2493,16 @@
     ]
   },
   "changes": [
+    {
+      "gameId": "401873164",
+      "athleteId": "4426502",
+      "name": "Drake London",
+      "pos": "WR",
+      "teamAbbr": "ATL",
+      "kind": "neu",
+      "from": null,
+      "to": "Questionable"
+    },
     {
       "gameId": "401873170",
       "athleteId": "4241478",
