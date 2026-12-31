@@ -1,7 +1,41 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T14:47:26Z",
+  "updatedAt": "2026-12-31T15:27:00Z",
   "items": [
+    {
+      "id": "e482fb2c971ab8cb",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/falcons-de-james-pearce-didnt-practice-wednesday-for-disciplinary-reasons",
+      "title": "Falcons DE James Pearce didn't practice Wednesday for disciplinary reasons",
+      "summary": "Falcons defensive end James Pearce missed practice on Wednesday and an injury was not the reason for his absence.",
+      "publishedAt": "2026-12-31T15:13:18Z",
+      "teamIds": [
+        "1"
+      ]
+    },
+    {
+      "id": "dbb40fcd699125fe",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/commanders-vikings-delivers-second-biggest-nfl-network-audience-on-record",
+      "title": "Commanders-Vikings delivers second-biggest NFL Network audience on record",
+      "summary": "With the rise of streaming and the persistent dominance of broadcast TV, it's hard for the run-of-the-mill cable networks to stand out.",
+      "publishedAt": "2026-12-31T15:02:45Z",
+      "teamIds": [
+        "16",
+        "28"
+      ]
+    },
+    {
+      "id": "91a9159861964185",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50929126/should-eagles-keep-nick-sirianni",
+      "title": "Should the Eagles keep Nick Sirianni?",
+      "summary": null,
+      "publishedAt": "2026-12-31T14:51:18Z",
+      "teamIds": [
+        "21"
+      ]
+    },
     {
       "id": "a98d1e81344e459c",
       "source": "cbs",
@@ -1356,6 +1390,15 @@
       ]
     },
     {
+      "id": "b795a775c0fbd1ff",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50909936/week-17-buzz-predictions-coaching-graziano-fowler-2026",
+      "title": "NFL Week 17 latest intel, buzz questions, coaching carousel updates, news, more",
+      "summary": "Are things getting messier in Pittsburgh? How many coaching and QB1 changes will we see this offseason? And could we see any playoff race surprises?",
+      "publishedAt": "2026-12-30T16:30:00Z",
+      "teamIds": []
+    },
+    {
       "id": "645e6b951c152925",
       "source": "espn",
       "url": "https://espn.com/fantasy/football/story/_/id/50911352/most-common-players-fantasy-football-playoff-final-team",
@@ -1615,49 +1658,6 @@
       "title": "Anthony Davis trade winners and losers; ranking top 10 NFL moments of 2026; CFP quarterfinal picks",
       "summary": "Plus, looking back on the biggest QB matchups in CFP history ahead of Mensah vs. Dampier",
       "publishedAt": "2026-12-30T13:47:20Z",
-      "teamIds": []
-    },
-    {
-      "id": "04765c06e9b23f64",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/nfc-playoff-picture-wild-card-race-postseason-hopes-for-packers-and-rams-all-but-gone",
-      "title": "NFC playoff picture, wild-card race: Postseason hopes for Packers and Rams all but gone",
-      "summary": "With two weeks remaining, the NFC wild-card contenders are beginning to see their playoff road maps condense",
-      "publishedAt": "2026-12-30T13:31:30Z",
-      "teamIds": [
-        "9",
-        "14"
-      ]
-    },
-    {
-      "id": "3b81d84362fe664e",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/chargers-could-move-rashawn-slater-to-a-new-position-in-2027",
-      "title": "Chargers could move Rashawn Slater to a new position in 2027",
-      "summary": "Rashawn Slater will not be returning to the field for the Chargers this season and his next snap for the team could take place at a new position.",
-      "publishedAt": "2026-12-30T13:28:26Z",
-      "teamIds": [
-        "24"
-      ]
-    },
-    {
-      "id": "c35f6eda80f9d5b4",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/giants-explore-qb-market-aaron-rodgers-tua-tagovailoa-j-j-mccarthy-injury",
-      "title": "Should Giants explore QB market? Aaron Rodgers, Tua Tagovailoa among possibilities after J.J. McCarthy injury",
-      "summary": "Jameis Winston will start New York's Week 17 matchup against Dallas",
-      "publishedAt": "2026-12-30T13:16:59Z",
-      "teamIds": [
-        "19"
-      ]
-    },
-    {
-      "id": "ff5cfcbf77207784",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/ranking-nfl-mvp-candidates-into-tiers-seven-finalists",
-      "title": "Ranking NFL MVP candidates into tiers: The seven finalists -- plus a defensive selection",
-      "summary": "Ranking MVP candidates into tiers: The QB favorites, the offensive juggernauts, plus a defensive surprise",
-      "publishedAt": "2026-12-30T13:10:18Z",
       "teamIds": []
     }
   ]
