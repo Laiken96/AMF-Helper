@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T09:47:26Z",
+  "updatedAt": "2026-12-31T10:47:26Z",
   "items": [
     {
       "id": "bbbcd5a0f41ed928",
@@ -1570,6 +1570,17 @@
       ]
     },
     {
+      "id": "ff0b510515e5b6d2",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50913760/chiefs-defense-gillotte-stars-sacks-win-49ers",
+      "title": "Chiefs second-year DE Ashton Gillotte records two sacks, forced fumble vs. 49ers",
+      "summary": "If Kansas City wants to continue leaning on its defense in the playoffs, Ashton Gillotte will need to continue his stellar play.",
+      "publishedAt": "2026-12-30T00:45:23Z",
+      "teamIds": [
+        "12"
+      ]
+    },
+    {
       "id": "5de75fef86a67b2c",
       "source": "cbs",
       "url": "https://cbssports.com/betting/news/nfl-odds-picks-predictions-bets-week-17-2026",
@@ -1635,17 +1646,6 @@
         "24",
         "15",
         "20"
-      ]
-    },
-    {
-      "id": "f3578ad9ecb032fd",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/chargers-place-dl-teair-tart-on-ir",
-      "title": "Chargers place DL Teair Tart on IR",
-      "summary": "The Chargers placed defensive lineman Teair Tart on injured reserve Tuesday, the team announced.",
-      "publishedAt": "2026-12-29T23:41:40Z",
-      "teamIds": [
-        "24"
       ]
     }
   ]
