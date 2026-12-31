@@ -1,7 +1,43 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T11:47:47Z",
+  "updatedAt": "2026-12-31T12:47:23Z",
   "items": [
+    {
+      "id": "1e69fe657125dc6a",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-avoids-injury-report-after-hurting-hip-in-week-16",
+      "title": "Jahmyr Gibbs avoids injury report after hurting hip in Week 16",
+      "summary": "Lions running back Jahmyr Gibbs looked healthy while scoring a pair of touchdowns in a Monday night win over the Giants, but said after the game that he was dealing with \"a little bone bruise\" on his hip.",
+      "publishedAt": "2026-12-31T12:30:07Z",
+      "teamIds": [
+        "8",
+        "19"
+      ]
+    },
+    {
+      "id": "5016faaf9c78ef51",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50928261/sources-giants-explored-reunion-former-qb-daniel-jones",
+      "title": "Sources: Giants explored reunion with QB Jones, who opted to stay in Atlanta",
+      "summary": "The Giants explored a reunion with Daniel Jones earlier this week, and while the veteran quarterback nearly made the move, he opted to remain with the Falcons, sources told NFL Network.",
+      "publishedAt": "2026-12-31T12:18:21Z",
+      "teamIds": [
+        "1",
+        "19"
+      ]
+    },
+    {
+      "id": "bc2145a72bf4abac",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-giants-tried-to-sign-daniel-jones-off-falcons-practice-squad",
+      "title": "Report: Giants tried to sign Daniel Jones off Falcons' practice squad",
+      "summary": "Jones decided instead to stay in Atlanta and sign to the Falcons' 53-player roster.",
+      "publishedAt": "2026-12-31T12:16:44Z",
+      "teamIds": [
+        "1",
+        "19"
+      ]
+    },
     {
       "id": "153d3d39c6f8dee9",
       "source": "pft",
@@ -58,8 +94,8 @@
       "id": "17933686628ca6ab",
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50924602/denver-broncos-defense-most-missed-tackles-nfl-afc-playoffs",
-      "title": "Broncos lead the NFL in missed tackles: Can they fix their tackling woes?",
-      "summary": "The Broncos have missed a lot of tackles this season, often in bunches. Can they tighten it up in time for a playoff run?",
+      "title": "Broncos lead the NFL in missed tackles: Can they fix the issue before playoffs?",
+      "summary": "The Broncos have missed a lot of tackles this season, often in bunches. And tightening up there will be key for Denver's defense in the postseason.",
       "publishedAt": "2026-12-31T11:00:10Z",
       "teamIds": [
         "7"
@@ -1300,6 +1336,17 @@
       ]
     },
     {
+      "id": "5eea10e99f8921bb",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50913417/jets-turnaround-aaron-glenn-david-bailey",
+      "title": "5 ways Aaron Glenn has flipped the Jets' narrative, including one about his job security",
+      "summary": "The Jets have gone 4-1 since Week 11, including a thumping of the Patriots, as Aaron Glenn's future in New York appears stronger.",
+      "publishedAt": "2026-12-30T14:04:41Z",
+      "teamIds": [
+        "20"
+      ]
+    },
+    {
       "id": "7ba3bd2ad14430dd",
       "source": "pft",
       "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/reports-aaron-rodgers-is-not-expected-to-join-the-giants",
@@ -1595,52 +1642,6 @@
       "teamIds": [
         "6",
         "14"
-      ]
-    },
-    {
-      "id": "2817a3d8502271ca",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/stefon-diggs-treylon-burks-listed-as-non-participants-tuesday",
-      "title": "Stefon Diggs, Treylon Burks listed as non-participants Tuesday",
-      "summary": "The Commanders did not practice Tuesday, but they were required to release an estimated injury report ahead of Saturday's game against the Jaguars.",
-      "publishedAt": "2026-12-30T02:31:07Z",
-      "teamIds": [
-        "30",
-        "28"
-      ]
-    },
-    {
-      "id": "2b6146e9842da04d",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/trevor-lawrence-is-not-on-the-jaguars-injury-report",
-      "title": "Trevor Lawrence is not on the Jaguars' injury report",
-      "summary": "Trevor Lawrence is not on the Jaguars' first injury report of the week.",
-      "publishedAt": "2026-12-30T02:07:43Z",
-      "teamIds": [
-        "30"
-      ]
-    },
-    {
-      "id": "6eefd9b3a9cb853f",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/chargers-assistant-dylan-roney-to-join-brian-kellys-staff-at-western-michigan",
-      "title": "Chargers assistant Dylan Roney to join Brian Kelly's staff at Western Michigan",
-      "summary": "Chargers outside linebackers coach Dylan Roney is joining Brian Kelly at Western Michigan.",
-      "publishedAt": "2026-12-30T01:40:40Z",
-      "teamIds": [
-        "24"
-      ]
-    },
-    {
-      "id": "ea44e623fd364395",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/roger-goodell-applauds-chargers-and-dolphins-for-not-tanking",
-      "title": "Roger Goodell applauds Chargers and Dolphins for not tanking",
-      "summary": "The first rule of Tank Club is you do not talk about Tank Club.",
-      "publishedAt": "2026-12-30T01:27:39Z",
-      "teamIds": [
-        "24",
-        "15"
       ]
     }
   ]
