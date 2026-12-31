@@ -1249,7 +1249,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-31T22:10:27Z",
+    "takenAt": "2026-12-31T22:20:33Z",
     "games": [
       {
         "gameId": "401873156",
@@ -2242,7 +2242,7 @@
             "roles": [
               "rushing"
             ],
-            "status": null
+            "status": "Questionable"
           }
         ]
       },
@@ -2430,7 +2430,7 @@
             "roles": [
               "rushing"
             ],
-            "status": null
+            "status": "Questionable"
           },
           {
             "athleteId": "4248528",
@@ -2523,6 +2523,16 @@
       "to": "Questionable"
     },
     {
+      "gameId": "401873169",
+      "athleteId": "4429795",
+      "name": "Jahmyr Gibbs",
+      "pos": "RB",
+      "teamAbbr": "DET",
+      "kind": "neu",
+      "from": null,
+      "to": "Questionable"
+    },
+    {
       "gameId": "401873170",
       "athleteId": "4241478",
       "name": "DeVonta Smith",
@@ -2538,6 +2548,16 @@
       "name": "Woody Marks",
       "pos": "RB",
       "teamAbbr": "HOU",
+      "kind": "neu",
+      "from": null,
+      "to": "Questionable"
+    },
+    {
+      "gameId": "401873171",
+      "athleteId": "4047365",
+      "name": "Josh Jacobs",
+      "pos": "RB",
+      "teamAbbr": "GB",
       "kind": "neu",
       "from": null,
       "to": "Questionable"
