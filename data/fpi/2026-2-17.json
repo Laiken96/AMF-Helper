@@ -3,16 +3,16 @@
   "season": 2026,
   "seasonType": 2,
   "week": 17,
-  "updatedAt": "2026-12-30T07:40:37Z",
+  "updatedAt": "2026-12-31T07:40:33Z",
   "games": [
     {
       "gameId": "401873156",
       "kickoffUtc": "2027-01-01T01:15:00Z",
       "homeId": "4",
       "awayId": "33",
-      "pHome": 0.769,
-      "pAway": 0.229,
-      "fetchedAt": "2026-12-28T07:47:37Z",
+      "pHome": 0.825,
+      "pAway": 0.174,
+      "fetchedAt": "2026-12-31T07:40:33Z",
       "locked": false
     },
     {
@@ -70,9 +70,9 @@
       "kickoffUtc": "2027-01-03T18:00:00Z",
       "homeId": "20",
       "awayId": "16",
-      "pHome": 0.41,
-      "pAway": 0.587,
-      "fetchedAt": "2026-12-29T07:40:45Z",
+      "pHome": 0.352,
+      "pAway": 0.645,
+      "fetchedAt": "2026-12-31T07:40:33Z",
       "locked": false
     },
     {
@@ -100,9 +100,9 @@
       "kickoffUtc": "2027-01-03T18:00:00Z",
       "homeId": "10",
       "awayId": "23",
-      "pHome": 0.563,
-      "pAway": 0.433,
-      "fetchedAt": "2026-12-29T07:40:45Z",
+      "pHome": 0.523,
+      "pAway": 0.473,
+      "fetchedAt": "2026-12-31T07:40:33Z",
       "locked": false
     },
     {
@@ -150,9 +150,9 @@
       "kickoffUtc": "2027-01-04T01:20:00Z",
       "homeId": "17",
       "awayId": "7",
-      "pHome": 0.374,
-      "pAway": 0.624,
-      "fetchedAt": "2026-12-29T07:40:45Z",
+      "pHome": 0.315,
+      "pAway": 0.683,
+      "fetchedAt": "2026-12-31T07:40:33Z",
       "locked": false
     },
     {
