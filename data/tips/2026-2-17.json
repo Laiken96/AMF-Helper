@@ -3,21 +3,21 @@
   "season": 2026,
   "seasonType": 2,
   "week": 17,
-  "updatedAt": "2026-12-31T15:26:55Z",
+  "updatedAt": "2026-12-31T16:47:19Z",
   "maxDeviations": 0,
   "tips": [
     {
       "gameId": "401873156",
       "kickoffUtc": "2027-01-01T01:15:00Z",
       "odds": {
-        "provider": "Draft Kings",
-        "spreadHome": -11.5,
+        "provider": "DraftKings",
+        "spreadHome": -10.5,
         "overUnder": 51.5,
-        "fetchedAt": "2026-12-30T21:47:33Z"
+        "fetchedAt": "2026-12-31T16:47:19Z"
       },
-      "pHome": 0.8029,
+      "pHome": 0.7817,
       "pickTeamId": "4",
-      "pickProb": 0.8029,
+      "pickProb": 0.7817,
       "level": "klar",
       "deviation": false,
       "firstPickTeamId": "4",
@@ -286,13 +286,13 @@
       "kickoffUtc": "2027-01-03T21:05:00Z",
       "odds": {
         "provider": "DraftKings",
-        "spreadHome": 6,
+        "spreadHome": 5.5,
         "overUnder": 46.5,
-        "fetchedAt": "2026-12-31T03:47:23Z"
+        "fetchedAt": "2026-12-31T16:47:19Z"
       },
-      "pHome": 0.3284,
+      "pHome": 0.3419,
       "pickTeamId": "13",
-      "pickProb": 0.6716,
+      "pickProb": 0.6581,
       "level": "favorit",
       "deviation": false,
       "firstPickTeamId": "13",
@@ -411,8 +411,8 @@
     {
       "gameId": "401873156",
       "slot": "thursday",
-      "homePoints": 32,
-      "awayPoints": 20,
+      "homePoints": 31,
+      "awayPoints": 21,
       "basis": "quote"
     },
     {
