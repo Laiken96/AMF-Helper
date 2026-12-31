@@ -1249,7 +1249,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-31T22:20:33Z",
+    "takenAt": "2026-12-31T22:40:47Z",
     "games": [
       {
         "gameId": "401873156",
@@ -2111,7 +2111,7 @@
             "roles": [
               "receiving"
             ],
-            "status": null
+            "status": "Questionable"
           },
           {
             "athleteId": "4373626",
@@ -2518,6 +2518,16 @@
       "name": "CeeDee Lamb",
       "pos": "WR",
       "teamAbbr": "DAL",
+      "kind": "neu",
+      "from": null,
+      "to": "Questionable"
+    },
+    {
+      "gameId": "401873168",
+      "athleteId": "4361307",
+      "name": "Trey McBride",
+      "pos": "TE",
+      "teamAbbr": "ARI",
       "kind": "neu",
       "from": null,
       "to": "Questionable"
