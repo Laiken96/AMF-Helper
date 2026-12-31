@@ -1249,7 +1249,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-31T21:10:33Z",
+    "takenAt": "2026-12-31T21:30:38Z",
     "games": [
       {
         "gameId": "401873156",
@@ -1890,7 +1890,7 @@
             "roles": [
               "receiving"
             ],
-            "status": null
+            "status": "Questionable"
           },
           {
             "athleteId": "4361579",
@@ -2499,6 +2499,16 @@
       "name": "Drake London",
       "pos": "WR",
       "teamAbbr": "ATL",
+      "kind": "neu",
+      "from": null,
+      "to": "Questionable"
+    },
+    {
+      "gameId": "401873165",
+      "athleteId": "4241389",
+      "name": "CeeDee Lamb",
+      "pos": "WR",
+      "teamAbbr": "DAL",
       "kind": "neu",
       "from": null,
       "to": "Questionable"
