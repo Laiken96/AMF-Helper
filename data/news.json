@@ -1,12 +1,113 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T17:47:27Z",
+  "updatedAt": "2026-12-31T18:47:18Z",
   "items": [
+    {
+      "id": "069717d4d8bdba16",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50930690/sources-falcons-release-pearce-fights-teammate",
+      "title": "Sources: Falcons release Pearce after 2 fights with teammate Smith",
+      "summary": "The Falcons have released defensive end James Pearce Jr. after he got into two fights with teammate Za'Darius Smith at the team's facility, sources told ESPN's Adam Schefter and NFL Network's Ian Rapoport.",
+      "publishedAt": "2026-12-31T18:43:39Z",
+      "teamIds": [
+        "1"
+      ]
+    },
+    {
+      "id": "678c75635f5f6c8f",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/dan-quinn-jauan-jennings-has-a-chance-to-make-his-commanders-debut-on-saturday",
+      "title": "Dan Quinn: Jauan Jennings has \"a chance\" to make his Commanders debut on Saturday",
+      "summary": "While he just signed with Washington's practice squad a few days ago, Jauan Jennings may make his Commanders debut this weekend.",
+      "publishedAt": "2026-12-31T18:40:06Z",
+      "teamIds": [
+        "28"
+      ]
+    },
+    {
+      "id": "faf265b9f61c9216",
+      "source": "espn",
+      "url": "https://espn.com/nfl/preview?gameId=401873161",
+      "title": "The AFC's No. 1 seed is in Buffalo's grasp this weekend, and Bills can clinch with win at Dolphins",
+      "summary": "If everything goes according to Josh Allen's plan, the Buffalo Bills will emerge from this weekend with the No. 1 seed in the AFC playoffs.",
+      "publishedAt": "2026-12-31T18:29:45Z",
+      "teamIds": [
+        "2",
+        "15"
+      ]
+    },
+    {
+      "id": "ffd8bf7b9e7ac9f9",
+      "source": "espn",
+      "url": "https://espn.com/fantasy/football/story/_/id/50930920/draftkings-nfl-dfs-values-week-17",
+      "title": "DraftKings DFS cheat sheet: Best values for Sunday's main slate",
+      "summary": "Build a winning DFS lineup with our DraftKings NFL Week 17 cheat sheet identifying the best stacks and values",
+      "publishedAt": "2026-12-31T18:29:17Z",
+      "teamIds": []
+    },
+    {
+      "id": "669e973f9504bab7",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/22-3-million-watched-jaguars-cowboys-on-sunday-night",
+      "title": "22.3 million watched Jaguars-Cowboys on Sunday night",
+      "summary": "The Cowboys are gradually losing their grip on the America's Team moniker.",
+      "publishedAt": "2026-12-31T18:28:27Z",
+      "teamIds": [
+        "6",
+        "30"
+      ]
+    },
+    {
+      "id": "8f67da0569b6b434",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/treylon-burks-among-commanders-ruled-out-for-saturday-vs-jaguars",
+      "title": "Treylon Burks among Commanders ruled out for Saturday vs. Jaguars",
+      "summary": "The Commanders will not have one of their key receivers available for Saturday’s game against the Jaguars.",
+      "publishedAt": "2026-12-31T18:23:32Z",
+      "teamIds": [
+        "30",
+        "28"
+      ]
+    },
+    {
+      "id": "6fed20f3b1d0157c",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-seem-to-be-hesitant-to-go-all-in-with-jameis-winston",
+      "title": "Giants seem to be hesitant to go all-in with Jameis Winston",
+      "summary": "The Giants' scramble to find a proven, veteran quarterback following the broken thumb suffered by J.J.",
+      "publishedAt": "2026-12-31T18:07:39Z",
+      "teamIds": [
+        "19"
+      ]
+    },
+    {
+      "id": "5cb40175910db381",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/rams-sign-lb-jon-rhattigan-to-53-man-roster",
+      "title": "Rams sign LB Jon Rhattigan to 53-man roster",
+      "summary": "The Rams have made a couple of roster moves as they prepare to face the Buccaneers on Sunday.",
+      "publishedAt": "2026-12-31T17:56:17Z",
+      "teamIds": [
+        "14",
+        "27"
+      ]
+    },
+    {
+      "id": "7c0eafbb34f84469",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/falcons-release-rusher-james-pearce-jr-after-altercation",
+      "title": "Falcons to release former first-round pick James Pearce Jr. after team altercation, per reports",
+      "summary": "A fight at practice with Za'Darius Smith and an eight-game suspension to start the 2026 season abruptly ended the former first-round pick's tenure in Atlanta",
+      "publishedAt": "2026-12-31T17:48:31Z",
+      "teamIds": [
+        "1"
+      ]
+    },
     {
       "id": "3a98178222fc2879",
       "source": "pft",
       "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/falcons-plan-to-release-james-pearce",
-      "title": "Falcons plan to release James Pearce",
+      "title": "Falcons release James Pearce",
       "summary": "Pearce was a 2025 first-round pick, but is already out in Atlanta.",
       "publishedAt": "2026-12-31T17:43:46Z",
       "teamIds": [
@@ -48,6 +149,20 @@
       "teamIds": [
         "30",
         "28"
+      ]
+    },
+    {
+      "id": "03fc293e4d763b90",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/cbs-breaks-nearly-20-year-old-record-chiefs-49ers-most-watched-sunday-game-history",
+      "title": "NFL on CBS breaks nearly 20-year-old record: Chiefs-49ers game becomes most-watched Sunday game in NFL history",
+      "summary": "More than 34 million viewers tuned in to see Kansas City's defense shut down Brock Purdy, eclipsing a regular-season benchmark set by the Patriots and Cowboys in 2007",
+      "publishedAt": "2026-12-31T17:23:03Z",
+      "teamIds": [
+        "6",
+        "12",
+        "17",
+        "25"
       ]
     },
     {
@@ -1565,106 +1680,6 @@
       "teamIds": [
         "1"
       ]
-    },
-    {
-      "id": "b8a2c1b67b58b33b",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/malik-willis-to-have-surgery-next-week-team-is-hopeful-hell-be-ready-for-offseason-program",
-      "title": "Malik Willis to have surgery next week, team is hopeful he'll be ready for offseason program",
-      "summary": "With Malik Willis getting shut down for the rest of the season, there is some more clarity on the quarterback's timeline for recovery.",
-      "publishedAt": "2026-12-30T16:50:06Z",
-      "teamIds": []
-    },
-    {
-      "id": "36866d2c89c15fb3",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/should-jets-keep-aaron-glenn-coach-2027-nfl-coaching-carousel",
-      "title": "Should Jets keep Aaron Glenn in 2027? Pros, cons of sticking with second-year coach",
-      "summary": "New York has won four of five, but is that enough to give Glenn a third year?",
-      "publishedAt": "2026-12-30T16:38:35Z",
-      "teamIds": [
-        "20"
-      ]
-    },
-    {
-      "id": "2a03e13f50df2767",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50920497/why-mad-dog-more-questions-bears-lions",
-      "title": "Why Mad Dog has more questions about about the Bears than the Lions",
-      "summary": null,
-      "publishedAt": "2026-12-30T16:36:12Z",
-      "teamIds": [
-        "3",
-        "8"
-      ]
-    },
-    {
-      "id": "b795a775c0fbd1ff",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50909936/week-17-buzz-predictions-coaching-graziano-fowler-2026",
-      "title": "NFL Week 17 latest intel, buzz questions, coaching carousel updates, news, more",
-      "summary": "Are things getting messier in Pittsburgh? How many coaching and QB1 changes will we see this offseason? And could we see any playoff race surprises?",
-      "publishedAt": "2026-12-30T16:30:00Z",
-      "teamIds": []
-    },
-    {
-      "id": "645e6b951c152925",
-      "source": "espn",
-      "url": "https://espn.com/fantasy/football/story/_/id/50911352/most-common-players-fantasy-football-playoff-final-team",
-      "title": "Gibbs, Hubbard among most common players on rosters of fantasy football finalists",
-      "summary": "Tristan H. Cockcroft highlights the players found on the highest percentage of teams in ESPN Fantasy championships.",
-      "publishedAt": "2026-12-30T16:26:05Z",
-      "teamIds": []
-    },
-    {
-      "id": "05370c59588058dc",
-      "source": "espn",
-      "url": "https://espn.com/fantasy/football/story/_/id/50919810/facts-feelings-fantasy-advice-week-17",
-      "title": "Facts vs. Feelings: Caleb Williams among seven players giving championship vibes",
-      "summary": "Liz Loza provides the facts to guide your feelings as you set the most important lineup of your season.",
-      "publishedAt": "2026-12-30T16:25:10Z",
-      "teamIds": []
-    },
-    {
-      "id": "2228594789c30a4b",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/nfl-playoff-scenarios-predicting-full-playoff-bracket-week-17",
-      "title": "Predicting full NFL playoff bracket heading into Week 17: Seahawks make improbable postseason run",
-      "summary": "With two weeks remaining in the regular season, our computer model projects all 14 playoff teams, every postseason matchup and the winner of Super Bowl LXI",
-      "publishedAt": "2026-12-30T16:22:22Z",
-      "teamIds": [
-        "26"
-      ]
-    },
-    {
-      "id": "31890b3c8813bbca",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/aaron-the-giant-new-york-move-would-give-rodgers-victory-lap-hes-craved",
-      "title": "Aaron the Giant? New York move would give Rodgers the victory lap -- and final spotlight -- he's craved",
-      "summary": "With an NFC East title within reach, stepping in for Big Blue offers the 43-year-old QB a dream playoff stage instead of fading out",
-      "publishedAt": "2026-12-30T16:19:52Z",
-      "teamIds": []
-    },
-    {
-      "id": "529f941efb98eec9",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/if-vikings-and-packers-win-this-week-nfc-north-has-the-best-record-of-any-division-ever",
-      "title": "If Vikings and Packers win this week, NFC North has the best record of any division ever",
-      "summary": "The NFC North is two wins away from the best record for any division in NFL history.",
-      "publishedAt": "2026-12-30T16:09:48Z",
-      "teamIds": [
-        "9",
-        "16"
-      ]
-    },
-    {
-      "id": "aa40218428c1cb8b",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/nfl-facing-possible-nightmare-scenario-week-17-playoff-drama",
-      "title": "NFL facing possible nightmare scenario in Week 17 that could kill all playoff drama",
-      "summary": "The NFL definitely doesn't want this to happen entering the final week of the season",
-      "publishedAt": "2026-12-30T16:09:19Z",
-      "teamIds": []
     }
   ]
 }
