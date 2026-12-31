@@ -1,13 +1,67 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T23:47:26Z",
+  "updatedAt": "2026-12-31T00:47:35Z",
   "items": [
+    {
+      "id": "fa7f25e46f355b9e",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50924521/lions-jahmyr-gibbs-track-nfc-north-showdown-vs-bears",
+      "title": "Lions' Jahmyr Gibbs (hip) off injury report, on track for showdown with Bears",
+      "summary": "Lions RB Jahmyr Gibbs, who said he had a \"little bone bruise\" on his hip, is on track to play in Sunday's NFC North title showdown with the Bears.",
+      "publishedAt": "2026-12-31T00:45:11Z",
+      "teamIds": [
+        "8"
+      ]
+    },
+    {
+      "id": "0c58bf45480c60be",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/nfl-could-settle-entire-playoff-field-before-week-18-for-first-time-ever",
+      "title": "NFL faces first-of-its-kind scheduling conundrum if these Week 17 scenarios play out",
+      "summary": "The NFL definitely doesn't want this to happen entering the final week of the season",
+      "publishedAt": "2026-12-31T00:21:25Z",
+      "teamIds": []
+    },
+    {
+      "id": "372cdb75b24a68b1",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/nfl-week-17-injuries-ravens-secondary-vs-bengals-ceedee-lamb",
+      "title": "NFL Week 17 injuries: Ravens to be short-handed in secondary vs. Bengals, CeeDee Lamb misses practice",
+      "summary": "A rundown of every team's mid-week injury report, and the final injury report for Ravens at Bengals on Thursday night",
+      "publishedAt": "2026-12-31T00:20:32Z",
+      "teamIds": [
+        "33",
+        "4"
+      ]
+    },
+    {
+      "id": "dfec4a73dc8fc18a",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/zach-charbonnet-fully-participated-in-wednesdays-practice",
+      "title": "Zach Charbonnet fully participated in Wednesday's practice",
+      "summary": "The Seahawks got a pair of running backs back on the practice field on Wednesday.",
+      "publishedAt": "2026-12-30T23:56:49Z",
+      "teamIds": [
+        "26"
+      ]
+    },
+    {
+      "id": "f0fcac9f49cf45ae",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/darren-waller-returns-to-panthers-practice",
+      "title": "Darren Waller returns to Panthers practice",
+      "summary": "The Panthers welcomed tight end Darren Waller back to practice on Wednesday.",
+      "publishedAt": "2026-12-30T23:49:44Z",
+      "teamIds": [
+        "29"
+      ]
+    },
     {
       "id": "d50fd9adde16f1cb",
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50923870/zach-ertz-disappointed-not-set-eagles-record-home",
       "title": "Zach Ertz disappointed not to set Eagles record at home, frustrated with role",
-      "summary": "TE Zach Ertz on Wednesday expressed disappointment about not getting the chance to break the Eagles receptions record at home last week.",
+      "summary": "Tight end Zach Ertz on Wednesday expressed disappointment about not getting the chance to break the Eagles receptions record at home last week.",
       "publishedAt": "2026-12-30T23:22:19Z",
       "teamIds": [
         "21"
@@ -939,8 +993,8 @@
       "id": "5ee3f102b4f60abf",
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50919778/source-aaron-rodgers-qbs-considered-giants",
-      "title": "Sources: Aaron Rodgers among contingency QBs considered by injury-plagued Giants",
-      "summary": "The New York Giants are considering all options in their pursuit to add another quarterback, with Aaron Rodgers among them, a sources told ESPN and NFL Network.",
+      "title": "John Harbaugh addresses Aaron Rodgers chatter: Giants open to any QB available",
+      "summary": "The Giants are considering all options in their pursuit to add another QB, with Aaron Rodgers among them, sources told ESPN and NFL Network.",
       "publishedAt": "2026-12-30T14:25:03Z",
       "teamIds": [
         "19",
@@ -1584,65 +1638,12 @@
       ]
     },
     {
-      "id": "6cb5839e295e7f16",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/j-j-mccarthy-may-not-need-surgery-on-fractured-thumb",
-      "title": "J.J. McCarthy may not need surgery on fractured thumb",
-      "summary": "HC John Harbaugh said McCarthy would be out for a few weeks, but potentially could return for the postseason.",
-      "publishedAt": "2026-12-29T20:57:22Z",
-      "teamIds": []
-    },
-    {
-      "id": "b998f16ccba3242a",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/ravens-place-s-jaylinn-hawkins-on-ir",
-      "title": "Ravens place S Jaylinn Hawkins on IR",
-      "summary": "The Ravens placed safety Jaylinn Hawkins on injured reserve Tuesday, the team announced.",
-      "publishedAt": "2026-12-29T20:55:39Z",
-      "teamIds": [
-        "33"
-      ]
-    },
-    {
-      "id": "d0300bfd4a807cb7",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/dolphins-place-qb-malik-willis-cb-jaylin-simpson-on-ir",
-      "title": "Dolphins place QB Malik Willis, CB Jaylin Simpson on IR",
-      "summary": "The Dolphins placed quarterback Malik Willis on injured reserve Tuesday, the team announced.",
-      "publishedAt": "2026-12-29T20:42:08Z",
-      "teamIds": [
-        "15"
-      ]
-    },
-    {
-      "id": "c1897fd0c9914e6c",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-ot-chris-hubbard-out-for-season-with-knee-injury",
-      "title": "Lions OT Chris Hubbard out for season with knee injury",
-      "summary": "The Lions have lost yet another offensive tackle to a long-term injury.",
-      "publishedAt": "2026-12-29T20:41:18Z",
-      "teamIds": [
-        "8"
-      ]
-    },
-    {
-      "id": "1e5b68770fd32a07",
+      "id": "bfdf2525abe547b7",
       "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50910974/lions-safety-branch-avoids-major-injury-collision-vs-giants",
-      "title": "Lions safety Branch avoids major injury after collision vs. Giants",
-      "summary": "Lions safety Brian Branch avoided a major injury after a collision that necessitated a trip to the hospital during Monday night's 17-10 win over the New York Giants, coach Dan Campbell said on Tuesday.",
-      "publishedAt": "2026-12-29T20:34:59Z",
-      "teamIds": [
-        "8"
-      ]
-    },
-    {
-      "id": "28747fe37d1e7d3a",
-      "source": "espn",
-      "url": "https://espn.com/espn/betting/story/_/id/48476156/2026-nfl-awards-betting-odds-mvp-rookie-year-offensive-defensive-player-coach",
-      "title": "2026 NFL awards tracker: Odds for MVP, Rookie of the Year and more",
-      "summary": "Who are the favorites to win seasonlong honors? Here are the odds for MVP, Rookie of the Year and more.",
-      "publishedAt": "2026-12-29T20:30:10Z",
+      "url": "https://espn.com/espn/betting/story/_/id/47809892/2026-super-bowl-lxi-odds-nfl-sports-betting-season-win-totals-playoffs",
+      "title": "Super Bowl LXI odds: All 32 teams' odds to win the championship",
+      "summary": "Every NFL team's win total, as well as odds to win the division, the conference and Super Bowl LXI.",
+      "publishedAt": "2026-12-29T20:57:24Z",
       "teamIds": []
     }
   ]
