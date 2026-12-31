@@ -1,7 +1,139 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T20:47:27Z",
+  "updatedAt": "2026-12-31T21:47:28Z",
   "items": [
+    {
+      "id": "bacf03f4663c3f90",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50932344/george-pickens-talks-punctuality-status-cowboys",
+      "title": "Cowboys' George Pickens says punctuality questions to be kept in-house",
+      "summary": "George Pickens has appreciated the support from Dak Prescott and Jerry Jones. But asked about his relationship with Brian Schottenheimer, he said, \"Next question.\"",
+      "publishedAt": "2026-12-31T21:44:14Z",
+      "teamIds": [
+        "6"
+      ]
+    },
+    {
+      "id": "bd48e1f1801efa6b",
+      "source": "espn",
+      "url": "https://espn.com/nfl/preview?gameId=401873168",
+      "title": "Fernando Mendoza vs. Carson Beck reaches the NFL stage when the Raiders face the Cardinals",
+      "summary": "Thanks to his performance over the past few months, Fernando Mendoza certainly looks like he'll be the quarterback for the Las Vegas Raiders for a long time.",
+      "publishedAt": "2026-12-31T21:43:34Z",
+      "teamIds": [
+        "22",
+        "13"
+      ]
+    },
+    {
+      "id": "309e969bc0b04651",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jerry-jones-i-feel-the-same-way-as-dak-prescott-hes-a-cowboy",
+      "title": "Jerry Jones: \"I feel the same way as Dak [Prescott], he's a Cowboy\"",
+      "summary": "With speculation commencing that Dak Prescott could be traded in the offseason, Prescott made it clear on Wednesday that he won't be waiving his no-trade clause.",
+      "publishedAt": "2026-12-31T21:41:12Z",
+      "teamIds": []
+    },
+    {
+      "id": "b42a73600e1374a4",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50931954/chiefs-wr-worthy-shoulder-chargers",
+      "title": "Chiefs WR Worthy (shoulder) out vs. Chargers, missing first game of season",
+      "summary": "For the first time this season, the Chiefs will be without receiver Xavier Worthy, who was listed Thursday as out for Saturday's game against the Los Angeles Chargers.",
+      "publishedAt": "2026-12-31T21:40:48Z",
+      "teamIds": [
+        "12"
+      ]
+    },
+    {
+      "id": "0e35b756a020f34f",
+      "source": "espn",
+      "url": "https://espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances",
+      "title": "Live tracking 2026 NFL playoff picture in Week 17: Bracket, seeds, draft order",
+      "summary": "We're following the NFL playoff picture and tight races, plus the projected draft order. Which teams will make the postseason field?",
+      "publishedAt": "2026-12-31T21:37:25Z",
+      "teamIds": []
+    },
+    {
+      "id": "8b405ea046a49194",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/ceedee-lamb-remains-out-of-practice-with-a-concussion",
+      "title": "CeeDee Lamb remains out of practice with a concussion",
+      "summary": "Cowboys wide receiver CeeDee Lamb remained out of practice Thursday, which doesn't bode well for his availability for Sunday's game against the Giants.",
+      "publishedAt": "2026-12-31T21:31:12Z",
+      "teamIds": [
+        "6",
+        "19"
+      ]
+    },
+    {
+      "id": "bb116e09bdacd145",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaguars-list-travis-hunter-jessie-bates-as-questionable-to-play-on-saturday",
+      "title": "Jaguars list Travis Hunter, Jessie Bates as questionable to play on Saturday",
+      "summary": "The Jaguars played without cornerback/wide receiver Travis Hunter in last Sunday's win over the Cowboys and his availability for Saturday's game against the Commanders is uncertain.",
+      "publishedAt": "2026-12-31T21:27:40Z",
+      "teamIds": [
+        "6",
+        "30",
+        "28"
+      ]
+    },
+    {
+      "id": "27775e768daebdd4",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/g-francis-mauigoa-remains-out-of-giants-practice-cb-paulson-adebo-returns-to-action",
+      "title": "G Francis Mauigoa remains out of Giants practice, CB Paulson Adebo returns to action",
+      "summary": "The Giants were missing a starting offensive lineman at practice for the second straight day on Thursday.",
+      "publishedAt": "2026-12-31T21:21:23Z",
+      "teamIds": [
+        "19"
+      ]
+    },
+    {
+      "id": "a5a3f5474e8d6e46",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/geno-smith-limited-in-jets-practice-again-on-thursday",
+      "title": "Geno Smith limited in Jets practice again on Thursday",
+      "summary": "There was no change in Jets quarterback Geno Smith's practice status on Thursday.",
+      "publishedAt": "2026-12-31T21:13:33Z",
+      "teamIds": [
+        "20"
+      ]
+    },
+    {
+      "id": "8805d8c0b934fc67",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/bengals-elevate-bud-dupree-for-thursday-vs-ravens",
+      "title": "Bengals elevate Bud Dupree for Thursday vs. Ravens",
+      "summary": "Bud Dupree is set to make his Bengals debut on Thursday night.",
+      "publishedAt": "2026-12-31T21:13:00Z",
+      "teamIds": [
+        "33",
+        "4"
+      ]
+    },
+    {
+      "id": "397ac0895fdc7067",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/george-pickens-on-relationship-with-brian-schottenheimer-next-question",
+      "title": "George Pickens on relationship with Brian Schottenheimer: Next question",
+      "summary": "Pickens spoke to the media for the first time in several weeks, but didn't want to talk about his head coach.",
+      "publishedAt": "2026-12-31T21:07:17Z",
+      "teamIds": []
+    },
+    {
+      "id": "c7c30e4e6d7668f8",
+      "source": "espn",
+      "url": "https://espn.com/nfl/preview?gameId=401873164",
+      "title": "Spencer Rattler looks to keep Saints offense moving in rematch vs Falcons, who'll start Daniel Jones",
+      "summary": "The New Orleans Saints come to Atlanta on Sunday with a two-game winning streak that is a highlight of the team's sixth consecutive season out of the playoffs.",
+      "publishedAt": "2026-12-31T20:56:42Z",
+      "teamIds": [
+        "1",
+        "18"
+      ]
+    },
     {
       "id": "fb25257a3b181138",
       "source": "espn",
@@ -220,8 +352,8 @@
       "id": "069717d4d8bdba16",
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50930690/sources-falcons-release-pearce-fights-teammate",
-      "title": "Sources: Falcons release Pearce after 2 fights with teammate Smith",
-      "summary": "The Falcons have released defensive end James Pearce Jr. after he got into two fights with teammate Za'Darius Smith at the team's facility, sources told ESPN's Adam Schefter and NFL Network's Ian Rapoport.",
+      "title": "Falcons release James Pearce after 2 fights with teammate Za'Darius Smith",
+      "summary": "The Falcons have released defensive end James Pearce Jr. after he got into two fights with Za'Darius Smith at the team's facility.",
       "publishedAt": "2026-12-31T18:43:39Z",
       "teamIds": [
         "1"
@@ -1552,137 +1684,6 @@
       "teamIds": [
         "3",
         "9"
-      ]
-    },
-    {
-      "id": "0208b61f69b81389",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/cardinals-place-c-jon-gaines-ii-on-injured-reserve",
-      "title": "Cardinals place C Jon Gaines II on injured reserve",
-      "summary": "The Cardinals placed offensive lineman Jon Gaines II on injured reserve Wednesday, the team announced.",
-      "publishedAt": "2026-12-30T20:30:55Z",
-      "teamIds": [
-        "22"
-      ]
-    },
-    {
-      "id": "7fa0612428c2b8c0",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/panthers-to-start-ikem-ekwonu-at-left-guard-against-seahawks-jaycee-horn-to-return",
-      "title": "Panthers to start Ikem Ekwonu at left guard against Seahawks, Jaycee Horn to return",
-      "summary": "The Panthers expect to get a pair of players back in the lineup against the Seahawks this weekend and one of them will be moving to a new position.",
-      "publishedAt": "2026-12-30T20:27:03Z",
-      "teamIds": [
-        "29",
-        "26"
-      ]
-    },
-    {
-      "id": "e93215ee821317e5",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/agents-take-2026-performance-bonuses-christian-watson-james-cook-paid",
-      "title": "Agent's Take: How 2026 performance bonuses can get Christian Watson, James Cook, others paid",
-      "summary": "With the end of the 2026 season fast approaching, Joel Corry breaks down how some of the league's biggest names can earn themselves an extra payday over the next two weeks",
-      "publishedAt": "2026-12-30T20:16:50Z",
-      "teamIds": []
-    },
-    {
-      "id": "076830dcc0df8948",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/zaire-franklin-fined-17-911-for-grabbing-kyle-monangais-leg-after-play",
-      "title": "Zaire Franklin fined $17,911 for grabbing Kyle Monangai's leg after play",
-      "summary": "Franklin plans to appeal the fine.",
-      "publishedAt": "2026-12-30T20:15:07Z",
-      "teamIds": []
-    },
-    {
-      "id": "394d7cba9c3823c5",
-      "source": "espn",
-      "url": "https://espn.com/nfl/preview?gameId=401873156",
-      "title": "A New Year's Eve AFC North clincher on the line as the Bengals host the Ravens",
-      "summary": "Everything is set up for the Bengals to make it one of the best New Year's Eve celebrations in the city of Cincinnati's history on Thursday night.",
-      "publishedAt": "2026-12-30T20:14:33Z",
-      "teamIds": [
-        "33",
-        "4"
-      ]
-    },
-    {
-      "id": "57b975015ea8a83a",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/titans-tony-pollard-sad-response-favorite-memory-nissan-stadium",
-      "title": "Titans' Tony Pollard offers sad response when asked about his favorite memory at Nissan Stadium",
-      "summary": "Tennessee is set to play its final game in its first home this Sunday",
-      "publishedAt": "2026-12-30T20:09:37Z",
-      "teamIds": [
-        "10"
-      ]
-    },
-    {
-      "id": "b1298333229638ac",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50921516/jaguars-key-playoffs-lawrence-washington-hines-allen",
-      "title": "Keys to the Jaguars' playoff run: Lawrence-Washington bond, pass rush, Cam Little",
-      "summary": "With two weeks until the playoffs, Jacksonville has time to focus on three areas that can make a difference in January.",
-      "publishedAt": "2026-12-30T20:04:54Z",
-      "teamIds": [
-        "30"
-      ]
-    },
-    {
-      "id": "ce1a42370253d433",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/ravens-rule-out-kyle-hamilton-ronnie-stanley-for-thursday-night",
-      "title": "Ravens rule out Kyle Hamilton, Ronnie Stanley for Thursday night",
-      "summary": "The Ravens will be missing key players on both sides of the ball as they try to close out 2026 with a win.",
-      "publishedAt": "2026-12-30T20:04:05Z",
-      "teamIds": [
-        "33"
-      ]
-    },
-    {
-      "id": "9ac74e7cbab7d7a9",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/chase-brown-good-to-go-for-bengals-vs-ravens-on-thursday-night",
-      "title": "Chase Brown good to go for Bengals vs. Ravens on Thursday night",
-      "summary": "Bengals running back Chase Brown will be back on Thursday night.",
-      "publishedAt": "2026-12-30T19:55:48Z",
-      "teamIds": [
-        "33",
-        "4"
-      ]
-    },
-    {
-      "id": "15d3961b1a7272de",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-lafleur-on-cardinals-gm-search-hire-the-best-person-i-can-mesh-with-anyone",
-      "title": "Mike LaFleur on Cardinals GM search: Hire the best person, I can mesh with anyone",
-      "summary": "Cardinals head coach Mike LaFleur met the media on Wednesday for the first time since the team fired General Manager Monti Ossenfort and said it was not a development that he had on his \"bingo card\" for his first season in Arizona.",
-      "publishedAt": "2026-12-30T19:54:52Z",
-      "teamIds": [
-        "22"
-      ]
-    },
-    {
-      "id": "2338fb4bba76eee5",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-open-wr-dezhaun-striblings-21-day-practice-window",
-      "title": "49ers open WR De’Zhaun Stribling's 21-day practice window",
-      "summary": "San Francisco is getting a key young player back on the practice field.",
-      "publishedAt": "2026-12-30T19:38:39Z",
-      "teamIds": [
-        "25"
-      ]
-    },
-    {
-      "id": "dab70910b3ec6f3d",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/bijan-robinson-says-he-will-play-this-weekend",
-      "title": "Bijan Robinson says he will play this weekend",
-      "summary": "The Falcons aren't playing for anything the rest of the way, but that isn't going to keep running back Bijan Robinson from getting back on the field.",
-      "publishedAt": "2026-12-30T19:23:02Z",
-      "teamIds": [
-        "1"
       ]
     }
   ]
