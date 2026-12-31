@@ -1,7 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T03:47:27Z",
+  "updatedAt": "2026-12-31T04:47:34Z",
   "items": [
+    {
+      "id": "ceb84ffc61b73145",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/2027-pro-bowl-rosters-49ers-bills-lead-the-way-16-players-combined",
+      "title": "2027 Pro Bowl rosters: 49ers and Bengals lead the way with a whopping 17 players combined",
+      "summary": "The full rosters for the 2027 Pro Bowl were revealed Wednesday",
+      "publishedAt": "2026-12-31T04:02:36Z",
+      "teamIds": [
+        "4",
+        "25"
+      ]
+    },
     {
       "id": "25dd66796380a988",
       "source": "espn",
@@ -1368,6 +1380,15 @@
       ]
     },
     {
+      "id": "bf8963399164cb5a",
+      "source": "espn",
+      "url": "https://espn.com/college-football/story/_/id/50913354/miami-qb-darian-mensah-undecided-5th-season-vs-nfl-draft",
+      "title": "Miami QB Darian Mensah, projected top-10 pick, weighing 5th season vs. NFL draft",
+      "summary": "Miami Hurricanes quarterback Darian Mensah said Tuesday he is still weighing whether to return to the Hurricanes for his fifth collegiate season or leave for the NFL.",
+      "publishedAt": "2026-12-30T11:16:35Z",
+      "teamIds": []
+    },
+    {
       "id": "e6c203a51b1b724f",
       "source": "pft",
       "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-has-the-most-tds-ever-in-a-players-first-70-games-he-has-played-63-games",
@@ -1453,6 +1474,18 @@
       "teamIds": [
         "20",
         "26"
+      ]
+    },
+    {
+      "id": "79f404c46886c27b",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50913686/bears-ben-johnson-addresses-zaire-franklin-post-whistle-actions-injured-kyle-monangai",
+      "title": "Bears' Ben Johnson calls out Franklin's actions that led to Monangai injury",
+      "summary": "Bears coach Ben Johnson, addressing the actions of Packers linebacker Zaire Franklin that led to running back Kyle Monangai's knee injury on Christmas Day, said Tuesday, \"When I turned on the tape, I was not happy with what I saw.\"",
+      "publishedAt": "2026-12-30T05:50:00Z",
+      "teamIds": [
+        "3",
+        "9"
       ]
     },
     {
@@ -1549,6 +1582,17 @@
       ]
     },
     {
+      "id": "079611f7a34b28a2",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50912702/croskey-merritt-commanders-rush-jags-playoffs-nfc-east",
+      "title": "Jacory Croskey-Merritt has given Commanders' run game a needed spark",
+      "summary": "With a host of receivers down, Jacory Croskey-Merritt and the Washington run game are beginning to step up.",
+      "publishedAt": "2026-12-30T00:14:30Z",
+      "teamIds": [
+        "28"
+      ]
+    },
+    {
       "id": "5eea10e99f8921bb",
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50913417/jets-turnaround-aaron-glenn-david-bailey",
@@ -1602,48 +1646,6 @@
       "publishedAt": "2026-12-29T23:35:32Z",
       "teamIds": [
         "12"
-      ]
-    },
-    {
-      "id": "80fa7c4ca99c2d5d",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50914130/make-sure-start-demarcco-hellams-week-17",
-      "title": "Cockcroft: Make sure you start DeMarcco Hellams in Week 17",
-      "summary": null,
-      "publishedAt": "2026-12-29T23:25:50Z",
-      "teamIds": []
-    },
-    {
-      "id": "1c9ac5e56f591462",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50914114/the-ashton-jeanty-fantasy-upside-week-17-vs-cardinals",
-      "title": "The Ashton Jeanty fantasy upside in Week 17 vs. Cardinals",
-      "summary": null,
-      "publishedAt": "2026-12-29T23:23:21Z",
-      "teamIds": [
-        "22"
-      ]
-    },
-    {
-      "id": "57b75547f2bcd27d",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50913980/why-cockcroft-encouraging-fantasy-managers-take-raiders-defense-week-17",
-      "title": "Why Cockcroft is encouraging fantasy managers to take the Raiders' defense in Week 17",
-      "summary": null,
-      "publishedAt": "2026-12-29T23:15:03Z",
-      "teamIds": [
-        "13"
-      ]
-    },
-    {
-      "id": "13f6c79a789fce85",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/falcons-place-db-billy-bowman-on-ir",
-      "title": "Falcons place DB Billy Bowman on IR",
-      "summary": "The Falcons placed defensive back Billy Bowman on injured reserve, the team announced Tuesday.",
-      "publishedAt": "2026-12-29T23:06:34Z",
-      "teamIds": [
-        "1"
       ]
     }
   ]
