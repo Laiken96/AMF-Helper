@@ -1249,7 +1249,7 @@
     ]
   },
   "current": {
-    "takenAt": "2027-01-01T04:20:32Z",
+    "takenAt": "2027-01-01T04:50:27Z",
     "games": [
       {
         "gameId": "401873156",
@@ -1448,17 +1448,6 @@
               "passing"
             ],
             "status": null
-          },
-          {
-            "athleteId": "4383351",
-            "name": "Trey Lance",
-            "pos": "QB",
-            "teamId": "24",
-            "teamAbbr": "LAC",
-            "roles": [
-              "qb"
-            ],
-            "status": "Injured Reserve"
           },
           {
             "athleteId": "4612826",
@@ -2460,6 +2449,16 @@
     ]
   },
   "changes": [
+    {
+      "gameId": "401873158",
+      "athleteId": "4383351",
+      "name": "Trey Lance",
+      "pos": "QB",
+      "teamAbbr": "LAC",
+      "kind": "weg",
+      "from": "Injured Reserve",
+      "to": null
+    },
     {
       "gameId": "401873161",
       "athleteId": "4711533",
