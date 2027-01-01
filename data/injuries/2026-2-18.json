@@ -6,7 +6,7 @@
   "baselineFrom": "2027-01-07T05:00:00Z",
   "baseline": null,
   "current": {
-    "takenAt": "2027-01-01T04:47:37Z",
+    "takenAt": "2027-01-01T17:47:19Z",
     "games": [
       {
         "gameId": "401873172",
@@ -255,7 +255,7 @@
             "roles": [
               "receiving"
             ],
-            "status": null
+            "status": "Doubtful"
           },
           {
             "athleteId": "4361579",
@@ -806,7 +806,7 @@
             "roles": [
               "receiving"
             ],
-            "status": null
+            "status": "Questionable"
           },
           {
             "athleteId": "4360698",
@@ -1199,7 +1199,7 @@
             "roles": [
               "receiving"
             ],
-            "status": "Questionable"
+            "status": "Out"
           }
         ]
       }
