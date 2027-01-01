@@ -1,7 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T02:47:25Z",
+  "updatedAt": "2027-01-01T02:51:01Z",
   "items": [
+    {
+      "id": "7ca991f7ce894810",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/thursday-night-football-ravens-bengals-tied-17-17-at-halftime",
+      "title": "Thursday Night Football: Ravens, Bengals tied 17-17 at halftime",
+      "summary": "Derrick Henry and Ja'Marr Chase each have two touchdowns.",
+      "publishedAt": "2027-01-01T02:47:45Z",
+      "teamIds": [
+        "33",
+        "4"
+      ]
+    },
     {
       "id": "e6df166eb4e11230",
       "source": "espn",
@@ -1677,18 +1689,6 @@
       "summary": "The NFL definitely doesn't want this to happen entering the final week of the season",
       "publishedAt": "2026-12-31T00:21:25Z",
       "teamIds": []
-    },
-    {
-      "id": "372cdb75b24a68b1",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/nfl-week-17-injuries-ravens-secondary-vs-bengals-ceedee-lamb",
-      "title": "NFL Week 17 injuries: Ravens to be short-handed in secondary vs. Bengals, CeeDee Lamb misses practice",
-      "summary": "A rundown of every team's mid-week injury report, and the final injury report for Ravens at Bengals on Thursday night",
-      "publishedAt": "2026-12-31T00:20:32Z",
-      "teamIds": [
-        "33",
-        "4"
-      ]
     }
   ]
 }
