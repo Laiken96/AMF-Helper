@@ -1,7 +1,147 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T17:47:21Z",
+  "updatedAt": "2027-01-01T18:47:46Z",
   "items": [
+    {
+      "id": "13a5838ce8abd594",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50939292/lacerated-kidney-knocks-bears-rookie-te-roush-season",
+      "title": "Bears rookie TE Roush's season now over with cut to kidney he played through",
+      "summary": "The Chicago Bears are down another tight end was rookie Sam Roush is out for the season with a kidney laceration that he played through in the last game.",
+      "publishedAt": "2027-01-01T18:42:09Z",
+      "teamIds": [
+        "3"
+      ]
+    },
+    {
+      "id": "e43bcf8badb25c5f",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50939357/lions-rb-jahmyr-gibbs-good-go-vs-bears-says-campbell",
+      "title": "Lions RB Jahmyr Gibbs (ankle) 'good to go' vs. Bears, says coach Dan Campbell",
+      "summary": "Lions star RB Jahmyr Gibbs, who has been dealing with an ankle issue, is officially \"good to go\" for Sunday's clash with the Bears, says coach Dan Campbell.",
+      "publishedAt": "2027-01-01T18:41:59Z",
+      "teamIds": [
+        "8"
+      ]
+    },
+    {
+      "id": "7afef4a36a334b53",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50939233/titans-carnell-tate-cordale-flott-vs-steelers",
+      "title": "Titans without Carnell Tate, Cor'Dale Flott vs. Steelers",
+      "summary": "The Tennessee Titans will be without rookie wide receiver Carnell Tate and starting cornerback Cor'Dale Flott for Sunday's game against the Pittsburgh Steelers.",
+      "publishedAt": "2027-01-01T18:38:06Z",
+      "teamIds": [
+        "13",
+        "23",
+        "10",
+        "28"
+      ]
+    },
+    {
+      "id": "c06baaecd0f920dc",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50939346/falcons-rb-robinson-wr-london-de-smith-play-vs-saints",
+      "title": "Falcons RB Robinson, WR London to play; no injury designation for DE Smith",
+      "summary": "Bijan Robinson and Drake London will both play for the Falcons on Sunday against the Saints. Za'Darius Smith has no injury designation following the fights with James Pearce Jr. earlier this week.",
+      "publishedAt": "2027-01-01T18:36:27Z",
+      "teamIds": [
+        "1"
+      ]
+    },
+    {
+      "id": "fe36c5f7f71c3926",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jamarr-chase-pushes-career-average-vs-ravens-to-118-3-yards-per-game",
+      "title": "Ja'Marr Chase pushes career average vs. Ravens to 118.3 yards per game",
+      "summary": "In the entire NFL, there's one player of whom the Ravens have seen more than enough.",
+      "publishedAt": "2027-01-01T18:28:56Z",
+      "teamIds": [
+        "33"
+      ]
+    },
+    {
+      "id": "3e05b9e9d7fac9d8",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/commanders-will-elevate-wr-jauan-jennings-for-saturdays-game",
+      "title": "Commanders will elevate WR Jauan Jennings for Saturday's game",
+      "summary": "The Commanders will not have Brandon Aiyuk in the lineup for Saturday's game against the Jaguars, but they will be calling another former 49ers wideout up from the practice squad.",
+      "publishedAt": "2027-01-01T18:27:04Z",
+      "teamIds": [
+        "30",
+        "25",
+        "28"
+      ]
+    },
+    {
+      "id": "df7526e4dbe2f728",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50939231/source-wr-jennings-make-commanders-debut-vs-jaguars",
+      "title": "Source: WR Jennings to make Commanders debut vs. Jaguars",
+      "summary": "Commanders receiver Jauan Jennings will make his debut at Jacksonville on Saturday, four days after signing to the practice squad.",
+      "publishedAt": "2027-01-01T18:26:52Z",
+      "teamIds": [
+        "28"
+      ]
+    },
+    {
+      "id": "6834fc40499cd9b8",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/will-cowboys-ceedee-lamb-play-vs-giants-status-update",
+      "title": "Will Cowboys' CeeDee Lamb play vs. Giants? An update on WR's status in concussion protocol",
+      "summary": "On Friday, Cowboys head coach Brian Schottenheimer gave an update on Lamb",
+      "publishedAt": "2027-01-01T18:07:21Z",
+      "teamIds": [
+        "6",
+        "19"
+      ]
+    },
+    {
+      "id": "f26c8761dd130357",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/dan-campbell-calls-jahmyr-gibbs-good-to-go-for-sundays-game",
+      "title": "Dan Campbell calls Jahmyr Gibbs \"good to go\" for Sunday's game",
+      "summary": "Lions running back Jahmyr Gibbs did not practice on Thursday, but there's no concern about his availability for Sunday's clash with the Bears.",
+      "publishedAt": "2027-01-01T18:06:30Z",
+      "teamIds": [
+        "3",
+        "8"
+      ]
+    },
+    {
+      "id": "fe77694b1b9b2b6b",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-travis-hunter-is-expected-to-play-on-saturday",
+      "title": "Report: Travis Hunter is expected to play on Saturday",
+      "summary": "The Jaguars won without Travis Hunter in Week 16, but it looks like they will not have to do the same against the Commanders on Saturday.",
+      "publishedAt": "2027-01-01T17:53:47Z",
+      "teamIds": [
+        "30",
+        "28"
+      ]
+    },
+    {
+      "id": "16f6b98dbbc420d4",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/aaron-glenn-geno-smith-injury-status-cade-klubnik-start",
+      "title": "Aaron Glenn quiet on Geno Smith amid injury status. Should Cade Klubnik start Week 17 regardless?",
+      "summary": "The Jets know Smith isn't their long-term answer at quarterback. They should get more information about how Klubnik factors into their plans at the position",
+      "publishedAt": "2027-01-01T17:53:29Z",
+      "teamIds": [
+        "20"
+      ]
+    },
+    {
+      "id": "352c697a11dfad62",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/who-is-jake-haener-giants-backup-quarterback-jameis-winston",
+      "title": "Who is Jake Haener? A look at the Giants backup quarterback behind Jameis Winston",
+      "summary": "The Giants are in a tight NFC East race as their quarterback room continues to take hits.",
+      "publishedAt": "2027-01-01T17:40:07Z",
+      "teamIds": [
+        "19"
+      ]
+    },
     {
       "id": "b169670b74b21801",
       "source": "espn",
@@ -1541,140 +1681,6 @@
       "teamIds": [
         "6"
       ]
-    },
-    {
-      "id": "d97ad439fa110e79",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50929775/why-gerald-mccoy-believes-chiefs-bills-biggest-threat",
-      "title": "Why Gerald McCoy believes Chiefs are Bills 'biggest threat'",
-      "summary": null,
-      "publishedAt": "2026-12-31T16:15:28Z",
-      "teamIds": [
-        "2",
-        "12"
-      ]
-    },
-    {
-      "id": "c5ebef556546d9ed",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/brandon-aiyuk-wont-play-for-commanders-saturday-treylon-burks-is-a-longshot",
-      "title": "Brandon Aiyuk won't play for Commanders Saturday, Treylon Burks is a longshot",
-      "summary": "Wide receiver Brandon Aiyuk won't be part of the Commanders' bid to keep their playoff hopes alive against the Jaguars on Saturday.",
-      "publishedAt": "2026-12-31T16:07:09Z",
-      "teamIds": [
-        "30",
-        "28"
-      ]
-    },
-    {
-      "id": "663c3250f0970741",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-17-2026-nfl-picks",
-      "title": "PFT's Week 17 2026 NFL picks",
-      "summary": "Last week started well.",
-      "publishedAt": "2026-12-31T15:56:22Z",
-      "teamIds": []
-    },
-    {
-      "id": "2f3ad648ed7f0232",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50929617/source-discipline-falcons-pearce-unrelated-pending-case",
-      "title": "Source: Falcons' Pearce misses practice for violating team policies, out Sunday",
-      "summary": "Falcons defensive end James Pearce Jr. was held out of practice Wednesday for disciplinary reasons that are unrelated to his pending criminal case in Florida, a league source told ESPN.",
-      "publishedAt": "2026-12-31T15:44:47Z",
-      "teamIds": [
-        "1"
-      ]
-    },
-    {
-      "id": "557db38b770e2162",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/kellen-moore-says-tyler-shough-will-remain-the-starter-once-hes-healthy",
-      "title": "Kellen Moore says Tyler Shough will remain the starter once he's healthy",
-      "summary": "Spencer Rattler will be starting the final two games of the season for the Saints, but it won't be a bid to create a competition for the starting quarterback job this spring.",
-      "publishedAt": "2026-12-31T15:36:58Z",
-      "teamIds": [
-        "18"
-      ]
-    },
-    {
-      "id": "3b016bc5a7c94b86",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/sean-mcvay-ty-simpson-has-shown-growth-consistent-work-ethic",
-      "title": "Sean McVay: Ty Simpson has shown growth, consistent work ethic",
-      "summary": "Stetson Bennett’s two-game suspension means that Ty Simpson will be the Rams’ backup quarterback for the last two weeks of his rookie season.",
-      "publishedAt": "2026-12-31T15:28:56Z",
-      "teamIds": [
-        "14"
-      ]
-    },
-    {
-      "id": "e482fb2c971ab8cb",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/falcons-de-james-pearce-didnt-practice-wednesday-for-disciplinary-reasons",
-      "title": "Falcons DE James Pearce didn't practice Wednesday for disciplinary reasons",
-      "summary": "Falcons defensive end James Pearce missed practice on Wednesday and an injury was not the reason for his absence.",
-      "publishedAt": "2026-12-31T15:13:18Z",
-      "teamIds": [
-        "1"
-      ]
-    },
-    {
-      "id": "ce52bcab970cabe9",
-      "source": "cbs",
-      "url": "https://cbssports.com/betting/news/bengals-vs-ravens-odds-picks-prediction-nfl-week-17-best-bets-player-props-for-thursday-night-football",
-      "title": "Bengals vs. Ravens odds, picks, prediction: NFL Week 17 best bets, player props for Thursday Night Football",
-      "summary": "CBS Sports NFL expert Will Brinson shares his top picks and props for Thursday Night Football in NFL Week 17",
-      "publishedAt": "2026-12-31T15:07:39Z",
-      "teamIds": [
-        "33",
-        "4"
-      ]
-    },
-    {
-      "id": "dbb40fcd699125fe",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/commanders-vikings-delivers-second-biggest-nfl-network-audience-on-record",
-      "title": "Commanders-Vikings delivers second-biggest NFL Network audience on record",
-      "summary": "With the rise of streaming and the persistent dominance of broadcast TV, it's hard for the run-of-the-mill cable networks to stand out.",
-      "publishedAt": "2026-12-31T15:02:45Z",
-      "teamIds": [
-        "16",
-        "28"
-      ]
-    },
-    {
-      "id": "8c1ea1ceec479834",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/bengals-vs-ravens-prediction-spread-preview-how-to-watch",
-      "title": "Bengals vs. Ravens prediction: Can Baltimore play spoiler as Cincy hopes to clinch AFC North?",
-      "summary": "The Bengals can clinch the AFC North division title on \"Thursday Night Football,\" but the Ravens are coming off a surprise win against the Steelers",
-      "publishedAt": "2026-12-31T14:54:23Z",
-      "teamIds": [
-        "33",
-        "4",
-        "23"
-      ]
-    },
-    {
-      "id": "91a9159861964185",
-      "source": "espn",
-      "url": "https://espn.com/video/clip/_/id/50929126/should-eagles-keep-nick-sirianni",
-      "title": "Should the Eagles keep Nick Sirianni?",
-      "summary": null,
-      "publishedAt": "2026-12-31T14:51:18Z",
-      "teamIds": [
-        "21"
-      ]
-    },
-    {
-      "id": "a98d1e81344e459c",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/nfl-mvp-rankings-jaxon-smith-njigba-should-be-first-wr-to-win-award",
-      "title": "NFL MVP rankings: He won't, but Jaxon Smith-Njigba should become first WR to win award",
-      "summary": "Josh Allen and five other quarterbacks dominate the betting board, but a deep look at the contenders shows why the race should break from tradition",
-      "publishedAt": "2026-12-31T14:42:04Z",
-      "teamIds": []
     }
   ]
 }
