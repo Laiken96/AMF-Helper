@@ -1249,7 +1249,7 @@
     ]
   },
   "current": {
-    "takenAt": "2027-01-01T19:45:59Z",
+    "takenAt": "2027-01-01T21:10:32Z",
     "games": [
       {
         "gameId": "401873156",
@@ -2100,7 +2100,7 @@
             "roles": [
               "receiving"
             ],
-            "status": "Questionable"
+            "status": null
           },
           {
             "athleteId": "4373626",
@@ -2519,16 +2519,6 @@
       "kind": "wechsel",
       "from": "Questionable",
       "to": "Out"
-    },
-    {
-      "gameId": "401873168",
-      "athleteId": "4361307",
-      "name": "Trey McBride",
-      "pos": "TE",
-      "teamAbbr": "ARI",
-      "kind": "neu",
-      "from": null,
-      "to": "Questionable"
     },
     {
       "gameId": "401873169",
