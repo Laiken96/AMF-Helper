@@ -1,7 +1,30 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T20:00:23Z",
+  "updatedAt": "2027-01-01T20:47:24Z",
   "items": [
+    {
+      "id": "6ad11b8b227f52b9",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50939693/rams-star-myles-garrett-knee-not-play-sunday-vs-bucs",
+      "title": "Rams defensive star Myles Garrett (knee) will not play Sunday vs. Bucs",
+      "summary": "Rams defensive star Myles Garrett will not play Sunday against the Buccaneers, coach Sean McVay announced Friday.",
+      "publishedAt": "2027-01-01T20:29:24Z",
+      "teamIds": [
+        "14"
+      ]
+    },
+    {
+      "id": "44c605f8a6fb81e5",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/bears-te-sam-roush-lacerated-kidney-packers-week-16-injured-reserve",
+      "title": "Bears TE Sam Roush played with lacerated kidney vs. Packers in Week 16, placed on injured reserve",
+      "summary": "Chicago's rookie third-round tight end powered through a serious injury before being placed on injured reserve",
+      "publishedAt": "2027-01-01T20:10:52Z",
+      "teamIds": [
+        "3",
+        "9"
+      ]
+    },
     {
       "id": "2793e210babd800e",
       "source": "pft",
@@ -1576,6 +1599,17 @@
       ]
     },
     {
+      "id": "7c0eafbb34f84469",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/falcons-release-rusher-james-pearce-jr-after-altercation",
+      "title": "Falcons release former first-round pick James Pearce Jr. after team altercation, per reports",
+      "summary": "A fight at practice with Za'Darius Smith and an eight-game suspension to start the 2026 season abruptly ended the former first-round pick's tenure in Atlanta",
+      "publishedAt": "2026-12-31T19:00:13Z",
+      "teamIds": [
+        "1"
+      ]
+    },
+    {
       "id": "29d978000933628c",
       "source": "pft",
       "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-release-carson-wentz",
@@ -1639,41 +1673,6 @@
       "teamIds": [
         "6",
         "30"
-      ]
-    },
-    {
-      "id": "8f67da0569b6b434",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/treylon-burks-among-commanders-ruled-out-for-saturday-vs-jaguars",
-      "title": "Treylon Burks among Commanders ruled out for Saturday vs. Jaguars",
-      "summary": "The Commanders will not have one of their key receivers available for Saturday’s game against the Jaguars.",
-      "publishedAt": "2026-12-31T18:23:32Z",
-      "teamIds": [
-        "30",
-        "28"
-      ]
-    },
-    {
-      "id": "6fed20f3b1d0157c",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-seem-to-be-hesitant-to-go-all-in-with-jameis-winston",
-      "title": "Giants seem to be hesitant to go all-in with Jameis Winston",
-      "summary": "The Giants' scramble to find a proven, veteran quarterback following the broken thumb suffered by J.J.",
-      "publishedAt": "2026-12-31T18:07:39Z",
-      "teamIds": [
-        "19"
-      ]
-    },
-    {
-      "id": "5cb40175910db381",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/rams-sign-lb-jon-rhattigan-to-53-man-roster",
-      "title": "Rams sign LB Jon Rhattigan to 53-man roster",
-      "summary": "The Rams have made a couple of roster moves as they prepare to face the Buccaneers on Sunday.",
-      "publishedAt": "2026-12-31T17:56:17Z",
-      "teamIds": [
-        "14",
-        "27"
       ]
     }
   ]
