@@ -1249,7 +1249,7 @@
     ]
   },
   "current": {
-    "takenAt": "2027-01-01T21:10:32Z",
+    "takenAt": "2027-01-01T21:20:57Z",
     "games": [
       {
         "gameId": "401873156",
@@ -2259,7 +2259,7 @@
             "roles": [
               "receiving"
             ],
-            "status": "Questionable"
+            "status": "Out"
           },
           {
             "athleteId": "4360698",
@@ -2538,7 +2538,7 @@
       "teamAbbr": "PHI",
       "kind": "neu",
       "from": null,
-      "to": "Questionable"
+      "to": "Out"
     },
     {
       "gameId": "401873170",
