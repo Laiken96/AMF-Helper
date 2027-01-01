@@ -6,7 +6,7 @@
   "baselineFrom": "2027-01-07T05:00:00Z",
   "baseline": null,
   "current": {
-    "takenAt": "2027-01-01T21:47:41Z",
+    "takenAt": "2027-01-01T22:47:18Z",
     "games": [
       {
         "gameId": "401873172",
@@ -639,6 +639,17 @@
             "status": null
           },
           {
+            "athleteId": "4240391",
+            "name": "Tommy DeVito",
+            "pos": "QB",
+            "teamId": "17",
+            "teamAbbr": "NE",
+            "roles": [
+              "qb"
+            ],
+            "status": "Questionable"
+          },
+          {
             "athleteId": "4427095",
             "name": "DeMario Douglas",
             "pos": "WR",
@@ -762,7 +773,7 @@
               "qb",
               "passing"
             ],
-            "status": null
+            "status": "Injured Reserve"
           },
           {
             "athleteId": "4595348",
@@ -806,7 +817,7 @@
             "roles": [
               "receiving"
             ],
-            "status": "Out"
+            "status": null
           },
           {
             "athleteId": "4360698",
@@ -965,7 +976,7 @@
             "roles": [
               "rushing"
             ],
-            "status": "Doubtful"
+            "status": "Out"
           },
           {
             "athleteId": "4361741",
