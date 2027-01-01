@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 17,
-  "fetchedAt": "2027-01-01T01:47:17Z",
+  "fetchedAt": "2027-01-01T02:47:20Z",
   "source": "espn",
   "games": [
     {
@@ -15,9 +15,9 @@
       "homeId": "4",
       "awayId": "33",
       "status": "in_progress",
-      "statusDetail": "2:38 - 1st",
-      "homeScore": 7,
-      "awayScore": 0,
+      "statusDetail": "Halftime",
+      "homeScore": 17,
+      "awayScore": 17,
       "venue": "Paycor Stadium",
       "neutralSite": false,
       "venueInfo": {
