@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 17,
-  "fetchedAt": "2027-01-01T03:47:17Z",
+  "fetchedAt": "2027-01-01T04:47:35Z",
   "source": "espn",
   "games": [
     {
@@ -14,10 +14,10 @@
       "kickoffUtc": "2027-01-01T01:15:00Z",
       "homeId": "4",
       "awayId": "33",
-      "status": "in_progress",
-      "statusDetail": "10:06 - 4th",
-      "homeScore": 23,
-      "awayScore": 27,
+      "status": "final",
+      "statusDetail": "Final/OT",
+      "homeScore": 37,
+      "awayScore": 30,
       "venue": "Paycor Stadium",
       "neutralSite": false,
       "venueInfo": {

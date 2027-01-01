@@ -6,7 +6,7 @@
   "baselineFrom": "2027-01-07T05:00:00Z",
   "baseline": null,
   "current": {
-    "takenAt": "2027-01-01T02:47:23Z",
+    "takenAt": "2027-01-01T04:47:37Z",
     "games": [
       {
         "gameId": "401873172",
@@ -577,17 +577,6 @@
             "status": null
           },
           {
-            "athleteId": "4383351",
-            "name": "Trey Lance",
-            "pos": "QB",
-            "teamId": "24",
-            "teamAbbr": "LAC",
-            "roles": [
-              "qb"
-            ],
-            "status": "Injured Reserve"
-          },
-          {
             "athleteId": "4612826",
             "name": "Ladd McConkey",
             "pos": "WR",
@@ -817,7 +806,7 @@
             "roles": [
               "receiving"
             ],
-            "status": "Questionable"
+            "status": null
           },
           {
             "athleteId": "4360698",
@@ -882,17 +871,6 @@
               "passing"
             ],
             "status": null
-          },
-          {
-            "athleteId": "3116407",
-            "name": "Mason Rudolph",
-            "pos": "QB",
-            "teamId": "23",
-            "teamAbbr": "PIT",
-            "roles": [
-              "qb"
-            ],
-            "status": "Out"
           },
           {
             "athleteId": "4047650",
@@ -1175,7 +1153,7 @@
             "roles": [
               "rushing"
             ],
-            "status": "Questionable"
+            "status": null
           },
           {
             "athleteId": "4432577",
