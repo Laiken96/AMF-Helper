@@ -1249,7 +1249,7 @@
     ]
   },
   "current": {
-    "takenAt": "2027-01-01T22:10:28Z",
+    "takenAt": "2027-01-01T22:30:35Z",
     "games": [
       {
         "gameId": "401873156",
@@ -2348,6 +2348,17 @@
             "status": null
           },
           {
+            "athleteId": "4240391",
+            "name": "Tommy DeVito",
+            "pos": "QB",
+            "teamId": "17",
+            "teamAbbr": "NE",
+            "roles": [
+              "qb"
+            ],
+            "status": "Questionable"
+          },
+          {
             "athleteId": "4427095",
             "name": "DeMario Douglas",
             "pos": "WR",
@@ -2559,16 +2570,6 @@
       "kind": "neu",
       "from": null,
       "to": "Out"
-    },
-    {
-      "gameId": "401873157",
-      "athleteId": "4240391",
-      "name": "Tommy DeVito",
-      "pos": "QB",
-      "teamAbbr": "NE",
-      "kind": "weg",
-      "from": "Questionable",
-      "to": null
     },
     {
       "gameId": "401873171",
