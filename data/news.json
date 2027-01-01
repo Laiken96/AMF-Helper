@@ -1,7 +1,31 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T02:51:01Z",
+  "updatedAt": "2027-01-01T03:47:21Z",
   "items": [
+    {
+      "id": "ef2b547f1f4a741a",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/23-2-million-watched-giants-lions-on-monday-night",
+      "title": "23.2 million watched Giants-Lions on Monday night",
+      "summary": "Too much is never enough.",
+      "publishedAt": "2027-01-01T03:39:36Z",
+      "teamIds": [
+        "8",
+        "19"
+      ]
+    },
+    {
+      "id": "4c1920a461cca69f",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/ravens-take-24-20-lead-on-bengals",
+      "title": "Ravens take 24-20 lead on Bengals",
+      "summary": "The Bengals opened the second half with a field goal after Andrei Iosivas' 27-yard touchdown was overturned by replay.",
+      "publishedAt": "2027-01-01T03:20:52Z",
+      "teamIds": [
+        "33",
+        "4"
+      ]
+    },
     {
       "id": "7ca991f7ce894810",
       "source": "pft",
@@ -1669,26 +1693,6 @@
       "teamIds": [
         "19"
       ]
-    },
-    {
-      "id": "fa7f25e46f355b9e",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50924521/lions-jahmyr-gibbs-track-nfc-north-showdown-vs-bears",
-      "title": "Lions' Jahmyr Gibbs (hip) off injury report, on track for showdown with Bears",
-      "summary": "Lions RB Jahmyr Gibbs, who said he had a \"little bone bruise\" on his hip, is on track to play in Sunday's NFC North title showdown with the Bears.",
-      "publishedAt": "2026-12-31T00:45:11Z",
-      "teamIds": [
-        "8"
-      ]
-    },
-    {
-      "id": "0c58bf45480c60be",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/nfl-could-settle-entire-playoff-field-before-week-18-for-first-time-ever",
-      "title": "NFL faces first-of-its-kind scheduling conundrum if these Week 17 scenarios play out",
-      "summary": "The NFL definitely doesn't want this to happen entering the final week of the season",
-      "publishedAt": "2026-12-31T00:21:25Z",
-      "teamIds": []
     }
   ]
 }
