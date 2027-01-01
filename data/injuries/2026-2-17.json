@@ -1249,7 +1249,7 @@
     ]
   },
   "current": {
-    "takenAt": "2026-12-31T23:40:49Z",
+    "takenAt": "2027-01-01T01:20:31Z",
     "games": [
       {
         "gameId": "401873156",
@@ -1284,40 +1284,6 @@
             "pos": "WR",
             "teamId": "33",
             "teamAbbr": "BAL",
-            "roles": [
-              "receiving"
-            ],
-            "status": null
-          },
-          {
-            "athleteId": "3915511",
-            "name": "Joe Burrow",
-            "pos": "QB",
-            "teamId": "4",
-            "teamAbbr": "CIN",
-            "roles": [
-              "qb",
-              "passing"
-            ],
-            "status": null
-          },
-          {
-            "athleteId": "4362238",
-            "name": "Chase Brown",
-            "pos": "RB",
-            "teamId": "4",
-            "teamAbbr": "CIN",
-            "roles": [
-              "rushing"
-            ],
-            "status": null
-          },
-          {
-            "athleteId": "4362628",
-            "name": "Ja'Marr Chase",
-            "pos": "WR",
-            "teamId": "4",
-            "teamAbbr": "CIN",
             "roles": [
               "receiving"
             ],
