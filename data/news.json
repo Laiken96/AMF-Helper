@@ -1,7 +1,30 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T19:47:26Z",
+  "updatedAt": "2027-01-01T20:00:23Z",
   "items": [
+    {
+      "id": "2793e210babd800e",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/if-drew-sample-had-gone-down-immediately-bengals-may-have-had-time-for-a-field-goal-try-to-end-regulation",
+      "title": "If Drew Sample had gone down immediately, Bengals may have had time for a field goal try to end regulation",
+      "summary": "The fact that so many NFL coaches seem to be making questionable late-game decisions results in even more scrutiny being applied to those decisions.",
+      "publishedAt": "2027-01-01T19:55:43Z",
+      "teamIds": [
+        "4"
+      ]
+    },
+    {
+      "id": "145ac0a7aa08d90d",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/tyson-campbell-out-grant-delpit-questionable-for-sunday-vs-colts",
+      "title": "Tyson Campbell out, Grant Delpit questionable for Sunday vs. Colts",
+      "summary": "The Browns will be down one of their top defensive players and another may not be able to play in Week 17.",
+      "publishedAt": "2027-01-01T19:47:35Z",
+      "teamIds": [
+        "5",
+        "11"
+      ]
+    },
     {
       "id": "ba36fc03c6d5f6c3",
       "source": "pft",
@@ -1651,28 +1674,6 @@
       "teamIds": [
         "14",
         "27"
-      ]
-    },
-    {
-      "id": "7c0eafbb34f84469",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/falcons-release-rusher-james-pearce-jr-after-altercation",
-      "title": "Falcons release former first-round pick James Pearce Jr. after team altercation, per reports",
-      "summary": "A fight at practice with Za'Darius Smith and an eight-game suspension to start the 2026 season abruptly ended the former first-round pick's tenure in Atlanta",
-      "publishedAt": "2026-12-31T17:48:31Z",
-      "teamIds": [
-        "1"
-      ]
-    },
-    {
-      "id": "3a98178222fc2879",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/falcons-plan-to-release-james-pearce",
-      "title": "Falcons release James Pearce",
-      "summary": "Pearce was a 2025 first-round pick, but is already out in Atlanta.",
-      "publishedAt": "2026-12-31T17:43:46Z",
-      "teamIds": [
-        "1"
       ]
     }
   ]
