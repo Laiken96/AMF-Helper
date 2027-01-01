@@ -1,7 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T09:47:26Z",
+  "updatedAt": "2027-01-01T10:47:27Z",
   "items": [
+    {
+      "id": "ea125b233214e413",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-burrow-has-four-400-yard-games-this-season-all-other-nfl-qbs-combined-have-two",
+      "title": "Joe Burrow has four 400-yard games this season, all other NFL QBs combined have two",
+      "summary": "Bengals quarterback Joe Burrow passed for 410 yards in Thursday night's win over the Ravens, the fourth time this season he has topped the 400-yard mark.",
+      "publishedAt": "2027-01-01T09:46:32Z",
+      "teamIds": [
+        "33",
+        "4"
+      ]
+    },
     {
       "id": "0ead0949d0a6d8a9",
       "source": "espn",
@@ -1686,17 +1698,6 @@
       "teamIds": [
         "8",
         "19"
-      ]
-    },
-    {
-      "id": "d9660ebc52090563",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/geno-smith-on-milton-williams-low-hit-theres-no-place-in-the-game-for-that",
-      "title": "Geno Smith on Milton Williams' low hit: There's no place in the game for that",
-      "summary": "Patriots defensive tackle Milton Williams insists he isn't a dirty player.",
-      "publishedAt": "2026-12-31T02:47:41Z",
-      "teamIds": [
-        "17"
       ]
     }
   ]
