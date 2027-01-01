@@ -1249,7 +1249,7 @@
     ]
   },
   "current": {
-    "takenAt": "2027-01-01T18:20:30Z",
+    "takenAt": "2027-01-01T19:20:30Z",
     "games": [
       {
         "gameId": "401873156",
@@ -1945,6 +1945,17 @@
             "status": null
           },
           {
+            "athleteId": "3116407",
+            "name": "Mason Rudolph",
+            "pos": "QB",
+            "teamId": "23",
+            "teamAbbr": "PIT",
+            "roles": [
+              "qb"
+            ],
+            "status": "Out"
+          },
+          {
             "athleteId": "4047650",
             "name": "DK Metcalf",
             "pos": "WR",
@@ -2498,16 +2509,6 @@
       "kind": "wechsel",
       "from": "Questionable",
       "to": "Out"
-    },
-    {
-      "gameId": "401873166",
-      "athleteId": "3116407",
-      "name": "Mason Rudolph",
-      "pos": "QB",
-      "teamAbbr": "PIT",
-      "kind": "weg",
-      "from": "Out",
-      "to": null
     },
     {
       "gameId": "401873168",
