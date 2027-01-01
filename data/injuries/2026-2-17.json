@@ -1249,7 +1249,7 @@
     ]
   },
   "current": {
-    "takenAt": "2027-01-01T22:30:35Z",
+    "takenAt": "2027-01-01T23:00:51Z",
     "games": [
       {
         "gameId": "401873156",
@@ -2123,7 +2123,7 @@
               "qb",
               "passing"
             ],
-            "status": "Questionable"
+            "status": "Out"
           },
           {
             "athleteId": "4432665",
@@ -2259,7 +2259,7 @@
             "roles": [
               "receiving"
             ],
-            "status": "Out"
+            "status": null
           },
           {
             "athleteId": "4360698",
@@ -2542,6 +2542,16 @@
       "to": "Out"
     },
     {
+      "gameId": "401873168",
+      "athleteId": "4428512",
+      "name": "Kedon Slovis",
+      "pos": "QB",
+      "teamAbbr": "ARI",
+      "kind": "wechsel",
+      "from": "Questionable",
+      "to": "Out"
+    },
+    {
       "gameId": "401873169",
       "athleteId": "4429795",
       "name": "Jahmyr Gibbs",
@@ -2550,16 +2560,6 @@
       "kind": "neu",
       "from": null,
       "to": "Questionable"
-    },
-    {
-      "gameId": "401873170",
-      "athleteId": "4241478",
-      "name": "DeVonta Smith",
-      "pos": "WR",
-      "teamAbbr": "PHI",
-      "kind": "neu",
-      "from": null,
-      "to": "Out"
     },
     {
       "gameId": "401873170",
