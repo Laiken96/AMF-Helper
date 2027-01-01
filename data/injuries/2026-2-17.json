@@ -1249,7 +1249,7 @@
     ]
   },
   "current": {
-    "takenAt": "2027-01-01T23:00:51Z",
+    "takenAt": "2027-01-01T23:20:27Z",
     "games": [
       {
         "gameId": "401873156",
@@ -2075,6 +2075,17 @@
             "status": null
           },
           {
+            "athleteId": "4432734",
+            "name": "Jalen Milroe",
+            "pos": "QB",
+            "teamId": "26",
+            "teamAbbr": "SEA",
+            "roles": [
+              "qb"
+            ],
+            "status": "Questionable"
+          },
+          {
             "athleteId": "4887558",
             "name": "Emanuel Wilson",
             "pos": "RB",
@@ -2540,6 +2551,16 @@
       "kind": "wechsel",
       "from": "Questionable",
       "to": "Out"
+    },
+    {
+      "gameId": "401873167",
+      "athleteId": "4432734",
+      "name": "Jalen Milroe",
+      "pos": "QB",
+      "teamAbbr": "SEA",
+      "kind": "neu",
+      "from": null,
+      "to": "Questionable"
     },
     {
       "gameId": "401873168",
