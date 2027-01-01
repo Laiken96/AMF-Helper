@@ -1,7 +1,65 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T03:47:21Z",
+  "updatedAt": "2027-01-01T05:47:20Z",
   "items": [
+    {
+      "id": "6f34210a5aecfcb9",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/derrick-henry-ravens-tnf-performance-franchise-nfl-record-books",
+      "title": "Derrick Henry's electric 'TNF' performance helps Ravens RB rewrite franchise, NFL record books",
+      "summary": "The numbers say that Henry stands among the greatest running backs of all time.",
+      "publishedAt": "2027-01-01T05:31:21Z",
+      "teamIds": [
+        "33"
+      ]
+    },
+    {
+      "id": "1ef5295d2aad2777",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50931670/2026-nfl-baltimore-ravens-cincinnati-bengals-week-17",
+      "title": "Bengals pull off OT stunner against Ravens to clinch AFC North",
+      "summary": "Cincinnati beats Baltimore and clinches the team's first playoff berth since 2022. Here's what we learned.",
+      "publishedAt": "2027-01-01T05:22:12Z",
+      "teamIds": [
+        "33",
+        "4"
+      ]
+    },
+    {
+      "id": "cc54046b22b944f8",
+      "source": "espn",
+      "url": "https://espn.com/nfl/recap?gameId=401873156",
+      "title": "Bengals clinch AFC North title with 37-30 victory over Ravens",
+      "summary": "Joe Burrow passed for 410 yards and four touchdowns, including an 8-yard score to Andrei Iosivas with 7:07 remaining in overtime, and the Cincinnati Bengals rallied for a 37-30 victory over the Baltimore Ravens Thursday night to clinch the AFC North...",
+      "publishedAt": "2027-01-01T05:10:33Z",
+      "teamIds": [
+        "33",
+        "4"
+      ]
+    },
+    {
+      "id": "9140012a717dc3b0",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50935551/bengals-beat-ravens-ot-clinch-afc-north-title",
+      "title": "Bengals beat Ravens in OT to clinch AFC North title",
+      "summary": null,
+      "publishedAt": "2027-01-01T04:56:20Z",
+      "teamIds": [
+        "33",
+        "4"
+      ]
+    },
+    {
+      "id": "0dba889eff3c9a13",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/thursday-night-football-bengals-clinch-afc-north-with-37-30-overtime-win",
+      "title": "Thursday Night Football: Bengals clinch AFC North with 37-30 overtime win",
+      "summary": "Ja'Marr Chase caught 12 passes for 185 yards and three TDs, and Joe Burrow threw for 410 yards and four TDs.",
+      "publishedAt": "2027-01-01T04:51:43Z",
+      "teamIds": [
+        "4"
+      ]
+    },
     {
       "id": "ef2b547f1f4a741a",
       "source": "pft",
@@ -129,8 +187,8 @@
       "id": "8d4541f1bba91fa2",
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50931762/nfl-thursday-night-football-ravens-bengals-week-17",
-      "title": "Week 17 TNF Ravens at Bengals: See the highlights, key plays",
-      "summary": "Follow the biggest plays from Thursday night's game between Baltimore and Cincinnati at Paycor Stadium.",
+      "title": "Week 17 TNF highlights: Bengals pull out OT win over Ravens",
+      "summary": "Take a look back at the biggest plays and touchdowns from Thursday night's Cincinnati win against Baltimore.",
       "publishedAt": "2027-01-01T00:31:51Z",
       "teamIds": [
         "33",
@@ -1639,59 +1697,6 @@
       "teamIds": [
         "3",
         "9"
-      ]
-    },
-    {
-      "id": "edde35ed34eb83ad",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/george-pickens-fine-gets-the-attention-of-micah-parsons",
-      "title": "George Pickens fine gets the attention of Micah Parsons",
-      "summary": "Parsons relents in his reasoning for not talking to reporters.",
-      "publishedAt": "2026-12-31T02:07:31Z",
-      "teamIds": []
-    },
-    {
-      "id": "c0902b391596c8ba",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/wr-ceedee-lamb-did-not-practice-wednesday-dt-quinnen-williams-limited",
-      "title": "WR CeeDee Lamb did not practice Wednesday; DT Quinnen Williams limited",
-      "summary": "Wide receiver CeeDee Lamb had a chance to give the Cowboys a 31-30 lead with 3:03 left, but the ball popped out of his arms when he hit his head on the turf.",
-      "publishedAt": "2026-12-31T01:57:59Z",
-      "teamIds": [
-        "6"
-      ]
-    },
-    {
-      "id": "b7f05bd466b08489",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/bill-broncos-christmas-game-sets-streaming-record-with-36-million-viewers",
-      "title": "Bill-Broncos Christmas game sets streaming record with 36 million viewers",
-      "summary": "A strong slate of Christmas games resulted in very strong Christmas audiences.",
-      "publishedAt": "2026-12-31T01:51:24Z",
-      "teamIds": [
-        "7"
-      ]
-    },
-    {
-      "id": "411fca7787e8f978",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/packers-place-og-aaron-banks-on-ir",
-      "title": "Packers place OG Aaron Banks on IR",
-      "summary": "The Packers placed offensive guard Aaron Banks on injured reserve, the team announced Wednesday.",
-      "publishedAt": "2026-12-31T01:33:34Z",
-      "teamIds": [
-        "9"
-      ]
-    },
-    {
-      "id": "44b85fa1d1d6c0e4",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50924807/giants-john-harbaugh-says-no-tension-cam-skattebo",
-      "title": "Giants' John Harbaugh: No tension with Cam Skattebo, who will be used 'a ton'",
-      "summary": "Cam Skattebo will be the Giants' starting running back Sunday despite comments he made to coach John Harbaugh on the sideline vs. the Lions.",
-      "publishedAt": "2026-12-31T01:09:02Z",
-      "teamIds": [
-        "19"
       ]
     }
   ]
