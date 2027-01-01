@@ -1,7 +1,50 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T22:47:21Z",
+  "updatedAt": "2027-01-01T23:47:49Z",
   "items": [
+    {
+      "id": "ecba870884f6a294",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50941309/49ers-meet-eagles-mccaffrey-evans-samuel",
+      "title": "49ers to take on Eagles without Christian McCaffrey, Mike Evans, Deebo Samuel",
+      "summary": "The San Francisco 49ers will be without four key offensive players -- running back Christian McCaffrey (kidney), receivers Mike Evans (Achilles) and Deebo Samuel (shoulder) and guard Dominick Puni (knee) -- on Sunday against the Philadelphia Eagles.",
+      "publishedAt": "2027-01-01T23:37:50Z",
+      "teamIds": [
+        "21",
+        "25"
+      ]
+    },
+    {
+      "id": "491ae1311efe5a02",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50940991/seahawks-zach-charbonnet-set-return-vs-panthers",
+      "title": "Seahawks' Zach Charbonnet set to return vs. Panthers",
+      "summary": "Seattle Seahawks running back Zach Charbonnet is set to return Sunday against the Carolina Panthers after missing last week's game with a concussion.",
+      "publishedAt": "2027-01-01T23:25:12Z",
+      "teamIds": [
+        "26"
+      ]
+    },
+    {
+      "id": "a2dd0b930eea360a",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50940981/lions-jack-campbell-gives-positive-update-health",
+      "title": "Lions' Jack Campbell gives positive update on health in wake of neck injury",
+      "summary": "Jack Campbell, the Lions star who suffered a serious neck injury in a game two months ago, said Friday he has \"full movement and mobility in all extremities.\"",
+      "publishedAt": "2027-01-01T23:19:53Z",
+      "teamIds": [
+        "8"
+      ]
+    },
+    {
+      "id": "9a610fab9a54fc5b",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jack-campbell-says-he-has-full-movement-and-mobility-in-all-extremities",
+      "title": "Jack Campbell says he has full movement and mobility in all extremities",
+      "summary": "Campbell was hospitalized after being injured in November.",
+      "publishedAt": "2027-01-01T22:56:19Z",
+      "teamIds": []
+    },
     {
       "id": "f1fb8101fedfafb0",
       "source": "pft",
@@ -262,6 +305,18 @@
       "summary": "The fact that so many NFL coaches seem to be making questionable late-game decisions results in even more scrutiny being applied to those decisions.",
       "publishedAt": "2027-01-01T19:55:43Z",
       "teamIds": [
+        "4"
+      ]
+    },
+    {
+      "id": "5cdf850b17343f17",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50914016/nfl-week-17-uniforms",
+      "title": "NFL Week 17 uniforms: Bengals go all-white, Ravens counter with 'Darkness Falls'",
+      "summary": "Here's a look at what each NFL team is wearing in Week 17, led by an alternate look from the Cincinnati Bengals.",
+      "publishedAt": "2027-01-01T19:47:50Z",
+      "teamIds": [
+        "33",
         "4"
       ]
     },
@@ -1619,65 +1674,6 @@
       "summary": "Pickens spoke to the media for the first time in several weeks, but didn't want to talk about his head coach.",
       "publishedAt": "2026-12-31T21:07:17Z",
       "teamIds": []
-    },
-    {
-      "id": "c7c30e4e6d7668f8",
-      "source": "espn",
-      "url": "https://espn.com/nfl/preview?gameId=401873164",
-      "title": "Spencer Rattler looks to keep Saints offense moving in rematch vs Falcons, who'll start Daniel Jones",
-      "summary": "The New Orleans Saints come to Atlanta on Sunday with a two-game winning streak that is a highlight of the team's sixth consecutive season out of the playoffs.",
-      "publishedAt": "2026-12-31T20:56:42Z",
-      "teamIds": [
-        "1",
-        "18"
-      ]
-    },
-    {
-      "id": "fb25257a3b181138",
-      "source": "espn",
-      "url": "https://espn.com/nfl/preview?gameId=401873159",
-      "title": "Rams are still clinging to slim playoff hopes entering Sunday's game at Tampa Bay",
-      "summary": "The Los Angeles Rams are clinging to slim playoff hopes after starting the season as prohibitive favorites to win the Super Bowl.",
-      "publishedAt": "2026-12-31T20:42:33Z",
-      "teamIds": [
-        "14",
-        "27"
-      ]
-    },
-    {
-      "id": "513e9122b8c813ef",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/kyler-gordon-jonah-jackson-miss-thursdays-bears-practice",
-      "title": "Kyler Gordon, Jonah Jackson miss Thursday's Bears practice",
-      "summary": "The Bears remained without cornerback Kyler Gordon and right guard Jonah Jackson at practice on Thursday.",
-      "publishedAt": "2026-12-31T20:38:14Z",
-      "teamIds": [
-        "3"
-      ]
-    },
-    {
-      "id": "9cc2a9cdd6369d9d",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/xavier-worthy-ruled-out-for-saturday-vs-chargers",
-      "title": "Xavier Worthy ruled out for Saturday vs. Chargers",
-      "summary": "Looking to clinch a postseason berth with a victory over the Chargers on Saturday, the Chiefs will not have one of their key offensive players.",
-      "publishedAt": "2026-12-31T20:37:22Z",
-      "teamIds": [
-        "12",
-        "24"
-      ]
-    },
-    {
-      "id": "08598c0d4c367367",
-      "source": "cbs",
-      "url": "https://cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-bengals-vs-ravens-tnf-texas-bowl-winter-classic-and-more",
-      "title": "Today's top games to watch, best bets, odds: Bengals vs Ravens TNF, Texas Bowl, Winter Classic and more",
-      "summary": "Find best bets and props for the biggest games in sports on New Year's Eve from the SportsLine Projection Model and top CBS Sports experts",
-      "publishedAt": "2026-12-31T20:36:17Z",
-      "teamIds": [
-        "33",
-        "4"
-      ]
     }
   ]
 }
