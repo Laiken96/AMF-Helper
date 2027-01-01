@@ -1249,7 +1249,7 @@
     ]
   },
   "current": {
-    "takenAt": "2027-01-01T04:50:27Z",
+    "takenAt": "2027-01-01T17:20:35Z",
     "games": [
       {
         "gameId": "401873156",
@@ -1879,7 +1879,7 @@
             "roles": [
               "receiving"
             ],
-            "status": null
+            "status": "Doubtful"
           },
           {
             "athleteId": "4361579",
@@ -2488,6 +2488,16 @@
       "kind": "weg",
       "from": "Injured Reserve",
       "to": null
+    },
+    {
+      "gameId": "401873165",
+      "athleteId": "4241389",
+      "name": "CeeDee Lamb",
+      "pos": "WR",
+      "teamAbbr": "DAL",
+      "kind": "neu",
+      "from": null,
+      "to": "Doubtful"
     },
     {
       "gameId": "401873166",
