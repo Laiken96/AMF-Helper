@@ -1249,7 +1249,7 @@
     ]
   },
   "current": {
-    "takenAt": "2027-01-01T17:20:35Z",
+    "takenAt": "2027-01-01T17:30:43Z",
     "games": [
       {
         "gameId": "401873156",
@@ -1998,7 +1998,7 @@
             "roles": [
               "receiving"
             ],
-            "status": "Questionable"
+            "status": "Out"
           }
         ]
       },
@@ -2248,7 +2248,7 @@
             "roles": [
               "receiving"
             ],
-            "status": null
+            "status": "Questionable"
           },
           {
             "athleteId": "4360698",
@@ -2501,6 +2501,16 @@
     },
     {
       "gameId": "401873166",
+      "athleteId": "4871023",
+      "name": "Carnell Tate",
+      "pos": "WR",
+      "teamAbbr": "TEN",
+      "kind": "wechsel",
+      "from": "Questionable",
+      "to": "Out"
+    },
+    {
+      "gameId": "401873166",
       "athleteId": "3116407",
       "name": "Mason Rudolph",
       "pos": "QB",
@@ -2525,6 +2535,16 @@
       "name": "Jahmyr Gibbs",
       "pos": "RB",
       "teamAbbr": "DET",
+      "kind": "neu",
+      "from": null,
+      "to": "Questionable"
+    },
+    {
+      "gameId": "401873170",
+      "athleteId": "4241478",
+      "name": "DeVonta Smith",
+      "pos": "WR",
+      "teamAbbr": "PHI",
       "kind": "neu",
       "from": null,
       "to": "Questionable"
