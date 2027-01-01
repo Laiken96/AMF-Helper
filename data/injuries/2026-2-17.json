@@ -1249,7 +1249,7 @@
     ]
   },
   "current": {
-    "takenAt": "2027-01-01T04:10:27Z",
+    "takenAt": "2027-01-01T04:20:32Z",
     "games": [
       {
         "gameId": "401873156",
@@ -2259,7 +2259,7 @@
             "roles": [
               "receiving"
             ],
-            "status": "Questionable"
+            "status": null
           },
           {
             "athleteId": "4360698",
@@ -2516,16 +2516,6 @@
       "name": "Jahmyr Gibbs",
       "pos": "RB",
       "teamAbbr": "DET",
-      "kind": "neu",
-      "from": null,
-      "to": "Questionable"
-    },
-    {
-      "gameId": "401873170",
-      "athleteId": "4241478",
-      "name": "DeVonta Smith",
-      "pos": "WR",
-      "teamAbbr": "PHI",
       "kind": "neu",
       "from": null,
       "to": "Questionable"
