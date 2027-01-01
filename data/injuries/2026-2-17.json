@@ -1249,7 +1249,7 @@
     ]
   },
   "current": {
-    "takenAt": "2027-01-01T17:30:43Z",
+    "takenAt": "2027-01-01T18:00:44Z",
     "games": [
       {
         "gameId": "401873156",
@@ -2430,7 +2430,7 @@
             "roles": [
               "rushing"
             ],
-            "status": null
+            "status": "Questionable"
           },
           {
             "athleteId": "4432577",
@@ -2568,6 +2568,16 @@
       "kind": "weg",
       "from": "Questionable",
       "to": null
+    },
+    {
+      "gameId": "401873171",
+      "athleteId": "4429059",
+      "name": "Woody Marks",
+      "pos": "RB",
+      "teamAbbr": "HOU",
+      "kind": "neu",
+      "from": null,
+      "to": "Questionable"
     },
     {
       "gameId": "401873171",
