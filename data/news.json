@@ -1,7 +1,29 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T05:47:20Z",
+  "updatedAt": "2027-01-01T07:47:24Z",
   "items": [
+    {
+      "id": "0ead0949d0a6d8a9",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50936077/joe-burrow-rallies-bengals-afc-north-title-see-stepping-stone",
+      "title": "Joe Burrow rallies Bengals to AFC North title, calls it just 'a stepping stone'",
+      "summary": "Joe Burrow threw for 410 yards and four touchdowns to rally the Bengals past the Ravens in overtime to clinch the franchise's first AFC North title since 2022.",
+      "publishedAt": "2027-01-01T07:45:55Z",
+      "teamIds": [
+        "4"
+      ]
+    },
+    {
+      "id": "abf139a566c5e694",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50936139/ravens-drop-another-heartbreaker-fall-bengals-over",
+      "title": "Ravens fumble away shot at upset, fall in OT to Bengals in latest collapse",
+      "summary": "Jacoby Brissett's late fumble set the stage for another Ravens heartbreaker, who fell to the Bengals for their fifth defeat of the season after leading by at least seven in the fourth quarter.",
+      "publishedAt": "2027-01-01T07:40:39Z",
+      "teamIds": [
+        "33"
+      ]
+    },
     {
       "id": "6f34210a5aecfcb9",
       "source": "cbs",
@@ -29,8 +51,8 @@
       "id": "cc54046b22b944f8",
       "source": "espn",
       "url": "https://espn.com/nfl/recap?gameId=401873156",
-      "title": "Bengals clinch AFC North title with 37-30 victory over Ravens",
-      "summary": "Joe Burrow passed for 410 yards and four touchdowns, including an 8-yard score to Andrei Iosivas with 7:07 remaining in overtime, and the Cincinnati Bengals rallied for a 37-30 victory over the Baltimore Ravens Thursday night to clinch the AFC North...",
+      "title": "Bengals win AFC North title with 37-30 victory over Ravens",
+      "summary": "Joe Burrow and Dexter Lawrence made sure Cincinnati Bengals fans were able to ring in the new year on a celebratory note.",
       "publishedAt": "2027-01-01T05:10:33Z",
       "teamIds": [
         "33",
@@ -1674,29 +1696,6 @@
       "publishedAt": "2026-12-31T02:47:41Z",
       "teamIds": [
         "17"
-      ]
-    },
-    {
-      "id": "e5c6f38f5fb0cbf9",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50925593/cowboy",
-      "title": "Dak Prescott ends speculation about future: 'I'm a Cowboy'",
-      "summary": "Cowboys quarterback Dak Prescott ended any speculation about where he wants to spend his future by telling the Dallas Morning News that he isn't leaving Dallas.",
-      "publishedAt": "2026-12-31T02:33:11Z",
-      "teamIds": [
-        "6"
-      ]
-    },
-    {
-      "id": "bdcf3873b0f05d3f",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/packers-bears-averaged-30-3-million-in-early-christmas-window",
-      "title": "Packers-Bears averaged 30.3 million in early Christmas window",
-      "summary": "The first game on Christmas Day didn't do as well as the second one.",
-      "publishedAt": "2026-12-31T02:22:57Z",
-      "teamIds": [
-        "3",
-        "9"
       ]
     }
   ]
