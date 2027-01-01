@@ -1249,7 +1249,7 @@
     ]
   },
   "current": {
-    "takenAt": "2027-01-01T22:00:45Z",
+    "takenAt": "2027-01-01T22:10:28Z",
     "games": [
       {
         "gameId": "401873156",
@@ -2293,7 +2293,7 @@
             "roles": [
               "rushing"
             ],
-            "status": "Doubtful"
+            "status": "Out"
           },
           {
             "athleteId": "4361741",
@@ -2558,7 +2558,7 @@
       "teamAbbr": "SF",
       "kind": "neu",
       "from": null,
-      "to": "Doubtful"
+      "to": "Out"
     },
     {
       "gameId": "401873157",
