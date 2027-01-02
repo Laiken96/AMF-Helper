@@ -1,7 +1,53 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-02T15:47:22Z",
+  "updatedAt": "2027-01-02T16:47:24Z",
   "items": [
+    {
+      "id": "76f0a8c919c305a4",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/ravens-cb-t-j-tampa-ties-single-game-record-with-seven-pass-breakups-against-bengals",
+      "title": "Ravens CB T.J. Tampa ties single-game record with seven pass breakups against Bengals",
+      "summary": "There are some silver linings in the dark cloud that has hovered over the Ravens since the team started 4-1.",
+      "publishedAt": "2027-01-02T16:33:30Z",
+      "teamIds": [
+        "33",
+        "4"
+      ]
+    },
+    {
+      "id": "0530c594215a2515",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/nfl-week-17-picks-experts-predictions-odds-ravens-at-bengals-tnf-lions-vs-bears",
+      "title": "NFL Week 17 picks: Experts split on big Lions vs. Bears matchup, and Vikings at Jets",
+      "summary": "CBS Sports writers Jordan Dajani and Jared Dubin predict this weekend's top games",
+      "publishedAt": "2027-01-02T16:18:06Z",
+      "teamIds": [
+        "3",
+        "8",
+        "16",
+        "20"
+      ]
+    },
+    {
+      "id": "addd9ff0baf9d986",
+      "source": "cbs",
+      "url": "https://cbssports.com/betting/news/nfl-odds-picks-brinsons-expert-week-17-best-bets-player-props-anytime-td-scorers-for-late-season-slate",
+      "title": "NFL odds, picks: Brinson's expert Week 17 best bets, player props, anytime TD scorers for late season slate",
+      "summary": "CBS Sports NFL expert Will Brinson shares his top picks and props for Sunday's games in NFL Week 17",
+      "publishedAt": "2027-01-02T16:14:42Z",
+      "teamIds": []
+    },
+    {
+      "id": "bb22ebeefd58f3b9",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50945425/why-nflpa-filing-grievance-rodgers-guaranteed-money",
+      "title": "Why the NFLPA is filing a grievance for Rodgers' guaranteed money",
+      "summary": null,
+      "publishedAt": "2027-01-02T16:13:07Z",
+      "teamIds": [
+        "23"
+      ]
+    },
     {
       "id": "07ccb1dff5f7a4e2",
       "source": "pft",
@@ -77,8 +123,8 @@
       "id": "5675fe2216156578",
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50944960/sources-nflpa-files-grievance-unpaid-rodgers-salary",
-      "title": "Sources: NFLPA files grievance, wants Steelers to pay Aaron Rodgers' salary",
-      "summary": "The NFLPA says the Steelers are violating the CBA by not paying Aaron Rodgers the approximately $7 million he was still owed for this season when they cut him, sources confirmed to ESPN.",
+      "title": "NFLPA files grievance, wants Steelers to pay Aaron Rodgers' salary",
+      "summary": "The NFLPA says the Steelers are violating the CBA by not paying Aaron Rodgers the money he was still owed for this season when they cut him.",
       "publishedAt": "2027-01-02T14:31:02Z",
       "teamIds": [
         "23"
@@ -1626,53 +1672,6 @@
       "publishedAt": "2027-01-01T00:23:30Z",
       "teamIds": [
         "27"
-      ]
-    },
-    {
-      "id": "2ac243011fc5e739",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50933338/sources-49ers-christian-mccaffrey-likely-vs-eagles",
-      "title": "Sources: 49ers expected to be without Christian McCaffrey (kidney) vs. Eagles",
-      "summary": "Sources told NFL Network's Ian Rapoport that Christian McCaffrey is expected to sit out Sunday's game against the Eagles.",
-      "publishedAt": "2027-01-01T00:18:09Z",
-      "teamIds": [
-        "21",
-        "25"
-      ]
-    },
-    {
-      "id": "c8335cb59b6ed651",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/thursday-night-football-bud-dupree-officially-active-will-make-his-bengals-debut",
-      "title": "Thursday Night Football: Bud Dupree officially active, will make his Bengals debut",
-      "summary": "The Bengals elevated defensive lineman Bud Dupree for Thursday Night Football.",
-      "publishedAt": "2027-01-01T00:03:09Z",
-      "teamIds": [
-        "4"
-      ]
-    },
-    {
-      "id": "9aa6c4e98866d34f",
-      "source": "cbs",
-      "url": "https://cbssports.com/betting/news/ravens-vs-bengals-odds-prediction-betting-preview-time-thursday-night-football-picks-best-bets-at-bet365",
-      "title": "Ravens vs. Bengals odds, prediction, betting preview, time: Thursday Night Football picks, best bets at bet365",
-      "summary": "Best bets and betting preview for Cincinnati Bengals vs. Baltimore Ravens for Thursday Night Football on New Year's Eve",
-      "publishedAt": "2027-01-01T00:00:21Z",
-      "teamIds": [
-        "33",
-        "4"
-      ]
-    },
-    {
-      "id": "9566bef23d6eae8e",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/49ers-christian-mccaffrey-to-miss-week-17-game-kidney-issue",
-      "title": "49ers' Christian McCaffrey expected to miss Week 17 game against Eagles with kidney issue, per report",
-      "summary": "McCaffrey did not practice on Thursday because of the kidney problem",
-      "publishedAt": "2026-12-31T23:38:32Z",
-      "teamIds": [
-        "21",
-        "25"
       ]
     }
   ]
