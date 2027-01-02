@@ -1,7 +1,16 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-02T01:47:20Z",
+  "updatedAt": "2027-01-02T02:47:26Z",
   "items": [
+    {
+      "id": "2b62bb21c01e473f",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/heres-an-idea-for-making-week-18-more-relevant",
+      "title": "Here's an idea for making Week 18 more relevant",
+      "summary": "It's the next level of flex scheduling.",
+      "publishedAt": "2027-01-02T01:44:23Z",
+      "teamIds": []
+    },
     {
       "id": "78e982b44212e699",
       "source": "pft",
@@ -1659,19 +1668,6 @@
       "teamIds": [
         "6",
         "19"
-      ]
-    },
-    {
-      "id": "bb116e09bdacd145",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaguars-list-travis-hunter-jessie-bates-as-questionable-to-play-on-saturday",
-      "title": "Jaguars list Travis Hunter, Jessie Bates as questionable to play on Saturday",
-      "summary": "The Jaguars played without cornerback/wide receiver Travis Hunter in last Sunday's win over the Cowboys and his availability for Saturday's game against the Commanders is uncertain.",
-      "publishedAt": "2026-12-31T21:27:40Z",
-      "teamIds": [
-        "6",
-        "30",
-        "28"
       ]
     }
   ]
