@@ -1,7 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-02T03:47:22Z",
+  "updatedAt": "2027-01-02T04:47:53Z",
   "items": [
+    {
+      "id": "a08a8740d2e44ca5",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/travis-kelce-goes-for-his-eighth-1-000-yard-season-twice-as-many-as-any-tight-end",
+      "title": "Travis Kelce goes for his eighth 1,000-yard season, twice as many as any tight end",
+      "summary": "Chiefs tight end Travis Kelce has already cemented his first-ballot, no-brainer Hall of Fame enshrinement.",
+      "publishedAt": "2027-01-02T04:13:43Z",
+      "teamIds": [
+        "12"
+      ]
+    },
     {
       "id": "a056a33631e34086",
       "source": "cbs",
@@ -1660,15 +1671,6 @@
       "teamIds": [
         "12"
       ]
-    },
-    {
-      "id": "0e35b756a020f34f",
-      "source": "espn",
-      "url": "https://espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances",
-      "title": "Live tracking 2026 NFL playoff picture in Week 17: Bracket, seeds, draft order",
-      "summary": "We're following the NFL playoff picture and tight races, plus the projected draft order. Which teams will make the postseason field?",
-      "publishedAt": "2026-12-31T21:37:25Z",
-      "teamIds": []
     }
   ]
 }
