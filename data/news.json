@@ -1,7 +1,29 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-02T16:47:24Z",
+  "updatedAt": "2027-01-02T17:47:21Z",
   "items": [
+    {
+      "id": "975741769e571c69",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/nflpa-files-grievance-after-steelers-refuse-to-pay-aaron-rodgers-money-owed",
+      "title": "NFLPA files grievance after Steelers refuse to pay Aaron Rodgers money he is owed, per report",
+      "summary": "The union wants to recover around $7 million in guaranteed money promised to the veteran quarterback before his contentious release in late November",
+      "publishedAt": "2027-01-02T17:11:56Z",
+      "teamIds": [
+        "23"
+      ]
+    },
+    {
+      "id": "71c05cc2504bf00d",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/ed-policy-has-clear-message-to-matt-lafleur-and-the-packers-football-operation-finish-strong",
+      "title": "Ed Policy has clear message to Matt LaFleur and the Packers' football operation: \"Finish strong\"",
+      "summary": "\"[A]fter the final whistle of our season we will immediately begin our evaluation of every aspect of our football operation,\" Policy writes.",
+      "publishedAt": "2027-01-02T17:10:17Z",
+      "teamIds": [
+        "9"
+      ]
+    },
     {
       "id": "76f0a8c919c305a4",
       "source": "pft",
@@ -275,7 +297,7 @@
       "id": "9b01fe9d046830b2",
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50937614/los-angeles-rams-playoff-future-hands-seahawks-vikings",
-      "title": "Rams still alive, but playoff fate belongs to other teams",
+      "title": "Rams still alive, but playoff fate in other teams' hands",
       "summary": "The Rams, who are in a three-way tie with the Vikings and Packers at 10-7, need help to make the playoffs as the NFC's No. 7 seed.",
       "publishedAt": "2027-01-02T11:00:13Z",
       "teamIds": [
@@ -1649,29 +1671,6 @@
       "publishedAt": "2027-01-01T00:40:15Z",
       "teamIds": [
         "14"
-      ]
-    },
-    {
-      "id": "8d4541f1bba91fa2",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50931762/nfl-thursday-night-football-ravens-bengals-week-17",
-      "title": "Week 17 TNF highlights: Bengals pull out OT win over Ravens",
-      "summary": "Take a look back at the biggest plays and touchdowns from Thursday night's Cincinnati win against Baltimore.",
-      "publishedAt": "2027-01-01T00:31:51Z",
-      "teamIds": [
-        "33",
-        "4"
-      ]
-    },
-    {
-      "id": "209688cee8bc4236",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/chase-mclaughlin-frustrated-and-disappointed-bucs-havent-offered-contract-extension",
-      "title": "Chase McLaughlin \"frustrated\" and \"disappointed\" Bucs haven't offered contract extension",
-      "summary": "Chase McLaughlin became the first Buccaneers kicker to earn Pro Bowl honors since Martin Gramatica in 2000.",
-      "publishedAt": "2027-01-01T00:23:30Z",
-      "teamIds": [
-        "27"
       ]
     }
   ]
