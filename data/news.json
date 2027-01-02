@@ -1,7 +1,72 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-02T10:47:26Z",
+  "updatedAt": "2027-01-02T11:47:20Z",
   "items": [
+    {
+      "id": "fed951dfa1eb0e3f",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50920561/week-17-predictions-upsets-touchdowns-stats-2026",
+      "title": "NFL Week 17 predictions: Upset picks, stat lines, touchdown scorers, more",
+      "summary": "Bounce-back for Parker Washington? Jets upsetting the Vikings? Ashton Jeanty finding the end zone? Let's predict 12 things for Week 17.",
+      "publishedAt": "2027-01-02T11:40:33Z",
+      "teamIds": [
+        "16",
+        "20"
+      ]
+    },
+    {
+      "id": "33999c4f1fad8826",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50939512/cleveland-browns-harold-fannin-jr-nfl-face-angry-run",
+      "title": "Meet the face of the 'Angry Run': Browns' Harold Fannin Jr.",
+      "summary": "Here's how Cleveland's second-year star went from a high school safety to \"stories about Harold are like those Bo Jackson stories.\"",
+      "publishedAt": "2027-01-02T11:00:20Z",
+      "teamIds": [
+        "5"
+      ]
+    },
+    {
+      "id": "92a4a1c985ca81cc",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50920799/san-francisco-49ers-one-seed-nfc-playoff-race",
+      "title": "Answering big questions on 49ers' path to NFC's No. 1 seed in the NFL playoffs",
+      "summary": "The 49ers' easiest path to the No. 1 seed would be winning out. But how else could they clinch over the Bears and Lions? And will they rest anyone in Week 18?",
+      "publishedAt": "2027-01-02T11:00:17Z",
+      "teamIds": [
+        "25"
+      ]
+    },
+    {
+      "id": "18461786540c3eb2",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50932537/dallas-cowboys-george-pickens-franchise-tag-free-agent",
+      "title": "What's next for George Pickens and the Cowboys: Tag, payday or exit?",
+      "summary": "Pickens' talent is undeniable, but so too is the complicated nature of his future in Dallas.",
+      "publishedAt": "2027-01-02T11:00:13Z",
+      "teamIds": [
+        "6"
+      ]
+    },
+    {
+      "id": "9b01fe9d046830b2",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50937614/los-angeles-rams-playoff-future-hands-seahawks-vikings",
+      "title": "Rams still alive, but playoff fate belongs to other teams",
+      "summary": "The Rams, who are in a three-way tie with the Vikings and Packers at 10-7, need help to make the playoffs as the NFC's No. 7 seed.",
+      "publishedAt": "2027-01-02T11:00:13Z",
+      "teamIds": [
+        "14"
+      ]
+    },
+    {
+      "id": "19febff358427bf7",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50938666/incentives-bonuses-contract-sam-darnold-travis-kelce",
+      "title": "NFL players chasing millions in incentives over next 2 weeks",
+      "summary": "The playoffs might be out of reach for some players, but contract bonuses can still provide inspiration.",
+      "publishedAt": "2027-01-02T11:00:11Z",
+      "teamIds": []
+    },
     {
       "id": "fc443a6f0e066f36",
       "source": "pft",
@@ -1613,69 +1678,6 @@
       "teamIds": [
         "9",
         "34"
-      ]
-    },
-    {
-      "id": "b7872897f6ecb827",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/josh-jacobs-did-not-practice-on-thursday",
-      "title": "Josh Jacobs did not practice on Thursday",
-      "summary": "The Packers were missing running back Josh Jacobs at their first practice ahead of Monday night's game against the Texans.",
-      "publishedAt": "2026-12-31T22:25:14Z",
-      "teamIds": [
-        "9",
-        "34"
-      ]
-    },
-    {
-      "id": "0e60e86aab97fe4b",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-did-not-practice-on-thursday-due-to-ankle-injury",
-      "title": "Jahmyr Gibbs did not practice on Thursday due to ankle injury",
-      "summary": "There is some more clarity on Jahmyr Gibbs’ absence from Thursday’s practice.",
-      "publishedAt": "2026-12-31T22:15:53Z",
-      "teamIds": []
-    },
-    {
-      "id": "d1027adcee1b2d9c",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/zaire-franklin-saying-im-dirty-is-an-indictment-of-my-character",
-      "title": "Zaire Franklin: \"Saying I'm dirty is an indictment of my character\"",
-      "summary": "Christmas Day included an unexpected incident that looked like a pro wrestling script gone haywire.",
-      "publishedAt": "2026-12-31T22:15:11Z",
-      "teamIds": []
-    },
-    {
-      "id": "2c4f4663c84f9419",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/dj-moore-dawson-knox-remain-out-of-bills-practice",
-      "title": "DJ Moore, Dawson Knox remain out of Bills' practice",
-      "summary": "Bills wide receiver DJ Moore (knee) remained a non-participant in Thursday's practice.",
-      "publishedAt": "2026-12-31T22:04:56Z",
-      "teamIds": [
-        "2"
-      ]
-    },
-    {
-      "id": "478fe0182bcd8f4a",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/christian-darrisaw-added-to-vikings-injury-report-as-a-limited-practice-participant",
-      "title": "Christian Darrisaw added to Vikings injury report as a limited practice participant",
-      "summary": "The Vikings added left tackle Christian Darrisaw to their injury report on Thursday.",
-      "publishedAt": "2026-12-31T21:50:38Z",
-      "teamIds": [
-        "16"
-      ]
-    },
-    {
-      "id": "bacf03f4663c3f90",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50932344/george-pickens-talks-punctuality-status-cowboys",
-      "title": "Cowboys' George Pickens says punctuality questions to be kept in-house",
-      "summary": "George Pickens appreciates the support from Dak Prescott and Jerry Jones. But when asked about his relationship with Brian Schottenheimer, he said, \"Next question.\"",
-      "publishedAt": "2026-12-31T21:44:14Z",
-      "teamIds": [
-        "6"
       ]
     }
   ]
