@@ -1,13 +1,33 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T23:47:49Z",
+  "updatedAt": "2027-01-02T00:47:24Z",
   "items": [
+    {
+      "id": "78b5c1cee0067d21",
+      "source": "espn",
+      "url": "https://espn.com/fantasy/football/story/_/page/FFSundayInactives-50928747/fantasy-football-injuries-nfl-week-17-inactive-active",
+      "title": "Fantasy football Week 17 inactives: Who is playing, who is out?",
+      "summary": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
+      "publishedAt": "2027-01-02T00:43:27Z",
+      "teamIds": []
+    },
+    {
+      "id": "69c2b467438f930a",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-macdonald-on-byron-murphy-ii-pro-bowl-snub-hes-deserving",
+      "title": "Mike Macdonald on Byron Murphy II Pro Bowl snub: \"He's deserving\"",
+      "summary": "Seahawks defensive tackle Byron Murphy II was \"pissed off\" that he didn't make the NFC Pro Bowl roster.",
+      "publishedAt": "2027-01-02T00:41:07Z",
+      "teamIds": [
+        "26"
+      ]
+    },
     {
       "id": "ecba870884f6a294",
       "source": "espn",
       "url": "https://espn.com/nfl/story/_/id/50941309/49ers-meet-eagles-mccaffrey-evans-samuel",
       "title": "49ers to take on Eagles without Christian McCaffrey, Mike Evans, Deebo Samuel",
-      "summary": "The San Francisco 49ers will be without four key offensive players -- running back Christian McCaffrey (kidney), receivers Mike Evans (Achilles) and Deebo Samuel (shoulder) and guard Dominick Puni (knee) -- on Sunday against the Philadelphia Eagles.",
+      "summary": "The San Francisco 49ers will be without four key offensive players -- running back Christian McCaffrey (kidney), receivers Mike Evans (Achilles) and Deebo Samuel (shoulder), and guard Dominick Puni (knee) -- on Sunday against the Philadelphia Eagles.",
       "publishedAt": "2027-01-01T23:37:50Z",
       "teamIds": [
         "21",
@@ -23,6 +43,17 @@
       "publishedAt": "2027-01-01T23:25:12Z",
       "teamIds": [
         "26"
+      ]
+    },
+    {
+      "id": "7d117f6cf9bc2aca",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/lions-jack-campbell-neck-injury-update-full-mobility",
+      "title": "Lions' Jack Campbell provides notable update, says he's working to return from neck injury",
+      "summary": "Campbell is two months removed from a scary in-game injury",
+      "publishedAt": "2027-01-01T23:22:13Z",
+      "teamIds": [
+        "8"
       ]
     },
     {
@@ -1642,38 +1673,6 @@
       "teamIds": [
         "19"
       ]
-    },
-    {
-      "id": "a5a3f5474e8d6e46",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/geno-smith-limited-in-jets-practice-again-on-thursday",
-      "title": "Geno Smith limited in Jets practice again on Thursday",
-      "summary": "There was no change in Jets quarterback Geno Smith's practice status on Thursday.",
-      "publishedAt": "2026-12-31T21:13:33Z",
-      "teamIds": [
-        "20"
-      ]
-    },
-    {
-      "id": "8805d8c0b934fc67",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/bengals-elevate-bud-dupree-for-thursday-vs-ravens",
-      "title": "Bengals elevate Bud Dupree for Thursday vs. Ravens",
-      "summary": "Bud Dupree is set to make his Bengals debut on Thursday night.",
-      "publishedAt": "2026-12-31T21:13:00Z",
-      "teamIds": [
-        "33",
-        "4"
-      ]
-    },
-    {
-      "id": "397ac0895fdc7067",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/george-pickens-on-relationship-with-brian-schottenheimer-next-question",
-      "title": "George Pickens on relationship with Brian Schottenheimer: Next question",
-      "summary": "Pickens spoke to the media for the first time in several weeks, but didn't want to talk about his head coach.",
-      "publishedAt": "2026-12-31T21:07:17Z",
-      "teamIds": []
     }
   ]
 }
