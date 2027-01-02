@@ -1,7 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-02T00:47:24Z",
+  "updatedAt": "2027-01-02T01:47:20Z",
   "items": [
+    {
+      "id": "78e982b44212e699",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/commanders-could-be-sixth-team-to-make-playoffs-after-one-win-in-first-six-weeks-of-season",
+      "title": "Commanders could be sixth team to make playoffs after one win in first six weeks of season",
+      "summary": "The Commanders remain very much alive in the race for the NFC East crown.",
+      "publishedAt": "2027-01-02T01:12:45Z",
+      "teamIds": [
+        "28"
+      ]
+    },
     {
       "id": "78b5c1cee0067d21",
       "source": "espn",
@@ -1661,17 +1672,6 @@
         "6",
         "30",
         "28"
-      ]
-    },
-    {
-      "id": "27775e768daebdd4",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/g-francis-mauigoa-remains-out-of-giants-practice-cb-paulson-adebo-returns-to-action",
-      "title": "G Francis Mauigoa remains out of Giants practice, CB Paulson Adebo returns to action",
-      "summary": "The Giants were missing a starting offensive lineman at practice for the second straight day on Thursday.",
-      "publishedAt": "2026-12-31T21:21:23Z",
-      "teamIds": [
-        "19"
       ]
     }
   ]
