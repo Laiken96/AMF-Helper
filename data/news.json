@@ -1,7 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-02T15:28:51Z",
+  "updatedAt": "2027-01-02T15:47:22Z",
   "items": [
+    {
+      "id": "07ccb1dff5f7a4e2",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/steelers-nflpa-will-do-battle-over-aaron-rodgerss-guaranteed-salary",
+      "title": "Steelers, NFLPA will do battle over Aaron Rodgers's guaranteed salary",
+      "summary": "Grievance over salary could be moot, given Rodgers's entitlement to termination pay.",
+      "publishedAt": "2027-01-02T15:29:35Z",
+      "teamIds": [
+        "23"
+      ]
+    },
     {
       "id": "c7f7d9c13ca613c3",
       "source": "espn",
@@ -9,6 +20,27 @@
       "title": "Miami QB Darian Mensah declaring for NFL draft, sources say",
       "summary": "Miami's Darian Mensah is declaring for the NFL draft, where he is considered likely to be one of the top quarterbacks taken, sources told ESPN.",
       "publishedAt": "2027-01-02T15:22:00Z",
+      "teamIds": []
+    },
+    {
+      "id": "19759f51c323453f",
+      "source": "cbs",
+      "url": "https://cbssports.com/betting/news/chiefs-vs-chargers-odds-picks-prediction-start-time-betting-preview-nfl-week-17-best-bets-for-saturday",
+      "title": "Chiefs vs. Chargers odds, picks, prediction, start time: Betting preview, NFL Week 17 best bets for Saturday",
+      "summary": "Best bets and betting preview for Los Angeles Chargers vs. Kansas City Chiefs on Saturday",
+      "publishedAt": "2027-01-02T15:17:16Z",
+      "teamIds": [
+        "12",
+        "24"
+      ]
+    },
+    {
+      "id": "85f49053893b49e5",
+      "source": "cbs",
+      "url": "https://cbssports.com/betting/news/week-17-nfl-betting-promos-get-almost-4000-in-bonuses-from-betting-apps-sportsbooks-for-saturday-january-2",
+      "title": "Week 17 NFL betting promos: Get almost $4,000 in bonuses from betting apps, sportsbooks for Saturday, Jan. 2",
+      "summary": "Top Week 17 NFL betting apps include DraftKings, FanDuel, BetMGM, bet365, Caesars, Fanatics Sportsbook and Hard Rock Bet",
+      "publishedAt": "2027-01-02T15:03:09Z",
       "teamIds": []
     },
     {
@@ -1641,39 +1673,6 @@
       "teamIds": [
         "21",
         "25"
-      ]
-    },
-    {
-      "id": "0d7d861796231d9e",
-      "source": "cbs",
-      "url": "https://cbssports.com/betting/news/week-17-nfl-betting-lines-odds-totals-spreads",
-      "title": "Week 17 NFL odds, lines, totals, spreads for every game, including Bengals-Ravens, Thursday Night Football",
-      "summary": "Check out the latest Week 17 NFL odds, spreads, moneylines and totals for all 16 games.",
-      "publishedAt": "2026-12-31T23:31:18Z",
-      "teamIds": [
-        "33",
-        "4"
-      ]
-    },
-    {
-      "id": "da5fedbb4c0a4105",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50932950/nfl-fashion-arrivals-week-17",
-      "title": "Dressed for the occasion: Joe Burrow leads best NFL arrivals of Week 17",
-      "summary": "NFL players set the tone in Week 17 by arriving in style.",
-      "publishedAt": "2026-12-31T23:30:55Z",
-      "teamIds": []
-    },
-    {
-      "id": "ffc8c79948ba0124",
-      "source": "cbs",
-      "url": "https://cbssports.com/betting/news/bengals-vs-ravens-odds-nfl-week-17-picks-and-prediction-best-bets-player-props-for-thursday-night-football",
-      "title": "Bengals vs. Ravens odds, NFL Week 17 picks and prediction: Best bets, player props for Thursday Night Football",
-      "summary": "CBS Sports NFL expert Will Brinson shares his top picks and props for Thursday Night Football in NFL Week 17",
-      "publishedAt": "2026-12-31T23:30:18Z",
-      "teamIds": [
-        "33",
-        "4"
       ]
     }
   ]
