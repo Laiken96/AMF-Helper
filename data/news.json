@@ -1,7 +1,53 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-02T12:47:22Z",
+  "updatedAt": "2027-01-02T13:47:23Z",
   "items": [
+    {
+      "id": "02121e4b840f62b3",
+      "source": "espn",
+      "url": "https://espn.com/nfl/story/_/id/50930442/las-vegas-raiders-alex-ward-pizza-maker-teammates",
+      "title": "Meet Alex Ward: The long-snapper who opens his kitchen to teammates for pizza",
+      "summary": "We spoke to Raiders long-snapper Alex Ward about his love for pizza-making and helping the team bond.",
+      "publishedAt": "2027-01-02T13:44:04Z",
+      "teamIds": [
+        "13"
+      ]
+    },
+    {
+      "id": "ed705f8893871c4e",
+      "source": "pft",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/kenneth-walker-iii-closes-in-on-a-chiefs-top-10-rushing-season",
+      "title": "Kenneth Walker III closes in on a Chiefs' top-10 rushing season",
+      "summary": "The Chiefs reshaped their offense in 2026 by making an aggressive play for running back Kenneth Walker III in free agency.",
+      "publishedAt": "2027-01-02T13:41:09Z",
+      "teamIds": [
+        "12"
+      ]
+    },
+    {
+      "id": "2ed5d0fdc3f4fcd8",
+      "source": "cbs",
+      "url": "https://cbssports.com/betting/news/nfl-odds-betting-lines-spreads-picks-predictions-today-week-17-2026",
+      "title": "Week 17 NFL odds, picks, predictions: Computer model backs Steelers and Eagles",
+      "summary": "SportsLine's advanced model has simulated every game on the Week 17 NFL schedule 10,000 times and locked in its NFL best bets today",
+      "publishedAt": "2027-01-02T13:38:57Z",
+      "teamIds": [
+        "21",
+        "23"
+      ]
+    },
+    {
+      "id": "e85834188c6fa9ab",
+      "source": "cbs",
+      "url": "https://cbssports.com/betting/news/broncos-vs-patriots-picks-player-props-brinsons-nfl-week-17-best-bets-for-sunday-night-football",
+      "title": "Broncos vs. Patriots picks, player props: Brinson's NFL Week 17 best bets for Sunday Night Football",
+      "summary": "A play on the total, a passing fade on Tommy DeVito and plus-money touchdown targets highlight the top selections for Sunday night",
+      "publishedAt": "2027-01-02T13:00:15Z",
+      "teamIds": [
+        "7",
+        "17"
+      ]
+    },
     {
       "id": "ff1868a1806aaffb",
       "source": "espn",
@@ -1630,53 +1676,6 @@
       "publishedAt": "2026-12-31T22:43:35Z",
       "teamIds": [
         "1"
-      ]
-    },
-    {
-      "id": "0c70b5bacfd60c32",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50932646/panthers-chuba-hubbard-unfazed-pro-bowl-snub",
-      "title": "Panthers' Chuba Hubbard unfazed by Pro Bowl snub, happy to use it as motivation",
-      "summary": "Pro Bowl snub Chuba Hubbard said Thursday he wasn't fazed by the voting results.",
-      "publishedAt": "2026-12-31T22:42:29Z",
-      "teamIds": [
-        "29"
-      ]
-    },
-    {
-      "id": "bcaaaa2f775fac3e",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50932518/packers-franklin-monangai-wellness-check",
-      "title": "Packers' Franklin hasn't heard from Monangai since reaching out",
-      "summary": "Zaire Franklin said he reached out to Kyle Monangai shortly after last Friday's game to offer his best wishes and to explain his point of view on the highly scrutinized play where he grabbed the running back's leg.",
-      "publishedAt": "2026-12-31T22:37:30Z",
-      "teamIds": [
-        "3",
-        "9"
-      ]
-    },
-    {
-      "id": "233e2a3908611560",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/rhamondre-stevenson-downgraded-to-out-of-practice-thursday",
-      "title": "Rhamondre Stevenson downgraded to out of practice Thursday",
-      "summary": "Patriots running back Rhamondre Stevenson's practice participation took a step in the wrong direction on Thursday.",
-      "publishedAt": "2026-12-31T22:34:18Z",
-      "teamIds": [
-        "17"
-      ]
-    },
-    {
-      "id": "8c1ea1ceec479834",
-      "source": "cbs",
-      "url": "https://cbssports.com/nfl/news/bengals-vs-ravens-prediction-spread-preview-how-to-watch",
-      "title": "Bengals vs. Ravens prediction: Can Baltimore play spoiler as Cincy hopes to clinch AFC North?",
-      "summary": "The Bengals can clinch the AFC North division title on \"Thursday Night Football,\" but the Ravens are coming off a surprise win against the Steelers",
-      "publishedAt": "2026-12-31T22:33:36Z",
-      "teamIds": [
-        "33",
-        "4",
-        "23"
       ]
     }
   ]
