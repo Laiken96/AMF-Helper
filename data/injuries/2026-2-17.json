@@ -1249,7 +1249,7 @@
     ]
   },
   "current": {
-    "takenAt": "2027-01-02T01:10:31Z",
+    "takenAt": "2027-01-02T01:50:31Z",
     "games": [
       {
         "gameId": "401873156",
@@ -1902,7 +1902,7 @@
               "qb",
               "passing"
             ],
-            "status": "Injured Reserve"
+            "status": null
           },
           {
             "athleteId": "4595348",
@@ -2508,16 +2508,6 @@
       "name": "Michael Penix Jr.",
       "pos": "QB",
       "teamAbbr": "ATL",
-      "kind": "neu",
-      "from": null,
-      "to": "Injured Reserve"
-    },
-    {
-      "gameId": "401873165",
-      "athleteId": "4433970",
-      "name": "J.J. McCarthy",
-      "pos": "QB",
-      "teamAbbr": "NYG",
       "kind": "neu",
       "from": null,
       "to": "Injured Reserve"
