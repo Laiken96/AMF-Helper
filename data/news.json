@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-02T04:47:53Z",
+  "updatedAt": "2027-01-02T05:47:25Z",
   "items": [
     {
       "id": "a08a8740d2e44ca5",
@@ -1191,6 +1191,15 @@
       ]
     },
     {
+      "id": "0e35b756a020f34f",
+      "source": "espn",
+      "url": "https://espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances",
+      "title": "Live tracking 2026 NFL playoff picture in Week 17: Bracket, seeds, draft order",
+      "summary": "We're following the NFL playoff picture and tight races, plus the projected draft order. Which teams will make the postseason field?",
+      "publishedAt": "2027-01-01T04:53:18Z",
+      "teamIds": []
+    },
+    {
       "id": "0dba889eff3c9a13",
       "source": "pft",
       "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/thursday-night-football-bengals-clinch-afc-north-with-37-30-overtime-win",
@@ -1660,17 +1669,6 @@
       "summary": "With speculation commencing that Dak Prescott could be traded in the offseason, Prescott made it clear on Wednesday that he won't be waiving his no-trade clause.",
       "publishedAt": "2026-12-31T21:41:12Z",
       "teamIds": []
-    },
-    {
-      "id": "b42a73600e1374a4",
-      "source": "espn",
-      "url": "https://espn.com/nfl/story/_/id/50931954/chiefs-wr-worthy-shoulder-chargers",
-      "title": "Chiefs WR Worthy (shoulder) out vs. Chargers, missing first game of season",
-      "summary": "For the first time this season, the Chiefs will be without receiver Xavier Worthy, who was listed Thursday as out for Saturday's game against the Los Angeles Chargers.",
-      "publishedAt": "2026-12-31T21:40:48Z",
-      "teamIds": [
-        "12"
-      ]
     }
   ]
 }
