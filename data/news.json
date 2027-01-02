@@ -1,7 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-02T02:47:26Z",
+  "updatedAt": "2027-01-02T03:47:22Z",
   "items": [
+    {
+      "id": "a056a33631e34086",
+      "source": "cbs",
+      "url": "https://cbssports.com/nfl/news/nfl-week-17-injury-report-inactives-49ers-christian-mccaffrey-myles-garrett",
+      "title": "Week 17 injury report: 49ers' Christian McCaffrey ruled out with kidney injury, Rams' Myles Garrett also out",
+      "summary": "Here's a full breakdown of what players are out and who's questionable for the Week 17 slate",
+      "publishedAt": "2027-01-02T02:55:17Z",
+      "teamIds": [
+        "14",
+        "25"
+      ]
+    },
     {
       "id": "2b62bb21c01e473f",
       "source": "pft",
@@ -1657,18 +1669,6 @@
       "summary": "We're following the NFL playoff picture and tight races, plus the projected draft order. Which teams will make the postseason field?",
       "publishedAt": "2026-12-31T21:37:25Z",
       "teamIds": []
-    },
-    {
-      "id": "8b405ea046a49194",
-      "source": "pft",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/ceedee-lamb-remains-out-of-practice-with-a-concussion",
-      "title": "CeeDee Lamb remains out of practice with a concussion",
-      "summary": "Cowboys wide receiver CeeDee Lamb remained out of practice Thursday, which doesn't bode well for his availability for Sunday's game against the Giants.",
-      "publishedAt": "2026-12-31T21:31:12Z",
-      "teamIds": [
-        "6",
-        "19"
-      ]
     }
   ]
 }
