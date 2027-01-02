@@ -3,7 +3,7 @@
   "season": 2026,
   "seasonType": 2,
   "week": 17,
-  "updatedAt": "2026-12-31T19:20:46Z",
+  "updatedAt": "2027-01-02T15:30:49Z",
   "model": "claude-haiku-5-5",
   "opinions": [
     {
@@ -26,6 +26,33 @@
         {
           "title": "Baltimore Ravens vs. Cincinnati Bengals Weather Forecast: Thursday Night Football Conditions",
           "url": "https://dknetwork.draftkings.com/2026/12/31/ravens-vs-bengals-weather-forecast-tnf/"
+        }
+      ]
+    },
+    {
+      "gameId": "401873160",
+      "createdAt": "2027-01-02T15:30:49Z",
+      "winnerTeamId": "30",
+      "pWinner": 0.7,
+      "marketPickTeamId": "30",
+      "marketProb": 0.6849,
+      "reasoning": "Die Jaguars gehen als 11-4-Team mit Heimvorteil in EverBank Stadium ins Spiel, während die Commanders (7-7-1) ohne WR Treylon Burks und die Safeties Quan Martin und Percy Butler auskommen müssen. Diggs ist nur fraglich wegen Krankheit, und Quarterback Jayden Daniels war die ganze Woche voll im Training, was die Commanders in der Offensive stabilisiert. Bei den Jaguars fehlen mit Brian Thomas Jr. und Wyatt Milum zwar wichtige Spieler, dennoch sehe ich die Jaguars als klaren Favoriten. Wetterdaten habe ich nicht geprüft.",
+      "sources": [
+        {
+          "title": "How to Watch Commanders vs. Jaguars: TV Channel, Kickoff Time, Streaming, and Radio",
+          "url": "https://www.si.com/nfl/commanders/onsi/commanders-jaguars-how-to-watch-tv-stream-radio"
+        },
+        {
+          "title": "Jaguars-Commanders Injury News: Six Players Out, Key Stars in Doubt",
+          "url": "https://www.bundle.app/en/sports/jaguars-commanders-injury-news-six-players-out-key-stars-in-doubt-6695E970-FC51-5B8D-8F2C-1130E142750A"
+        },
+        {
+          "title": "Commanders-Jaguars Final Injury Report Leaves an Opening for Jauan Jennings",
+          "url": "https://sports.yahoo.com/nfl/articles/commanders-jaguars-final-injury-report-004207793.html"
+        },
+        {
+          "title": "Jacksonville Jaguars 2026 (11–4): vs Commanders, Sat Jan 2",
+          "url": "https://thesportswire.net/nfl/teams/jacksonville-jaguars/"
         }
       ]
     }
