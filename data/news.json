@@ -1,7 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-02T11:47:20Z",
+  "updatedAt": "2027-01-02T12:47:22Z",
   "items": [
+    {
+      "id": "ff1868a1806aaffb",
+      "source": "espn",
+      "url": "https://espn.com/video/clip/_/id/50943084/super-bowl-xxv",
+      "title": "Ottis Anderson's 'I scored a touchdown' story: Super Bowl XXV",
+      "summary": null,
+      "publishedAt": "2027-01-02T12:16:49Z",
+      "teamIds": [
+        "19"
+      ]
+    },
     {
       "id": "fed951dfa1eb0e3f",
       "source": "espn",
@@ -1666,18 +1677,6 @@
         "33",
         "4",
         "23"
-      ]
-    },
-    {
-      "id": "78dc133ef03d6414",
-      "source": "espn",
-      "url": "https://espn.com/nfl/preview?gameId=401873171",
-      "title": "Packers don't know whether they'll remain in playoff hunt when they host Texans on Monday night",
-      "summary": "As they prepare for their Monday night matchup with the Houston Texans, the Green Bay Packers still have a remote chance of reaching the playoffs.",
-      "publishedAt": "2026-12-31T22:29:33Z",
-      "teamIds": [
-        "9",
-        "34"
       ]
     }
   ]
