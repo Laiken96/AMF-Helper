@@ -1249,7 +1249,7 @@
     ]
   },
   "current": {
-    "takenAt": "2027-01-02T01:50:31Z",
+    "takenAt": "2027-01-02T02:30:42Z",
     "games": [
       {
         "gameId": "401873156",
@@ -2304,7 +2304,7 @@
             "roles": [
               "rushing"
             ],
-            "status": "Out"
+            "status": null
           },
           {
             "athleteId": "4361741",
@@ -2560,16 +2560,6 @@
       "teamAbbr": "ARI",
       "kind": "wechsel",
       "from": "Questionable",
-      "to": "Out"
-    },
-    {
-      "gameId": "401873170",
-      "athleteId": "3117251",
-      "name": "Christian McCaffrey",
-      "pos": "RB",
-      "teamAbbr": "SF",
-      "kind": "neu",
-      "from": null,
       "to": "Out"
     },
     {
